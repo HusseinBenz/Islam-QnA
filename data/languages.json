@@ -2,7 +2,7 @@
   "en": {
     "label": "English",
     "dir": "ltr",
-    "font": "'Figtree', 'Segoe UI', system-ui, sans-serif"
+    "font": "'Inter', 'Segoe UI', system-ui, sans-serif"
   },
   "ar": {
     "label": "العربية",

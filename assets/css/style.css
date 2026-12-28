@@ -132,7 +132,7 @@
 .prose > * + * { margin-top: 1.1em; }
 .prose p { margin: 0; }
 .prose strong { color: var(--text); }
-.prose h2, .prose h3 { margin-top: 1.6em; font-family: var(--font-display); font-weight: 400; color: var(--text); line-height: 1.15; }
+.prose h2, .prose h3 { margin-top: 1.6em; font-family: var(--font-display); font-weight: 600; letter-spacing: -0.025em; color: var(--text); line-height: 1.15; }
 .prose h2 { font-size: 32px; } .prose h3 { font-size: 26px; }
 [dir="rtl"] .prose h2, [dir="rtl"] .prose h3 { font-family: var(--font-ar-text); font-weight: 700; line-height: 1.5; }
 .prose ul, .prose ol { margin: 0; padding-inline-start: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
@@ -213,7 +213,7 @@
 /* ---------- Hero stats ---------- */
 .stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 28px; margin: 30px 0 0; padding: 0; list-style: none; }
 .stats li { display: flex; align-items: baseline; gap: 8px; font-size: 14px; color: var(--text-3); }
-.stats strong { font-family: var(--font-display); font-weight: 400; font-size: 30px; line-height: 1; color: var(--text); font-variant-numeric: tabular-nums; }
+.stats strong { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.025em; font-size: 30px; line-height: 1; color: var(--text); font-variant-numeric: tabular-nums; }
 [dir="rtl"] .stats strong { font-family: var(--font-ar-text); font-weight: 700; font-size: 26px; }
 
 /* ---------- Topics ---------- */
@@ -244,7 +244,7 @@
 .principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .principle { display: flex; flex-direction: column; gap: 10px; padding: 24px; }
 .principle .sk-tile { margin-bottom: 4px; }
-.principle h3 { font-family: var(--font-display); font-weight: 400; font-size: 28px; line-height: 1.1; }
+.principle h3 { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.025em; font-size: 28px; line-height: 1.1; }
 [dir="rtl"] .principle h3 { font-family: var(--font-ar-text); font-weight: 700; font-size: 22px; line-height: 1.5; }
 .principle p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--text-2); }
 [dir="rtl"] .principle p { font-family: var(--font-ar-text); font-size: 17px; line-height: 1.9; }
@@ -319,7 +319,7 @@ a.spine:hover { transform: translateY(-8px); color: var(--tone); }
 .sources__title { font-weight: 600; font-size: 15.5px; line-height: 1.4; }
 .sources__meta { font-size: 13.5px; color: var(--text-3); line-height: 1.5; }
 .related { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.related h2 { font-family: var(--font-display); font-weight: 400; font-size: 30px; }
+.related h2 { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.025em; font-size: 30px; }
 [dir="rtl"] .related h2 { font-family: var(--font-ar-text); font-weight: 700; font-size: 24px; }
 .related__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
 .related .qcard { padding: 20px; gap: 10px; }
@@ -334,13 +334,13 @@ a.spine:hover { transform: translateY(-8px); color: var(--tone); }
 .lib-hero .spines { width: min(620px, 100%); height: 230px; margin-top: 18px; }
 .lib-scripture { width: min(880px, 100%); margin: clamp(36px, 5vw, 56px) auto 0; padding: 26px 28px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 20px; align-items: start; }
 .lib-scripture .sk-tile { grid-row: span 2; }
-.lib-scripture h2 { font-family: var(--font-display); font-weight: 400; font-size: 28px; line-height: 1.15; }
+.lib-scripture h2 { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.025em; font-size: 28px; line-height: 1.15; }
 [dir="rtl"] .lib-scripture h2 { font-family: var(--font-ar-text); font-weight: 700; font-size: 22px; line-height: 1.5; }
 .lib-scripture p { margin: 0; color: var(--text-2); line-height: 1.7; }
 [dir="rtl"] .lib-scripture p { font-family: var(--font-ar-text); font-size: 17.5px; line-height: 1.95; }
 .lib-group { width: min(1040px, 100%); margin: clamp(48px, 7vw, 80px) auto 0; display: flex; flex-direction: column; gap: 20px; }
 .lib-group__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-bottom: 12px; border-bottom: 1px solid var(--line-2); }
-.lib-group__head h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(30px, 3.6vw, 40px); line-height: 1.1; }
+.lib-group__head h2 { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.025em; font-size: clamp(30px, 3.6vw, 40px); line-height: 1.1; }
 [dir="rtl"] .lib-group__head h2 { font-family: var(--font-ar-text); font-weight: 700; font-size: 26px; line-height: 1.5; }
 .lib-group__head span { font-size: 13.5px; font-weight: 600; color: var(--text-3); }
 .books { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
@@ -349,7 +349,7 @@ a.spine:hover { transform: translateY(-8px); color: var(--tone); }
 .lib-group--classical .book { --tone: var(--hadith); }
 .lib-group--modern .book { --tone: var(--qna); }
 .lib-group--outside .book { --tone: var(--cal); }
-.book__title { font-family: var(--font-display); font-weight: 400; font-size: 25px; line-height: 1.15; }
+.book__title { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.025em; font-size: 25px; line-height: 1.15; }
 [dir="rtl"] .book__title { font-family: var(--font-ar-text); font-weight: 700; font-size: 20px; line-height: 1.6; }
 .book__by { font-size: 14px; font-weight: 600; color: var(--text-2); }
 .book__note { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--text-2); }
