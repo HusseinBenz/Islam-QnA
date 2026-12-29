@@ -1,0 +1,619 @@
+{
+  "id": 4,
+  "question": "What does Islam say about women's rights?",
+  "question_ar": "ماذا يقول الإسلام عن حقوق المرأة؟",
+  "opposing_view": {
+    "claim": "Islam's own texts and law place women below men: a smaller inheritance, weaker testimony, male authority that includes a permission to strike, one-sided divorce and polygamy. Talk of Islam honouring women is a modern gloss that neither the sources nor Muslim societies bear out.",
+    "fair_concern": "A woman's dignity, safety and legal standing matter too much to be covered by a flattering summary that leaves out the hard texts or the women who suffer under them.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 2–4, 6",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 2–4, 6",
+        "url": "",
+        "source": "spencer-truth"
+      },
+      {
+        "en": "cspii.org, “Political Islam in numbers”",
+        "ar": "موقع cspii.org، صفحة “Political Islam in numbers”",
+        "url": "https://www.cspii.org/learn-political-islam/articles/statistical-islam/",
+        "source": "cspii"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "004-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In faith, moral duty and reward the Qur'an addresses women and men alike, and makes believing men and women allies who share in enjoining right and forbidding wrong.",
+      "quote": "The believing men and believing women are allies of one another. They enjoin what is right and forbid what is wrong",
+      "quote_ar": "والمؤمنون والمؤمنات بعضهم أولياء بعض يأمرون بالمعروف وينهون عن المنكر",
+      "cite": [
+        {
+          "en": "Quran 9:71",
+          "ar": "التوبة: 71"
+        },
+        {
+          "en": "Quran 33:35",
+          "ar": "الأحزاب: 35"
+        },
+        {
+          "en": "Quran 4:124",
+          "ar": "النساء: 124"
+        }
+      ],
+      "note": "4:1 adds that men and women were created from one soul. These verses show equal moral standing before God, not identical legal rules.",
+      "checked": "lookup.py, quran 9:71, 33:35, 4:124, 4:1"
+    },
+    {
+      "id": "004-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an states that wives have rights matching their obligations, and in the same sentence that husbands have a degree over them.",
+      "quote": "And for women are rights over men similar to those of men over women.",
+      "quote_ar": "ولهن مثل الذي عليهن بالمعروف وللرجال عليهن درجة",
+      "cite": [
+        {
+          "en": "Quran 2:228",
+          "ar": "البقرة: 228"
+        }
+      ],
+      "note": "The original stops before the end of the sentence. Saheeh International continues: 'But the men [i.e., husbands] have a degree over them [in responsibility and authority].' The verse is about divorced women and their husbands. Never quote the first half without admitting the second.",
+      "checked": "lookup.py, quran 2:228"
+    },
+    {
+      "id": "004-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an condemns practices against women that it found: grief at a daughter's birth, burying girls alive, and men inheriting women by force.",
+      "quote": "O you who have believed, it is not lawful for you to inherit women by compulsion.",
+      "quote_ar": "يا أيها الذين آمنوا لا يحل لكم أن ترثوا النساء كرها",
+      "cite": [
+        {
+          "en": "Quran 4:19",
+          "ar": "النساء: 19"
+        },
+        {
+          "en": "Quran 81:8-9",
+          "ar": "التكوير: 8-9"
+        },
+        {
+          "en": "Quran 16:58-59",
+          "ar": "النحل: 58-59"
+        }
+      ],
+      "note": "4:19 also forbids making difficulties for a wife to take back part of what was given her, and orders: 'live with them in kindness'.",
+      "checked": "lookup.py, quran 4:19, 81:8-9, 16:58-59"
+    },
+    {
+      "id": "004-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Umar testifies that before Islam the men of his people gave women no weight, and that revelation made them recognise women's claims on them.",
+      "quote_ar": "كنا في الجاهلية لا نعد النساء شيئا، فلما جاء الإسلام وذكرهن الله، رأينا لهن بذلك علينا حقا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5843",
+          "ar": "صحيح البخاري 5843",
+          "url": "https://sunnah.com/bukhari:5843",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Rendering: 'In the pre-Islamic period we did not count women as anything; when Islam came and God mentioned them, we saw that they therefore had a right over us.' The same report goes on: without letting them into our affairs, and Umar is surprised when his wife answers him back. It speaks of the men Umar knew, not of every society on earth.",
+      "checked": "lookup.py, bukhari:5843"
+    },
+    {
+      "id": "004-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A woman owns what she earns, and the dowry is paid to her, not to her family; she may give part of it up only willingly.",
+      "quote": "For men is a share of what they have earned, and for women is a share of what they have earned.",
+      "quote_ar": "للرجال نصيب مما اكتسبوا وللنساء نصيب مما اكتسبن",
+      "cite": [
+        {
+          "en": "Quran 4:32",
+          "ar": "النساء: 32"
+        },
+        {
+          "en": "Quran 4:4",
+          "ar": "النساء: 4"
+        }
+      ],
+      "note": "The original lists owning property, trading independently, and keeping earnings and name. No text requires a wife to take her husband's name, but the original cites none about names, so treat the name point as background. Mahmoud (p. 64) contrasts this with European wives, who long lost control of property on marriage: that is history (English law changed in the 19th century), not the present.",
+      "checked": "lookup.py, quran 4:32 and 4:4"
+    },
+    {
+      "id": "004-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Women inherit by fixed right; the shares are not always equal: a daughter takes half a son's share, while in some cases a man and a woman take the same.",
+      "quote": "For men is a share of what the parents and close relatives leave, and for women is a share of what the parents and close relatives leave, be it little or much - an obligatory share.",
+      "quote_ar": "وللنساء نصيب مما ترك الوالدان والأقربون مما قل منه أو كثر نصيبا مفروضا",
+      "cite": [
+        {
+          "en": "Quran 4:7",
+          "ar": "النساء: 7"
+        },
+        {
+          "en": "Quran 4:11",
+          "ar": "النساء: 11"
+        },
+        {
+          "en": "Quran 4:12",
+          "ar": "النساء: 12"
+        }
+      ],
+      "note": "Equal shares: each parent takes a sixth when the dead person left children (4:11); a single brother or sister under the kalala rule in 4:12 takes a sixth each. The husband, not the wife, owes maintenance (2:233, 4:34), which is the usual explanation of the 2:1 rule for sons and daughters. Answer 91 treats this in full.",
+      "checked": "lookup.py, quran 4:7, 4:11, 4:12, 2:233, 4:34"
+    },
+    {
+      "id": "004-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A woman's consent to marriage is required, and the Prophet annulled, or gave a choice to end, a marriage a father imposed on an unwilling daughter.",
+      "quote_ar": "لا تنكح الأيم حتى تستأمر ولا تنكح البكر حتى تستأذن",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5136",
+          "ar": "صحيح البخاري 5136",
+          "url": "https://sunnah.com/bukhari:5136",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 5138",
+          "ar": "صحيح البخاري 5138",
+          "url": "https://sunnah.com/bukhari:5138",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2096",
+          "ar": "سنن أبي داود 2096",
+          "url": "https://sunnah.com/abudawud:2096",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Bukhari 5138: Khansa bint Khidam, previously married, was married off against her wish and the marriage was rejected. Abu Dawud 2096 (graded sahih by al-Albani): a virgin was given the choice. In 5136 a virgin's silence counts as permission. A guardian is also required (Abu Dawud 2085).",
+      "checked": "lookup.py, bukhari:5136, bukhari:5138, abudawud:2096, abudawud:2085"
+    },
+    {
+      "id": "004-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A wife who cannot bear to stay may leave by khul', returning the dowry: the Prophet granted this to the wife of Thabit ibn Qays although she faulted neither his character nor his religion.",
+      "quote_ar": "اقبل الحديقة وطلقها تطليقة",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5273",
+          "ar": "صحيح البخاري 5273",
+          "url": "https://sunnah.com/bukhari:5273",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 2:229",
+          "ar": "البقرة: 229"
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 64",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 64 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "Mahmoud adds two further routes: a wife may ask a court to divorce her for adequate cause, and may stipulate in the marriage contract a right to divorce herself. These rest on his statement here, not on a law manual checked by us.",
+      "checked": "lookup.py, bukhari:5273 and quran 2:229"
+    },
+    {
+      "id": "004-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Women in the Prophet's community sought religious learning: they asked him for a day of their own and he gave it, and Aisha praised the Ansari women for not letting shyness stop them.",
+      "quote_ar": "نعم النساء نساء الأنصار لم يكن يمنعهن الحياء أن يتفقهن في الدين",
+      "cite": [
+        {
+          "en": "Sahih Muslim 332",
+          "ar": "صحيح مسلم 332",
+          "url": "https://sunnah.com/muslim:332",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 101",
+          "ar": "صحيح البخاري 101",
+          "url": "https://sunnah.com/bukhari:101",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Rendering of the Arabic: 'How good the women of the Ansar are: shyness did not keep them from gaining understanding of the religion.' In Bukhari 101 the women say the men have taken up all his time.",
+      "checked": "lookup.py, muslim:332 and bukhari:101"
+    },
+    {
+      "id": "004-e10",
+      "kind": "hadith",
+      "strength": "weak",
+      "claim": "The Prophet is reported to have said that seeking knowledge is an obligation on every Muslim.",
+      "quote": "Seeking knowledge is an obligation upon every Muslim",
+      "quote_ar": "طلب العلم فريضة على كل مسلم",
+      "cite": [
+        {
+          "en": "Sunan Ibn Majah 224",
+          "ar": "سنن ابن ماجه 224",
+          "url": "https://sunnah.com/ibnmajah:224",
+          "source": "ibn-majah-sunan"
+        }
+      ],
+      "note": "The Ibn Majah narration is graded weak or very weak by every grader listed (al-Albani, Abd al-Baqi, al-Arnaut, Zubair Ali Zai). Some scholars accept the first sentence through its many routes, but it is disputed. The words 'male and female' in the English original are a gloss, not part of this narration. Use 004-e9 for education instead.",
+      "checked": "lookup.py, ibnmajah:224"
+    },
+    {
+      "id": "004-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet made a man's treatment of his wife a measure of his worth, and put the mother first, three times over, among those owed good companionship.",
+      "quote": "The best of you are those who are best to their women.",
+      "quote_ar": "وخياركم خياركم لنسائهم خلقا",
+      "cite": [
+        {
+          "en": "Sunan al-Tirmidhi 1162",
+          "ar": "سنن الترمذي 1162",
+          "url": "https://sunnah.com/tirmidhi:1162",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sahih al-Bukhari 5971",
+          "ar": "صحيح البخاري 5971",
+          "url": "https://sunnah.com/bukhari:5971",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Tirmidhi 1162 is graded hasan sahih (al-Tirmidhi, al-Albani).",
+      "checked": "lookup.py, tirmidhi:1162 and bukhari:5971"
+    },
+    {
+      "id": "004-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an puts men in charge of women because of what God has given and what they spend, and for marital rebellion (nushuz) allows advice, then separation in bed, then striking.",
+      "quote": "But those [wives] from whom you fear arrogance - [first] advise them; [then if they persist], forsake them in bed; and [finally], strike them [lightly].",
+      "quote_ar": "واللاتي تخافون نشوزهن فعظوهن واهجروهن في المضاجع واضربوهن",
+      "cite": [
+        {
+          "en": "Quran 4:34",
+          "ar": "النساء: 34"
+        },
+        {
+          "en": "Quran 4:35",
+          "ar": "النساء: 35"
+        }
+      ],
+      "note": "'[lightly]' is the translator's bracket, drawn from the hadith; it is not in the Arabic verb. 4:35 then calls for an arbiter from each family when a breach is feared. The original answer does not mention 4:34 at all.",
+      "checked": "lookup.py, quran 4:34 and 4:35"
+    },
+    {
+      "id": "004-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet narrowed and discouraged striking: nothing severe, never the face, not as one flogs a slave, those who provoke complaints are not the best men, and he himself never struck a woman.",
+      "quote_ar": "لقد طاف بآل محمد نساء كثير يشكون أزواجهن ليس أولئك بخياركم",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1218",
+          "ar": "صحيح مسلم 1218",
+          "url": "https://sunnah.com/muslim:1218",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2146",
+          "ar": "سنن أبي داود 2146",
+          "url": "https://sunnah.com/abudawud:2146",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sunan Abi Dawud 2142",
+          "ar": "سنن أبي داود 2142",
+          "url": "https://sunnah.com/abudawud:2142",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 5204",
+          "ar": "صحيح البخاري 5204",
+          "url": "https://sunnah.com/bukhari:5204",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2328",
+          "ar": "صحيح مسلم 2328",
+          "url": "https://sunnah.com/muslim:2328",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Be exact. Abu Dawud 2146 (sahih) says the Prophet first forbade beating, then permitted it when Umar complained, then said of the husbands the women complained about that they were not the best of men. Muslim 1218 (farewell sermon) permits striking that is not severe, in a stated case of marital wrong. So the hadith restrict and discourage; they do not abolish.",
+      "checked": "lookup.py, muslim:1218, abudawud:2146, abudawud:2142, bukhari:5204, muslim:2328"
+    },
+    {
+      "id": "004-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "An authentic report has the Prophet calling women deficient in reason and religion, and explaining this by the testimony rule and by not praying or fasting during menstruation.",
+      "quote_ar": "أليس شهادة المرأة مثل نصف شهادة الرجل",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 304",
+          "ar": "صحيح البخاري 304",
+          "url": "https://sunnah.com/bukhari:304",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The report also says women were shown to him as most of the people of the Fire. It is in al-Bukhari and critics cite it. The explanations given are two legal rules, not a finding that women are less able to reason or less dear to God (compare 4:124), but that reading is interpretation and should be offered as such.",
+      "checked": "lookup.py, bukhari:304"
+    },
+    {
+      "id": "004-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Women went out with the Prophet's campaigns, carrying water, serving the fighters and bringing the dead and wounded back; the command to stay at home in 33:33 sits in a passage addressed to the Prophet's wives.",
+      "quote_ar": "كنا نغزو مع النبي صلى الله عليه وسلم فنسقي القوم ونخدمهم، ونرد الجرحى والقتلى إلى المدينة",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2883",
+          "ar": "صحيح البخاري 2883",
+          "url": "https://sunnah.com/bukhari:2883",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 33:33",
+          "ar": "الأحزاب: 33"
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 62–63",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 62–63 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "Some classical jurists extend 33:33 to all women in a qualified way. Do not say no one has ever read it so.",
+      "checked": "lookup.py, bukhari:2883 and quran 33:33"
+    },
+    {
+      "id": "004-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Seeing a woman's green-marked skin, Aisha told the Prophet she had not seen the like of what believing women suffer; women brought such complaints to him and supported one another.",
+      "quote_ar": "ما رأيت مثل ما يلقى المؤمنات، لجلدها أشد خضرة من ثوبها",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5825",
+          "ar": "صحيح البخاري 5825",
+          "url": "https://sunnah.com/bukhari:5825",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The woman was married to Abd al-Rahman ibn al-Zabir. 'Caused by beating' is the translator's bracket, though a complaint against the husband makes that the natural reading. She asked to leave him, alleging impotence; he denied it and said she wanted her former husband. The Prophet's recorded ruling concerns whether she may remarry the former husband; the report records no word from him about the mark.",
+      "checked": "lookup.py, bukhari:5825"
+    }
+  ],
+  "objections": [
+    {
+      "id": "004-o1",
+      "objection": "A count of the texts settles it: Bill Warner finds that 71% of the Qur'an's material on women, and 89% of the Hadith's, gives them a lower status, with only 5% and 0.6% placing them higher.",
+      "answer": "True that some texts rank men and women differently: authority (4:34), a degree (2:228), inheritance, testimony. The percentages add little to that. The page sorts passages into higher, lower and equal, counts neutral mentions as equal, and does not say how passages were divided, how the counting was done or whether anyone checked it, so a reader cannot reproduce it. A share of text also does not weigh what each passage does: a verse on equal reward or a ban on inheriting women by force is not made smaller by the length of an inheritance rule. The fair test is to read the hard texts one by one.",
+      "evidence": [
+        "004-e1",
+        "004-e3",
+        "004-e6",
+        "004-e12"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Political Islam in numbers”",
+          "ar": "موقع cspii.org، صفحة “Political Islam in numbers”",
+          "url": "https://www.cspii.org/learn-political-islam/articles/statistical-islam/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "004-a2"
+      ]
+    },
+    {
+      "id": "004-o2",
+      "objection": "Sharia treats men as superior to women, so it cannot be reconciled with equal rights as modern human rights standards understand them; even the Cairo Declaration makes every right subject to Sharia.",
+      "answer": "The critic is right that classical Islamic law does not give men and women identical rights, and that the Cairo Declaration speaks of equality 'in human dignity', puts maintenance on the husband, and subjects all its rights to Sharia (Articles 6, 24, 25). If equality means the same rule for both sexes in every matter, these rules do not meet it. What the sources give is equal standing before God, separate property, fixed inheritance and consent, with differing duties in the family. Whether different duties can be just is the real disagreement, and should be argued openly, not hidden.",
+      "evidence": [
+        "004-e1",
+        "004-e2",
+        "004-e5",
+        "004-e6",
+        "004-e12"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Veiling”",
+          "ar": "موقع cspii.org، صفحة “Veiling”",
+          "url": "https://www.cspii.org/methodology/research-reports/veiling/",
+          "source": "cspii"
+        },
+        {
+          "en": "Cairo Declaration on Human Rights in Islam, Articles 6, 24 and 25",
+          "ar": "إعلان القاهرة حول حقوق الإنسان في الإسلام، المواد 6 و24 و25",
+          "url": "https://hrlibrary.umn.edu/instree/cairodeclaration.html",
+          "source": ""
+        },
+        {
+          "en": "Quran 4:34",
+          "ar": "النساء: 34"
+        }
+      ],
+      "allegations": [
+        "004-a4"
+      ]
+    },
+    {
+      "id": "004-o3",
+      "objection": "Whatever else is said, the Qur'an tells a husband he may strike his wife.",
+      "answer": "It does, in the case of nushuz, after advice and separation in bed (4:34), and the answer should not pretend otherwise. The Prophet's teaching limits it: not severe, not on the face, not as a slave is flogged; he said the husbands women complained of were not the best, and he never struck a woman. These narrow and discourage the act without cancelling the permission.",
+      "evidence": [
+        "004-e12",
+        "004-e13"
+      ]
+    },
+    {
+      "id": "004-o4",
+      "objection": "Aisha herself admitted that no women suffered as believing women did, and sympathetic biographers leave this out.",
+      "answer": "The words are authentic (Bukhari 5825). Their setting is one woman who came with a green mark on her skin in a marital dispute, and Aisha took her side before the Prophet. It shows that wives were hurt in that community and that they and Aisha said so openly. It is not a comparison of Muslim women with women elsewhere. It must be admitted that the report records no rebuke of the husband for the mark; other reports discourage beating.",
+      "evidence": [
+        "004-e16",
+        "004-e13"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 71",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 71",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Sahih al-Bukhari 5825",
+          "ar": "صحيح البخاري 5825",
+          "url": "https://sunnah.com/bukhari:5825",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "004-a3"
+      ]
+    },
+    {
+      "id": "004-o5",
+      "objection": "Divorce is a male monopoly: a man can dismiss his wife, she cannot dismiss him.",
+      "answer": "Partly right: a husband can pronounce divorce himself, and a wife's ordinary routes are different. But she is not without them: khul', which the Prophet granted without fault in the husband, returning the dowry; a court for adequate cause; or a right of self-divorce written into the contract. The husband may not squeeze her to recover the dowry (4:19). The routes are real but not symmetrical.",
+      "evidence": [
+        "004-e8",
+        "004-e3"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 61",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 61 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "004-a5"
+      ]
+    },
+    {
+      "id": "004-o6",
+      "objection": "The picture of Muhammad as a champion of women's equality, liberty and respect for other faiths is a modern idealisation: look at how few Muslim countries give women legal equality.",
+      "answer": "Modern words such as 'equality' should not be read back without care: the sources give real rights and also real differences. Real rights that are in the texts themselves include property, inheritance, consent and a way out of marriage, and Umar testifies to a change in how women were regarded. The record of many Muslim societies is a fair complaint; practices that deny these rights break the texts, while disputes over the unequal rules concern the texts and their interpretation, not custom alone. Democracy and relations with other faiths are separate questions, outside this answer.",
+      "evidence": [
+        "004-e4",
+        "004-e5",
+        "004-e6",
+        "004-e7",
+        "004-e8"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 2–4, 6",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 2–4, 6",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "004-a1"
+      ]
+    },
+    {
+      "id": "004-o7",
+      "objection": "A daughter gets half a son's share, a woman's testimony counts for half, and the Prophet called women deficient in reason and religion.",
+      "answer": "All three rest on real texts (4:11, 2:282, Bukhari 304). The inheritance rule goes with the son's duty to maintain a family, and some shares are equal. The testimony verse concerns recording a debt and gives its reason: if one errs, the other reminds her; scholars differ on how far it extends. The hadith explains its phrase by two rules, not by a lack of worth, and the Qur'an promises men and women the same reward. These explanations are reasonable, but they do not make the rules the same for both.",
+      "evidence": [
+        "004-e6",
+        "004-e14",
+        "004-e1"
+      ],
+      "cite": [
+        {
+          "en": "Quran 2:282",
+          "ar": "البقرة: 282"
+        }
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "004-q1",
+      "text": "Islamic law does not give men and women identical rights: husbands have a degree and are placed in charge (2:228, 4:34), a daughter takes half a son's share (4:11), and in recording a debt one man is matched by two women (2:282).",
+      "must_keep": true
+    },
+    {
+      "id": "004-q2",
+      "text": "Qur'an 4:34 permits striking in a case of marital rebellion, after advice and separation; the hadith restrict and discourage it but do not remove the permission.",
+      "must_keep": true
+    },
+    {
+      "id": "004-q3",
+      "text": "Marriage and divorce are not symmetrical: a man may marry up to four wives on condition of justice (4:3, 4:129), a woman's marriage involves a guardian (Abu Dawud 2085), a husband can pronounce divorce himself, and a wife using khul' gives back the dowry.",
+      "must_keep": true
+    },
+    {
+      "id": "004-q4",
+      "text": "The authentic collections contain hard reports: that women are deficient in reason and religion, explained by two legal rules (Bukhari 304), and Aisha's words about the suffering of believing women, said of one woman's marked skin (Bukhari 5825).",
+      "must_keep": true
+    },
+    {
+      "id": "004-q5",
+      "text": "Cultural practices in some Muslim-majority countries do oppress women. They contradict Islamic teaching where they deny rights the texts give, but not every complaint is about custom.",
+      "must_keep": true
+    },
+    {
+      "id": "004-q6",
+      "text": "Do not say women had virtually no rights anywhere in the world before Islam. That is overstated and easily challenged; Umar's testimony speaks of his own society.",
+      "must_keep": false
+    },
+    {
+      "id": "004-q7",
+      "text": "'Seeking knowledge is an obligation' is a disputed narration, and 'male and female' is not part of its wording.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 90,
+      "why": "women's rights and duties in Islamic teaching"
+    },
+    {
+      "article": 91,
+      "why": "whether a woman always inherits half a man's share"
+    },
+    {
+      "article": 32,
+      "why": "why a daughter inherits half a son's share"
+    },
+    {
+      "article": 31,
+      "why": "polygamy"
+    },
+    {
+      "article": 30,
+      "why": "the hijab"
+    },
+    {
+      "article": 139,
+      "why": "Does the Qur'an allow a man to hit his wife?"
+    },
+    {
+      "article": 140,
+      "why": "Why does the Qur'an ask for two women witnesses in place of one man?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Jamal Badawi, *Gender Equity in Islam*",
+      "ar": "جمال بدوي، *العدل بين الجنسين في الإسلام*",
+      "url": "",
+      "source": "badawi-gender"
+    }
+  ]
+}

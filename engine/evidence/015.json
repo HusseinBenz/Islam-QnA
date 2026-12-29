@@ -1,0 +1,265 @@
+{
+  "id": 15,
+  "question": "If God is merciful, why is there suffering and evil?",
+  "question_ar": "إذا كان الله رحيمًا فلماذا يوجد الألم والشر؟",
+  "opposing_view": {
+    "claim": "A God who is all-powerful and perfectly good would not allow disease, disasters, cruelty and unpunished injustice. Since they fill the world, either there is no such God or He is not merciful.",
+    "fair_concern": "People, children among them, suffer terribly, and an answer that makes their pain sound small, deserved or secretly pleasant would be worse than no answer.",
+    "cite": [
+      {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 240", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 240 من ملف PDF", "url": "", "source": "surur-atheism"},
+      {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 335", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 335 من ملف PDF", "url": "", "source": "surur-atheism"}
+    ],
+    "allegations": ["015-a2"]
+  },
+  "items": [
+    {
+      "id": "015-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself records the question of why God would create beings who do harm and shed blood, asked by the angels, and God's answer that He knows what they do not.",
+      "quote": "Will You place on earth one who will cause corruption in it and shed blood?\" God answered: \"I know what you do not know",
+      "quote_ar": "أتجعل فيها من يفسد فيها ويسفك الدماء﴾، فقال: ﴿إني أعلم ما لا تعلمون",
+      "cite": [{"en": "Quran 2:30", "ar": "البقرة: 30", "url": "", "source": ""}],
+      "note": "Islam does not treat the question as an attack. Jeffrey Lang, a mathematics professor who left atheism, took the title of his book Even Angels Ask from this verse, because he found that the Quran had already voiced his hardest objection and answered it.",
+      "checked": "lookup.py, quran 2:30"
+    },
+    {
+      "id": "015-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the story of Moses and al-Khidr, acts that look like plain harm turn out to have reasons the onlooker could not see: the boat of poor men was damaged so that a king who seized every sound ship would leave it to them.",
+      "cite": [{"en": "Quran 18:60–82", "ar": "الكهف: 60–82", "url": "", "source": ""}],
+      "note": "The story challenges the step from 'I see no good reason' to 'there is none'. It does not supply the reason for any particular suffering today.",
+      "checked": "lookup.py, quran 18:79-82"
+    },
+    {
+      "id": "015-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A person may hate something that is good for him and love something that is bad for him, because God knows what people do not.",
+      "quote": "Perhaps you dislike a thing and it is good for you, and perhaps you love a thing and it is bad for you. Allah knows, and you do not know.",
+      "quote_ar": "وعسى أن تكرهوا شيئا وهو خير لكم وعسى أن تحبوا شيئا وهو شر لكم والله يعلم وأنتم لا تعلمون",
+      "cite": [{"en": "Quran 2:216", "ar": "البقرة: 216", "url": "", "source": ""}],
+      "note": "In context the verse speaks of fighting being made a duty though it is hated; the principle it states is general.",
+      "checked": "lookup.py, quran 2:216"
+    },
+    {
+      "id": "015-e4",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Not seeing a good reason for a harm does not show there is none when the one judging knows far less than the one judged: a child being vaccinated feels only the needle, while the parent holding it sees further.",
+      "cite": [],
+      "note": "This answers one inference only. It is not by itself evidence that God is merciful, and a parent can often explain afterwards while a sufferer may get no explanation in this life."
+    },
+    {
+      "id": "015-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an presents this life as a test that includes fear, hunger and loss of wealth and lives, not as the place of final reward.",
+      "quote": "We will surely test you with something of fear and hunger, and loss of wealth, lives and fruits. But give good news to the patient, who, when disaster strikes them, say: To Allah we belong, and to Him we shall return.",
+      "quote_ar": "ولنبلونكم بشيء من الخوف والجوع ونقص من الأموال والأنفس والثمرات وبشر الصابرين ۝ الذين إذا أصابتهم مصيبة قالوا إنا لله وإنا إليه راجعون",
+      "cite": [
+        {"en": "Quran 2:155–156", "ar": "البقرة: 155–156", "url": "", "source": ""},
+        {"en": "Quran 21:35", "ar": "الأنبياء: 35", "url": "", "source": ""}
+      ],
+      "note": "21:35 adds that people are tested with good as well as with evil, so ease is a test too.",
+      "checked": "lookup.py, quran 2:155-156 21:35"
+    },
+    {
+      "id": "015-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Some of the goods people admire most cannot exist in a world where nothing goes wrong: courage needs danger, generosity needs someone in need, and patience and forgiveness need hardship and wrong; and freedom that could never be misused would not be real freedom.",
+      "cite": [],
+      "note": "Explains why a world may contain the possibility of harm. It does not show that the actual amount of harm is needed, and it says little about an earthquake or an infant's illness."
+    },
+    {
+      "id": "015-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God is not unaware of what wrongdoers do; their account is delayed, not cancelled.",
+      "quote": "Do not think that Allah is unaware of what the wrongdoers do. He only delays them until a Day when eyes will stare in horror.",
+      "quote_ar": "ولا تحسبن الله غافلا عما يعمل الظالمون إنما يؤخرهم ليوم تشخص فيه الأبصار",
+      "cite": [{"en": "Quran 14:42", "ar": "إبراهيم: 42", "url": "", "source": ""}],
+      "checked": "lookup.py, quran 14:42"
+    },
+    {
+      "id": "015-e8",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Without God and a final judgment, the murdered child and the murderer end in the same dust and the wrong is never put right; with God and the Hereafter, every right can be restored.",
+      "cite": [],
+      "note": "This shows what is at stake and why removing God does not remove the suffering. It does not by itself prove that there is a judgment: wanting justice does not guarantee it."
+    },
+    {
+      "id": "015-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that no pain that reaches a Muslim, down to the prick of a thorn, is wasted: God removes some of his sins by it, and in another narration raises him a degree.",
+      "quote": "No fatigue, illness, worry, grief, harm or distress befalls a Muslim, not even the prick of a thorn, except that Allah removes some of his sins because of it",
+      "quote_ar": "ما يصيب المسلم من نصب ولا وصب ولا هم ولا حزن ولا أذى ولا غم، حتى الشوكة يشاكها، إلا كفّر الله بها من خطاياه",
+      "cite": [
+        {"en": "Sahih al-Bukhari 5641", "ar": "صحيح البخاري 5641", "url": "", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 2572", "ar": "صحيح مسلم 2572", "url": "", "source": "muslim-sahih"}
+      ],
+      "note": "The promise is addressed to Muslims and believers.",
+      "checked": "lookup.py, bukhari:5641 muslim:2572"
+    },
+    {
+      "id": "015-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The people tried most severely are the prophets and then those nearest to them in goodness, so hardship is not a sign that God has abandoned someone.",
+      "cite": [{"en": "Jami' al-Tirmidhi 2398", "ar": "جامع الترمذي 2398", "url": "", "source": "tirmidhi-jami"}],
+      "note": "Al-Tirmidhi graded it hasan sahih; al-Albani agreed.",
+      "checked": "lookup.py, tirmidhi:2398"
+    },
+    {
+      "id": "015-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The person of Paradise who had the most wretched life in this world will be dipped once into Paradise and will say he never saw any hardship: the next life changes the scale on which this one is weighed.",
+      "quote": "Did you ever see any hardship?\" He will answer: \"No, by Allah, my Lord",
+      "quote_ar": "هل رأيت بؤسًا قط؟ فيقول: لا والله يا رب",
+      "cite": [{"en": "Sahih Muslim 2807", "ar": "صحيح مسلم 2807", "url": "", "source": "muslim-sahih"}],
+      "note": "The report speaks of one who is among the people of Paradise. The same report says the most comfortable person among the people of the Fire forgets all his comfort after one dip.",
+      "checked": "lookup.py, muslim:2807"
+    },
+    {
+      "id": "015-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "To someone hurting now the Qur'an promises that ease comes with hardship, and grief itself is not a failure of faith: the Prophet wept when his infant son Ibrahim died and said the eyes shed tears and the heart grieves.",
+      "quote": "So truly, with hardship comes ease. Truly, with hardship comes ease.",
+      "quote_ar": "فإن مع العسر يسرا ۝ إن مع العسر يسرا",
+      "cite": [
+        {"en": "Quran 94:5–6", "ar": "الشرح: 5–6", "url": "", "source": ""},
+        {"en": "Sahih Muslim 2315", "ar": "صحيح مسلم 2315", "url": "", "source": "muslim-sahih"}
+      ],
+      "note": "An argument is not what a grieving heart needs first.",
+      "checked": "lookup.py, quran 94:5-6; lookup.py, muslim:2315"
+    },
+    {
+      "id": "015-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim argued that evil is not ascribed to God, as the Prophet's prayer says, and that nothing purely evil, with no good at all, is brought into existence: what is bad from one side serves a good from another, as fire, rain, heat and cold do partial harm that is outweighed by their good.",
+      "quote_ar": "أما الشر المحض الذي لا خير فيه فذاك ليس له حقيقة",
+      "cite": [
+        {"en": "Ibn al-Qayyim, *Shifa' al-'Alil*, chapter 21", "ar": "ابن القيم، «شفاء العليل»، الباب الحادي والعشرون", "url": "https://ar.wikisource.org/wiki/%D8%B4%D9%81%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%84/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A_%D9%88%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%88%D9%86", "source": "ibn-qayyim-shifa"},
+        {"en": "Sahih Muslim 771", "ar": "صحيح مسلم 771", "url": "", "source": "muslim-sahih"}
+      ],
+      "note": "The prayer's words are «والشر ليس إليك» (evil is not attributed to You). This is not a claim that no suffering is really bad, and it must not be put to a sufferer that way. In the same chapter Ibn al-Qayyim states the hard cases himself, including the pain of children, and says the details of God's wisdom are beyond human minds. The work discusses at length the wisdom hidden in hardship.",
+      "checked": "lookup.py, muslim:771; https://ar.wikisource.org/wiki/%D8%B4%D9%81%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%84/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A_%D9%88%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%88%D9%86"
+    },
+    {
+      "id": "015-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Trusting God's wisdom does not mean leaving suffering in place: the Prophet told people to seek medical treatment because God set a remedy for every disease except old age, and to stop an oppressor by holding back his hand.",
+      "cite": [
+        {"en": "Sunan Abi Dawud 3855", "ar": "سنن أبي داود 3855", "url": "", "source": "abu-dawud-sunan"},
+        {"en": "Sahih al-Bukhari 2444", "ar": "صحيح البخاري 2444", "url": "", "source": "bukhari-sahih"}
+      ],
+      "note": "Abu Dawud 3855 is graded sahih by al-Albani.",
+      "checked": "lookup.py, abudawud:3855 bukhari:2444"
+    },
+    {
+      "id": "015-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A child who dies is not being punished: the young are not held accountable, and in a dream he related, the Prophet saw those who die on the natural disposition around Abraham in a garden, including, he said when asked, the children of idolaters.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 7047", "ar": "صحيح البخاري 7047", "url": "", "source": "bukhari-sahih"},
+        {"en": "Sunan Ibn Majah 2041", "ar": "سنن ابن ماجه 2041", "url": "", "source": "ibn-majah-sunan"}
+      ],
+      "note": "Ibn Majah 2041 (the Pen is lifted from the minor) is graded sahih by al-Albani and al-Arnaut, weak in its chain by Zubair Ali Zai. On the children of idolaters another report leaves their fate to God's knowledge of what they would have done (Sahih al-Bukhari 1383), and scholars have differed.",
+      "checked": "lookup.py, bukhari:7047 ibnmajah:2041 bukhari:1383"
+    },
+    {
+      "id": "015-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The same revelation that speaks of trials insists on God's mercy: it encompasses all things, and God is more merciful to His servants than a mother is to her child.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 5999", "ar": "صحيح البخاري 5999", "url": "", "source": "bukhari-sahih"},
+        {"en": "Quran 7:156", "ar": "الأعراف: 156", "url": "", "source": ""}
+      ],
+      "note": "This states what Muslims believe about God; it is not an independent proof of it. 7:156 also mentions God's punishment.",
+      "checked": "lookup.py, bukhari:5999; lookup.py, quran 7:156"
+    },
+    {
+      "id": "015-e17",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The Stanford Encyclopedia of Philosophy judges that the prospects for an argument from evil stated in abstract terms are rather problematic; the more modest version argues from actual evils that God's existence is unlikely.",
+      "cite": [{"en": "*Stanford Encyclopedia of Philosophy*, \"The Problem of Evil\"", "ar": "موسوعة ستانفورد للفلسفة، مادة «مشكلة الشر»", "url": "https://plato.stanford.edu/entries/evil/", "source": ""}],
+      "note": "Do not present this as defeating the argument. The same entry presses the concrete cases, including animal suffering, and questions whether free will is worth its cost.",
+      "checked": "https://plato.stanford.edu/entries/evil/"
+    }
+  ],
+  "objections": [
+    {
+      "id": "015-o1",
+      "objection": "Much of the worst suffering has nothing to do with human choice. A merciful and all-powerful God made earthquakes, volcanoes, poisons, disease, old age and death.",
+      "answer": "True: free will does not explain these, and Islam does not shift them to a second creator; God creates all things, and death and old age belong to the life He made. What can be said is that this life is a test and not the final home, that the same forces which harm also serve goods (Ibn al-Qayyim's fire, rain, heat and cold), that disease is meant to be treated, that a believer's pain is not wasted, and that death is not the end. Why this earthquake or this cancer struck these people is not something we are told.",
+      "evidence": ["015-e5", "015-e13", "015-e14", "015-e9", "015-e11"],
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 23", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 23 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "allegations": ["015-a1"]
+    },
+    {
+      "id": "015-o2",
+      "objection": "Cancer strikes infants. A baby cannot be tested, grow in character or learn anything, and has done nothing to deserve pain.",
+      "answer": "He is right that it is no punishment and that growth in character does not explain it for the infant. Parents and others are tested by it, but that alone would make the child a mere means. The rest of the answer is that the child's story does not end with the illness: a child who dies is in God's mercy, and this life's pain is weighed against an unending one. The sources do not tell us why the child had to suffer first.",
+      "evidence": ["015-e15", "015-e11", "015-e16"],
+      "allegations": ["015-a1"]
+    },
+    {
+      "id": "015-o3",
+      "objection": "An all-powerful God could have given us the courage, compassion and freedom without the horrors, or put us straight into Paradise. So the pain is chosen, not necessary.",
+      "answer": "Courage without danger or forgiveness without a wrong would not be those virtues, and a freedom that cannot do harm is a thin freedom. The Muslim view is that God chose to create beings who reach their end through their own choosing under trial. That shows why harm can be possible; it does not show that each horror was required, and that is where the appeal to a knowledge wider than ours comes in.",
+      "evidence": ["015-e6", "015-e1", "015-e5", "015-e4"],
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 23–24", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 23–24 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "allegations": ["015-a2"]
+    },
+    {
+      "id": "015-o4",
+      "objection": "'God has reasons you cannot see' can excuse any horror whatever. It is a way of never letting the evidence count.",
+      "answer": "The point is narrower: it blocks the step from 'I see no reason' to 'there is no reason', which matters when the being in question knows everything. It is not evidence for His mercy, which has to rest on other grounds, and it does not license anyone to call a cruelty good or to stop resisting it. A philosophical encyclopedia judges the abstract form of the argument from evil to be in difficulty, while the case from particular horrors remains the serious one.",
+      "evidence": ["015-e4", "015-e2", "015-e17", "015-e14"],
+      "allegations": ["015-a2"]
+    },
+    {
+      "id": "015-o5",
+      "objection": "Injustice goes unpunished and victims die uncompensated. Promising a next life nobody can check is no answer, and it encourages people to put up with wrongs here.",
+      "answer": "The hereafter stands or falls with the reasons for believing in God and in revelation (answers 12, 19 and 8), not with this answer alone. But the argument from evil attacks the whole theistic picture, and that picture includes a day when every right is restored, even between animals; without it the wrong is simply never righted. Nor is it a reason for passivity: Muslims are told to treat disease and to stop the oppressor.",
+      "evidence": ["015-e7", "015-e8", "015-e14"],
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 240, 244", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 240, 244 من ملف PDF", "url": "", "source": "surur-atheism"},
+        {"en": "Sahih Muslim 2582", "ar": "صحيح مسلم 2582", "url": "", "source": "muslim-sahih"}
+      ],
+      "allegations": ["015-a2"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "015-q1", "text": "Muslims see God's wisdom only in part; this answer does not explain why a particular person suffers a particular thing.", "must_keep": true},
+    {"id": "015-q2", "text": "Free will and the growth of character do not explain natural disasters or an infant's illness.", "must_keep": true},
+    {"id": "015-q3", "text": "Do not tell a sufferer that the pain is for his sins. The Qur'an does say calamities can follow from what people's hands have done (42:30), but also that a trial may strike more than the wrongdoers (8:25), and the prophets were tried most.", "must_keep": true},
+    {"id": "015-q4", "text": "The promises that pain removes sins and earns reward are addressed to believers who are patient; they are comfort within faith, not a proof to one who does not share it.", "must_keep": true},
+    {"id": "015-q5", "text": "An argument is not what a grieving heart needs first.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 12, "why": "the reasons for believing that God exists"},
+    {"article": 8, "why": "what happens after death"},
+    {"article": 149, "why": "the charge that religion only teaches people to put up with suffering"}
+  ],
+  "further_reading": [
+    {"en": "Ibn al-Qayyim, *Shifa' al-'Alil*", "ar": "ابن القيم، «شفاء العليل»", "url": "", "source": "ibn-qayyim-shifa"},
+    {"en": "Jeffrey Lang, *Even Angels Ask*", "ar": "جيفري لانغ، «حتى الملائكة تسأل»", "url": "", "source": "lang-angels"},
+    {"en": "Hamza Andreas Tzortzis, *The Divine Reality*", "ar": "حمزة أندرياس تزورتزس، «الحقيقة الإلهية»", "url": "", "source": "tzortzis-divine"}
+  ]
+}

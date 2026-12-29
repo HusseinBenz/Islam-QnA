@@ -1,0 +1,11 @@
+{
+  "id": 7,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "reply to 007-o2", "problem": "Discusses al-Tabari on '51:47' and whether the heaven was made wide without ever saying that the verse is claimed to announce the expansion of the universe, so a reader cannot tell which miracle claim is being conceded.", "fix": "Name the claim: 'the verse often said to announce the expanding universe (51:47)'.", "small": true},
+    {"part": "claim in more for 007-o2", "problem": "Drops the critic's point that early readers saw nothing of the kind, and turns 'vague' into the milder 'loosely worded'.", "fix": "Restore 'vague verses' and 'early readers saw nothing of the kind', limiting the reply's concession to what the evidence shows.", "small": true},
+    {"part": "inoculation response, last paragraph", "problem": "Al-Shatibi's warning concerns reading sciences into the Qur'an; it does not itself show that a first impression of a verse may not be held against certain evidence, which rests on the 'correctly understood' clause of Ibn Taymiyya's principle.", "fix": "Tie the first sentence to Ibn Taymiyya's condition, and present al-Shatibi's caution as a warning against manufacturing harmony or conflict by reading science into the text.", "small": true},
+    {"part": "core pillar 2", "problem": "'Made a remark about pollinating date palms' does not tell the reader why following it could make the crop fail.", "fix": "Say what the remark was, in the wording of Sahih Muslim 2363, if the Strategist adds it to the evidence; otherwise say the growers took it as advice on whether to pollinate.", "small": true}
+  ]
+}

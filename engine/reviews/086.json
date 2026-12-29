@@ -1,0 +1,8 @@
+{
+  "id": 86,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "core warrant", "problem": "'An open offer to let them go' sits uneasily with the later statement that his wives could never remarry and that release would have left them without prospect of a husband. A critic may answer that the offer was not very open. The offer still counts against appetite, but 'open' claims more than is needed.", "fix": "Write 'an offer to let any of them leave'.", "small": true}
+  ]
+}

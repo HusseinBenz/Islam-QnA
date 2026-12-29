@@ -1,0 +1,78 @@
+{
+  "id": 84,
+  "question": "What happened to Banu Qurayza after the siege of Medina?",
+  "summary": "They surrendered, their men were executed, and their women and children were enslaved, with the Prophet's approval. The sources give the reason as a broken pact and support for the army besieging Medina. The sentence was severe, and it gives no licence against Jews today.",
+  "mirror": [
+    "A community gave itself up after a siege, and then its men were beheaded. Ibn Ishaq's biography of the Prophet ﷺ has them led out in batches, on his order, to trenches dug in the market of Medina, 600 or 700 of them. The women and children were enslaved.",
+    "Muhammad ﷺ approved the sentence and called it God's judgment. Muslims hold him up as an example for every age, so the story can still be turned against Jews. Behind the objection is a sound instinct: mass killing is terrible, and no old war should license harm to anyone alive."
+  ],
+  "pivot": "The killing is on record, so two questions remain: what was this tribe sentenced for, and can such a sentence be defended or used again?",
+  "core": {
+    "heading": "What the sentence was for",
+    "claim": "**The sources treat it as a wartime sentence on a tribe that broke its pact and sided with the besiegers, and they do not hide its severity.**",
+    "pillars": [
+      {
+        "lead": "An ally turned during the siege",
+        "body": [
+          "In 627 a coalition of some ten thousand closed on Medina, and the Qur'an remembers hearts that *\"reached the throats\"* (Quran 33:10–11). Qurayza lived behind the Muslim lines, bound by agreement. Ibn Ishaq reports that they broke it and joined the attackers (Ibn Hisham, *al-Sira al-Nabawiyya*).",
+          "> *\"And He brought down those who supported them among the People of the Book from their fortresses and cast terror into their hearts. A party you killed, and a party you took captive.\"* (Quran 33:26)",
+          "The coalition withdrew before much fighting, so what Qurayza did is less fully reported than the side they took."
+        ],
+        "evidence": ["084-e1", "084-e2", "084-e3"]
+      },
+      {
+        "lead": "How the verdict was reached",
+        "body": [
+          "Aisha reports that Gabriel told the Prophet to march on them, and that they surrendered to his judgment, which he referred to Sa'd ibn Mu'adh (Sahih al-Bukhari 4122). Sa'd led the Aws, the tribe's old allies, whose people pleaded for them (Ibn Kathir, *al-Bidaya*, vol. 4).",
+          "Sa'd ruled that the fighting men be executed and the women and children taken captive. The Prophet told him, *\"You have judged according to the judgment of God.\"* (Sahih al-Bukhari 3043)",
+          "Al-Nawawi draws from the case a rule on arbitration: the besieged may submit to a just judge (*Sharh Sahih Muslim*, on hadith 1768)."
+        ],
+        "evidence": ["084-e5", "084-e6", "084-e13"]
+      },
+      {
+        "lead": "Conduct made a difference",
+        "body": [
+          "Ibn Umar reports that when al-Nadir were exiled, Qurayza were left in place and shown favour until they too fought (Sahih al-Bukhari 4028).",
+          "Amr ibn Su'da, who had refused to join the treachery, was let go. A few kinsmen who embraced Islam were also safe (Ibn Kathir, *al-Bidaya*, vol. 4), so faith could matter to who survived."
+        ],
+        "evidence": ["084-e4", "084-e11"]
+      }
+    ],
+    "warrant": {
+      "lead": "What these details show",
+      "body": [
+        "The report gives fighting as what ended Qurayza's favoured position, and a man who refused to join the treachery was let go. So the sentence answered conduct, at a time when the city's survival was at stake. That does not by itself settle the wider question of the removals, taken up below."
+      ]
+    },
+    "qualifier": {
+      "lead": "The part that stays hard",
+      "body": [
+        "This is no legend: the Qur'an, al-Bukhari and Muslim record it, and it was done under the Prophet's authority. A report graded sound counts 400 men (Jami al-Tirmidhi 1582). Ibn Ishaq says 600 or 700, others up to 800 or 900.",
+        "The line for a fighting man was puberty, checked by looking for pubic hair, as a spared captive reports (Sunan Abi Dawud 4404). Some of the dead may have been youths we would not call adults.",
+        "The women and children were enslaved and shared out. Ibn Ishaq says some were traded in Najd for horses and weapons, and that the Prophet took one woman, Rayhana. One woman was executed, for something she had done (Sunan Abi Dawud 2671).",
+        "This was no neutral judge freely chosen. Other narrations have the tribe surrender on Sa'd's judgment, but he had been wounded in that war and had prayed not to die until his eye was comforted regarding Banu Qurayza (Jami al-Tirmidhi 1582).",
+        "Context and procedure do not remove the severity of collective execution and captivity, which a reader may still have to weigh morally."
+      ],
+      "keeps": ["084-q1", "084-q2", "084-q3", "084-q4", "084-q5", "084-q6", "084-q7"]
+    }
+  },
+  "inoculation": {
+    "heading": "A standing precedent?",
+    "objection": "Call it a war measure if you like. You also call this man the model for all time, and he said the sentence was God's. Someone who hates Jews can quote it from your most trusted books. What stops him?",
+    "response": [
+      "The event cannot be denied, and Muslims do take the Prophet as their model, in words that stand within the account of this very siege (Quran 33:21). Following him means acting as he did in like circumstances. This ruling answered one group's act in one war. It was not a rule about Jews as such, though jurists did draw general rules from it about pact-breakers in war.",
+      "The Qur'an says *\"no bearer of burdens will bear the burden of another\"* (Quran 6:164). The Prophet warned that killing a person under covenant bars the killer from Paradise (Sahih al-Bukhari 3166). Jews today are not Banu Qurayza, and threats that invoke them find no support in this ruling."
+    ],
+    "evidence": ["084-e13", "084-e14"]
+  },
+  "close": "Hundreds of deaths should not be easy to read about, whoever you are. Whatever you conclude about that day, it gives no one a claim against a person living now.",
+  "handled": ["084-o1", "084-o2", "084-o4"],
+  "more": [
+    {
+      "objection": "084-o3",
+      "claim": "Qurayza was the last step in eliminating the Jews of Medina: its men were killed, its women sold and its children taken, and within about four years no free Jew remained.",
+      "reply": "The three main tribes were removed, and what befell Qurayza was as harsh as this says. Ibn Umar's report ties the removal of al-Nadir and the fate of Qurayza to fighting, then says the Prophet exiled all the Jews of Medina, Banu Qaynuqa, Banu Haritha and every other (Sahih al-Bukhari 4028). Yet Jews had not vanished: the Prophet died with his armour pledged to one for barley (Sahih al-Bukhari 2916). See [the earlier expulsions](article.html?id=133).",
+      "evidence": ["084-e4", "084-e15"]
+    }
+  ]
+}

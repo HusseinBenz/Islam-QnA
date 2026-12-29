@@ -1,0 +1,10 @@
+{
+  "id": 175,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, first paragraph", "problem": "The reader is not told how the Ash'ari position bears on the two choices just put. A critic may say the page names it and moves to the view that is easier to defend.", "fix": "Add what 175-o5 records: Ash'aris largely accepted that moral status in the sense of praise and punishment comes from revelation, which in that sense takes up the first choice.", "small": true},
+    {"part": "pillar 3", "problem": "The concession to the relativist is only 'Customs differ', and the step 175-o2 gives, that difference in practice does not show that no act is ever truly wrong, is left implicit.", "fix": "Write 'Customs and their applications do differ, and rules have exceptions, but that does not show that no act is ever truly wrong.'", "small": true},
+    {"part": "qualifier, third paragraph", "problem": "'Nor is good conduct alone enough' follows a positive sentence, so 'Nor' has nothing to continue.", "fix": "Write 'Islam also does not teach that good conduct alone is enough before God.' and drop the later 'in Islam'.", "small": true}
+  ]
+}

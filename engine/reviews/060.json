@@ -1,0 +1,11 @@
+{
+  "id": 60,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3, second paragraph", "problem": "Small: 'The stop is for a question still circling after its answer' reads as the hadith's own wording. Sahih al-Bukhari 3276 does not mention a prior answer; this is a reading of it alongside the other narration and Ibn Taymiyya.", "fix": "Mark it as a reading, for example 'Read together, the stop is for a question that goes on circling after its answer'.", "small": true},
+    {"part": "pillar 3, second paragraph", "problem": "Small: the quoted report says Satan raises the question. The page keeps only the advice, so a reader who knows the hadith may think it was trimmed.", "fix": "Say that the Prophet traced the loop to Satan's prompting.", "small": true},
+    {"part": "inoculation, first paragraph", "problem": "Small: 'His rule about beginnings survived that' sounds as if the rule passed a test. The evidence says only that al-Ghazali held both positions.", "fix": "Write 'He still held that whatever begins has a cause'.", "small": true},
+    {"part": "qualifier", "problem": "Small: Russell's question, why not the universe, is left open in the warrant and close, but 'What has not been shown' does not list it.", "fix": "Add one sentence: this page has not shown that the universe as a whole is dependent, and a sceptic may deny it.", "small": true}
+  ]
+}

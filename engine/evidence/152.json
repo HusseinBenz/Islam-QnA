@@ -1,0 +1,463 @@
+{
+  "id": 152,
+  "question": "Does Islam require female genital cutting?",
+  "question_ar": "هل يوجب الإسلام ختان الإناث؟",
+  "opposing_view": {
+    "claim": "Female genital cutting is part of Islam and not merely local custom: hadith speak of it and regulate it without forbidding it, and classical Sunni law makes it obligatory in some schools and commends it in others.",
+    "fair_concern": "No girl should have healthy parts of her body cut away, least of all in the name of God, and a religion's defenders should not hide what its own law books say.",
+    "cite": [
+      {
+        "en": "cspii.org, “Female Genital Mutilation in Islamic Doctrine”",
+        "ar": "موقع cspii.org، صفحة “Female Genital Mutilation in Islamic Doctrine”",
+        "url": "https://www.cspii.org/methodology/fgm-female-genital-mutilation/female-genital-mutilation-in-islamic-doctrine/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "152-a3"
+    ]
+  },
+  "items": [
+    {
+      "id": "152-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse that commands adherence to the fitrah does not mention circumcision of anyone, and the Qur'an nowhere commands cutting a girl.",
+      "quote": "[Adhere to] the fiṭrah of Allāh upon which He has created [all] people. No change should there be in the creation of Allāh.",
+      "quote_ar": "فطرت الله التي فطر الناس عليها لا تبديل لخلق الله",
+      "cite": [
+        {
+          "en": "Quran 30:30",
+          "ar": "الروم: 30"
+        }
+      ],
+      "note": "The link between this verse and circumcision runs only through the hadith on the acts of fitrah. 'Nowhere commands' is the absence of any such verse; the critic himself calls the Qur'anic support implicit.",
+      "checked": "lookup.py, quran 30:30"
+    },
+    {
+      "id": "152-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The sound hadith on the fitrah lists circumcision among five practices without saying whom it applies to; the same list includes trimming the moustache, which concerns men.",
+      "quote_ar": "الفطرة خمس ـ أو خمس من الفطرة ـ الختان، والاستحداد، ونتف الإبط، وتقليم الأظفار، وقص الشارب",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5889",
+          "ar": "صحيح البخاري 5889",
+          "url": "https://sunnah.com/bukhari:5889",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The moustache point shows only that not every item on the list need apply to both sexes. It does not by itself exclude women: armpit hair and nails apply to both, and many jurists read circumcision as including women.",
+      "checked": "lookup.py, bukhari:5889"
+    },
+    {
+      "id": "152-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "An authentic hadith on ritual bathing speaks of 'the two circumcised parts' meeting, which reflects that women were circumcised in that society; its ruling is about when a bath is due, and it gives no command to cut.",
+      "quote": "When anyone sits amidst four parts (of the woman) and the circumcised parts touch each other a bath becomes obligatory",
+      "quote_ar": "إذا جلس بين شعبها الأربع ومس الختان الختان فقد وجب الغسل",
+      "cite": [
+        {
+          "en": "Sahih Muslim 349",
+          "ar": "صحيح مسلم 349",
+          "url": "https://sunnah.com/muslim:349",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 109",
+          "ar": "جامع الترمذي 109",
+          "url": "https://sunnah.com/tirmidhi:109",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Al-Tirmidhi grades his version hasan sahih.",
+      "checked": "lookup.py, muslim:349 and tirmidhi:109"
+    },
+    {
+      "id": "152-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report graded hasan by al-Albani says that the daughters of Aisha's brother were circumcised and that she agreed to have someone entertain them.",
+      "quote_ar": "أن بنات أخي عائشة اختتنّ",
+      "cite": [
+        {
+          "en": "al-Bukhari, al-Adab al-Mufrad 1247",
+          "ar": "البخاري، الأدب المفرد 1247",
+          "url": "https://en.tohed.com/hadith/al-adab-al-mufrad/1247",
+          "source": "bukhari-adab"
+        }
+      ],
+      "note": "This is a Companion's household, not a saying of the Prophet. The same book's chapter holds other reports on cutting girls (e.g. 1245) that al-Albani graded weak. Al-Adab al-Mufrad is not al-Bukhari's Sahih.",
+      "checked": "https://en.tohed.com/hadith/al-adab-al-mufrad/1247"
+    },
+    {
+      "id": "152-e5",
+      "kind": "hadith",
+      "strength": "weak",
+      "claim": "In the report of Umm Atiyya the Prophet tells a woman who circumcised girls in Medina not to cut severely; its authenticity is disputed.",
+      "quote": "Do not cut severely as that is better for a woman and more desirable for a husband.",
+      "quote_ar": "لا تنهكي فإن ذلك أحظى للمرأة وأحب إلى البعل",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 5271",
+          "ar": "سنن أبي داود 5271",
+          "url": "https://sunnah.com/abudawud:5271",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Abu Dawud, who records it, calls it weak and names an unknown narrator. Al-Albani graded it sahih through its several routes; Zubair Ali Zai graded it weak. Do not present it as settled either way.",
+      "checked": "lookup.py, abudawud:5271"
+    },
+    {
+      "id": "152-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Hadith and legal scholars have judged the reports that would ground female circumcision unfit as proof; Azimabadi, commentator on Abu Dawud, says of them that all are weak and defective.",
+      "quote_ar": "وكلها ضعيفة معلولة مخدوشة لا يصح الاحتجاج بها",
+      "cite": [
+        {
+          "en": "Dar al-Ifta al-Misriyya, fatwa 5832 (2021), citing Abu Dawud, al-Shawkani and al-'Azimabadi",
+          "ar": "دار الإفتاء المصرية، الفتوى رقم 5832 (2021)، نقلًا عن أبي داود والشوكاني والعظيم آبادي",
+          "url": "https://dar-alifta.org/ar/fatwa/details/16487/%D8%AD%D9%83%D9%85-%D8%AE%D8%AA%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%86%D8%A7%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9"
+        }
+      ],
+      "note": "This concerns the reports that speak of cutting girls in particular, not the hadith on bathing (152-e3), which is sound. Also weak: 'circumcision is a sunna for men and an honour for women'. The saying often quoted from Ibn al-Mundhir, that there is no report to rely on in circumcision, may concern its timing; do not use it.",
+      "checked": "https://dar-alifta.org/ar/fatwa/details/16487/ (fatwa 5832); https://fiqh.islamonline.net/%D8%A7%D9%84%D9%82%D9%88%D9%84-%D8%A7%D9%84%D9%81%D8%B5%D9%84-%D9%81%D9%8A-%D8%AE%D8%AA%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%86%D8%A7%D8%AB/"
+    },
+    {
+      "id": "152-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The Shafi'i school holds circumcision obligatory for females as well as males; al-Nawawi limits what is done to a girl to cutting the least part of the skin at the top of the vulva.",
+      "quote_ar": "هو قطع أدنى جزء من الجلدة التي في أعلى الفرج",
+      "cite": [
+        {
+          "en": "al-Nawawi, al-Majmu' 3/148, as quoted in Dar al-Ifta fatwa 4678",
+          "ar": "النووي، المجموع 3/148، كما نقلته دار الإفتاء في الفتوى رقم 4678",
+          "url": "https://www.dar-alifta.org/ar/fatwa/details/14888/%D8%AE%D8%AA%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%86%D8%A7%D8%AB"
+        },
+        {
+          "en": "Ahmad ibn Naqib al-Misri, Reliance of the Traveller, e4.3 (trans. N. Keller)",
+          "ar": "أحمد بن النقيب المصري، عمدة السالك، e4.3 بترجمة نوح كيلر",
+          "url": "https://answering-islam.org/Sharia/fem_circumcision.html"
+        }
+      ],
+      "note": "Keller's English says circumcision is obligatory for both men and women, describes the female form as removing the prepuce (Ar. bazr) of the clitoris, and adds that the clitoris itself is not meant. The page cited for Keller is a hostile site that disputes his rendering. The manual's Arabic was not checked directly.",
+      "checked": "https://www.dar-alifta.org/ar/fatwa/details/14888/ ; https://answering-islam.org/Sharia/fem_circumcision.html ; https://fiqh.islamonline.net/ (القول الفصل في ختان الإناث)"
+    },
+    {
+      "id": "152-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Other schools did not make it a duty for women: the Hanbali Ibn Qudama calls it an honour for them and not obligatory, and the Maliki and Hanafi positions are likewise that it is recommended or a mark of honour.",
+      "quote_ar": "فأما الختان فواجب على الرجال، ومكرمة في حق النساء، وليس بواجب عليهن",
+      "cite": [
+        {
+          "en": "Ibn Qudama, al-Mughni 1/115",
+          "ar": "ابن قدامة، المغني 1/115",
+          "url": "https://islamqa.info/ar/answers/9412",
+          "source": "ibn-qudama-mughni"
+        }
+      ],
+      "note": "The Hanbali school is not of one view: another, widely cited position in it makes circumcision obligatory for both sexes. 'Not obligatory' here does not mean forbidden or discouraged.",
+      "checked": "https://islamqa.info/ar/answers/9412 ; https://fiqh.islamonline.net/ (القول الفصل في ختان الإناث) ; https://en.wikipedia.org/wiki/Religious_views_on_female_genital_mutilation"
+    },
+    {
+      "id": "152-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report in al-Bukhari shows that women who did this cutting were known among the Arabs before Islam reached them, and that being such a woman's son was flung as an insult on the battlefield at Uhud.",
+      "quote_ar": "يا سباع يا ابن أم أنمار مقطعة البظور",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4072",
+          "ar": "صحيح البخاري 4072",
+          "url": "https://sunnah.com/bukhari:4072",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The speaker is Hamza, addressing an enemy. It shows the practice existed; it is neither a ruling for nor against it.",
+      "checked": "lookup.py, bukhari:4072"
+    },
+    {
+      "id": "152-e10",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Female genital cutting is older than Islam, attested in Egypt by a Greek papyrus of 163 BCE and by Strabo around 25 BCE, and it is practised today by some Christians as well as Muslims.",
+      "cite": [
+        {
+          "en": "Wikipedia, “Religious views on female genital mutilation” (summarising historical sources and UNICEF's 2013 report)",
+          "ar": "ويكيبيديا، «Religious views on female genital mutilation» (تلخّص المصادر التاريخية وتقرير اليونيسف لعام 2013)",
+          "url": "https://en.wikipedia.org/wiki/Religious_views_on_female_genital_mutilation"
+        }
+      ],
+      "note": "UNICEF (2013) found 17 African countries where at least one in ten Christian women and girls aged 15 to 49 had been cut. A pre-Islamic origin does not by itself show that Islamic law never adopted the practice.",
+      "checked": "https://en.wikipedia.org/wiki/Religious_views_on_female_genital_mutilation"
+    },
+    {
+      "id": "152-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A governing principle of Islamic law, taken from the Prophet's words, is that harm is neither to be inflicted nor returned.",
+      "quote": "There should be neither harming nor reciprocating harm.",
+      "quote_ar": "لا ضرر ولا ضرار",
+      "cite": [
+        {
+          "en": "Sunan Ibn Majah 2341",
+          "ar": "سنن ابن ماجه 2341",
+          "url": "https://sunnah.com/ibnmajah:2341",
+          "source": "ibn-majah-sunan"
+        }
+      ],
+      "note": "Graded sahih by al-Albani and sound through supporting routes by Shuaib al-Arnaut; Zubair Ali Zai graded this chain weak.",
+      "checked": "lookup.py, ibnmajah:2341"
+    },
+    {
+      "id": "152-e12",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "The World Health Organization reports that female genital mutilation has no health benefits and causes serious immediate and lifelong harm; its definition covers every partial or total removal of external genitalia, including removal of the clitoral glans or hood, and pricking.",
+      "quote": "FGM has no health benefits",
+      "cite": [
+        {
+          "en": "World Health Organization, fact sheet “Female genital mutilation”",
+          "ar": "منظمة الصحة العالمية، صحيفة وقائع «تشويه الأعضاء التناسلية الأنثوية»",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/female-genital-mutilation"
+        }
+      ],
+      "note": "Listed harms include severe pain, bleeding, infection, shock, death, sexual pain, childbirth complications and psychological injury. The so-called light forms fall inside the definition.",
+      "checked": "https://www.who.int/news-room/fact-sheets/detail/female-genital-mutilation"
+    },
+    {
+      "id": "152-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Egypt's official fatwa authority has ruled female circumcision forbidden on the ground of established harm, holding it a custom and not a religious rite; the former Shaykh al-Azhar Mahmud Shaltut had already found nothing in revelation or medicine that requires it.",
+      "quote_ar": "فوجب لأجل ذلك القول بتحريمه، واعتباره جريمة",
+      "cite": [
+        {
+          "en": "Dar al-Ifta al-Misriyya, fatwa 5832 (2021), which also quotes Mahmud Shaltut",
+          "ar": "دار الإفتاء المصرية، الفتوى رقم 5832 (2021)، وفيها كلام محمود شلتوت",
+          "url": "https://dar-alifta.org/ar/fatwa/details/16487/%D8%AD%D9%83%D9%85-%D8%AE%D8%AA%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%86%D8%A7%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9"
+        },
+        {
+          "en": "Dar al-Ifta al-Misriyya, fatwa 4678 (2011)",
+          "ar": "دار الإفتاء المصرية، الفتوى رقم 4678 (2011)",
+          "url": "https://www.dar-alifta.org/ar/fatwa/details/14888/%D8%AE%D8%AA%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%86%D8%A7%D8%AB"
+        }
+      ],
+      "note": "In 2007 al-Azhar's Islamic Research Council also stated that the practice has no basis in core Islamic law and should not be practised (reported by UNICEF, via the Wikipedia page in 152-e10).",
+      "checked": "https://dar-alifta.org/ar/fatwa/details/16487/ ; https://www.dar-alifta.org/ar/fatwa/details/14888/ ; https://en.wikipedia.org/wiki/Religious_views_on_female_genital_mutilation"
+    },
+    {
+      "id": "152-e14",
+      "kind": "quran",
+      "strength": "weak",
+      "claim": "The Qur'an lists changing God's creation among the things Satan vows to command, which some opponents of the practice apply to it.",
+      "quote": "and I will command them so they will change the creation of Allāh.",
+      "quote_ar": "ولآمرنهم فليغيرن خلق الله",
+      "cite": [
+        {
+          "en": "Quran 4:119",
+          "ar": "النساء: 119"
+        }
+      ],
+      "note": "Weak as a proof: a critic will answer that the same reasoning would forbid male circumcision, which Muslims affirm. Better left out, or used only beside the harm principle.",
+      "checked": "lookup.py, quran 4:119"
+    }
+  ],
+  "objections": [
+    {
+      "id": "152-o1",
+      "objection": "The Qur'an orders Muslims to hold to the fitrah, the Prophet counted circumcision as part of the fitrah, and the Arabic word for circumcision covers girls. So revelation itself asks for it.",
+      "answer": "It is true that the Arabic word can be used of women and that many jurists applied the hadith to them. But the verse names no circumcision, and the hadith says nothing about whom circumcision binds; its list also includes trimming the moustache. To get a command to cut girls one needs further evidence, and the reports offered for that are the disputed or weak ones. The reading is an interpretation by jurists, not an explicit order in the text.",
+      "evidence": [
+        "152-e1",
+        "152-e2",
+        "152-e6"
+      ],
+      "cite": [
+        {
+          "en": "Quran 30:30",
+          "ar": "الروم: 30"
+        },
+        {
+          "en": "Sahih al-Bukhari 5889",
+          "ar": "صحيح البخاري 5889",
+          "url": "https://sunnah.com/bukhari:5889",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "152-a1"
+      ]
+    },
+    {
+      "id": "152-o2",
+      "objection": "The Prophet spoke of 'the two circumcised parts', women in Medina and in Aisha's own family were circumcised, and he never stopped it. That is approval.",
+      "answer": "The facts are largely right and should be said plainly. The bathing hadith is sound and reflects that women were circumcised; a hasan report shows it in Aisha's family; and no sound report shows the Prophet banning it. What these show is an existing custom, older than Islam, that was tolerated. Mentioning it while ruling on ritual bathing is not a command, and tolerating a custom is not the same as making it a religious duty. The jurists did disagree about how much that tolerance implies.",
+      "evidence": [
+        "152-e3",
+        "152-e4",
+        "152-e9",
+        "152-e10"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 349",
+          "ar": "صحيح مسلم 349",
+          "url": "https://sunnah.com/muslim:349",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "al-Bukhari, al-Adab al-Mufrad 1247",
+          "ar": "البخاري، الأدب المفرد 1247",
+          "url": "https://en.tohed.com/hadith/al-adab-al-mufrad/1247",
+          "source": "bukhari-adab"
+        }
+      ],
+      "allegations": [
+        "152-a1"
+      ]
+    },
+    {
+      "id": "152-o3",
+      "objection": "He told the circumciser not to cut severely. He regulated the practice instead of forbidding it, and Muslims hold that he would not stay silent before a wrong.",
+      "answer": "The report is disputed: Abu Dawud himself calls it weak, while al-Albani accepted it. If it is sound, it restrains a woman already doing this and commands no one to start. The argument from his silence has real force as a reason the older jurists did not prohibit the practice. Scholars who prohibit it now answer that a permitted custom stops being permitted once serious harm is established, because the law forbids inflicting harm.",
+      "evidence": [
+        "152-e5",
+        "152-e6",
+        "152-e11",
+        "152-e13"
+      ],
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 5271",
+          "ar": "سنن أبي داود 5271",
+          "url": "https://sunnah.com/abudawud:5271",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Quran 5:78-79",
+          "ar": "المائدة: 78-79"
+        }
+      ],
+      "allegations": [
+        "152-a1"
+      ]
+    },
+    {
+      "id": "152-o4",
+      "objection": "Whatever the hadith, Islamic law is what the schools say, and they make female circumcision obligatory or commend it. This is Islam, not culture.",
+      "answer": "He is right that classical Sunni law allowed it, that the Shafi'i school (and a Hanbali position) made it obligatory, and that others commended it. It is wrong to say all of Islamic law requires it: several authorities say it is not a duty for women, the schools disagree, and there is no consensus. These rulings rest on juristic reasoning from contested evidence, and major present-day authorities have reached the opposite verdict using the same legal principles.",
+      "evidence": [
+        "152-e7",
+        "152-e8",
+        "152-e6",
+        "152-e13"
+      ],
+      "cite": [
+        {
+          "en": "Ibn Qudama, al-Mughni 1/115",
+          "ar": "ابن قدامة، المغني 1/115",
+          "url": "https://islamqa.info/ar/answers/9412",
+          "source": "ibn-qudama-mughni"
+        },
+        {
+          "en": "cspii.org, “Female Genital Mutilation in Islamic Doctrine”",
+          "ar": "موقع cspii.org، صفحة “Female Genital Mutilation in Islamic Doctrine”",
+          "url": "https://www.cspii.org/methodology/fgm-female-genital-mutilation/female-genital-mutilation-in-islamic-doctrine/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "152-a2",
+        "152-a3"
+      ]
+    },
+    {
+      "id": "152-o5",
+      "objection": "The standard English translation of the Shafi'i manual softens it: the Arabic orders cutting the clitoris itself, and the translator turned that into its hood.",
+      "answer": "The concern is fair. Keller renders the word bazr as the prepuce of the clitoris and adds that the clitoris itself is not meant; bazr ordinarily means the clitoris, so this is an interpretation a reader should know about. Al-Nawawi, in the same school, describes cutting only the least part of the skin above. Neither wording makes the act harmless: the WHO counts removal of the hood, the glans or any part as mutilation.",
+      "evidence": [
+        "152-e7",
+        "152-e12"
+      ],
+      "cite": [
+        {
+          "en": "Reliance of the Traveller, e4.3",
+          "ar": "عمدة السالك، e4.3",
+          "url": "https://answering-islam.org/Sharia/fem_circumcision.html"
+        }
+      ],
+      "allegations": [
+        "152-a2"
+      ]
+    },
+    {
+      "id": "152-o6",
+      "objection": "If it was lawful for centuries, calling it forbidden now is only an apology made under outside pressure.",
+      "answer": "The change is real and should be admitted. The legal ground for it is old, though: harm may not be inflicted, and the reports for the practice were already judged weak by scholars such as Abu Dawud and al-Shawkani. What has changed is knowledge of the injury. A ruling built on custom and on assumed benefit changes when the benefit is shown to be absent and the harm present.",
+      "evidence": [
+        "152-e6",
+        "152-e11",
+        "152-e12",
+        "152-e13"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "152-q1",
+      "text": "Classical Sunni law did not forbid female circumcision: the Shafi'i school and a Hanbali position made it obligatory, and others held it recommended or an honour.",
+      "must_keep": true
+    },
+    {
+      "id": "152-q2",
+      "text": "Sound or accepted reports show that women were circumcised in the Prophet's society, including in Aisha's family, and no sound report shows him forbidding it.",
+      "must_keep": true
+    },
+    {
+      "id": "152-q3",
+      "text": "Muslim scholars still disagree today; some hold a limited form to be lawful or even required. The ruling that it is forbidden is that of Egypt's Dar al-Ifta and others, not a universal consensus.",
+      "must_keep": true
+    },
+    {
+      "id": "152-q4",
+      "text": "The report 'do not cut severely' is graded weak by Abu Dawud but sound by al-Albani; do not say all scholars reject it.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 57,
+      "why": "what the fitrah means"
+    },
+    {
+      "article": 101,
+      "why": "how scholars decide whether a report is sound"
+    },
+    {
+      "article": 90,
+      "why": "What does Islamic teaching say about women's rights and duties?"
+    },
+    {
+      "article": 93,
+      "why": "How do Sunni scholars tell settled teachings from open questions?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "World Health Organization, fact sheet “Female genital mutilation”",
+      "ar": "منظمة الصحة العالمية، صحيفة وقائع «تشويه الأعضاء التناسلية الأنثوية»",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/female-genital-mutilation"
+    },
+    {
+      "en": "Dar al-Ifta al-Misriyya, fatwa 5832, on the ruling on female circumcision",
+      "ar": "دار الإفتاء المصرية، الفتوى رقم 5832 في حكم ختان الإناث",
+      "url": "https://dar-alifta.org/ar/fatwa/details/16487/%D8%AD%D9%83%D9%85-%D8%AE%D8%AA%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%86%D8%A7%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9"
+    }
+  ]
+}

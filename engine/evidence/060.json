@@ -1,0 +1,229 @@
+{
+  "id": 60,
+  "question": "Who created God?",
+  "question_ar": "من خلق الله؟",
+  "opposing_view": {
+    "claim": "If everything needs a cause, God needs one too; and if something can exist without a cause, it may as well be the universe as God. So the argument either never ends or exempts God arbitrarily.",
+    "fair_concern": "A rule should not be applied to everything and then dropped for the one case the believer wants to protect.",
+    "cite": [
+      {"en": "Bertrand Russell, Why I Am Not a Christian (1927), 'The First Cause Argument'", "ar": "برتراند راسل، «لماذا لست مسيحيًا» (1927)، دليل العلة الأولى", "url": "https://humanum.arts.cuhk.edu.hk/humftp/E-text/Russell/why.htm"},
+      {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 5", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 5 (الترجمة الإنجليزية)", "source": "mahmoud-dialogue"}
+    ],
+    "allegations": ["060-a1"]
+  },
+  "items": [
+    {
+      "id": "060-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In Islamic belief God has no beginning.",
+      "quote": "He is the First and the Last, the Manifest and the Hidden, and He has knowledge of all things.",
+      "quote_ar": "هُوَ الْأَوَّلُ وَالْآخِرُ وَالظَّاهِرُ وَالْبَاطِنُ ۖ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ",
+      "cite": [{"en": "Quran 57:3", "ar": "الحديد: 3"}]
+    },
+    {
+      "id": "060-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet explained 'the First' as having nothing before Him, in a prayer before sleep.",
+      "quote": "O God, You are the First, and there is nothing before You. You are the Last, and there is nothing after You",
+      "quote_ar": "اللهم أنت الأول فليس قبلك شيء، وأنت الآخر فليس بعدك شيء",
+      "cite": [{"en": "Sahih Muslim 2713", "ar": "صحيح مسلم 2713", "url": "https://sunnah.com/muslim:2713a", "source": "muslim-sahih"}],
+      "checked": "lookup.py, muslim:2713"
+    },
+    {
+      "id": "060-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God is not born of anything and nothing is equal to Him.",
+      "quote": "Say: He is God, One. God, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.",
+      "quote_ar": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+      "cite": [{"en": "Quran 112:1–4", "ar": "الإخلاص: 1–4"}]
+    },
+    {
+      "id": "060-e4",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The argument for God says that whatever begins to exist has a cause, not that everything that exists has a cause, so a being that did not begin is not covered by it.",
+      "quote": "Whatever begins to exist has a cause.",
+      "quote_ar": "كل ما بدأ وجوده فله سبب.",
+      "cite": [{"en": "al-Ghazali, al-Iqtisad fi al-I'tiqad, the argument from origination", "ar": "الغزالي، الاقتصاد في الاعتقاد، دليل الحدوث", "source": "ghazali-iqtisad"}],
+      "note": "Analogy from the original: asking who created the uncreated is like asking who the bachelor's wife is. We apply the premise daily: no one thinks a house or a person appeared uncaused."
+    },
+    {
+      "id": "060-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an appeals to the same intuition: people neither came from nothing nor made themselves.",
+      "quote": "Or were they created by nothing, or were they the creators of themselves?",
+      "quote_ar": "أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ",
+      "cite": [{"en": "Quran 52:35", "ar": "الطور: 35"}]
+    },
+    {
+      "id": "060-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A chain in which every member depends on another for its existence stays dependent however long it is, even if endless; whatever finally explains it must exist by itself.",
+      "quote_ar": "ممتنع باتفاق العقلاء",
+      "cite": [{"en": "Ibn Taymiyya, Dar' Ta'arud al-'Aql wa-l-Naql, 3:314–315", "ar": "ابن تيمية، درء تعارض العقل والنقل، 3/314–315", "source": "ibn-taymiyya-dar"}],
+      "note": "Images from the original: carriages with no engine never move; borrowers each borrowing from the one before never produce the money. The Arabic words are Ibn Taymiyya's verdict, elsewhere in the same work, on an endless regress of causes and creators, which he says reason rejects on its face.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%AF%D8%B1%D8%A1_%D8%AA%D8%B9%D8%A7%D8%B1%D8%B6_%D8%A7%D9%84%D8%B9%D9%82%D9%84_%D9%88%D8%A7%D9%84%D9%86%D9%82%D9%84/12"
+    },
+    {
+      "id": "060-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet foresaw the question becoming a loop and told the believer to seek refuge in God and stop.",
+      "quote": "Satan comes to one of you and says, 'Who created this? Who created that?' until he says, 'Who created your Lord?' When he reaches that, let him seek refuge in God and stop.",
+      "quote_ar": "يأتي الشيطان أحدكم فيقول: من خلق كذا؟ من خلق كذا؟ حتى يقول: من خلق ربك؟ فإذا بلغه فليستعذ بالله ولينته",
+      "cite": [
+        {"en": "Sahih al-Bukhari 3276", "ar": "صحيح البخاري 3276", "url": "https://sunnah.com/bukhari:3276", "source": "bukhari-sahih"},
+        {"en": "Ibn Taymiyya, Dar' Ta'arud al-'Aql wa-l-Naql", "ar": "ابن تيمية، درء تعارض العقل والنقل", "source": "ibn-taymiyya-dar"}
+      ],
+      "note": "Ibn Taymiyya: stopping fits the reasoning, since the chain must end in something not made; he connects this very hadith with the endless regress of creators that reason rules out. Repeating the question then shows the answer was misunderstood, not that it is missing.",
+      "checked": "lookup.py, bukhari:3276; https://ar.wikisource.org/wiki/%D8%AF%D8%B1%D8%A1_%D8%AA%D8%B9%D8%A7%D8%B1%D8%B6_%D8%A7%D9%84%D8%B9%D9%82%D9%84_%D9%88%D8%A7%D9%84%D9%86%D9%82%D9%84/12"
+    },
+    {
+      "id": "060-e8",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "Mostafa Mahmoud likens the questioner to spring-driven dolls who assume their maker must run on springs too: what holds of everything made need not hold of the maker.",
+      "cite": [{"en": "Mostafa Mahmoud, Dialogue with an Atheist, ch. 1, p. 6", "ar": "مصطفى محمود، حوار مع صديقي الملحد، الفصل الأول", "source": "mahmoud-dialogue"}],
+      "note": "An illustration, not a proof. His shorter reply, that asking who created the Creator makes Him creator and created at once, works only if 'Creator' already means uncreated.",
+      "checked": "English edition PDF supplied by the user, pp. 5–6"
+    },
+    {
+      "id": "060-e9",
+      "kind": "logic",
+      "strength": "weak",
+      "claim": "Causation is a law of space and time, which God created, so He is not subject to it.",
+      "cite": [{"en": "Mostafa Mahmoud, Dialogue with an Atheist, ch. 1, p. 6", "ar": "مصطفى محمود، حوار مع صديقي الملحد، الفصل الأول", "source": "mahmoud-dialogue"}],
+      "note": "Weak: a critic will say it assumes God to exempt Him, and that if causation stops at space and time it cannot be used to infer a cause of the universe. Leave it out.",
+      "checked": "English edition PDF supplied by the user, p. 6"
+    },
+    {
+      "id": "060-e10",
+      "kind": "science",
+      "strength": "weak",
+      "claim": "The universe began, so it needs a cause.",
+      "cite": [{"en": "Sean Carroll, APS News, 'The Back Page' (October 2016)", "ar": "شون كارول، نشرة الجمعية الفيزيائية الأمريكية APS News (أكتوبر 2016)", "url": "https://www.aps.org/apsnews/2016/10/the-back-page"}],
+      "note": "Stated flatly in the original, but Carroll says nobody knows whether the universe had a beginning. Do not rest the case on physics; the dependence argument (060-e6) needs no beginning.",
+      "checked": "https://www.aps.org/apsnews/2016/10/the-back-page"
+    },
+    {
+      "id": "060-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In another narration the instruction comes with an answer: when people ask who created God, the believer replies with Surat al-Ikhlas (God is One, neither begetting nor born, with no equal), then seeks refuge in God.",
+      "quote_ar": "فَإِذَا قَالُوا ذَلِكَ فَقُولُوا { اللَّهُ أَحَدٌ * اللَّهُ الصَّمَدُ * لَمْ يَلِدْ وَلَمْ يُولَدْ * وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ }",
+      "cite": [{"en": "Sunan Abi Dawud 4722", "ar": "سنن أبي داود 4722", "url": "https://sunnah.com/abudawud:4722", "source": "abu-dawud-sunan"}],
+      "note": "Graded hasan (al-Albani; Muhyi al-Din Abd al-Hamid). The narration also says to spit lightly three times to the left.",
+      "checked": "lookup.py, abudawud:4722"
+    },
+    {
+      "id": "060-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali faced the question 'how do you know that whatever begins has a cause?' and answered that it is a basic necessity of reason: what did not exist and then does, though it could have stayed non-existent, needs something that tips it into existence.",
+      "quote_ar": "إن هذا الأصل يجب الاقرار به، فإنه أولي ضروري في العقل",
+      "cite": [{"en": "al-Ghazali, *Al-Iqtisad fi al-I'tiqad*, the first claim on God's existence", "ar": "الغزالي، *الاقتصاد في الاعتقاد*، الدعوى الأولى في وجود الله", "source": "ghazali-iqtisad"}],
+      "note": "He explains the principle by unpacking 'begins' and 'cause' (a cause is what tips existence over non-existence), and says whoever grasps the two terms accepts it. A critic who still rejects it cannot be forced by a further proof.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF_%D9%81%D9%8A_%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D8%AF"
+    },
+    {
+      "id": "060-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The same al-Ghazali held that the links we see between created things, such as cotton burning when it touches fire, are a regular custom that God could break, while still holding that whatever begins must have a cause.",
+      "quote_ar": "بل لزومه بحكم طرد العادة كاحتراق القطن عند مجاورة النار",
+      "cite": [{"en": "al-Ghazali, *Al-Iqtisad fi al-I'tiqad*", "ar": "الغزالي، *الاقتصاد في الاعتقاد*", "source": "ghazali-iqtisad"}],
+      "note": "So 'we only observe habit' can be granted about which created thing produces which, without giving up that what begins needs something to bring it about. This is the Ash'ari position; other Muslim scholars hold that created causes are real causes within God's will.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF_%D9%81%D9%8A_%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D8%AF"
+    },
+    {
+      "id": "060-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "David Hume challenged both the idea that we observe causes as a necessary power and the principle that whatever exists contingently has a cause: we can conceive of something happening without conceiving of a cause, so he denied the principle is knowable by reason alone.",
+      "cite": [{"en": "Bruce Reichenbach, 'Cosmological Argument', *Stanford Encyclopedia of Philosophy*, sections 1 and 5.4", "ar": "بروس رايكنباك، «الحجة الكونية»، *موسوعة ستانفورد للفلسفة* (بالإنجليزية)", "url": "https://plato.stanford.edu/entries/cosmological-argument/"}],
+      "note": "This is the critic's strongest ground. The same section reports the further objection (Kant, J. L. Mackie) that even a causal rule that holds inside the world cannot be stretched to the world as a whole.",
+      "checked": "https://plato.stanford.edu/entries/cosmological-argument/"
+    },
+    {
+      "id": "060-e15",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Philosophers have replied that being able to imagine an uncaused beginning does not show it is possible, and that inquiry and science work by presupposing that things have explanations, so declaring something a brute fact should be a last resort.",
+      "cite": [{"en": "Bruce Reichenbach, 'Cosmological Argument', *Stanford Encyclopedia of Philosophy*, section 5.4", "ar": "بروس رايكنباك، «الحجة الكونية»، *موسوعة ستانفورد للفلسفة*، القسم 5.4 (بالإنجليزية)", "url": "https://plato.stanford.edu/entries/cosmological-argument/"}],
+      "note": "Replies associated in the entry with Reichenbach, Koons and Pruss. Critics answer them in turn and the debate is open; do not present it as closed.",
+      "checked": "https://plato.stanford.edu/entries/cosmological-argument/"
+    },
+    {
+      "id": "060-e16",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Hume held that once each member of a series is explained the whole is explained; William Rowe replies that explaining each dependent thing by another in the same series still does not explain why there are any dependent things at all.",
+      "cite": [{"en": "Bruce Reichenbach, 'Cosmological Argument', *Stanford Encyclopedia of Philosophy*, section 5.3", "ar": "بروس رايكنباك، «الحجة الكونية»، *موسوعة ستانفورد للفلسفة*، القسم 5.3 (بالإنجليزية)", "url": "https://plato.stanford.edu/entries/cosmological-argument/"}],
+      "note": "Rowe 1975, as quoted in the entry. Hume's view is from his Dialogues, part 9.",
+      "checked": "https://plato.stanford.edu/entries/cosmological-argument/"
+    }
+  ],
+  "objections": [
+    {
+      "id": "060-o1",
+      "objection": "If God can be uncaused, why not say the universe is uncaused, 'just there', and stop?",
+      "answer": "Because what matters is dependence. A thing can end the chain only if it does not rely on anything for its existence. If the universe and all in it is dependent, adding more of it supplies no foundation. A critic may deny that the whole is dependent because its parts are; that is where the real disagreement lies.",
+      "evidence": ["060-e4", "060-e6"]
+    },
+    {
+      "id": "060-o2",
+      "objection": "An endless series of causes leaves nothing unexplained: each member is explained by the one before, and once every part is explained there is no further 'whole' to explain.",
+      "answer": "Each member only passes on what it has received. If none has existence of its own, the series never shows why there is anything to pass on. Explaining each dependent thing by another dependent thing does not say why there are dependent things at all. Hume and those who follow him reject this; the dispute is a live one.",
+      "evidence": ["060-e6", "060-e16"],
+      "cite": [{"en": "Bruce Reichenbach, 'Cosmological Argument', *Stanford Encyclopedia of Philosophy*, section 5.3", "ar": "بروس رايكنباك، «الحجة الكونية»، *موسوعة ستانفورد للفلسفة*، القسم 5.3 (بالإنجليزية)", "url": "https://plato.stanford.edu/entries/cosmological-argument/"}]
+    },
+    {
+      "id": "060-o3",
+      "objection": "Defining God as uncreated wins by definition, and 'stop' shuts down inquiry.",
+      "answer": "The definition only shows the question is misframed; that such a being exists rests on the argument from dependent things. The instruction to stop addresses a question that keeps looping after it has been answered, and one narration gives words to answer it with: God neither begets nor is born.",
+      "evidence": ["060-e4", "060-e6", "060-e7", "060-e11"]
+    },
+    {
+      "id": "060-o4",
+      "objection": "Causation is only a habit of mind: we see one thing follow another, never one thing causing another. So there is no rule that what begins needs a cause, certainly none that reaches beyond experience to the universe as a whole, and no first cause is needed.",
+      "answer": "Part of this is right: the senses show succession, not the causing itself, and the principle cannot be read off observation. It does not follow that things may begin from nothing. The principle is one reason brings to experience; al-Ghazali took it to be a basic necessity of reason, even while holding that the links among created things are custom. Imagining an uncaused beginning does not show one is possible, and science and daily life go on assuming there is an explanation. A critic may still say the rule holds only inside the world (Kant, Mackie). That is a real disagreement, which no experiment settles. The related claim that causes may run back for ever is met under the endless series (060-o2).",
+      "evidence": ["060-e12", "060-e13", "060-e14", "060-e15", "060-e5"],
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 177", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 177 من ملف PDF", "source": "surur-atheism"},
+        {"en": "Bruce Reichenbach, 'Cosmological Argument', *Stanford Encyclopedia of Philosophy*, section 5.4", "ar": "بروس رايكنباك، «الحجة الكونية»، *موسوعة ستانفورد للفلسفة*، القسم 5.4 (بالإنجليزية)", "url": "https://plato.stanford.edu/entries/cosmological-argument/"}
+      ],
+      "allegations": ["060-a2"]
+    },
+    {
+      "id": "060-o5",
+      "objection": "Narrowing the rule to 'whatever begins' is a device built to let God off.",
+      "answer": "The narrowing has a reason. What begins did not exist, so something has to account for its existing rather than not; what never began has no such passage from non-existence to explain. The form about dependent things needs no beginning at all. Either way the exemption is not for the name 'God' but for anything that neither began nor depends; whether the universe is such a thing is the question to argue.",
+      "evidence": ["060-e12", "060-e4", "060-e6"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "060-q1", "text": "This argument reaches an uncreated, independent foundation. Whether that foundation is God, with knowledge, will and power, is a further question needing further arguments.", "must_keep": true},
+    {"id": "060-q2", "text": "If the question keeps returning as distress rather than curiosity, it may be an intrusive thought, which is treated separately.", "must_keep": true},
+    {"id": "060-q3", "text": "Physics has not settled whether the universe had a beginning.", "must_keep": true},
+    {"id": "060-q4", "text": "Ibn Taymiyya did not reject every endless series: he allowed successive events without a first, and denied an endless regress of causes that give existence.", "must_keep": true},
+    {"id": "060-q5", "text": "If the premise were 'everything that exists needs a maker', the critic would be right: God would need one too. The argument must be put in terms of what begins or what depends.", "must_keep": true},
+    {"id": "060-q6", "text": "The principle that what begins has a cause is not proven by observation. It is held as a basic principle of reason, which philosophers such as Hume dispute.", "must_keep": true},
+    {"id": "060-q7", "text": "Muslim schools differ on natural causes: the Ash'ari view calls the links among created things God's custom, while others hold them to be real causes within His will.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 58, "why": "arguments from order and providence, for whether the foundation is God"},
+    {"article": 53, "why": "questions and intrusive thoughts"},
+    {"article": 126, "why": "whether quantum events happen without causes"}
+  ],
+  "further_reading": [
+    {"en": "al-Ghazali, *Al-Iqtisad fi al-I'tiqad*", "ar": "الغزالي، *الاقتصاد في الاعتقاد*", "source": "ghazali-iqtisad"},
+    {"en": "Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*, ed. Muhammad Rashad Salim", "ar": "ابن تيمية، *درء تعارض العقل والنقل*، تحقيق محمد رشاد سالم", "source": "ibn-taymiyya-dar"},
+    {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, ch. 1", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، الفصل الأول", "source": "mahmoud-dialogue"},
+    {"en": "Bruce Reichenbach, 'Cosmological Argument', *Stanford Encyclopedia of Philosophy*", "ar": "بروس رايكنباك، «الحجة الكونية»، *موسوعة ستانفورد للفلسفة* (بالإنجليزية)", "url": "https://plato.stanford.edu/entries/cosmological-argument/"}
+  ]
+}

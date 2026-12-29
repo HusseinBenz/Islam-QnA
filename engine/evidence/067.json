@@ -1,0 +1,547 @@
+{
+  "id": 67,
+  "question": "If God has decreed our actions, how can we be responsible?",
+  "question_ar": "إذا كان الله قد قدّر أعمالنا، فكيف نُحاسَب عليها؟",
+  "opposing_view": {
+    "claim": "If God has decreed everything, including what I will do, then my choices are not really mine, and it is unjust to make me act and then judge me for it.",
+    "fair_concern": "No one should be blamed or punished for what they could not have done otherwise.",
+    "cite": [
+      {
+        "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 11",
+        "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 11 (الترجمة الإنجليزية)",
+        "source": "mahmoud-dialogue"
+      }
+    ],
+    "allegations": [
+      "067-a6"
+    ]
+  },
+  "items": [
+    {
+      "id": "067-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an affirms human willing and God's will together, in the same passage.",
+      "quote": "So whoever wills may take a way to his Lord. And you do not will except that God wills.",
+      "quote_ar": "فَمَن شَاءَ اتَّخَذَ إِلَىٰ رَبِّهِ سَبِيلًا ۝ وَمَا تَشَاءُونَ إِلَّا أَن يَشَاءَ اللَّهُ",
+      "cite": [
+        {
+          "en": "Quran 76:29–30",
+          "ar": "الإنسان: 29–30"
+        },
+        {
+          "en": "Quran 81:28–29",
+          "ar": "التكوير: 28–29"
+        }
+      ],
+      "note": "81:28–29 says the same: 'For whoever among you wills to go straight. And you do not will except that God wills, Lord of the worlds.' The next verse, 76:31, says God admits whom He wills into His mercy and has prepared punishment for wrongdoers."
+    },
+    {
+      "id": "067-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Belief and disbelief are put to the hearer as a real choice, with consequences.",
+      "quote": "And say: The truth is from your Lord, so whoever wills, let him believe, and whoever wills, let him disbelieve.",
+      "quote_ar": "وَقُلِ الْحَقُّ مِن رَّبِّكُمْ ۖ فَمَن شَاءَ فَلْيُؤْمِن وَمَن شَاءَ فَلْيَكْفُرْ",
+      "cite": [
+        {
+          "en": "Quran 18:29",
+          "ar": "الكهف: 29"
+        }
+      ],
+      "note": "The verse goes on to warn wrongdoers of the Fire, so it is not an approval of disbelief. 39:7 says God does not approve disbelief for His servants.",
+      "checked": "lookup.py, quran 18:29 and 39:7"
+    },
+    {
+      "id": "067-e3",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Being forced differs from choosing, and we know the difference from within: being pushed down stairs is not walking down them, and a signature at gunpoint is not a free one. Responsibility attaches to the chosen act.",
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 13–14",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 13–14 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "The cited pages add remorse, deliberation, and the difference between a fevered hand shaking and a hand writing a letter. A determinist can reply that the sense of choosing is itself caused, so this shows that compulsion and choice differ, not that choice is uncaused.",
+      "checked": "brief 067 lead (book already read)"
+    },
+    {
+      "id": "067-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Islamic law draws the same line: the coerced, the mistaken, the forgetful, the sleeper, the child and the insane are not held to account for what they do in that state.",
+      "quote": "Allah has forgiven my nation for mistakes and forgetfulness, and what they are forced to do",
+      "quote_ar": "إِنَّ اللَّهَ وَضَعَ عَنْ أُمَّتِي الْخَطَأَ وَالنِّسْيَانَ وَمَا اسْتُكْرِهُوا عَلَيْهِ",
+      "cite": [
+        {
+          "en": "Sunan Ibn Majah 2045",
+          "ar": "سنن ابن ماجه 2045",
+          "url": "https://sunnah.com/ibnmajah:2045"
+        },
+        {
+          "en": "Sunan Abi Dawud 4403",
+          "ar": "سنن أبي داود 4403",
+          "url": "https://sunnah.com/abudawud:4403",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Quran 16:106",
+          "ar": "النحل: 106"
+        }
+      ],
+      "note": "Ibn Majah 2045 is graded sahih by al-Albani and others. Abu Dawud 4403 (the pen is lifted from the sleeper, the child and the insane) is graded sahih by al-Albani and weak in that chain by Zubair Ali Zai. Forgiven error does not cancel duties such as compensation for damage.",
+      "checked": "lookup.py, ibnmajah:2045, abudawud:4403, quran 16:106"
+    },
+    {
+      "id": "067-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim argues that God's decree does not bypass causes but includes them: water quenches and fire burns within God's will, and are still real causes; a human decision is likewise a real cause.",
+      "cite": [
+        {
+          "en": "Ibn al-Qayyim, *Shifa' al-'Alil*",
+          "ar": "ابن القيم، *شفاء العليل*",
+          "source": "ibn-qayyim-shifa"
+        }
+      ],
+      "note": "That it took a miracle to stop fire burning Abraham (21:69: 'We said: O fire, be coolness and safety upon Abraham') shows fire ordinarily does burn."
+    },
+    {
+      "id": "067-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya states that the servant is truly the doer of his action and God is its creator; people have will and power and act through them.",
+      "quote_ar": "والعباد فاعلون حقيقة والله خالق أفعالهم",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *al-'Aqida al-Wasitiyya*",
+          "ar": "ابن تيمية، *العقيدة الواسطية*",
+          "url": "https://islamqa.info/ar/answers/254408"
+        },
+        {
+          "en": "Ibn Taymiyya, *Majmu' al-Fatawa*, vol. 8",
+          "ar": "ابن تيمية، *مجموع الفتاوى*، المجلد الثامن",
+          "source": "ibn-taymiyya-majmu"
+        }
+      ],
+      "note": "The Arabic quote is from the Wasitiyya. Volume 8 of the Fatawa says servants have will and power and do by them what God has enabled them to do.",
+      "checked": "https://islamqa.info/ar/answers/254408; https://ar.wikisource.org/wiki/مجموع_الفتاوى/المجلد_الثامن/فصل_أن_العباد_لهم_مشيئة_وقدرة_وفعل"
+    },
+    {
+      "id": "067-e7",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Knowing is not forcing: a teacher or father who foresees what someone will do does not thereby cause it, and God's perfect knowledge is knowledge of what a person will freely do.",
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 12",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 12 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "This answers the worry about foreknowledge only. It does not by itself answer the question about God's willing and creating acts.",
+      "checked": "brief 067 lead (book already read)"
+    },
+    {
+      "id": "067-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Told that everyone's place in Paradise or Hell is written, the Companions asked whether to give up working; the Prophet told them to act, and recited verses tying the ease of the path to what a person does.",
+      "quote": "Act, for each person is eased toward what he was created for.",
+      "quote_ar": "اعملوا فكل ميسر لما خلق له",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4949",
+          "ar": "صحيح البخاري 4949",
+          "url": "https://sunnah.com/bukhari:4949",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2647",
+          "ar": "صحيح مسلم 2647",
+          "url": "https://sunnah.com/muslim:2647a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 92:5–10",
+          "ar": "الليل: 5–10"
+        }
+      ],
+      "note": "The recited verses: giving, fearing God and believing lead to being eased toward ease; withholding and denial lead to being eased toward difficulty. The same hadith states plainly that each person's place is written.",
+      "checked": "lookup.py, bukhari:4949, muslim:2647, quran 92:5-10"
+    },
+    {
+      "id": "067-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God sends messengers and does not punish before doing so, which presupposes that people can respond.",
+      "quote": "Messengers bringing good news and warnings, so that people would have no argument against God after the messengers",
+      "quote_ar": "رُّسُلًا مُّبَشِّرِينَ وَمُنذِرِينَ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَى اللَّهِ حُجَّةٌ بَعْدَ الرُّسُلِ",
+      "cite": [
+        {
+          "en": "Quran 4:165",
+          "ar": "النساء: 165"
+        },
+        {
+          "en": "Quran 17:15",
+          "ar": "الإسراء: 15"
+        }
+      ],
+      "note": "17:15: 'And never would We punish until We sent a messenger.' The same verse says no one bears another's burden.",
+      "checked": "lookup.py, quran 4:165 and 17:15"
+    },
+    {
+      "id": "067-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God charges no one beyond their capacity or beyond what He has given them, so what is outside a person's power is not what they answer for.",
+      "quote": "God does not burden a soul beyond its capacity",
+      "quote_ar": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+      "cite": [
+        {
+          "en": "Quran 2:286",
+          "ar": "البقرة: 286"
+        },
+        {
+          "en": "Quran 65:7",
+          "ar": "الطلاق: 7"
+        },
+        {
+          "en": "Quran 4:97–99",
+          "ar": "النساء: 97–99"
+        }
+      ],
+      "note": "4:97–99 shows both sides: those who could have left an oppressive setting are not excused by pleading weakness, while those who truly had no means are expected to be pardoned.",
+      "checked": "lookup.py, quran 2:286, 65:7, 4:97-99"
+    },
+    {
+      "id": "067-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an rejects using God's will as an excuse: the idolaters said they would not have associated partners had God not willed it, and are answered that they have no knowledge to show for this.",
+      "quote": "Those who associated [others] with Allāh will say, \"If Allāh had willed, we would not have associated [anything] and neither would our fathers",
+      "quote_ar": "سَيَقُولُ الَّذِينَ أَشْرَكُوا لَوْ شَاءَ اللَّهُ مَا أَشْرَكْنَا وَلَا آبَاؤُنَا",
+      "cite": [
+        {
+          "en": "Quran 6:148–149",
+          "ar": "الأنعام: 148–149"
+        },
+        {
+          "en": "Quran 16:35",
+          "ar": "النحل: 35"
+        }
+      ],
+      "note": "6:149 adds: 'With Allāh is the far-reaching [i.e., conclusive] argument. If He had willed, He would have guided you all.' So the reply rejects the excuse without denying that God could have willed otherwise.",
+      "checked": "lookup.py, quran 6:148-149 and 16:35"
+    },
+    {
+      "id": "067-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Where the Qur'an speaks of God guiding or leading astray, it often ties this to what people first did: He increases the guided in guidance and turns aside the hearts of those who turned aside.",
+      "quote": "And when they deviated, Allāh caused their hearts to deviate.",
+      "quote_ar": "فَلَمَّا زَاغُوا أَزَاغَ اللَّهُ قُلُوبَهُمْ",
+      "cite": [
+        {
+          "en": "Quran 61:5",
+          "ar": "الصف: 5"
+        },
+        {
+          "en": "Quran 47:17",
+          "ar": "محمد: 17"
+        },
+        {
+          "en": "Quran 2:26",
+          "ar": "البقرة: 26"
+        }
+      ],
+      "note": "Other verses say God guides and leads astray whom He wills without naming a prior act (14:4), so this pattern is not stated in every passage.",
+      "checked": "lookup.py, quran 61:5, 47:17, 2:26, 14:4"
+    },
+    {
+      "id": "067-e13",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The early Muslims did not read decree as a reason to do nothing: when Umar turned back from a plague-struck land and was asked if he was fleeing God's decree, he said he was fleeing from God's decree to God's decree.",
+      "quote": "Yes, we are running from what Allah had ordained to what Allah has ordained.",
+      "quote_ar": "نَعَمْ نَفِرُّ مِنْ قَدَرِ اللَّهِ إِلَى قَدَرِ اللَّهِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5729",
+          "ar": "صحيح البخاري 5729",
+          "url": "https://sunnah.com/bukhari:5729",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2664",
+          "ar": "صحيح مسلم 2664",
+          "url": "https://sunnah.com/muslim:2664",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 2517",
+          "ar": "جامع الترمذي 2517",
+          "url": "https://sunnah.com/tirmidhi:2517"
+        }
+      ],
+      "note": "Muslim 2664: strive for what benefits you, seek God's help and do not give up. Tirmidhi 2517, 'Tie it and rely' about a camel, is graded hasan by al-Albani and others, but al-Tirmidhi calls it gharib from Anas and records Yahya al-Qattan calling it munkar.",
+      "checked": "lookup.py, bukhari:5729, muslim:2664, tirmidhi:2517"
+    },
+    {
+      "id": "067-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Muslim theologians disagreed on how human action relates to God's power: the Mu'tazila held that humans produce their own acts, al-Ash'ari that God creates the act and the human 'acquires' it (kasb), and both differ from strict determinism that denies created things any power.",
+      "cite": [
+        {
+          "en": "Stanford Encyclopedia of Philosophy, 'Causation in Arabic and Islamic Thought'",
+          "ar": "موسوعة ستانفورد للفلسفة، مادة «السببية في الفكر العربي والإسلامي»",
+          "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+        }
+      ],
+      "note": "The entry notes that al-Ghazali argued against strict determinism that it cannot explain the difference between a deliberate act and a bodily tremor. Ash'ari and Athari (Ibn Taymiyya) accounts of causes differ; Ibn al-Qayyim's 'real causes' is not the view of every Muslim school. The entry says Ash'arite theologians seem to endorse occasionalism (God is the only true cause), though some read al-Ash'ari as stopping short of it; so whether created causes, the human will included, really act is a point of difference from the account in 067-e5 and 067-e6.",
+      "checked": "https://plato.stanford.edu/entries/arabic-islamic-causation/ (page read: Mu'tazila, al-Ash'ari, kasb, occasionalism; it does not discuss Ibn Taymiyya)"
+    },
+    {
+      "id": "067-e15",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Whether the physical world is deterministic is not settled, and whether determinism would rule out free will is a long-disputed philosophical question with a long tradition of compatibilist answers.",
+      "cite": [
+        {
+          "en": "Stanford Encyclopedia of Philosophy, 'Causal Determinism'",
+          "ar": "موسوعة ستانفورد للفلسفة، مادة «الحتمية السببية»",
+          "url": "https://plato.stanford.edu/entries/determinism-causal/"
+        }
+      ],
+      "note": "The entry says there is no agreement over whether determinism is true and that some interpretations of quantum mechanics are deterministic. Do not argue that quantum physics proves free will: randomness is not choice.",
+      "checked": "https://plato.stanford.edu/entries/determinism-causal/"
+    }
+  ],
+  "objections": [
+    {
+      "id": "067-o1",
+      "objection": "Free choice is an illusion: nobody chooses their birth, sex, body, colour, country, misfortunes or death, and for some, crime seems the only way out of disaster, so judging them is unfair.",
+      "answer": "The first half is true: none of that is chosen, and human freedom is limited, not absolute. But no one is judged for their height or birthplace. Accountability covers the sphere in which a person can act, within their capacity and what they were given; the helpless are expected to be pardoned, and coercion is excused. Hard circumstances bear on how much is asked of a person; they do not show that nothing is in their hands.",
+      "evidence": [
+        "067-e10",
+        "067-e4",
+        "067-e9"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 12–13",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 12–13 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "067-a1"
+      ]
+    },
+    {
+      "id": "067-o2",
+      "objection": "The Qur'an contradicts itself: 18:29 leaves belief to whoever wills, while 76:30 says you cannot will unless God wills.",
+      "answer": "76:29 and 76:30 sit side by side, affirming the human will and then saying that it does not operate outside God's. The two claims conflict only if a will given and permitted by God is not a real will. A person can act against what pleases God (39:7: He does not approve disbelief) but not outside what He wills should happen. Exactly how this works is where Muslim schools differ.",
+      "evidence": [
+        "067-e1",
+        "067-e2",
+        "067-e14"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 126",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 126 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "067-a2"
+      ]
+    },
+    {
+      "id": "067-o3",
+      "objection": "Every event, including each decision, is fixed by the earlier state of matter (Laplace), so there is no free choice and judgement makes no sense.",
+      "answer": "That is a philosophical thesis, not an established result: whether physics is deterministic is open, and whether determinism would remove responsibility is disputed, with compatibilists saying it would not. A consistent hard determinist would also have to say that no one can be blamed for anything, including injustice. The difference between a deliberate act and a tremor remains something any account has to explain. This shows the objection is not decisive; it does not by itself prove free will.",
+      "evidence": [
+        "067-e15",
+        "067-e3"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 106, 109–110",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 106, 109–110 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "067-a3"
+      ]
+    },
+    {
+      "id": "067-o4",
+      "objection": "Environment, circumstances and economic and historical laws determine what people do, so the religious idea of free and accountable persons is untenable.",
+      "answer": "Environment shapes people heavily, and Islam's own rules allow for incapacity and pressure. Influence is not the same as compulsion: people in the same setting choose differently and resist their surroundings. The Qur'an does not excuse those who could have left an oppressive setting and did not, while expecting pardon for those who had no means.",
+      "evidence": [
+        "067-e10",
+        "067-e3"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 21",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 21 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "067-a4"
+      ]
+    },
+    {
+      "id": "067-o5",
+      "objection": "If God preordained all my deeds, it is unjust for him to force me to act and then call me to account.",
+      "answer": "The objection assumes that decree is force. The Islamic claim is that God knows and wills that I will act, through my own decision, not that He overrides it. Foreknowledge does not cause; decree includes causes, among them choices; and the act is truly the servant's. The decree is also unknown to me when I act, so it cannot be my reason. The Qur'an rejects the excuse 'had God willed, we would not have done it'. What remains hard is how God's creating the act fits with its being mine.",
+      "evidence": [
+        "067-e7",
+        "067-e5",
+        "067-e6",
+        "067-e11",
+        "067-e3"
+      ],
+      "allegations": [
+        "067-a6"
+      ]
+    },
+    {
+      "id": "067-o6",
+      "objection": "If a believer credits his return to faith wholly to God's grace, his own choice and effort played no part.",
+      "answer": "Thanking God for guidance does not deny the seeking. God is said to increase the guided in guidance and to ease the path of the one who gives, fears Him and believes. In this account the person intends and strives, and God enables; the gratitude is for the enabling. A critic may still ask where the first intention comes from, which is the question of o8.",
+      "evidence": [
+        "067-e8",
+        "067-e12"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 16–18",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 16–18 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "067-a5"
+      ]
+    },
+    {
+      "id": "067-o7",
+      "objection": "Submitting to divine decree breeds fatalism, passivity and dependence.",
+      "answer": "A person can misuse decree that way, and the Companions raised the question themselves. The Prophet's answer was to act. He taught to strive for what benefits and not to give up, and Umar treated avoiding a plague as itself part of God's decree. Acceptance is for what has already happened or lies beyond one's power, not a reason to skip the effort.",
+      "evidence": [
+        "067-e8",
+        "067-e13"
+      ],
+      "cite": [
+        {
+          "en": "Quran 57:22–23",
+          "ar": "الحديد: 22–23"
+        }
+      ],
+      "allegations": [
+        "067-a7"
+      ]
+    },
+    {
+      "id": "067-o8",
+      "objection": "God creates the will itself and leads astray whom He wills, and a hadith says that what was written overtakes a person at the last moment; so the outcome was never his to decide.",
+      "answer": "The texts are real: nothing is willed outside God's will (76:30), God guides and leads astray whom He wills (14:4), and a sound hadith says the writing overtakes a person who then does the deeds of the other side. That person still does those deeds. Other texts tie God's turning of hearts to what people chose first, and another hadith speaks of one who does the deeds of Paradise only 'as it appears to people'. This eases the charge of arbitrariness but does not explain fully how God's will and a person's responsibility fit together; Islamic theology leaves part of that open.",
+      "evidence": [
+        "067-e12",
+        "067-e1",
+        "067-e14",
+        "067-e11"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6594",
+          "ar": "صحيح البخاري 6594",
+          "url": "https://sunnah.com/bukhari:6594",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2898",
+          "ar": "صحيح البخاري 2898",
+          "url": "https://sunnah.com/bukhari:2898",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 14:4",
+          "ar": "إبراهيم: 4"
+        }
+      ],
+      "allegations": []
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "067-q1",
+      "text": "Islamic theology does not dissolve the mystery completely: the full relationship between human choice and divine decree is among the questions human understanding cannot exhaust.",
+      "must_keep": true
+    },
+    {
+      "id": "067-q2",
+      "text": "The texts do teach a comprehensive decree: each person's end is written and nothing, including disbelief, happens outside God's will, though God does not approve of disbelief.",
+      "must_keep": true
+    },
+    {
+      "id": "067-q3",
+      "text": "Human freedom is real but limited: much in a life, such as birth, body and many misfortunes, is not chosen.",
+      "must_keep": true
+    },
+    {
+      "id": "067-q4",
+      "text": "Muslim schools differ on how to explain the relation between God's power and human action; the account of real causes given here is that of Ibn Taymiyya and Ibn al-Qayyim.",
+      "must_keep": true
+    },
+    {
+      "id": "067-q5",
+      "text": "The comparison with a teacher's or father's prediction answers only the point about foreknowledge, not God's willing and creating.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 23,
+      "why": "those whom the message never reached"
+    },
+    {
+      "article": 73,
+      "why": "misfortune, decree and human responsibility in 4:78–79"
+    },
+    {
+      "article": 65,
+      "why": "why God allows harm done by human choice"
+    },
+    {
+      "article": 170,
+      "why": "What does Islam say about homosexuality?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn al-Qayyim, *Shifa' al-'Alil*",
+      "ar": "ابن القيم، *شفاء العليل في مسائل القضاء والقدر والحكمة والتعليل*",
+      "source": "ibn-qayyim-shifa"
+    },
+    {
+      "en": "Ibn Taymiyya, *Majmu' al-Fatawa*, vol. 8",
+      "ar": "ابن تيمية، *مجموع الفتاوى*، المجلد الثامن",
+      "source": "ibn-taymiyya-majmu"
+    },
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*",
+      "source": "mahmoud-dialogue"
+    }
+  ]
+}

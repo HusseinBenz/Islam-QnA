@@ -1,0 +1,9 @@
+{
+  "id": 62,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 062-o2 reply", "problem": "'Who were neither alone nor a couple, though one 2013 study found their date ranges overlapping' joins two unrelated points with 'though'. The overlap answers the claim about dates, not the clause it hangs on.", "fix": "Make the dates their own sentence, for example: As for the dates, one 2013 study found the two ranges overlapping (Stanford Medicine).", "small": true},
+    {"part": "more, 062-o4 reply", "problem": "The claim names special dignity, equal rights and religious duty. The reply speaks of worth and dignity and leaves duty out, although 062-e15 covers both worth and duties.", "fix": "Write 'Denying special worth or duties needs a further premise'.", "small": true}
+  ]
+}

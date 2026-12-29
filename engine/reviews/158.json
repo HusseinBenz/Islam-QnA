@@ -1,0 +1,11 @@
+{
+  "id": 158,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2, last paragraph", "problem": "'Yet the lines honour her as truthful and give both ordinary human needs' reads as a rebuttal of the critic's reading but does not rebut it: an argument that neither of them is divine fits that reading too.", "fix": "Drop the 'Yet' and say that the lines honour her as truthful and argue that both were human, which does not by itself rule the critic's reading out.", "small": true},
+    {"part": "inoculation response, second paragraph", "problem": "'None of the passages quoted here names the Spirit as a third' is narrower than the page's own qualifier and may sound as if another passage does.", "fix": "Use the qualifier's wording: the Qur'an does not set out the Holy Spirit as the third.", "small": true},
+    {"part": "inoculation objection", "problem": "In 'Your own Ibn Kathir thought it meant God, Jesus and Mary', the word 'it' seems to mean the Trinity. The evidence concerns his reading of 'third of three'.", "fix": "Write 'Your own Ibn Kathir took \"third of three\" to mean God, Jesus and Mary.'", "small": true},
+    {"part": "more, reply to 158-o4", "problem": "'The reply to a son of God does not rest on biology' is unclear, and it gives only the 'servant' half of the bundle's answer.", "fix": "Write 'The Qur'an's answer to Christians does not rest on biology: it denies that God takes a son at all, and says everyone in the heavens and earth comes to Him as a servant (Quran 19:88-93).'", "small": true}
+  ]
+}

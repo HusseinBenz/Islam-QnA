@@ -1,0 +1,80 @@
+{
+  "id": 168,
+  "question": "Does medical science contradict Qur'an 31:34 about the womb?",
+  "summary": "Medicine can tell a child's sex, even before an IVF embryo reaches the womb. That does not contradict the verse, which mentions what is in the wombs but never male or female. Some classical scholars allowed that others could learn the sex, though other early and classical Muslims counted it among what only God knows.",
+  "mirror": [
+    "A claim about the physical world can be tested, and this one seems to have been. The Qur'an places the Hour, the rain, what is in the wombs, tomorrow's earnings and each person's place of death with God (Quran 31:34). The Prophet ﷺ is reported to say that only God knows these. Now a blood test can tell parents, weeks into a pregnancy, that they are expecting a girl.",
+    "If the words meant the child's sex, medicine has overtaken them, and finding another meaning afterwards looks like a rescue. The instinct is sound: a scripture that speaks about the world should face what we can see, with its meaning held still while we look."
+  ],
+  "pivot": "A test result is easy to check, so the weight falls on the text. Does the verse say that nobody can ever learn whether a child is a boy or a girl, and was any other reading open before the scanner arrived?",
+  "core": {
+    "heading": "What the verse keeps for God",
+    "claim": "**A test that reveals a child's sex does not contradict the verse, because the knowledge it describes is far wider than that and of another kind.**",
+    "pillars": [
+      {
+        "lead": "The words on the page",
+        "body": [
+          "The verse says that God *\"knows what is in the wombs\"* (Quran 31:34). It does not say male or female. Another verse shows how much that phrase can hold:",
+          "> *\"Allāh knows what every female carries and what the wombs lose [prematurely] or exceed. And everything with Him is by due measure.\"* (Quran 13:8)",
+          "A child's sex is one item among all of those."
+        ],
+        "evidence": ["168-e1", "168-e3"]
+      },
+      {
+        "lead": "Someone else is told",
+        "body": [
+          "In authentic reports the angel in charge of the womb asks, *\"My Lord, would he be male or female?\"* and is told (Sahih Muslim 2644, 2646; Sahih al-Bukhari 6595).",
+          "Ibn Kathir, in the fourteenth century, held that *\"once He has ordered that it be male or female, wretched or blessed, the angels charged with that know it, and whomever God wills of His creation\"* (*Tafsir*, on Quran 31:34).",
+          "Before him, al-Qurtubi had allowed that *\"Through long experience some things may be known about whether the pregnancy is male or female\"*, while experience can fail (*Tafsir*, on Quran 31:34)."
+        ],
+        "evidence": ["168-e4", "168-e5", "168-e6"]
+      },
+      {
+        "lead": "Examining is another kind of knowing",
+        "body": [
+          "A laboratory reads what already exists by examining it, which is a different act from knowing the hidden with no means or sign. The modern scholar Ibn 'Uthaymin said that once a child is formed, knowing its sex *\"is not knowledge of the unseen\"* (*Majmu' Fatawa wa Rasa'il*, vol. 1, pp. 68–70).",
+          "Ibn Baz agreed (fatwa 13280). Both also held that before the child is formed only God knows its sex, and that half meets a hard test below.",
+          "And a child in the womb has a whole life ahead. No scan reports what that child will do, how long he will live, what he will be given or how he will end (Mostafa Mahmoud, *Dialogue with an Atheist*, p. 129)."
+        ],
+        "evidence": ["168-e10", "168-e7", "168-e9"]
+      }
+    ],
+    "warrant": {
+      "lead": "Why the two can both be true",
+      "body": [
+        "Granted: on the hadith's reading, only God knows what is in the wombs. A test result does not break that. What is reserved covers far more than sex: all that a womb carries and loses (Quran 13:8), and the lifespan and final happiness or misery an angel is told (Sahih Muslim 2644).",
+        "It is also knowledge of the hidden with no means or sign, while examining existing cells is observation. Sex itself is now observable, and saying so matters. The argument is not that whatever science finds never counted."
+      ]
+    },
+    "qualifier": {
+      "lead": "What the scan does settle",
+      "body": [
+        "Sex is now observable, and accurately. For blood tests from seven weeks, a 2011 review found they *\"had sensitivity of 95.4 percent, specificity of 98.6 percent\"* (S. Devaney and colleagues, *JAMA*, as reported by ScienceDaily). IVF testing can show it before the embryo enters the womb.",
+        "The hadith does count what is in the wombs among five things that none knows but God (Sahih al-Bukhari 1039, 4627, 4697). The verse's clause has no word for only, but that is no escape: al-Nahhas says the sense comes from this explanation.",
+        "Some early Muslims included the child's sex: al-Tabari transmits this from Qatada, and al-Qurtubi quotes scholars who called a flat claim to know what a womb holds unbelief.",
+        "Clearing up a [claimed conflict between science and Islam](article.html?id=122) also does not show that the verse predicted any discovery."
+      ],
+      "keeps": ["168-q1", "168-q2", "168-q3", "168-q4"]
+    }
+  },
+  "inoculation": {
+    "heading": "Has the meaning been moved?",
+    "objection": "Qatada said nobody knows what is in the wombs, male or female. A man is even said to have asked the Prophet what his pregnant wife would deliver, and down came the verse. You widened it when the scanner left no choice, and your fallback, that only God knows before the child is formed, dies in an IVF laboratory.",
+    "response": [
+      "Part of this stands: today's reading does narrow how some early Muslims understood the line. The story of the man is weaker, since Mujahid, who reports it, never met the Prophet.",
+      "Yet the other reading did not wait for the scanner. Ibn Kathir limited God's sole knowledge to what had not yet been ordered, and al-Qurtubi allowed that long experience, which can fail, may show something about a child's sex.",
+      "On IVF the critic is right. The wording of Ibn 'Uthaymin and Ibn Baz, that before formation only God knows the sex, does not survive the laboratory. The principle does, since cells that can be examined are being observed. And an embryo's sex does not tell anyone whether it will reach birth, or where that person will die."
+    ],
+    "evidence": ["168-e5", "168-e6", "168-e7", "168-e12", "168-e10", "168-e9"]
+  },
+  "close": "It is fair to hold a text to its words while we check it. A laboratory can now read part of what a womb holds, and the life ahead of that child stays closed to it.",
+  "handled": ["168-o1", "168-o2", "168-o3"],
+  "more": [
+    {
+      "objection": "168-o4",
+      "claim": "The same verse says that God sends down the rain, yet scientists can now produce rain artificially.",
+      "reply": "Seeding can change what an existing cloud drops. But the World Meteorological Organization says *\"it is impossible to create cloud systems that rain\"* (Statement on Weather Modification). The verse does not say people can never influence rain. The hadith also counts the coming of rain as known to God alone (Sahih al-Bukhari 1039). Scholars quoted by al-Qurtubi called a flat assertion that rain will come unbelief, but not an expectation based on what usually happens, though they discouraged voicing even that.",
+      "evidence": ["168-e13", "168-e1", "168-e2", "168-e6"]
+    }
+  ]
+}

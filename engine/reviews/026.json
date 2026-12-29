@@ -1,0 +1,12 @@
+{
+  "id": 26,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "core warrant", "problem": "'A passage that spares faithful treaty partners' drops the limit that pillar 3 itself states: they are excepted only until their term ends.", "fix": "Write 'spares faithful treaty partners until their term ends'.", "small": true},
+    {"part": "core qualifier, last paragraph", "problem": "'Early authorities differed' follows the sentence on release meaning conversion, so it can seem that the condition itself was disputed. 'Qatada held the reverse' is hard to follow.", "fix": "Say that they differed on how far 9:5 reaches and how it stands with 47:4, and that Qatada held that 9:5 abrogates 47:4.", "small": true},
+    {"part": "more 1 (026-o1)", "problem": "The claim leaves out the critic's charge that the revelations after Uhud explained the loss away, and the reply does not say that the passage rebukes as well as consoles.", "fix": "Put 'the revelations after Uhud explained the loss away' back in the claim, and add to the reply that the Qur'an there rebukes and consoles without guaranteeing victory.", "small": true},
+    {"part": "inoculation response, second paragraph", "problem": "'What those campaigns sought was Muslim political rule' rests on a background item (026-e9), which also names deterring enemies.", "fix": "Write 'As classical doctrine framed them, those campaigns sought to extend Muslim political rule or to deter enemies'.", "small": true},
+    {"part": "close", "problem": "'to threaten or to warn' reads as a jab at the critic, and reading on to 9:6 does not remove the conversion condition that the page has already admitted.", "fix": "Drop 'to threaten or to warn' and say that the sword verse should be read with the verses around it, including what it asks of those it covers.", "small": true}
+  ]
+}

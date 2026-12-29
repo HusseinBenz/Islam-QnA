@@ -1,0 +1,10 @@
+{
+  "id": 162,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier, second paragraph", "problem": "'The change also came as relations in Medina were worsening' drops the party named in 162-q4. The reader has to guess whose relations worsened and who the open conflict was with.", "fix": "Write 'as relations with Medina's Jews were worsening, and these later turned to open conflict', keeping the link to article 133.", "small": true},
+    {"part": "pillar 1, third paragraph", "problem": "'Others held that he faced the Ka'ba there' leaves out the second half of that view as 162-e7 records it: that he turned to Jerusalem only in Medina. That half is the one that bears on the critic's theory, and the reader is left to infer it.", "fix": "Write 'Others held that he faced the Ka'ba there and turned to Jerusalem only in Medina, and al-Qurtubi records that Ibn Abd al-Barr judged that account sounder.'", "small": true},
+    {"part": "inoculation response, fourth paragraph", "problem": "The paragraph opens with 'There', which has to reach back past 'the timing' to find 'Medina'.", "fix": "Open with 'In Medina Abraham is declared neither Jew nor Christian'.", "small": true}
+  ]
+}

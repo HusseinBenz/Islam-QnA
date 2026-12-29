@@ -1,0 +1,497 @@
+{
+  "id": 171,
+  "question": "Are the pleasures of Paradise in the Qur'an too physical?",
+  "question_ar": "هل نعيم الجنة في القرآن حسيٌّ أكثر مما ينبغي؟",
+  "opposing_view": {
+    "claim": "A Paradise of food, drink, fine clothes and sex looks like a list of human appetites projected onto heaven: it is crude, it raises awkward questions such as what becomes of the waste, and nothing like it is taught in the Torah of Moses.",
+    "fair_concern": "The highest good a religion offers should ennoble people. It should be something better than more of what already tempts them.",
+    "cite": [
+      {
+        "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 136",
+        "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 136 من ملف PDF",
+        "source": "surur-atheism"
+      }
+    ],
+    "allegations": [
+      "171-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "171-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does describe Paradise in bodily terms, plainly and repeatedly: rivers of water, milk, wine and honey, fruit, meat, silk, couches and spouses.",
+      "quote": "wherein are rivers of water unaltered, rivers of milk the taste of which never changes, rivers of wine delicious to those who drink, and rivers of purified honey, in which they will have from all [kinds of] fruits and forgiveness from their Lord",
+      "quote_ar": "فِيهَا أَنْهَارٌ مِّن مَّاءٍ غَيْرِ آسِنٍ وَأَنْهَارٌ مِّن لَّبَنٍ لَّمْ يَتَغَيَّرْ طَعْمُهُ وَأَنْهَارٌ مِّنْ خَمْرٍ لَّذَّةٍ لِّلشَّارِبِينَ وَأَنْهَارٌ مِّنْ عَسَلٍ مُّصَفًّى ۖ وَلَهُمْ فِيهَا مِن كُلِّ الثَّمَرَاتِ وَمَغْفِرَةٌ مِّن رَّبِّهِمْ",
+      "cite": [
+        {
+          "en": "Quran 47:15",
+          "ar": "محمد: 15",
+          "url": "https://quran.com/47/15"
+        },
+        {
+          "en": "Quran 56:15-23",
+          "ar": "الواقعة: 15-23",
+          "url": "https://quran.com/56/15-23"
+        },
+        {
+          "en": "Quran 76:21",
+          "ar": "الإنسان: 21",
+          "url": "https://quran.com/76/21"
+        }
+      ],
+      "note": "The same verse 47:15 ends the list of rivers and fruits with forgiveness from the Lord. The wine is unlike earthly wine: 56:19 says it brings no headache and no intoxication. 56:21 names the meat of fowl, 76:21 silk and silver bracelets.",
+      "checked": "lookup.py, quran 47:15, 56:15-26, 76:20-21"
+    },
+    {
+      "id": "171-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Islam's own sources say the descriptions do not exhaust the reality: what awaits is beyond what any soul knows or has imagined.",
+      "quote": "And no soul knows what has been hidden for them of comfort for eyes [i.e., satisfaction] as reward for what they used to do.",
+      "quote_ar": "فَلَا تَعْلَمُ نَفْسٌ مَّا أُخْفِيَ لَهُم مِّن قُرَّةِ أَعْيُنٍ جَزَاءً بِمَا كَانُوا يَعْمَلُونَ",
+      "cite": [
+        {
+          "en": "Quran 32:17",
+          "ar": "السجدة: 17",
+          "url": "https://quran.com/32/17"
+        },
+        {
+          "en": "Sahih al-Bukhari 3244",
+          "ar": "صحيح البخاري 3244",
+          "url": "https://sunnah.com/bukhari:3244",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2824",
+          "ar": "صحيح مسلم 2824",
+          "url": "https://sunnah.com/muslim:2824a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "In the hadith God says He has prepared for His righteous servants what no eye has seen, no ear has heard and no human heart has conceived, and the verse is recited with it.",
+      "checked": "lookup.py, quran 32:17, bukhari:3244, muslim:2824"
+    },
+    {
+      "id": "171-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The Companion Ibn Abbas is reported to have said that nothing in this world is shared with Paradise except the names.",
+      "quote_ar": "ليس في الدنيا من الجنة شيء إلا الأسماء",
+      "cite": [
+        {
+          "en": "Tafsir al-Tabari on Quran 2:25",
+          "ar": "تفسير الطبري، البقرة: 25",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "Al-Tabari transmits it with its chains (through al-A'mash from Abu Zabyan from Ibn Abbas) as one view on the fruit of Paradise. His own preference is another view: the fruit resembles that of this world in colour and appearance and differs in taste. Either way the things are real and not the same as ours; do not present 'names only' as the only reading, or as meaning the joys are mere symbols.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:25"
+    },
+    {
+      "id": "171-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an and Sunna rank something above the gardens: God's good pleasure and the sight of Him.",
+      "quote": "but approval from Allāh is greater. It is that which is the great attainment.",
+      "quote_ar": "وَرِضْوَانٌ مِّنَ اللَّهِ أَكْبَرُ ۚ ذَٰلِكَ هُوَ الْفَوْزُ الْعَظِيمُ",
+      "cite": [
+        {
+          "en": "Quran 9:72",
+          "ar": "التوبة: 72",
+          "url": "https://quran.com/9/72"
+        },
+        {
+          "en": "Quran 75:22-23",
+          "ar": "القيامة: 22-23",
+          "url": "https://quran.com/75/22-23"
+        },
+        {
+          "en": "Sahih Muslim 181",
+          "ar": "صحيح مسلم 181",
+          "url": "https://sunnah.com/muslim:181",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6549",
+          "ar": "صحيح البخاري 6549",
+          "url": "https://sunnah.com/bukhari:6549",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Muslim 181: after entering Paradise, nothing they are given is dearer to them than looking at their Lord. Bukhari 6549: God gives them something better than all they have, His good pleasure, never to be angry with them again. 75:23: 'Looking at their Lord.'",
+      "checked": "lookup.py, quran 9:72, 75:22-23, muslim:181, bukhari:6549"
+    },
+    {
+      "id": "171-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The same descriptions are full of goods that are not appetites: no grudges, no sinful or idle talk, peace, no sorrow or weariness, and no more sickness, old age or death.",
+      "quote": "They will not hear therein ill speech or commission of sin - Only a saying [of] peace, peace.",
+      "quote_ar": "لَا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا تَأْثِيمًا إِلَّا قِيلًا سَلَامًا سَلَامًا",
+      "cite": [
+        {
+          "en": "Quran 56:25-26",
+          "ar": "الواقعة: 25-26",
+          "url": "https://quran.com/56/25-26"
+        },
+        {
+          "en": "Quran 15:47-48",
+          "ar": "الحجر: 47-48",
+          "url": "https://quran.com/15/47-48"
+        },
+        {
+          "en": "Quran 35:34-35",
+          "ar": "فاطر: 34-35",
+          "url": "https://quran.com/35/34-35"
+        },
+        {
+          "en": "Quran 36:58",
+          "ar": "يس: 58",
+          "url": "https://quran.com/36/58"
+        },
+        {
+          "en": "Sahih Muslim 2837",
+          "ar": "صحيح مسلم 2837",
+          "url": "https://sunnah.com/muslim:2837",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "15:47: God removes resentment from their hearts, so they are brothers facing each other. 36:58: '\"Peace,\" a word from a Merciful Lord.' Muslim 2837 promises health without sickness, life without death, youth without old age. 10:10 has their last call be praise of God.",
+      "checked": "lookup.py, quran 56:25-26, 15:47-48, 35:34-35, 36:58, 10:10, muslim:2837"
+    },
+    {
+      "id": "171-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The question of bodily waste was put to the Prophet, and he answered that the people of Paradise eat and drink without it: the food passes as a belch and as sweat fragrant like musk.",
+      "quote": "the inmates of Paradise would eat and drink but would neither spit, nor pass water, nor void excrement, nor suffer catarrah",
+      "quote_ar": "إِنَّ أَهْلَ الْجَنَّةِ يَأْكُلُونَ فِيهَا وَيَشْرَبُونَ وَلاَ يَتْفُلُونَ وَلاَ يَبُولُونَ وَلاَ يَتَغَوَّطُونَ وَلاَ يَمْتَخِطُونَ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2835",
+          "ar": "صحيح مسلم 2835",
+          "url": "https://sunnah.com/muslim:2835a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3245",
+          "ar": "صحيح البخاري 3245",
+          "url": "https://sunnah.com/bukhari:3245",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The same report says they are inspired to glorify and praise God as naturally as breathing, so eating does not displace worship of Him.",
+      "checked": "lookup.py, muslim:2835, bukhari:3245"
+    },
+    {
+      "id": "171-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an presents the next life as a new creation by the One who made the first, in a form people do not yet know, so the limits of this body need not carry over.",
+      "quote": "In that We will change your likenesses and produce you in that [form] which you do not know.",
+      "quote_ar": "عَلَىٰ أَن نُّبَدِّلَ أَمْثَالَكُمْ وَنُنشِئَكُمْ فِي مَا لَا تَعْلَمُونَ",
+      "cite": [
+        {
+          "en": "Quran 56:60-62",
+          "ar": "الواقعة: 60-62",
+          "url": "https://quran.com/56/60-62"
+        },
+        {
+          "en": "Quran 36:78-79",
+          "ar": "يس: 78-79",
+          "url": "https://quran.com/36/78-79"
+        }
+      ],
+      "note": "36:79: 'He will give them life who produced them the first time.'",
+      "checked": "lookup.py, quran 56:60-62, 36:78-79"
+    },
+    {
+      "id": "171-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Islam does not treat bodily good as shameful: lawful food and adornment are God's gift, and lawful marital intimacy is itself rewarded.",
+      "quote": "Say, \"Who has forbidden the adornment of [i.e., from] Allāh which He has produced for His servants and the good [lawful] things of provision?\"",
+      "quote_ar": "قُلْ مَنْ حَرَّمَ زِينَةَ اللَّهِ الَّتِي أَخْرَجَ لِعِبَادِهِ وَالطَّيِّبَاتِ مِنَ الرِّزْقِ",
+      "cite": [
+        {
+          "en": "Quran 7:32",
+          "ar": "الأعراف: 32",
+          "url": "https://quran.com/7/32"
+        },
+        {
+          "en": "Sahih Muslim 1006",
+          "ar": "صحيح مسلم 1006",
+          "url": "https://sunnah.com/muslim:1006",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 57:27",
+          "ar": "الحديد: 27",
+          "url": "https://quran.com/57/27"
+        }
+      ],
+      "note": "Muslim 1006: Companions were surprised that satisfying desire could be rewarded; the Prophet answered that if placed in the forbidden it would be a sin, so placed in the lawful it earns reward. 57:27 says monasticism was not prescribed by God.",
+      "checked": "lookup.py, quran 7:32, 57:27, muslim:1006"
+    },
+    {
+      "id": "171-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali answered philosophers who held that only spiritual joy is worthy: spiritual joys are indeed higher, but nothing prevents bodily and spiritual joy together, and the two together are more complete.",
+      "quote": "What is there to prevent one from assenting to the possibility of the combination of physical and spiritual pains or pleasures?",
+      "cite": [
+        {
+          "en": "Al-Ghazali, *The Incoherence of the Philosophers* (Tahafut al-Falasifa), Problem 20, trans. S. A. Kamali",
+          "ar": "الغزالي، *تهافت الفلاسفة*، المسألة العشرون",
+          "url": "https://ghazali.org/books/tf/Problem_XX.htm"
+        }
+      ],
+      "note": "He also says in the same passage: 'Rather, the combination of the two will be conducive to greater perfection.' He expressly does not deny that the pleasures of the next life are above those of the senses. The philosophers had said the scriptural images are allegories for those who cannot grasp spiritual joys; he rejects that because bodily resurrection is not impossible for God.",
+      "checked": "https://ghazali.org/books/tf/Problem_XX.htm"
+    },
+    {
+      "id": "171-e10",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The Torah's own pictures of blessing are bodily: the first humans are placed in a garden with trees good for food and are joined as man and wife, and obedience is rewarded with rain, grain, wine and oil.",
+      "quote": "that you may gather in your grain, your new wine, and your oil. I will give grass in your fields for your livestock, and you shall eat and be full.",
+      "cite": [
+        {
+          "en": "Genesis 2:8-9, 2:16, 2:24-25",
+          "ar": "سفر التكوين 2: 8-9، 2: 16، 2: 24-25"
+        },
+        {
+          "en": "Deuteronomy 11:13-15",
+          "ar": "سفر التثنية 11: 13-15"
+        },
+        {
+          "en": "Isaiah 25:6-8",
+          "ar": "سفر إشعياء 25: 6-8"
+        }
+      ],
+      "note": "World English Bible wording. These are blessings in this world or in Eden, not a description of heaven. Isaiah, outside the five books of Moses, pictures a feast of rich meat and wines alongside the end of death and tears.",
+      "checked": "https://bible-api.com/genesis+2:8-9,16,24-25 ; https://bible-api.com/deuteronomy+11:13-15 ; https://bible-api.com/isaiah+25:6-8"
+    },
+    {
+      "id": "171-e11",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Hope of eating and drinking in God's kingdom is found in the Gospels and in early Christianity, so it is not peculiar to the Qur'an.",
+      "quote": "that you may eat and drink at my table in my Kingdom.",
+      "cite": [
+        {
+          "en": "Luke 22:29-30",
+          "ar": "إنجيل لوقا 22: 29-30"
+        },
+        {
+          "en": "Mark 14:25",
+          "ar": "إنجيل مرقس 14: 25"
+        },
+        {
+          "en": "Irenaeus, *Against Heresies* 5.33.3",
+          "ar": "إيريناوس، *ضد الهرطقات* 5: 33: 3"
+        }
+      ],
+      "note": "World English Bible wording. Many Christians read the Gospel sayings figuratively, and Mark 12:25 says the risen neither marry nor are given in marriage. Irenaeus (second century) expected a renewed earth with astonishingly fruitful vines and wheat; he was speaking of a kingdom before the final state, and later churches largely set that view aside.",
+      "checked": "https://bible-api.com/luke+22:29-30 ; https://bible-api.com/mark+14:25 ; https://bible-api.com/mark+12:25 ; http://www.earlychristianwritings.com/text/irenaeus-book5.html"
+    },
+    {
+      "id": "171-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an's claim is that the lasting worth of the Hereafter was taught in the earlier scriptures, including those of Moses.",
+      "quote": "While the Hereafter is better and more enduring. Indeed, this is in the former scriptures, The scriptures of Abraham and Moses.",
+      "quote_ar": "وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ إِنَّ هَٰذَا لَفِي الصُّحُفِ الْأُولَىٰ صُحُفِ إِبْرَاهِيمَ وَمُوسَىٰ",
+      "cite": [
+        {
+          "en": "Quran 87:16-19",
+          "ar": "الأعلى: 16-19",
+          "url": "https://quran.com/87/16-19"
+        }
+      ],
+      "note": "This states what the Qur'an holds. It is not evidence that the present Pentateuch contains the teaching; see 171-q2. 9:111 likewise speaks of the promise of Paradise in the Torah and the Gospel.",
+      "checked": "lookup.py, quran 87:16-19, 9:111"
+    },
+    {
+      "id": "171-e13",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "That people would like something to be so does not show it is false, and a thing unfamiliar to experience is not thereby impossible: if God can create beings who taste and love once, He can do so again under other conditions.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 136, 191–192",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 136، 191–192 من ملف PDF",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 40–42",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 40–42 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "This answers the charge of impossibility and crudeness only. It does not by itself show that Paradise exists. Do not adopt Mahmoud's suggestion that the descriptions are only symbols.",
+      "checked": "self-contained argument; leads from the brief (Surur, PDF pp. 136, 191–192; Mahmoud, pp. 40–42)"
+    },
+    {
+      "id": "171-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A purely spiritual picture of the world to come has serious support elsewhere: a saying in the Talmud, followed by Maimonides, denies eating, drinking and procreation there, and places the joy in the divine presence.",
+      "quote": "In the World-to-Come there is no eating, no drinking, no procreation",
+      "cite": [
+        {
+          "en": "Babylonian Talmud, Berakhot 17a",
+          "ar": "التلمود البابلي، براخوت 17أ",
+          "url": "https://www.sefaria.org/Berakhot.17a"
+        },
+        {
+          "en": "Maimonides, *Mishneh Torah*, Repentance 8:2",
+          "ar": "موسى بن ميمون، *مشناه توراة*، أحكام التوبة 8: 2",
+          "url": "https://www.sefaria.org/Mishneh_Torah%2C_Repentance.8.2"
+        }
+      ],
+      "note": "Sefaria's English wording. Use it to state the critic's point honestly, not against him. The same Talmudic saying explains that beholding God is like eating and drinking.",
+      "checked": "https://www.sefaria.org/api/texts/Berakhot.17a ; https://www.sefaria.org/api/texts/Mishneh_Torah%2C_Repentance.8.2"
+    }
+  ],
+  "objections": [
+    {
+      "id": "171-o1",
+      "objection": "This is plain wish fulfilment: shade, running water, wine, silk and women are just what seventh-century Arab men craved, dressed up as heaven.",
+      "answer": "It is true that the Qur'an speaks to its first hearers with things they knew and valued. But a promise that answers real human longings is not shown false by answering them. The descriptions also go well past appetite, to the end of grudges, lies, sorrow, sickness and death, and set God's pleasure above all of it. They are tied to what people did, not offered free to every desire.",
+      "evidence": [
+        "171-e4",
+        "171-e5",
+        "171-e13"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 136",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 136 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "171-a1"
+      ]
+    },
+    {
+      "id": "171-o2",
+      "objection": "Eating and drinking bring hunger, digestion and filth. A paradise with toilets is absurd, and one without them makes no sense.",
+      "answer": "This assumes the next life must run on the biology of this one. The sources say otherwise: the same question was asked of the Prophet, who said there is no excretion. The Qur'an describes a new creation in a form we do not know. Something unlike our experience is not a contradiction.",
+      "evidence": [
+        "171-e6",
+        "171-e7",
+        "171-e13"
+      ],
+      "allegations": [
+        "171-a1"
+      ]
+    },
+    {
+      "id": "171-o3",
+      "objection": "The Torah of Moses knows nothing of such a paradise, so the Qur'an, which claims to confirm the earlier scripture, has added something foreign.",
+      "answer": "It is largely right that the five books of Moses, as we have them, give no clear description of a paradise after death. But their silence covers a spiritual heaven as much as a bodily one, and the good things they do promise are very bodily: grain, wine, oil and eating one's fill. The Qur'an holds that the scriptures of Moses did teach the worth of the Hereafter; that claim cannot be checked against the present text.",
+      "evidence": [
+        "171-e10",
+        "171-e12"
+      ],
+      "allegations": [
+        "171-a1"
+      ]
+    },
+    {
+      "id": "171-o4",
+      "objection": "A mature religion offers a spiritual heaven. Jesus said the risen do not marry, the rabbis said there is no eating or drinking there, and great philosophers agreed.",
+      "answer": "That strand is real and should not be hidden. It is not the only one: the Gospels speak of eating and drinking in the kingdom and Irenaeus hoped for a very material one. Al-Ghazali's reply is that the higher joy need not exclude the lower. A human being is body and soul, and the Qur'an rewards the whole person.",
+      "evidence": [
+        "171-e9",
+        "171-e11",
+        "171-e4",
+        "171-e8",
+        "171-e14"
+      ]
+    },
+    {
+      "id": "171-o5",
+      "objection": "The sensual rewards are drawn for men, down to the bodies of the maidens; women are an afterthought.",
+      "answer": "The descriptions of the hur are addressed largely in male terms, including physical description (78:33), and the Qur'an does not describe a woman's reward in the same terms. It does promise Paradise to women and men alike for the same righteous deeds, and says it holds whatever souls desire. Answer 157 takes up the numbers of wives.",
+      "evidence": [
+        "171-e1"
+      ],
+      "cite": [
+        {
+          "en": "Quran 40:40",
+          "ar": "غافر: 40",
+          "url": "https://quran.com/40/40"
+        },
+        {
+          "en": "Quran 43:70-71",
+          "ar": "الزخرف: 70-71",
+          "url": "https://quran.com/43/70-71"
+        },
+        {
+          "en": "Quran 78:33",
+          "ar": "النبأ: 33",
+          "url": "https://quran.com/78/33"
+        }
+      ]
+    },
+    {
+      "id": "171-o6",
+      "objection": "Choose one: if the rivers and fruit are literal, the picture is crude; if they are symbols, the text does not mean what it says.",
+      "answer": "There is a third reading, common among Muslims: the things are real, the words are true, and their nature is not that of what we now call by those names. A shared name tells us something without telling us everything. Turning them wholly into symbols goes further than the Sunni mainstream allows.",
+      "evidence": [
+        "171-e2",
+        "171-e3",
+        "171-e9"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "171-q1",
+      "text": "The descriptions really are bodily, marriage and physical beauty included, and mainstream Muslim teaching takes them as real. They should not be explained away as mere symbols.",
+      "must_keep": true
+    },
+    {
+      "id": "171-q2",
+      "text": "The five books of Moses as they now stand give no clear picture of a paradise after death. The Qur'an's statement that the Hereafter was taught in the scriptures of Moses cannot be shown from them.",
+      "must_keep": true
+    },
+    {
+      "id": "171-q3",
+      "text": "There are respected traditions with a purely spiritual picture: a well-known rabbinic saying (Berakhot 17a) and Maimonides deny eating, drinking and procreation in the world to come, Jesus is reported to say the risen do not marry, and some philosophers in the Muslim world read the images as allegory.",
+      "must_keep": true
+    },
+    {
+      "id": "171-q4",
+      "text": "This answers the charge that such a Paradise is crude or impossible. Whether Paradise is real depends on the case for God and for revelation, which these descriptions do not supply.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 157,
+      "why": "the hur, the numbers of wives and what women are promised"
+    },
+    {
+      "article": 8,
+      "why": "what happens after death in Islam"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*",
+      "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*",
+      "source": "surur-atheism"
+    },
+    {
+      "en": "Christian Lange, *Paradise and Hell in Islamic Traditions* (Cambridge University Press, 2016)",
+      "ar": "كريستيان لانغه، *الجنة والنار في التقاليد الإسلامية* (مطبعة جامعة كامبريدج، 2016)"
+    }
+  ]
+}

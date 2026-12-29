@@ -1,0 +1,25 @@
+{
+  "id": 29,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {
+      "part": "inoculation response, fourth paragraph",
+      "problem": "A space is missing in 'Some things did change.Bilal was freed', and it will show on the page.",
+      "fix": "Write 'Some things did change. Bilal was freed'.",
+      "small": true
+    },
+    {
+      "part": "inoculation response, third paragraph",
+      "problem": "'He freed a new follower' follows a paragraph about the description, the Farewell Sermon and Abu Dharr, so the reader has to go back to the objection to see who 'He' is. At the point where the charge stands, it should be named.",
+      "fix": "Write 'The Prophet freed a new follower from his master's claim by giving two black slaves for him'.",
+      "small": true
+    },
+    {
+      "part": "qualifier, lineage paragraph",
+      "problem": "'Lineage entered the law' is a little wider than the qualifier it keeps (029-q3) and the summary, which both say parts of the law.",
+      "fix": "Write 'Lineage entered parts of traditional law'.",
+      "small": true
+    }
+  ]
+}

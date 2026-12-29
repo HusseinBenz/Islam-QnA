@@ -1,0 +1,482 @@
+{
+  "id": 7,
+  "question": "Is Islam compatible with science?",
+  "question_ar": "هل الإسلام يتوافق مع العلم؟",
+  "opposing_view": {
+    "claim": "Religion asks people to accept answers on authority while science tests them; Islam's praise of knowledge means religious knowledge, its 'scientific miracles' are read back into the text afterwards, and Muslim societies that hold to it lag behind.",
+    "fair_concern": "People should be free to follow evidence wherever it leads, and no sacred text or authority should be used to shut down inquiry or to claim credit for discoveries it did not make.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "007-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The first revealed words are a command to read or recite, followed by praise of God as the One who taught by the pen and taught the human being what he did not know.",
+      "quote": "Recite in the name of your Lord who created",
+      "quote_ar": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+      "cite": [
+        {
+          "en": "Quran 96:1–5",
+          "ar": "العلق: 1-5",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 3",
+          "ar": "صحيح البخاري 3",
+          "url": "https://sunnah.com/bukhari:3",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The original renders 'Iqra' as 'Read'; it can also mean 'Recite'. The passage ties learning to the Creator; it is not a programme of laboratory research.",
+      "checked": "lookup.py, quran 96:1-5; evidence 018-e1 (lookup.py, bukhari:3)"
+    },
+    {
+      "id": "007-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an repeatedly tells people to look at and think about the natural world, including to travel and observe how creation began.",
+      "quote": "Travel through the land and observe how He began creation.",
+      "quote_ar": "سِيرُوا فِي الْأَرْضِ فَانظُرُوا كَيْفَ بَدَأَ الْخَلْقَ",
+      "cite": [
+        {
+          "en": "Quran 29:20",
+          "ar": "العنكبوت: 20",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 88:17–20",
+          "ar": "الغاشية: 17-20",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The purpose in context is to see God's power and the possibility of resurrection. It commends attention to nature; it does not lay down a scientific method.",
+      "checked": "lookup.py, quran 29:20, 88:17-20"
+    },
+    {
+      "id": "007-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an ranks those who know above those who do not, teaches the Prophet to ask for more knowledge, and says that those of God's servants who have knowledge are the ones who fear Him.",
+      "quote": "My Lord, increase me in knowledge.",
+      "quote_ar": "رَّبِّ زِدْنِي عِلْمًا",
+      "cite": [
+        {
+          "en": "Quran 20:114",
+          "ar": "طه: 114",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 35:28",
+          "ar": "فاطر: 28",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 39:9",
+          "ar": "الزمر: 9",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "In context this is first of all knowledge of God and revelation, though 35:28 follows mention of the colours of fruits, mountains, people and animals.",
+      "checked": "lookup.py, quran 20:114, 35:27-28; evidence 176-e14 (quran 39:9)"
+    },
+    {
+      "id": "007-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet separated practical technique from revelation: after his remark about pollinating date palms was followed and the crop failed, he told the growers that they knew their worldly affairs better, and he also taught that God sent no disease without a cure.",
+      "quote_ar": "أَنْتُمْ أَعْلَمُ بِأَمْرِ دُنْيَاكُمْ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2363",
+          "ar": "صحيح مسلم 2363",
+          "url": "https://sunnah.com/muslim:2363",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 5678",
+          "ar": "صحيح البخاري 5678",
+          "url": "https://sunnah.com/bukhari:5678",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "This is the clearest text for leaving how nature works to experience. It concerns worldly practice; it does not say that every statement in revelation about the world is open to revision.",
+      "checked": "lookup.py, muslim:2363, bukhari:5678"
+    },
+    {
+      "id": "007-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical scholars gave rules for reading nature and text together: Ibn Taymiyya argued that what is established with certainty by reason or observation does not conflict with revelation that is authentic and correctly understood, and al-Shatibi warned against claiming that the Qur'an contains every science.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*",
+          "ar": "ابن تيمية، *درء تعارض العقل والنقل*",
+          "url": "",
+          "source": "ibn-taymiyya-dar"
+        },
+        {
+          "en": "Al-Shatibi, *Al-Muwafaqat*, on reading the sciences into the Qur'an",
+          "ar": "الشاطبي، *الموافقات*، في تحميل القرآن العلوم",
+          "url": "",
+          "source": "shatibi-muwafaqat"
+        }
+      ],
+      "note": "Al-Shatibi also cautioned against reading into the Qur'an meanings its first Arab hearers could not have understood. Ibn Taymiyya's principle cuts both ways: it can send a reader back to the finding or back to the text.",
+      "checked": "evidence 122-e5 and 122-e8"
+    },
+    {
+      "id": "007-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Scholars in the civilisation of Islam did original work in mathematics and optics: al-Khwarizmi wrote the book that gave algebra its name, and Ibn al-Haytham showed that we see because light enters the eye and insisted that claims be tested by experiment.",
+      "cite": [
+        {
+          "en": "Jim Al-Khalili, *The House of Wisdom*",
+          "ar": "جيم الخليلي، *بيت الحكمة*",
+          "url": "",
+          "source": "alkhalili-house"
+        }
+      ],
+      "note": "Al-Khwarizmi died about 850 and Ibn al-Haytham about 1040.",
+      "checked": "evidence 018-e5 (the book itself not re-read)"
+    },
+    {
+      "id": "007-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In medicine, Ibn Sina's Canon was a textbook in European universities for centuries and al-Razi wrote a celebrated treatise distinguishing smallpox from measles; astronomers of the Islamic world devised new mathematical tools to repair Ptolemy's models.",
+      "cite": [
+        {
+          "en": "Jim Al-Khalili, *The House of Wisdom*",
+          "ar": "جيم الخليلي، *بيت الحكمة*",
+          "url": "",
+          "source": "alkhalili-house"
+        },
+        {
+          "en": "Stanford Encyclopedia of Philosophy, \"Abu Bakr al-Razi\"",
+          "ar": "موسوعة ستانفورد للفلسفة، مادة «أبو بكر الرازي» (بالإنجليزية)",
+          "url": "https://plato.stanford.edu/entries/abu-bakr-al-razi/",
+          "source": ""
+        }
+      ],
+      "note": "The original also names al-Biruni in astronomy and Jabir ibn Hayyan in chemistry. Nothing about Jabir was verified here, including which works are really his, so do not build on him. The work drew on Greek, Persian and Indian learning.",
+      "checked": "evidence 018-e6, 018-e8, 018-e9"
+    },
+    {
+      "id": "007-e8",
+      "kind": "science",
+      "strength": "weak",
+      "claim": "The Qur'an describes embryonic development in detail that only modern science confirmed.",
+      "quote": "Then We made the sperm-drop into a clinging clot, and We made the clot into a lump [of flesh]",
+      "quote_ar": "ثُمَّ خَلَقْنَا النُّطْفَةَ عَلَقَةً فَخَلَقْنَا الْعَلَقَةَ مُضْغَةً",
+      "cite": [
+        {
+          "en": "Quran 23:12–14",
+          "ar": "المؤمنون: 12-14",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Do not claim anticipation. Staged accounts of the embryo (seed, filling with blood, flesh and bones, formed child) were already given by Galen in the second century (see 007-e9). The passage can be cited as a call to reflect on human origins.",
+      "checked": "lookup.py, quran 23:12-14; https://www.lancaster.ac.uk/jais/volume/docs/vol16/v16_07_saif_181-198.pdf"
+    },
+    {
+      "id": "007-e9",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Galen had described stages of the embryo before Islam, and medieval Muslim physicians used the Qur'an's terms in their medical works alongside this inherited medicine, seeing the two as in harmony.",
+      "cite": [
+        {
+          "en": "Liana Saif, \"The Universe and the Womb\", *Journal of Arabic and Islamic Studies* 16 (2016), pp. 181–198",
+          "ar": "ليانا سيف، \"The Universe and the Womb\"، *Journal of Arabic and Islamic Studies*، العدد 16 (2016)، ص 181-198",
+          "url": "https://www.lancaster.ac.uk/jais/volume/docs/vol16/v16_07_saif_181-198.pdf",
+          "source": ""
+        }
+      ],
+      "note": "Galen's order differs in detail from 23:14 (the article has him speak of flesh growing and bones forming by drying heat, not bones then clothed in flesh). The likeness is general; it does not by itself show that the Qur'an borrowed from him. The article cites Musallam for how the Qur'anic terms became standard in medical writing.",
+      "checked": "https://www.lancaster.ac.uk/jais/volume/docs/vol16/v16_07_saif_181-198.pdf"
+    },
+    {
+      "id": "007-e10",
+      "kind": "quran",
+      "strength": "weak",
+      "claim": "Quran 51:47 announced the expansion of the universe before modern cosmology.",
+      "quote": "And the heaven We constructed with strength, and indeed, We are [its] expander.",
+      "quote_ar": "وَالسَّمَاءَ بَنَيْنَاهَا بِأَيْدٍ وَإِنَّا لَمُوسِعُونَ",
+      "cite": [
+        {
+          "en": "Quran 51:47",
+          "ar": "الذاريات: 47",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Al-Tabari, Jami' al-Bayan, on 51:47",
+          "ar": "الطبري، جامع البيان، تفسير الذاريات: 47",
+          "url": "",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "Al-Tabari explains 'musi'un' as having vast capacity and power to create what He wills. He also records Ibn Zayd: 'He made it wide' (أوسعها). So an expanding-universe reading is linguistically possible but was not the main early understanding; it cannot be a proof. It may be mentioned only with that limit.",
+      "checked": "lookup.py, quran 51:47; https://api.quran.com/api/v4/tafsirs/15/by_ayah/51:47"
+    },
+    {
+      "id": "007-e11",
+      "kind": "science",
+      "strength": "weak",
+      "claim": "Quran 39:21 revealed the water cycle long before science knew it.",
+      "quote": "Allāh sends down rain from the sky and makes it flow as springs [and rivers] in the earth",
+      "quote_ar": "أَنزَلَ مِنَ السَّمَاءِ مَاءً فَسَلَكَهُ يَنَابِيعَ فِي الْأَرْضِ",
+      "cite": [
+        {
+          "en": "Quran 39:21",
+          "ar": "الزمر: 21",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "S. Barontini and M. Settura, *Hydrology and Earth System Sciences* 24 (2020), p. 1907",
+          "ar": "بارونتيني وسيتورا، *Hydrology and Earth System Sciences*، المجلد 24 (2020)، ص 1907",
+          "url": "https://hess.copernicus.org/articles/24/1907/2020/",
+          "source": ""
+        }
+      ],
+      "note": "Some Greek thinkers before Aristotle already had a substantially correct view of the cycle, so it was not unknown. It is true that Aristotle disagreed and that whether rain alone could feed rivers was still disputed until Perrault's measurements (1674). The verse states what it states correctly; it is not a first discovery.",
+      "checked": "lookup.py, quran 39:21; web search summary of https://hess.copernicus.org/articles/24/1907/2020/"
+    },
+    {
+      "id": "007-e12",
+      "kind": "science",
+      "strength": "weak",
+      "claim": "The Qur'an's mountains as stakes anticipated the geological finding that mountains stabilise the earth's crust.",
+      "quote": "And the mountains as stakes?",
+      "quote_ar": "وَالْجِبَالَ أَوْتَادًا",
+      "cite": [
+        {
+          "en": "Quran 78:6–7",
+          "ar": "النبأ: 6-7",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "\"Isostasy\" (overview)",
+          "ar": "«التوازن القشري» (عرض عام، بالإنجليزية)",
+          "url": "https://en.wikipedia.org/wiki/Isostasy",
+          "source": ""
+        }
+      ],
+      "note": "Mountains do have deep low-density roots that buoy them up, which an image of stakes can suggest. But the roots do not stop earthquakes, and mountain belts are seismically active, so 'stabilisers of the crust' is likely to be knocked down. 16:15 and 21:31 speak of mountains in relation to the earth not shifting with people; do not present any of these as confirmed geology.",
+      "checked": "lookup.py, quran 78:6-7, 16:15, 21:31; web search summary of https://en.wikipedia.org/wiki/Isostasy"
+    },
+    {
+      "id": "007-e13",
+      "kind": "quran",
+      "strength": "weak",
+      "claim": "The barrier between the two seas in Quran 55:19–20 was a fact discovered only by modern oceanography.",
+      "quote": "Between them is a barrier so neither of them transgresses.",
+      "quote_ar": "بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ",
+      "cite": [
+        {
+          "en": "Quran 55:19–20",
+          "ar": "الرحمن: 19-20",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 25:53",
+          "ar": "الفرقان: 53",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Do not use as a miracle. The original gives no scientific source and none was checked; fresh water meeting salt is something people could observe, and the two do in time mix. 25:53 names the fresh and the salt; the verses point to God's ordering of them.",
+      "checked": "lookup.py, quran 55:19-20, 25:53"
+    },
+    {
+      "id": "007-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Historians of science have largely rejected the picture of a permanent war between religion and science, and many figures of Europe's scientific revolution pursued their work from religious motives, not atheism.",
+      "cite": [
+        {
+          "en": "Ronald L. Numbers (ed.), *Galileo Goes to Jail and Other Myths about Science and Religion*",
+          "ar": "رونالد نمبرز (محرر)، *Galileo Goes to Jail and Other Myths about Science and Religion*",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Peter Harrison, Faraday Paper 21",
+          "ar": "بيتر هاريسون، ورقة فاراداي رقم 21 (بالإنجليزية)",
+          "url": "https://www.faraday.cam.ac.uk/wp-content/uploads/2021/03/Faraday-Paper-21-Harrison-web.pdf",
+          "source": ""
+        }
+      ],
+      "note": "Read from search summaries, not the books themselves: quote nothing from them. Historians do not deny that particular conflicts happened, and they disagree about what should replace the war story. This concerns mostly European history.",
+      "checked": "web search summary of https://en.wikipedia.org/wiki/Warfare_thesis and https://www.faraday.cam.ac.uk/wp-content/uploads/2021/03/Faraday-Paper-21-Harrison-web.pdf"
+    },
+    {
+      "id": "007-e15",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Economic and intellectual historians do not reduce the Muslim world's later lag to religion as such, but several hold that religious authorities and institutions of traditional Islamic law played a real part.",
+      "cite": [
+        {
+          "en": "Eric Chaney, \"Religion and the Rise and Fall of Islamic Science\" (Harvard working paper, 2016)",
+          "ar": "إريك تشيني، \"Religion and the Rise and Fall of Islamic Science\" (ورقة بحثية، جامعة هارفارد، 2016)",
+          "url": "https://economics.sas.upenn.edu/index.php/system/files/2018-09/science_2016.pdf",
+          "source": ""
+        },
+        {
+          "en": "Ahmet T. Kuru, *Islam, Authoritarianism, and Underdevelopment*, Introduction",
+          "ar": "أحمد ت. كورو، *Islam, Authoritarianism, and Underdevelopment*، المقدمة",
+          "url": "https://assets.cambridge.org/97811084/19093/excerpt/9781108419093_excerpt.pdf",
+          "source": ""
+        },
+        {
+          "en": "Timur Kuran, \"Legal Roots of Economic Underdevelopment in the Middle East\", *The European Financial Review*, 2011",
+          "ar": "تيمور كوران، \"Legal Roots of Economic Underdevelopment in the Middle East\"، *The European Financial Review*، 2011",
+          "url": "https://sites.duke.edu/timurkuran/files/2016/10/tefr-feb-mar-2011-legal-roots-of-economic-underdevelopment-in-the-middle-east-1.original.pdf",
+          "source": ""
+        }
+      ],
+      "note": "Chaney rejects the claim that Islam is inherently anti-science but finds that the fall in scientific output fits the rising power of religious leaders. Kuru blames an alliance of scholars and states, not the Qur'an. Kuran traces economic lag to traditional legal institutions. Others, such as George Saliba, date the decline much later. Give both sides together.",
+      "checked": "evidence 176-e3, 176-e4, 176-e5"
+    },
+    {
+      "id": "007-e16",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Science studies how natural processes work; showing how something happens does not show that nothing stands behind it, so scientific success is not by itself a case for atheism.",
+      "cite": [],
+      "note": "Same point as answers 62 and 121. It does not prove that God exists; it removes one bad inference."
+    }
+  ],
+  "objections": [
+    {
+      "id": "007-o1",
+      "objection": "Religion, with its opposition to science, is why Muslim societies are backward, while atheism is the secret of Western progress.",
+      "answer": "The lag in science and income in many Muslim countries is real, and serious historians include religious authorities and traditional legal institutions among its causes. But they do not reduce it to belief as such, and the same civilisation under the same scripture led in several sciences for centuries. In Europe, progress came through science, and many of those who built it were believers; historians reject the simple war between religion and science. Nothing here shows that atheism was the cause.",
+      "evidence": [
+        "007-e15",
+        "007-e6",
+        "007-e7",
+        "007-e14"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 56–57",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 56–57 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "007-a1"
+      ]
+    },
+    {
+      "id": "007-o2",
+      "objection": "The 'scientific miracles' are read into vague verses after science has made the discovery; early readers saw nothing of the kind, and some of the ideas were already known in antiquity.",
+      "answer": "Largely a fair criticism. Staged accounts of the embryo and a sound idea of the water cycle existed before Islam, al-Tabari mainly read 51:47 as speaking of God's vast power, and the claims about mountains and the two seas overreach. Compatibility does not need these verses to be predictions. They direct attention to nature as signs of God, and al-Shatibi himself warned against finding every science in the Qur'an.",
+      "evidence": [
+        "007-e9",
+        "007-e10",
+        "007-e5",
+        "007-e2"
+      ],
+      "cite": []
+    },
+    {
+      "id": "007-o3",
+      "objection": "When the Qur'an praises knowledge it means religious knowledge, not science.",
+      "answer": "In context the knowledge is first of all knowledge of God, and those verses should not be presented as a research programme. The case rests on more than them: the command to look at the natural world, the Prophet's leaving farming technique to those who knew it, and the teaching that diseases have cures, all of which leave room to find out how things work.",
+      "evidence": [
+        "007-e2",
+        "007-e3",
+        "007-e4"
+      ],
+      "cite": []
+    },
+    {
+      "id": "007-o4",
+      "objection": "Wherever science and scripture clash, a Muslim must side with scripture, so the compatibility is only on scripture's terms.",
+      "answer": "The classical principle is narrower than that: certain knowledge and authentic, correctly understood revelation do not conflict, so an apparent clash calls for testing how well the finding is established and whether the text has been read rightly. That is a theological position, not a neutral one, and some questions, such as human origins, remain debated among Muslims.",
+      "evidence": [
+        "007-e5",
+        "007-e4"
+      ],
+      "cite": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "007-q1",
+      "text": "The claim that the Qur'an described facts which science confirmed only centuries later is not established: some ideas were already discussed before Islam, and the classical readings often differ from the modern ones. The Qur'an is a book of guidance, not a science textbook.",
+      "must_keep": true
+    },
+    {
+      "id": "007-q2",
+      "text": "The scientific work of the Islamic world drew on Greek, Persian and Indian learning, and scholars of other faiths took part.",
+      "must_keep": true
+    },
+    {
+      "id": "007-q3",
+      "text": "Science later declined in Muslim lands and many Muslim-majority countries lag today; historians include religious authorities and traditional legal institutions among the causes.",
+      "must_keep": true
+    },
+    {
+      "id": "007-q4",
+      "text": "That Islam encourages learning and that Muslims achieved much shows compatibility; it does not by itself show that Islam is true.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 18,
+      "why": "what Muslims contributed to science and civilisation"
+    },
+    {
+      "article": 122,
+      "why": "how to read claims that science and Islam conflict"
+    },
+    {
+      "article": 62,
+      "why": "evolution and a creator"
+    },
+    {
+      "article": 121,
+      "why": "what science can and cannot answer"
+    },
+    {
+      "article": 176,
+      "why": "why some Muslim countries are poor or behind"
+    },
+    {
+      "article": 168,
+      "why": "Does medical science contradict Qur'an 31:34 about the womb?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Jim Al-Khalili, *The House of Wisdom*",
+      "ar": "جيم الخليلي، *بيت الحكمة*",
+      "url": "",
+      "source": "alkhalili-house"
+    },
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 55–57",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 55–57 (الترجمة الإنجليزية)",
+      "url": "",
+      "source": "mahmoud-dialogue"
+    }
+  ]
+}

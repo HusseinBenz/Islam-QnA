@@ -1,0 +1,427 @@
+{
+  "id": 75,
+  "question": "What is the Qur'an's literary challenge?",
+  "question_ar": "ما المقصود بالتحدي البلاغي في القرآن؟",
+  "opposing_view": {
+    "claim": "The challenge proves nothing: 'something like it' is never defined, the judges are believers, every great work is one of a kind, and a reader without Arabic cannot test it at all.",
+    "fair_concern": "A claim offered as evidence should be one that an honest outsider can examine, with a fair way of failing."
+  },
+  "items": [
+    {
+      "id": "075-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says that humans and jinn together could not produce its like.",
+      "quote": "Say: If mankind and the jinn gathered together to produce the like of this Qur'an, they could not produce its like, even if they supported one another.",
+      "quote_ar": "قُل لَّئِنِ اجْتَمَعَتِ الْإِنسُ وَالْجِنُّ عَلَىٰ أَن يَأْتُوا بِمِثْلِ هَٰذَا الْقُرْآنِ لَا يَأْتُونَ بِمِثْلِهِ وَلَوْ كَانَ بَعْضُهُمْ لِبَعْضٍ ظَهِيرًا",
+      "cite": [
+        {
+          "en": "Quran 17:88",
+          "ar": "الإسراء: 88"
+        }
+      ],
+      "checked": "lookup.py, quran 17:88"
+    },
+    {
+      "id": "075-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Those who called it invented were challenged to bring ten invented chapters like it, with any helpers they wished.",
+      "quote": "Or do they say, 'He invented it'? Say: Then bring ten chapters like it, invented, and call upon whomever you can besides God, if you are truthful.",
+      "quote_ar": "أَمْ يَقُولُونَ افْتَرَاهُ ۖ قُلْ فَأْتُوا بِعَشْرِ سُوَرٍ مِّثْلِهِ مُفْتَرَيَاتٍ وَادْعُوا مَنِ اسْتَطَعْتُم مِّن دُونِ اللَّهِ إِن كُنتُمْ صَادِقِينَ",
+      "cite": [
+        {
+          "en": "Quran 11:13",
+          "ar": "هود: 13"
+        }
+      ],
+      "checked": "lookup.py, quran 11:13"
+    },
+    {
+      "id": "075-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The challenge was lowered to a single chapter, with a flat prediction that the doubters would never meet it.",
+      "quote": "And if you are in doubt about what We have sent down upon Our servant, then produce a chapter like it, and call your witnesses besides God, if you are truthful. But if you do not, and you will never do so, then fear the Fire.",
+      "quote_ar": "وَإِن كُنتُمْ فِي رَيْبٍ مِّمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا بِسُورَةٍ مِّن مِّثْلِهِ وَادْعُوا شُهَدَاءَكُم مِّن دُونِ اللَّهِ إِن كُنتُمْ صَادِقِينَ ۝ فَإِن لَّمْ تَفْعَلُوا وَلَن تَفْعَلُوا فَاتَّقُوا النَّارَ",
+      "cite": [
+        {
+          "en": "Quran 2:23-24",
+          "ar": "البقرة: 23-24"
+        },
+        {
+          "en": "Quran 10:38",
+          "ar": "يونس: 38"
+        },
+        {
+          "en": "Quran 52:34",
+          "ar": "الطور: 34"
+        }
+      ],
+      "note": "10:38 also asks for one chapter and 52:34 for 'a statement like it'. Ibn Kathir and al-Suyuti give the order as the whole, then ten, then one; the verses themselves do not state their order.",
+      "checked": "lookup.py, quran 2:23-24, 10:38, 52:34; https://yaqeeninstitute.org/read/paper/introduction-to-ijaz-al-quran-the-miraculous-nature-of-the-quran.md (order)"
+    },
+    {
+      "id": "075-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The task asked for can be very small: the shortest chapter, al-Kawthar, has three short verses.",
+      "cite": [
+        {
+          "en": "Quran 108",
+          "ar": "سورة الكوثر"
+        }
+      ],
+      "checked": "lookup.py, quran 108:1-3"
+    },
+    {
+      "id": "075-e5",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Seventh-century Arabs prized poetry and eloquence above almost everything; poets spoke for their tribes and fairs such as 'Ukaz held poetry contests.",
+      "cite": [],
+      "note": "The original gives no source. Widely accepted."
+    },
+    {
+      "id": "075-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The opponents' own answer, as the Qur'an reports it, was that they could say the like if they wished, and that it was old legends.",
+      "quote": "We have heard. If we willed, we could say [something] like this. This is not but legends of the former peoples.",
+      "quote_ar": "قَدْ سَمِعْنَا لَوْ نَشَاءُ لَقُلْنَا مِثْلَ هَٰذَا ۙ إِنْ هَٰذَا إِلَّا أَسَاطِيرُ الْأَوَّلِينَ",
+      "cite": [
+        {
+          "en": "Quran 8:31",
+          "ar": "الأنفال: 31"
+        }
+      ],
+      "note": "Elsewhere they called it invented with others' help (25:4-5), muddled dreams or poetry (21:5).",
+      "checked": "lookup.py, quran 8:31, 25:4-5, 21:5"
+    },
+    {
+      "id": "075-e7",
+      "kind": "history",
+      "strength": "background",
+      "claim": "In the biographical account, al-Walid ibn al-Mughira, a judge of speech and an opponent, rejected the labels of poetry, soothsaying and madness, and the leaders settled on calling it magic that separates a man from his family.",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, the account of al-Walid ibn al-Mughira",
+          "ar": "ابن هشام، السيرة النبوية، خبر الوليد بن المغيرة",
+          "source": "ibn-hisham-sira"
+        },
+        {
+          "en": "al-Bayhaqi, Dala'il al-Nubuwwa",
+          "ar": "البيهقي، دلائل النبوة",
+          "source": "bayhaqi-dalail"
+        }
+      ],
+      "note": "Taken from the original. The chain of this report was not checked, so do not build a pillar on it."
+    },
+    {
+      "id": "075-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an describes an opponent who deliberated and then called it magic handed down and the word of a human being.",
+      "quote": "He thought and deliberated... then he said, 'This is nothing but magic handed down'",
+      "quote_ar": "إِنَّهُ فَكَّرَ وَقَدَّرَ ... فَقَالَ إِنْ هَٰذَا إِلَّا سِحْرٌ يُؤْثَرُ",
+      "cite": [
+        {
+          "en": "Quran 74:18-25",
+          "ar": "المدثر: 18-25"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, on 74:18-25",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير المدثر: 18-25",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The verse that follows has him say it is only human speech (74:25): he did not accept its divine origin. The passage itself does not name him.",
+      "checked": "lookup.py, quran 74:11-25"
+    },
+    {
+      "id": "075-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Opponents tried to keep people from hearing it: they said to drown out the recitation, and Quraysh chiefs demanded that Abu Bakr stop reciting in public for fear it would win over their women and children.",
+      "quote_ar": "وقد خشينا أن يفتن أبناءنا ونساءنا",
+      "cite": [
+        {
+          "en": "Quran 41:26",
+          "ar": "فصلت: 26"
+        },
+        {
+          "en": "Sahih al-Bukhari 2297",
+          "ar": "صحيح البخاري 2297",
+          "url": "https://sunnah.com/bukhari:2297",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The report also says Abu Bakr wept as he recited, so the effect was not from wording alone.",
+      "checked": "lookup.py, quran 41:26 and bukhari:2297"
+    },
+    {
+      "id": "075-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Unays, a poet and brother of Abu Dharr, said after hearing the Prophet that it was not the speech of soothsayers and did not fit the measures of poetry.",
+      "quote_ar": "ولقد وضعت قوله على أقراء الشعر فما يلتئم على لسان أحد بعدي أنه شعر",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2473",
+          "ar": "صحيح مسلم 2473",
+          "url": "https://sunnah.com/muslim:2473a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Unays went on to say the Prophet was truthful; this is testimony preserved by Muslims about someone who came to believe.",
+      "checked": "lookup.py, muslim:2473"
+    },
+    {
+      "id": "075-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Jubayr ibn Mut'im, not yet a Muslim, said that on hearing Surat al-Tur recited his heart almost flew, and that this was when faith first settled in it.",
+      "quote_ar": "كاد قلبي أن يطير",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4854",
+          "ar": "صحيح البخاري 4854",
+          "url": "https://sunnah.com/bukhari:4854",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4023",
+          "ar": "صحيح البخاري 4023",
+          "url": "https://sunnah.com/bukhari:4023",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The verses he quotes are an argument about creation (52:35-37), so content moved him as much as sound.",
+      "checked": "lookup.py, bukhari:4854 and bukhari:4023"
+    },
+    {
+      "id": "075-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an told an audience that knew him that Muhammad had not been reading or writing scripture before it.",
+      "quote": "You did not recite any scripture before it, nor did you write one with your right hand. Otherwise the falsifiers would have had cause for doubt",
+      "quote_ar": "وَمَا كُنتَ تَتْلُو مِن قَبْلِهِ مِن كِتَابٍ وَلَا تَخُطُّهُ بِيَمِينِكَ ۖ إِذًا لَّارْتَابَ الْمُبْطِلُونَ",
+      "cite": [
+        {
+          "en": "Quran 29:48",
+          "ar": "العنكبوت: 48"
+        },
+        {
+          "en": "Quran 7:157",
+          "ar": "الأعراف: 157"
+        }
+      ],
+      "note": "7:157 calls him ummi, which tradition reads as unlettered. Being unlettered does not rule out hearing stories.",
+      "checked": "lookup.py, quran 29:48 and 7:157"
+    },
+    {
+      "id": "075-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "He had lived a lifetime among them before reciting it and had not been taught poetry.",
+      "quote": "for I had remained among you a lifetime before it. Then will you not reason?",
+      "quote_ar": "فَقَدْ لَبِثْتُ فِيكُمْ عُمُرًا مِّن قَبْلِهِ ۚ أَفَلَا تَعْقِلُونَ",
+      "cite": [
+        {
+          "en": "Quran 10:16",
+          "ar": "يونس: 16"
+        },
+        {
+          "en": "Quran 36:69",
+          "ar": "يس: 69"
+        }
+      ],
+      "note": "The original adds that he had no name as a poet or orator before forty, and that his sayings in the hadith differ noticeably in style from the Qur'an. It gives no source for either.",
+      "checked": "lookup.py, quran 10:16 and 36:69"
+    },
+    {
+      "id": "075-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A long literature analyses the inimitability: al-Khattabi, al-Rummani and al-Baqillani wrote on it, al-Jurjani built a theory of meaning in composition, and Draz gave a modern account.",
+      "cite": [
+        {
+          "en": "'Abd al-Qahir al-Jurjani, Dala'il al-I'jaz",
+          "ar": "عبد القاهر الجرجاني، دلائل الإعجاز"
+        },
+        {
+          "en": "Abu Bakr al-Baqillani, I'jaz al-Qur'an",
+          "ar": "أبو بكر الباقلاني، إعجاز القرآن"
+        },
+        {
+          "en": "Muhammad Abdullah Draz, al-Naba' al-'Azim",
+          "ar": "محمد عبد الله دراز، النبأ العظيم",
+          "source": "draz-naba"
+        }
+      ],
+      "note": "The features they point to: a form neither poetry nor ordinary prose, with its own rhythm and rhyme; sound, structure and meaning bound together; quality sustained across law, narrative, argument and description. Scholars differed over which side of the inimitability is primary.",
+      "checked": "https://yaqeeninstitute.org/read/paper/introduction-to-ijaz-al-quran-the-miraculous-nature-of-the-quran.md"
+    },
+    {
+      "id": "075-e15",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "A checkable example of wording fitted to context in the two verses that forbid parents to kill their children over poverty: where poverty is already present God promises provision to the parents first ('you and them'); where it is only feared He names the children first ('them and you').",
+      "quote": "do not kill your children out of poverty; We will provide for you and them … do not kill your children for fear of poverty. We provide for them and for you.",
+      "quote_ar": "مِّنْ إِمْلَاقٍ ۖ نَّحْنُ نَرْزُقُكُمْ وَإِيَّاهُمْ",
+      "cite": [
+        {
+          "en": "Quran 6:151",
+          "ar": "الأنعام: 151"
+        },
+        {
+          "en": "Quran 17:31",
+          "ar": "الإسراء: 31"
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 98–99",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 98–99 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "The first quoted clause is from 6:151, the second from 17:31, which reads خشية إملاق and نرزقهم وإياكم. The reading of the order: parents already poor are first answered about their own provision; parents who only fear poverty worry for the children, who are named first. It shows care in composition that a reader can follow in translation; it does not show inimitability by itself.",
+      "checked": "lookup.py, quran 6:151 and 17:31"
+    }
+  ],
+  "objections": [
+    {
+      "id": "075-o1",
+      "objection": "'Something like it' is never defined and there is no neutral judge, so any attempt can be dismissed and the challenge cannot fail.",
+      "answer": "There is no agreed neutral test of likeness, and this should be said. The challenge does set some terms: Arabic composition of the same kind, as little as one chapter, any helpers, and it was put to people who judged speech for a living. Their failure to produce an answer they accepted is evidence of weight, not a demonstration.",
+      "evidence": [
+        "075-e3",
+        "075-e4",
+        "075-e5",
+        "075-e14"
+      ]
+    },
+    {
+      "id": "075-o2",
+      "objection": "Every great author is one of a kind. Being inimitable does not make a work divine.",
+      "answer": "Uniqueness alone would not. The argument adds other facts: the challenge was announced in advance with a prediction of failure, to hostile experts, by a man with no record as a poet or writer of scripture. It remains a reason to take the claim seriously, one strand among several, not a proof on its own.",
+      "evidence": [
+        "075-e3",
+        "075-e12",
+        "075-e13"
+      ]
+    },
+    {
+      "id": "075-o3",
+      "objection": "People did answer: the Meccans said they could, Musaylima offered revelations of his own, later writers are said to have composed imitations, and a victorious community would not preserve a successful reply.",
+      "answer": "The Qur'an itself records the boast that they could (8:31), and Musaylima did claim to be a prophet. The tradition records no reply that the opponents themselves recognised as comparable; they turned to other labels, to drowning out the recitation and to force. But the surviving record is mostly Muslim, so silence cannot show that nothing was tried. Texts attributed to Musaylima and later writers were not examined here.",
+      "evidence": [
+        "075-e6",
+        "075-e8",
+        "075-e9"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4373",
+          "ar": "صحيح البخاري 4373",
+          "url": "https://sunnah.com/bukhari:4373",
+          "source": "bukhari-sahih"
+        }
+      ]
+    },
+    {
+      "id": "075-o4",
+      "objection": "He could have learned it from others, as his opponents said: old legends, dictated to him, or taught by a man.",
+      "answer": "The Qur'an preserves the charge. To the claim that a man taught him it replies that the man they meant spoke a foreign tongue while this is clear Arabic (16:103), and it answers 'invented' with the challenge itself. The language reply meets the question of wording, not every question about where stories came from; other answers take that up.",
+      "evidence": [
+        "075-e6",
+        "075-e12",
+        "075-e2"
+      ],
+      "cite": [
+        {
+          "en": "Quran 16:103",
+          "ar": "النحل: 103"
+        },
+        {
+          "en": "Quran 25:4-5",
+          "ar": "الفرقان: 4-5"
+        }
+      ]
+    },
+    {
+      "id": "075-o5",
+      "objection": "A reader without Arabic cannot test any of this, so it can be no evidence for him.",
+      "answer": "A translation carries the meaning, not the composition the challenge is about, so such a reader cannot judge the literary claim first hand. He can weigh how expert contemporaries reacted, follow concrete examples such as the change of order between 6:151 and 17:31, and look at the other strands of the case.",
+      "evidence": [
+        "075-e10",
+        "075-e11",
+        "075-e15"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "075-q1",
+      "text": "Criteria of 'likeness' can always be debated; there is no agreed neutral test, and that the challenge is unmet is the Muslim judgement.",
+      "must_keep": true
+    },
+    {
+      "id": "075-q2",
+      "text": "The challenge concerns the Arabic composition; a translation cannot carry it, so a reader without Arabic relies partly on others' judgement.",
+      "must_keep": true
+    },
+    {
+      "id": "075-q3",
+      "text": "The record of how opponents responded comes mainly from Muslim sources; no recognised answer in it is not proof that no one tried.",
+      "must_keep": true
+    },
+    {
+      "id": "075-q4",
+      "text": "It is one strand of the case alongside the Prophet's character, the Qur'an's predictions and the coherence of its teaching, not a proof by itself.",
+      "must_keep": true
+    },
+    {
+      "id": "075-q5",
+      "text": "Listeners being moved does not settle the question: many heard it and rejected it, calling it magic or human speech.",
+      "must_keep": false
+    },
+    {
+      "id": "075-q6",
+      "text": "Scholars differ over where the inimitability mainly lies.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 74,
+      "why": "the Prophet's character"
+    },
+    {
+      "article": 76,
+      "why": "the Qur'an's predictions"
+    },
+    {
+      "article": 16,
+      "why": "whether Muhammad wrote the Qur'an himself"
+    },
+    {
+      "article": 77,
+      "why": "the charge that he learned it from others"
+    },
+    {
+      "article": 151,
+      "why": "What do the disconnected letters in the Qur'an mean?"
+    },
+    {
+      "article": 160,
+      "why": "Did other people's words end up in the Qur'an?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Muhammad Abdullah Draz, *Al-Naba' al-'Azim* (The Qur'an: An Eternal Challenge)",
+      "ar": "محمد عبد الله دراز، *النبأ العظيم*",
+      "source": "draz-naba"
+    }
+  ]
+}

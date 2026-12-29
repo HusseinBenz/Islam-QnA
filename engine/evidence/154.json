@@ -1,0 +1,640 @@
+{
+  "id": 154,
+  "question": "Does Islam have one morality for Muslims and another for everyone else?",
+  "question_ar": "هل للإسلام أخلاق للمسلمين وأخرى لغيرهم؟",
+  "opposing_view": {
+    "claim": "Islam has two moral codes: loyalty, mercy and full legal protection are reserved for Muslims, while outsiders are ranked lower and may be treated well or harshly as the interest of Muslims requires.",
+    "fair_concern": "A morality worth the name must protect the stranger and the opponent, not only one's own group, and a person's safety or dignity should not depend on sharing a creed.",
+    "cite": [
+      {
+        "en": "cspii.org, “Dualism”",
+        "ar": "موقع cspii.org، صفحة “Dualism”",
+        "url": "https://www.cspii.org/learn-political-islam/articles/dualism/",
+        "source": "cspii"
+      },
+      {
+        "en": "cspii.org, “CSPII at the German Parliament: Lecture on Political Islam”",
+        "ar": "موقع cspii.org، صفحة “CSPII at the German Parliament: Lecture on Political Islam”",
+        "url": "https://www.cspii.org/learn-political-islam/new-articles/cspii-at-the-german-parliament-lecture-on-political-islam/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "154-a9"
+    ]
+  },
+  "items": [
+    {
+      "id": "154-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Believers are commanded to be just even toward a people they hate, and to testify justly even against themselves, their parents and relatives.",
+      "quote": "do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness.",
+      "quote_ar": "ولا يجرمنكم شنآن قوم على ألا تعدلوا ۚ اعدلوا هو أقرب للتقوى",
+      "cite": [
+        {
+          "en": "Quran 5:8",
+          "ar": "المائدة: 8"
+        },
+        {
+          "en": "Quran 4:135",
+          "ar": "النساء: 135"
+        }
+      ],
+      "checked": "lookup.py, quran 5:8 and 4:135"
+    },
+    {
+      "id": "154-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an told the Prophet not to argue for the treacherous in a theft case, and condemned pinning one's crime on an innocent person; al-Tabari explains it as forbidding him to side with anyone who betrayed a Muslim or a non-Muslim under covenant.",
+      "quote": "But whoever earns an offense or a sin and then blames it on an innocent [person] has taken upon himself a slander and manifest sin.",
+      "quote_ar": "ومن يكسب خطيئة أو إثما ثم يرم به بريئا فقد احتمل بهتانا وإثما مبينا",
+      "cite": [
+        {
+          "en": "Quran 4:105-112",
+          "ar": "النساء: 105-112"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on Quran 4:105-106",
+          "ar": "الطبري، جامع البيان، تفسير النساء: 105-106",
+          "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya106.html",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3036",
+          "ar": "جامع الترمذي 3036",
+          "url": "https://sunnah.com/tirmidhi:3036",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Accounts differ on who was falsely accused. Reports in al-Tabari from Mujahid, Ibn Zayd, al-Suddi and Ikrima say a Jew; the report in al-Tirmidhi, graded hasan, names a Muslim, Labid ibn Sahl, and does not mention a Jew. If the Jewish accused is mentioned, say that it is what several early commentators report. al-Tabari's words on 4:105: ولا تكن لمن خان مسلمًا أو معاهدًا.",
+      "checked": "lookup.py, quran 4:105-112 and tirmidhi:3036; https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya105.html; https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya106.html"
+    },
+    {
+      "id": "154-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an condemns, as a lie against God, the idea that money entrusted by outsiders need not be returned because one owes them nothing.",
+      "quote": "That is because they say, \"There is no blame upon us concerning the unlearned.\" And they speak untruth about Allāh while they know [it].",
+      "quote_ar": "ذلك بأنهم قالوا ليس علينا في الأميين سبيل ويقولون على الله الكذب وهم يعلمون",
+      "cite": [
+        {
+          "en": "Quran 3:75",
+          "ar": "آل عمران: 75"
+        }
+      ],
+      "note": "The verse speaks of some of the People of the Scripture, and begins by saying that others among them return a great amount when trusted with it. The point is that it rejects a double standard as such.",
+      "checked": "lookup.py, quran 3:75"
+    },
+    {
+      "id": "154-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Kindness and justice toward non-Muslims who do not fight Muslims or drive them out is expressly permitted and praised; the ban on alliance is aimed at those who do.",
+      "quote": "Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them. Indeed, Allāh loves those who act justly.",
+      "quote_ar": "لا ينهاكم الله عن الذين لم يقاتلوكم في الدين ولم يخرجوكم من دياركم أن تبروهم وتقسطوا إليهم ۚ إن الله يحب المقسطين",
+      "cite": [
+        {
+          "en": "Quran 60:8-9",
+          "ar": "الممتحنة: 8-9"
+        }
+      ],
+      "note": "The same sura opens by forbidding alliance with enemies who drove out the Prophet and the believers (60:1), and 60:4 quotes what Abraham and those with him said to their people: enmity and hatred until they believe in God alone. 60:8-9 comes after both and sets the limit. 48:29 describes those with the Prophet as forceful against the disbelievers and merciful among themselves; do not reword 'disbelievers' as 'opponents' or drop the second half.",
+      "checked": "lookup.py, quran 48:29, 60:1, 60:4, 60:8-9"
+    },
+    {
+      "id": "154-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Loyalty to fellow believers does not override a treaty: if Muslims outside the state ask for help against a people with whom there is a treaty, the treaty stands.",
+      "quote": "And if they seek help of you for the religion, then you must help, except against a people between yourselves and whom is a treaty.",
+      "quote_ar": "وإن استنصروكم في الدين فعليكم النصر إلا على قوم بينكم وبينهم ميثاق",
+      "cite": [
+        {
+          "en": "Quran 8:72",
+          "ar": "الأنفال: 72"
+        }
+      ],
+      "checked": "lookup.py, quran 8:72"
+    },
+    {
+      "id": "154-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Helping a fellow Muslim who is in the wrong means stopping him from doing wrong, not backing him.",
+      "quote": "Help your brother, whether he is an oppressor or he is an oppressed one. People asked, \"O Allah's Messenger (ﷺ)! It is all right to help him if he is oppressed, but how should we help him if he is an oppressor?\" The Prophet (ﷺ) said, \"By preventing him from oppressing others",
+      "quote_ar": "انصر أخاك ظالما أو مظلوما",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2444",
+          "ar": "صحيح البخاري 2444",
+          "url": "https://sunnah.com/bukhari:2444",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:2444"
+    },
+    {
+      "id": "154-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A non-Muslim under covenant is protected: killing him bars from Paradise, and the Prophet said he would argue against anyone who wrongs him; a polytheist who asks for protection is to be given it and escorted to safety.",
+      "quote": "Whoever killed a person having a treaty with the Muslims, shall not smell the smell of Paradise though its smell is perceived from a distance of forty years",
+      "quote_ar": "من قتل معاهدا لم يرح رائحة الجنة",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3166",
+          "ar": "صحيح البخاري 3166",
+          "url": "https://sunnah.com/bukhari:3166",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 3052",
+          "ar": "سنن أبي داود 3052",
+          "url": "https://sunnah.com/abudawud:3052",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Quran 9:6",
+          "ar": "التوبة: 6"
+        }
+      ],
+      "note": "Abu Dawud 3052: whoever wrongs a covenant-holder, shortchanges him, burdens him beyond his capacity or takes from him without consent, \"I shall plead for him on the Day of Judgment\"; graded sahih by al-Albani, weak by Zubair Ali Zai. 9:6 protects a polytheist who seeks protection without first requiring conversion.",
+      "checked": "lookup.py, bukhari:3166, abudawud:3052, quran 9:6"
+    },
+    {
+      "id": "154-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet stated the rule of reciprocity toward people in general: treat people as you would like to be treated.",
+      "quote_ar": "وليأت إلى الناس الذي يحب أن يؤتى إليه",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1844",
+          "ar": "صحيح مسلم 1844",
+          "url": "https://sunnah.com/muslim:1844",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 2305",
+          "ar": "جامع الترمذي 2305",
+          "url": "https://sunnah.com/tirmidhi:2305",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Muslim 1844 is part of a longer sermon: whoever wishes to be saved from the Fire should die believing in God and the Last Day and should treat people (al-nas) as he wishes to be treated. Tirmidhi 2305, \"love for the people what you love for yourself and you shall be a Muslim\", is graded hasan by al-Albani and weak by Zubair Ali Zai, and al-Tirmidhi says al-Hasan did not hear from Abu Hurayra. The better known Bukhari 13 speaks of one's \"brother\", which the English translation glosses as \"(Muslim) brother\".",
+      "checked": "lookup.py, muslim:1844, tirmidhi:2305, bukhari:13"
+    },
+    {
+      "id": "154-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet stood for a Jew's funeral and gave as the reason that he was a soul; two Companions did the same for a non-Muslim at al-Qadisiyya, after the Prophet's death, citing him.",
+      "quote": "Is it not a living being (soul)?",
+      "quote_ar": "أليست نفسا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1312",
+          "ar": "صحيح البخاري 1312",
+          "url": "https://sunnah.com/bukhari:1312",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Sahih Muslim 962 reports from Ali that the Prophet at first stood for biers and later remained seated, and jurists differ on whether standing for any funeral, Muslim or not, still applies. That does not withdraw the reason given: he was a soul.",
+      "checked": "lookup.py, bukhari:1312, muslim:962"
+    },
+    {
+      "id": "154-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ties of family survive difference of religion: Asma' was told to keep good relations with her pagan mother, and a child is to treat parents kindly even while refusing them when they press him to idolatry.",
+      "quote": "accompany them in [this] world with appropriate kindness",
+      "quote_ar": "وصاحبهما في الدنيا معروفا",
+      "cite": [
+        {
+          "en": "Quran 31:15",
+          "ar": "لقمان: 15"
+        },
+        {
+          "en": "Sahih al-Bukhari 2620",
+          "ar": "صحيح البخاري 2620",
+          "url": "https://sunnah.com/bukhari:2620",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 2620: the Prophet's answer to Asma' was \"Yes, keep good relation with her\" (نعم صلي أمك).",
+      "checked": "lookup.py, quran 31:15, bukhari:2620"
+    },
+    {
+      "id": "154-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Muslims may eat the food of Jews and Christians and marry their chaste women, and the Prophet ate food a Jewish woman brought him, which does not fit the idea that non-Muslims are physically unclean.",
+      "quote": "the food of those who were given the Scripture is lawful for you and your food is lawful for them",
+      "quote_ar": "وطعام الذين أوتوا الكتاب حل لكم وطعامكم حل لهم",
+      "cite": [
+        {
+          "en": "Quran 5:5",
+          "ar": "المائدة: 5"
+        },
+        {
+          "en": "Sahih al-Bukhari 2617",
+          "ar": "صحيح البخاري 2617",
+          "url": "https://sunnah.com/bukhari:2617",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The food in Bukhari 2617 was poisoned. In that report the Prophet refused to have the woman killed; Abu Dawud 4512 (graded hasan sahih by al-Albani) adds that a Companion, Bishr ibn al-Bara', died of it and that she was then dealt with for it, so do not present it as a pardon without that. Qur'an 9:28 does call the polytheists unclean (najas), in the context of barring them from the Sacred Mosque.",
+      "checked": "lookup.py, quran 5:5, 9:28, bukhari:2617, abudawud:4512"
+    },
+    {
+      "id": "154-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Medina document counts Jewish clans as one community with the believers, each keeping its religion, promises the Jew who follows it help and equality without being wronged, and also says a believer shall not kill a believer for the sake of an unbeliever nor aid an unbeliever against a believer.",
+      "quote": "To the Jew who follows us belong help and equality. He shall not be wronged nor shall his enemies be aided.",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, the Medina document (trans. Guillaume, The Life of Muhammad, pp. 231-233)",
+          "ar": "ابن هشام، السيرة النبوية، صحيفة المدينة",
+          "url": "https://constitution.org/1-Constitution/cons/medina/con_medina.htm",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "Quote both sides together. The text reaches us through Ibn Ishaq without a full chain of transmission, though historians widely treat it as early. The clause about believers and unbelievers was set down for a community then at war with Quraysh.",
+      "checked": "https://constitution.org/1-Constitution/cons/medina/con_medina.htm (clauses 14, 16, 25)"
+    },
+    {
+      "id": "154-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Human dignity and the sanctity of life are stated for human beings as such: God honoured the children of Adam, and the life He made inviolable is called 'the soul', not 'the Muslim'.",
+      "quote": "And We have certainly honored the children of Adam",
+      "quote_ar": "ولقد كرمنا بني آدم",
+      "cite": [
+        {
+          "en": "Quran 17:70",
+          "ar": "الإسراء: 70"
+        },
+        {
+          "en": "Quran 25:68",
+          "ar": "الفرقان: 68"
+        },
+        {
+          "en": "Quran 5:32",
+          "ar": "المائدة: 32"
+        }
+      ],
+      "note": "25:68 forbids killing 'the soul which Allah has forbidden [to be killed], except by right' and says nothing about that soul being Muslim. 5:32 is stated as decreed upon the Children of Israel.",
+      "checked": "lookup.py, quran 17:70, 25:68, 5:32, 6:151"
+    },
+    {
+      "id": "154-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "After the Nakhla raid the Qur'an did not call the killing good: it said fighting in the sacred month is a grave matter, and that what Quraysh had done in barring and expelling people was graver still.",
+      "quote": "Fighting therein is great [sin], but averting [people] from the way of Allāh and disbelief in Him and [preventing access to] al-Masjid al-Ḥarām and the expulsion of its people therefrom are greater [evil] in the sight of Allāh.",
+      "quote_ar": "قل قتال فيه كبير",
+      "cite": [
+        {
+          "en": "Quran 2:217",
+          "ar": "البقرة: 217"
+        }
+      ],
+      "checked": "lookup.py, quran 2:217"
+    },
+    {
+      "id": "154-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does pass a severe religious judgement on rejecting the truth: those who disbelieved among the People of the Scripture and the polytheists will be in Hell and are the worst of creatures, and God does not like the disbelievers.",
+      "quote": "Those are the worst of creatures.",
+      "quote_ar": "أولئك هم شر البرية",
+      "cite": [
+        {
+          "en": "Quran 98:6",
+          "ar": "البينة: 6"
+        },
+        {
+          "en": "Quran 3:32",
+          "ar": "آل عمران: 32"
+        }
+      ],
+      "note": "This is the critic's own evidence and must not be softened. It is a judgement about standing before God and about the Hereafter; neither verse gives a rule for how a human being is to be treated.",
+      "checked": "lookup.py, quran 98:6, 3:32"
+    },
+    {
+      "id": "154-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Classical law did not treat Muslim and non-Muslim lives identically: an authentic report says a Muslim is not executed for killing a disbeliever, most jurists applied this even to protected non-Muslims, while the Hanafis held that a Muslim is executed for murdering a dhimmi.",
+      "quote_ar": "وأن لا يقتل مسلم بكافر",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6915",
+          "ar": "صحيح البخاري 6915",
+          "url": "https://sunnah.com/bukhari:6915",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 4530",
+          "ar": "سنن أبي داود 4530",
+          "url": "https://sunnah.com/abudawud:4530",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Abu Dawud 4530 (sahih per al-Albani) adds: nor is one with a covenant to be killed while his covenant holds. Blood money also differed: the Hanafis made it equal, the Malikis and Hanbalis generally half for a Jew or Christian, the Shafi'is a third. Malik allowed execution when the killing was by treacherous ambush.",
+      "checked": "lookup.py, bukhari:6915, abudawud:4530; https://en.wikipedia.org/wiki/Blood_money_in_Islam; https://islamqa.info/ar/answers/243345; https://ar.wikisource.org/wiki/%D9%85%D8%AD%D9%84%D9%89_%D8%A7%D8%A8%D9%86_%D8%AD%D8%B2%D9%85_-_%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9 (Malik's exception, search summary)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "154-o1",
+      "objection": "There is no single ethic for all people: a Muslim is treated as family and may not be enslaved, but a non-Muslim may be deceived, robbed, enslaved, abused or killed, or treated well, as circumstances suit.",
+      "answer": "Part of this is true: classical law gave Muslims and non-Muslims different legal positions, and enemy captives in war, unlike free Muslims, could be enslaved. That is admitted and dealt with in the answers on slavery and war. But the claim that wrong done to an outsider is no wrong is what the Qur'an rejects: it condemns withholding an outsider's trust, commands justice even to the hated, told the Prophet not to defend the treacherous, and protects covenant-holders from being wronged or killed. Difference in legal status is not permission to deceive, rob or abuse.",
+      "evidence": [
+        "154-e1",
+        "154-e2",
+        "154-e3",
+        "154-e7"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Dualism”",
+          "ar": "موقع cspii.org، صفحة “Dualism”",
+          "url": "https://www.cspii.org/learn-political-islam/articles/dualism/",
+          "source": "cspii"
+        },
+        {
+          "en": "cspii.org, “Kafir”",
+          "ar": "موقع cspii.org، صفحة “Kafir”",
+          "url": "https://www.cspii.org/learn-political-islam/articles/kafir/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "154-a4",
+        "154-a10"
+      ]
+    },
+    {
+      "id": "154-o2",
+      "objection": "The Nakhla raid set the pattern: whatever benefits Muslims is good and whatever harms them is evil, so expediency overrides any universal moral standard.",
+      "answer": "The verse revealed about Nakhla does not call the killing good. It says fighting in the sacred month is grave, then weighs it against the persecution and expulsion carried out by the other side, which is a comparison of wrongs and not a rule that Muslim interest defines right. Elsewhere the Qur'an rules against Muslim interest: justice against oneself and one's family, and a treaty that stops Muslims helping fellow believers.",
+      "evidence": [
+        "154-e14",
+        "154-e1",
+        "154-e5"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 99",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 99",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "154-a7"
+      ]
+    },
+    {
+      "id": "154-o3",
+      "objection": "Muslims are bound to side with one another against outsiders whatever the merits, never to abandon or expose a fellow believer, as the Medina charter shows when it says no unbeliever is to be helped against a believer.",
+      "answer": "Muslim solidarity is real and commanded, and the Medina document does say a believer is not to aid an unbeliever against a believer. It was written for a community at war, and the same document counts Jewish clans as one community with the believers and promises the Jew who joins help and equality. Solidarity is also bounded: helping a brother who is in the wrong means stopping him, testimony must be given even against one's own family, and a treaty with non-Muslims blocks aid to fellow believers against them. The advice to cover another's faults concerns private failings, not helping him hide a wrong done to someone else, which would break the duty of justice.",
+      "evidence": [
+        "154-e6",
+        "154-e5",
+        "154-e12",
+        "154-e1",
+        "154-e2"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “The Islamic Obsession with Israel: Its Doctrinal Foundations and Strategic Functions”",
+          "ar": "موقع cspii.org، صفحة “The Islamic Obsession with Israel: Its Doctrinal Foundations and Strategic Functions”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/the-islamic-obsession-with-israel/",
+          "source": "cspii"
+        },
+        {
+          "en": "cspii.org, “Hijra—Islamic Political Migration”",
+          "ar": "موقع cspii.org، صفحة “Hijra—Islamic Political Migration”",
+          "url": "https://www.cspii.org/methodology/research-reports/hijra-islamic-political-migration/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "154-a3",
+        "154-a5"
+      ]
+    },
+    {
+      "id": "154-o4",
+      "objection": "Islam has no true Golden Rule: the command to love for one's brother what one loves for oneself covers only fellow Muslims.",
+      "answer": "In many places 'brother' does mean a fellow Muslim, and the hadith of Bukhari 13 is often read that way, so counting uses of the word shows that Muslims have a special bond. It does not show that nothing is owed to others: Sahih Muslim has the Prophet telling each person to treat people as he wishes to be treated, and a further report, whose grading is disputed, says to love for people what you love for yourself.",
+      "evidence": [
+        "154-e8",
+        "154-e1"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “The Meaning of ‘Brother’ in Islam”",
+          "ar": "موقع cspii.org، صفحة “The Meaning of ‘Brother’ in Islam”",
+          "url": "https://www.cspii.org/methodology/statistical-analysis-extra-information/the-meaning-of-brother-in-islam/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "154-a16"
+      ]
+    },
+    {
+      "id": "154-o5",
+      "objection": "Islam dehumanises non-Muslims: they are the worst of creatures, unclean and hated by God, may be mocked and plotted against, while Muslims are told they are the best of peoples.",
+      "answer": "The harsh verses are there: rejecting the truth is judged very severely, and 98:6 and 3:32 should be quoted, not explained away. They speak of standing before God and of the Hereafter. The verses about mockery and plotting that the critic lists are about that reckoning or God's answer to those opposing the message, not a licence for Muslims, who are told not to insult what others worship and not to ridicule other people. Human beings as such are honoured; the food and, for men, marriage of Jews and Christians are lawful; and not all non-Muslims are spoken of alike. 'Best nation' (3:110) is tied to enjoining right, forbidding wrong and believing in God, and is said to be raised up for mankind. The Zoroastrian point concerns which slaughtered meat may be eaten, a dietary rule, not a verdict that a person is filth.",
+      "evidence": [
+        "154-e15",
+        "154-e13",
+        "154-e11",
+        "154-e3"
+      ],
+      "cite": [
+        {
+          "en": "Quran 3:110",
+          "ar": "آل عمران: 110"
+        },
+        {
+          "en": "Quran 6:108",
+          "ar": "الأنعام: 108"
+        },
+        {
+          "en": "Quran 49:11",
+          "ar": "الحجرات: 11"
+        }
+      ],
+      "allegations": [
+        "154-a6",
+        "154-a11",
+        "154-a12",
+        "154-a13",
+        "154-a14",
+        "154-a18"
+      ]
+    },
+    {
+      "id": "154-o6",
+      "objection": "Islam demands loyalty to Muslims and hatred of unbelievers, even cutting family bonds, so that at Badr and later believers killed or offered to kill their own kin.",
+      "answer": "The Qur'an does require believers to disown unbelief and forbids siding with those at war with them, even relatives; 60:4 speaks of enmity and hatred until they believe in God alone, and at Badr kinsmen did face each other in battle. But the same sura then permits kindness and justice to those who neither fight Muslims over religion nor expel them, and names the ban's target as those who fight and expel. Outside war, parents who press their child toward idolatry are still to be treated kindly, and Asma' was told to keep ties with her pagan mother.",
+      "evidence": [
+        "154-e4",
+        "154-e10"
+      ],
+      "cite": [
+        {
+          "en": "Quran 60:1",
+          "ar": "الممتحنة: 1"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 145–146",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 145–146",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "cspii.org, “What the books leave out australian university academics”",
+          "ar": "موقع cspii.org، صفحة “What the books leave out australian university academics”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "154-a8",
+        "154-a15",
+        "154-a17"
+      ]
+    },
+    {
+      "id": "154-o7",
+      "objection": "Muhammad's mercy was kept for believers and hardened toward Jews and Christians in Medina; standing for a Jew's funeral belongs to an early period of hoping to win them over, and elsewhere he says a Jewess is being punished while her family weeps.",
+      "answer": "Relations with some Medinan Jewish tribes did turn to war. The guess that the funeral story is only an early gesture is not in the report, and Companions were still standing for a non-Muslim's bier after his death, citing it, though jurists differ on whether standing for biers continued at all. The remark about the Jewess is about her fate in the grave, and Aisha relates it to correct the idea that the dead are punished because of their family's weeping; it is not an act of harshness toward the mourners. 48:29 does describe those with the Prophet as forceful against the disbelievers and merciful among themselves, so as to wording the critic has a point; beside it stands 60:8, which does not forbid kindness and fair dealing to those who neither fight Muslims over religion nor expel them.",
+      "evidence": [
+        "154-e9",
+        "154-e4",
+        "154-e10"
+      ],
+      "cite": [
+        {
+          "en": "Quran 48:29",
+          "ar": "الفتح: 29"
+        },
+        {
+          "en": "Sahih al-Bukhari 1289",
+          "ar": "صحيح البخاري 1289",
+          "url": "https://sunnah.com/bukhari:1289",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 183–184",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 183–184",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "154-a1"
+      ]
+    },
+    {
+      "id": "154-o8",
+      "objection": "Non-Muslim lives are worth far less: an enemy such as Wahshi saved himself only by converting, the Qur'an's ban on killing protects only Muslims, and Muslims held unbelievers' lives cheap.",
+      "answer": "The reading of 25:68 adds a word the verse does not have: it speaks of the soul God made inviolable. Non-Muslims could be safe without converting, by treaty or by a grant of protection, and the authentic hadith on killing a covenant-holder is severe. Wahshi had killed the Prophet's uncle in battle; his own account says he came with the delegation from al-Ta'if because he was told envoys were not harmed, and he was then received, though the Prophet asked him to keep out of his sight. The critic is right that the law was not equal: most jurists did not execute a Muslim for killing a non-Muslim, and most set the blood money lower; the Hanafis differed on both.",
+      "evidence": [
+        "154-e7",
+        "154-e13",
+        "154-e16"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4072",
+          "ar": "صحيح البخاري 4072",
+          "url": "https://sunnah.com/bukhari:4072",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 118–119",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 118–119",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "cspii.org, “Koran Verses That Offer Some Good to All”",
+          "ar": "موقع cspii.org، صفحة “Koran Verses That Offer Some Good to All”",
+          "url": "https://www.cspii.org/methodology/statistical-analysis-extra-information/koran-verses-that-offer-some-good-to-all/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "154-a2",
+        "154-a19"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "154-q1",
+      "text": "Islam does not treat belief and unbelief as morally equal: the Qur'an judges rejection of the truth very severely, and Muslims owe one another a special bond of brotherhood and support that outsiders do not share in the same way.",
+      "must_keep": true
+    },
+    {
+      "id": "154-q2",
+      "text": "Classical law did not give Muslims and non-Muslims equal legal positions. Most jurists did not execute a Muslim for killing a non-Muslim and most set lower blood money (the Hanafis differed), protected non-Muslims paid jizya under conditions of status, and war captives from the enemy could be enslaved while free Muslims could not.",
+      "must_keep": true
+    },
+    {
+      "id": "154-q3",
+      "text": "What is claimed is that basic duties such as honesty, justice, keeping agreements and not wronging people are owed to everyone, not that every right and duty is identical for everyone, nor that Muslims in history always lived up to them.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 24,
+      "why": "how Islam views people of other faiths"
+    },
+    {
+      "article": 28,
+      "why": "slavery and war captives"
+    },
+    {
+      "article": 92,
+      "why": "the limits placed on fighting"
+    },
+    {
+      "article": 23,
+      "why": "those whom the message never reached"
+    },
+    {
+      "article": 29,
+      "why": "What does Islam say about racism?"
+    },
+    {
+      "article": 135,
+      "why": "Does Islam allow Muslims to lie to non-Muslims?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "M. A. Draz, *The Moral World of the Qur'an*",
+      "ar": "محمد عبد الله دراز، *دستور الأخلاق في القرآن*",
+      "url": "",
+      "source": "draz-dustur"
+    },
+    {
+      "en": "Ibn al-Qayyim, *Ahkam Ahl al-Dhimma*",
+      "ar": "ابن القيم، *أحكام أهل الذمة*",
+      "url": "",
+      "source": "ibn-qayyim-ahkam-dhimma"
+    }
+  ]
+}

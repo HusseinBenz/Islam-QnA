@@ -1,0 +1,10 @@
+{
+  "id": 157,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, response", "problem": "157-o3 is listed as handled and includes the fighter being called the best of people and the highest ranks in al-Bukhari. The response admits the Qur'an's incentives, but only says of the hadith that courage is praised and rewarded, and reports 2782 as placing two deeds above jihad.", "fix": "Add one clause admitting that al-Bukhari also gives high ranks and great praise to fighters, and that in 2782 jihad comes next after prayer and kindness to parents, if the evidence records it that way.", "small": true},
+    {"part": "warrant", "problem": "'Someone who holds a young man to the report of seventy-two' is unclear English. 'Holds to' suggests binding him, not offering him the promise.", "fix": "Write 'Someone who presses the report of seventy-two on a young man'.", "small": true},
+    {"part": "qualifier, second paragraph", "problem": "'The promise also spurred' follows sentences about the number and the hur, so it can be read as the promise of seventy-two wives in particular. The evidence speaks of the promise of Paradise.", "fix": "Write 'The promise of Paradise also spurred'.", "small": true}
+  ]
+}

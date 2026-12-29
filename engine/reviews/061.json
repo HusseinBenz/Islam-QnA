@@ -1,0 +1,10 @@
+{
+  "id": 61,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3", "problem": "'On either account, natural causes exist and act only through Him' sits badly with the Ash'ari account just given, in which fire is not the agent and God creates the burning.", "fix": "Say 'On either account, whatever happens through natural causes depends on Him.'", "small": true},
+    {"part": "pillar 3", "problem": "The Ghazali quotation and Ibn Rushd's objection appear without the point that, for the Ash'aris, events are not random but joined by God's prior decree.", "fix": "Add one clause after the quotation: the events are not random, since God's decree joins them.", "small": true},
+    {"part": "inoculation response", "problem": "'What that answers is how the universe evolves' is a little narrower than the quotation above it, where Carroll also says, roughly, that the universe itself needs no external cause.", "fix": "Acknowledge that Carroll extends the point to the universe itself, then say that this still does not explain why there is a lawful reality.", "small": true}
+  ]
+}

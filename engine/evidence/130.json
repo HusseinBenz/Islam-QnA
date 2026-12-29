@@ -1,0 +1,508 @@
+{
+  "id": 130,
+  "question": "Did Muhammad ﷺ think he was possessed when revelation first came?",
+  "question_ar": "هل ظن النبي محمد ﷺ أن به مسًّا عند بدء الوحي؟",
+  "opposing_view": {
+    "claim": "Muhammad did not know what had seized him in the cave. He was terrified that he was possessed or had become an ecstatic poet, which is not what one would expect of a clear commission from God.",
+    "fair_concern": "A person who hears a voice or sees a figure may be ill or mistaken, and a sensible person wants to know how anyone, the recipient included, could tell the difference.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 40–43",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 40–43",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "130-a2"
+    ]
+  },
+  "items": [
+    {
+      "id": "130-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The most authentic account records that Muhammad came home from the first revelation shaken and told Khadija he feared for himself; the wording does not say what he feared.",
+      "quote": "I fear that something may happen to me.",
+      "quote_ar": "لَقَدْ خَشِيتُ عَلَى نَفْسِي",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3",
+          "ar": "صحيح البخاري 3",
+          "url": "",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 160",
+          "ar": "صحيح مسلم 160",
+          "url": "",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Narrated by Aisha. The same report says his heart was trembling and he asked to be covered until the fear left him. It does not use the words 'possessed' or 'mad'. Commentators differ on what he feared: a commentary on the Musnad reports that Ibn Hajar listed twelve views and thought death from the intensity of the terror the likeliest, rejecting madness. That is one commentator's reading, and e2 has to be weighed against it.",
+      "checked": "lookup.py, bukhari:3 and muslim:160; https://hadithprophet.com/hadith-7292.html (Ibn Hajar's views)"
+    },
+    {
+      "id": "130-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report in Musnad Ahmad does have him say that he feared madness (junun, popularly tied to the jinn), and Khadija answer that God would not do that to him.",
+      "quote": "I see a light and hear a voice, and I fear that there is madness in me.",
+      "quote_ar": "إني أرى ضوءا، وأسمع صوتا، وإني أخشى أن يكون بي جنن",
+      "cite": [
+        {
+          "en": "Musnad Ahmad 2845",
+          "ar": "مسند أحمد 2845",
+          "url": "https://en.tohed.com/hadith/musnad-ahmad/2845",
+          "source": "ahmad-musnad"
+        }
+      ],
+      "note": "The English is a plain rendering of the Arabic. Grading: the Dar al-Salam edition calls the chain sound; another published commentary says it meets Muslim's standard but that it is disputed whether it is connected to Ibn Abbas or stops at the successor Ammar ibn Abi Ammar (mursal), since the narrator Hammad was unsure. Al-Sindi notes that it seems to precede the angel's first visit. In the same report Waraqa replies that if he is truthful this is a Namus like that of Moses.",
+      "checked": "https://en.tohed.com/hadith/musnad-ahmad/2845 ; https://hadithprophet.com/hadith-7292.html"
+    },
+    {
+      "id": "130-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Khadija answered the fear by reasoning from his character: God would not disgrace a man who kept family ties and helped the weak.",
+      "quote": "Never! By Allah, Allah will never disgrace you. You keep good relations with your kith and kin, help the poor and the destitute, serve your guests generously and assist the deserving calamity-afflicted ones.",
+      "quote_ar": "كَلاَّ وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3",
+          "ar": "صحيح البخاري 3",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Other narrations of the same hadith add that he spoke the truth (Bukhari 4953, Muslim 160). This is a wife's reassurance from known conduct, not a proof by itself.",
+      "checked": "lookup.py, bukhari:3, bukhari:4953, muslim:160"
+    },
+    {
+      "id": "130-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Waraqa, an old Christian who knew scripture, identified the visitor with the one sent to Moses and warned of something unwelcome: that Muhammad's people would drive him out.",
+      "quote": "This is the same one who keeps the secrets (angel Gabriel) whom Allah had sent to Moses.",
+      "quote_ar": "هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3",
+          "ar": "صحيح البخاري 3",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The same hadith says Waraqa had become Christian before Islam, wrote from the Gospel, was old and blind, promised strong support if he lived, and died soon afterwards, after which revelation paused. Muhammad asked in surprise whether they would drive him out.",
+      "checked": "lookup.py, bukhari:3"
+    },
+    {
+      "id": "130-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "After a pause he saw the same angel again, in the open between heaven and earth; he was again frightened, and the verses ordering him to arise and warn followed.",
+      "quote": "While I was walking, all of a sudden I heard a voice from the sky. I looked up and saw the same angel who had visited me at the cave of Hira' sitting on a chair between the sky and the earth. I got afraid of him",
+      "quote_ar": "فَإِذَا الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالأَرْضِ، فَرُعِبْتُ مِنْهُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4",
+          "ar": "صحيح البخاري 4",
+          "url": "",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 161",
+          "ar": "صحيح مسلم 161",
+          "url": "",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 74:1-5",
+          "ar": "المدثر: 1-5",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Narrated by Jabir. It shows that the fear was of an overwhelming sight, and that what followed was a public task.",
+      "checked": "lookup.py, bukhari:4, muslim:161, quran 74:1-5"
+    },
+    {
+      "id": "130-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself says he had not expected to receive scripture and had not known what it was, which fits a man taken by surprise and not one who had sought the role.",
+      "quote": "And you were not expecting that the Book would be conveyed to you, but [it is] a mercy from your Lord.",
+      "quote_ar": "وَمَا كُنتَ تَرْجُو أَن يُلْقَىٰ إِلَيْكَ الْكِتَابُ إِلَّا رَحْمَةً مِّن رَّبِّكَ",
+      "cite": [
+        {
+          "en": "Quran 28:86",
+          "ar": "القصص: 86",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 42:52",
+          "ar": "الشورى: 52",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "42:52: 'You did not know what is the Book or [what is] faith'.",
+      "checked": "lookup.py, quran 28:86 42:52"
+    },
+    {
+      "id": "130-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an rejects the charge of madness directly and repeatedly, and invites his hearers, who knew him, to think it over in pairs or alone.",
+      "quote": "You are not, [O Muḥammad], by the favor of your Lord, a madman.",
+      "quote_ar": "مَا أَنتَ بِنِعْمَةِ رَبِّكَ بِمَجْنُونٍ",
+      "cite": [
+        {
+          "en": "Quran 68:2",
+          "ar": "القلم: 2",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 81:22-23",
+          "ar": "التكوير: 22-23",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 34:46",
+          "ar": "سبأ: 46",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "34:46: 'stand for Allāh, [seeking truth] in pairs and individually, and then give thought.' This shows what the Qur'an claims and how it asks to be tested. It will not by itself satisfy someone who does not accept the Qur'an.",
+      "checked": "lookup.py, quran 68:2 81:22-23 34:46"
+    },
+    {
+      "id": "130-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse 'if you are in doubt' is a conditional, and ten verses later the same form of words is addressed to people in general about his religion.",
+      "quote": "So if you are in doubt, [O Muḥammad], about that which We have revealed to you, then ask those who have been reading the Scripture before you. The truth has certainly come to you from your Lord, so never be among the doubters.",
+      "quote_ar": "فَإِن كُنتَ فِي شَكٍّ مِّمَّا أَنزَلْنَا إِلَيْكَ فَاسْأَلِ الَّذِينَ يَقْرَءُونَ الْكِتَابَ مِن قَبْلِكَ",
+      "cite": [
+        {
+          "en": "Quran 10:94",
+          "ar": "يونس: 94",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 10:104",
+          "ar": "يونس: 104",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "10:104: 'Say, [O Muḥammad], \"O people, if you are in doubt as to my religion - then I do not worship those which you worship besides Allāh'. The verse addresses the Prophet in the singular. A conditional does not state that the condition is met. It was revealed in a chapter of the Meccan period's disputes; do not build on the dating.",
+      "checked": "lookup.py, quran 10:94-95 10:104"
+    },
+    {
+      "id": "130-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Muslims themselves preserved, in their most trusted books, that the Prophet was frightened and needed reassurance; a record made only to impress would have little reason to keep this, and it does not look like the behaviour of a man who had planned the role. This speaks to the honesty of the account and of the man, not by itself to the source of the voice.",
+      "cite": []
+    },
+    {
+      "id": "130-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Waraqa cannot account for what followed: by the Sahih account he died soon after the first meeting, while revelation resumed and continued, and the Qur'an that followed rejects central Christian doctrines such as the divinity of Christ, the Trinity and the crucifixion.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3",
+          "ar": "صحيح البخاري 3",
+          "url": "",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 4:157",
+          "ar": "النساء: 157",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 5:72-73",
+          "ar": "المائدة: 72-73",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "This answers the idea that Waraqa was the source. It does not show that his encouragement had no effect.",
+      "checked": "lookup.py, bukhari:3, quran 4:157 5:72-73"
+    },
+    {
+      "id": "130-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report graded authentic has the Prophet forbid insulting Waraqa because he had seen for him a garden or two in Paradise.",
+      "quote": "Do not revile Waraqa, for I have seen that he has a garden or two gardens.",
+      "quote_ar": "لا تسبوا ورقة، فإني رأيت له جنة أو جنتين",
+      "cite": [
+        {
+          "en": "al-Albani, *al-Silsila al-Sahiha* 405",
+          "ar": "الألباني، *السلسلة الصحيحة* 405",
+          "url": "https://surahquran.com/Hadith-76264.html",
+          "source": ""
+        }
+      ],
+      "note": "Narrated from Aisha. The English is a plain rendering. Graded sound by al-Busiri and al-Albani; Ibn Kathir is reported to have judged the chain good but to have thought the version without a Companion (mursal) more likely.",
+      "checked": "https://surahquran.com/Hadith-76264.html ; web search results on al-Silsila al-Sahiha 405"
+    },
+    {
+      "id": "130-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The passage about intending to throw himself from mountains is in Sahih al-Bukhari, but it is introduced with 'as it has reached us', which scholars including Ibn Hajar take to be al-Zuhri's own unconnected report and not part of Aisha's narration.",
+      "quote": "the Prophet (ﷺ) became so sad as we have heard that he intended several times to throw himself from the tops of high mountains",
+      "quote_ar": "حَتَّى حَزِنَ النَّبِيُّ صلى الله عليه وسلم فِيمَا بَلَغَنَا حُزْنًا غَدَا مِنْهُ مِرَارًا كَىْ يَتَرَدَّى مِنْ رُءُوسِ شَوَاهِقِ الْجِبَالِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6982",
+          "ar": "صحيح البخاري 6982",
+          "url": "",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Ibn Hajar, *Fath al-Bari*, vol. 12, p. 376",
+          "ar": "ابن حجر، *فتح الباري*، 12/376",
+          "url": "https://shamela.ws/book/894/7607",
+          "source": "ibn-hajar-fath"
+        }
+      ],
+      "note": "The same story of the first revelation in Bukhari 3 and 4953 and Muslim 160 does not contain the passage. A mursal report of this kind is classed as weak. Say that it is printed in Bukhari; do not say Bukhari has nothing of the kind.",
+      "checked": "lookup.py, bukhari:6982, bukhari:3, bukhari:4953, muslim:160; https://shamela.ws/book/894/7607 (Hatim al-Awni citing Fath al-Bari 12/376)"
+    },
+    {
+      "id": "130-e13",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Ibn Ishaq's narrative of the beginning of revelation, which the critic cites for 'poet or possessed', comes from a successor's account and not from the connected hadith of the Sahih collections.",
+      "cite": [
+        {
+          "en": "Ibn Hisham, *al-Sira al-Nabawiyya*, the beginning of revelation",
+          "ar": "ابن هشام، *السيرة النبوية*، مبتدأ الوحي",
+          "url": "https://hadithunlocked.com/ibnhisham/9/4",
+          "source": "ibn-hisham-sira"
+        },
+        {
+          "en": "al-Tabari, *Tarikh al-Rusul wa-l-Muluk*, the beginning of revelation",
+          "ar": "الطبري، *تاريخ الرسل والملوك*، مبتدأ الوحي",
+          "url": "",
+          "source": "tabari-tarikh"
+        }
+      ],
+      "note": "Weak as proof: Ibn Ishaq transmits it through Wahb ibn Kaysan from the telling of Ubayd ibn Umayr, who was not a witness, so the chain is mursal. Al-Tabari's Tarikh preserves Ibn Ishaq's narrative with both the words about a poet or a madman and, right after the first vision, the intention to throw himself from the mountain. The passage of Ibn Hisham's text checked here does not contain those words; the critic's page reference is to the English translation of Ibn Ishaq. Do not say the words are absent from all versions of Ibn Ishaq.",
+      "checked": "https://hadithunlocked.com/ibnhisham/9/4 ; https://almawaqif.ir/%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A9-%D8%A5%D9%86%D8%AA%D8%AD%D8%A7%D8%B1-%D9%86%D8%A8%D9%8A-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%84%D9%81%D9%8A%D9%86/ (quotes al-Tabari's text and chain) ; https://idlbi.net/articles/3aqaedasha3erahibntaimiah (mursal)"
+    },
+    {
+      "id": "130-e14",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "The story of Khadija uncovering herself to find out whether the visitor was an angel reaches us with a gap in its chain.",
+      "quote_ar": "فَوَاَللَّهِ إنَّهُ لَمَلَكٌ وَمَا هَذَا بِشَيْطَانٍ",
+      "cite": [
+        {
+          "en": "Ibn Hisham, *al-Sira al-Nabawiyya*, Khadija's testing of the revelation",
+          "ar": "ابن هشام، *السيرة النبوية*، امتحان خديجة برهان الوحي",
+          "url": "https://hadithunlocked.com/ibnhisham/9/7",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "Weak: Ibn Ishaq has it from Ismail ibn Abi Hakim, who says he 'was told on Khadija's authority', naming no one between them. A second route, through Abd Allah ibn al-Hasan from his mother Fatima bint al-Husayn, who was born long after Khadija died, is also disconnected. It is in neither Sahih al-Bukhari nor Sahih Muslim's account of the event.",
+      "checked": "https://hadithunlocked.com/ibnhisham/9/7 ; web search result on the same passage (second route)"
+    },
+    {
+      "id": "130-e15",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "The report that the angel Israfil attended the Prophet before Gabriel is a successor's statement that early specialists did not accept.",
+      "cite": [
+        {
+          "en": "Ibn Sa'd, *al-Tabaqat al-Kubra*, vol. 1",
+          "ar": "ابن سعد، *الطبقات الكبرى*، ج 1",
+          "url": "https://shamela.ws/book/146/207",
+          "source": "ibn-sad-tabaqat"
+        }
+      ],
+      "note": "Weak: it is al-Sha'bi's statement, not the Prophet's (some judge the chain up to al-Sha'bi sound). Ibn Sa'd records that al-Waqidi said the people of knowledge in his town did not know of it and held that only Gabriel was attached to him.",
+      "checked": "https://shamela.ws/book/146/207 ; web search results on al-Sha'bi's report in Ahmad's Tarikh and Ibn Sa'd"
+    }
+  ],
+  "objections": [
+    {
+      "id": "130-o1",
+      "objection": "The sources even name a different angel, Israfil, as coming first, and report 'poet or possessed'. A clear commission would not leave such confusion.",
+      "answer": "The Israfil report is a later authority's statement that early specialists rejected, and the Sahih accounts name the one angel. 'Poet or possessed' comes from a sira narrative that is not a connected report. The fear itself does not rest on these: the Sahih has 'I feared for myself', and a report in Musnad Ahmad has a fear of madness. That should be admitted openly. It was a first reaction to an experience he had not expected, not his settled judgement.",
+      "evidence": [
+        "130-e2",
+        "130-e13",
+        "130-e15",
+        "130-e6"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "130-o2",
+      "objection": "He repeatedly went up mountains meaning to throw himself off, after the first vision and during pauses in revelation. This points to mental instability or deep doubt about his own experience.",
+      "answer": "The text is in Sahih al-Bukhari, so it cannot be dismissed as an invention of critics. But it is not Aisha's connected narration: it is marked 'as it has reached us', from al-Zuhri, and Ibn Hajar says so; other versions of the hadith lack it. It cannot carry a diagnosis. What is sound is that he grieved when revelation paused (Bukhari 4953) and was frightened by what he saw.",
+      "evidence": [
+        "130-e12",
+        "130-e1",
+        "130-e13"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 42, 44–45",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 42, 44–45",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "130-a4"
+      ]
+    },
+    {
+      "id": "130-o3",
+      "objection": "The test that decided between angel and devil was Khadija uncovering herself with him on her lap. That is a poor criterion for revelation, and it feeds the insistence on veiling.",
+      "answer": "The story has a broken chain and is not in the Sahih accounts, so neither the Prophet's claim nor any ruling rests on it. In the authentic account Khadija argues from his character and takes him to someone who knew scripture, and the Qur'an asks its hearers to think about the man and his message.",
+      "evidence": [
+        "130-e14",
+        "130-e3",
+        "130-e4",
+        "130-e7"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 43–44",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 43–44",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "130-a1"
+      ]
+    },
+    {
+      "id": "130-o4",
+      "objection": "His belief that he was a prophet came from others. Khadija and her Christian cousin Waraqa persuaded him, and without them there might have been no Islam.",
+      "answer": "It is true that both reassured him and that the Sahih says so. But the experience came before their interpretation of it, Waraqa died soon after, and the angel returned when Muhammad was alone and gave him the command to warn. The later message contradicts core Christian teaching. What would have happened without them cannot be known.",
+      "evidence": [
+        "130-e3",
+        "130-e4",
+        "130-e5",
+        "130-e10",
+        "130-e6"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 38–39, 42–44",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 38–39, 42–44",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "130-a5"
+      ]
+    },
+    {
+      "id": "130-o5",
+      "objection": "That Waraqa confirmed him and became a Muslim is doubtful: hadith says nothing of his conversion or death, some hold that he rejected Muhammad, and some even deny he was a Christian.",
+      "answer": "Sahih al-Bukhari says plainly that Waraqa had become a Christian, that he identified the angel with the one sent to Moses, that he promised support, and that he died soon afterwards. That contradicts rejection. A further report graded authentic speaks of his place in Paradise. The Sahihs do not narrate a formal declaration of Islam, and that much can be granted.",
+      "evidence": [
+        "130-e4",
+        "130-e11"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 53",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 53",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "130-a3"
+      ]
+    },
+    {
+      "id": "130-o6",
+      "objection": "The Qur'an tells him to ask Jews and Christians if he doubts what is revealed to him, so he had doubts and leaned on their scriptures to confirm his message.",
+      "answer": "The verse is conditional and does not report that he doubted; the same chapter uses the same form for people who doubt his religion. It does point to earlier scripture as a witness, as 13:43 does, and the Qur'an openly claims agreement with the earlier revelation. That is an appeal to a check others could make, while the verse states that the truth has already come to him from God.",
+      "evidence": [
+        "130-e8"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 51",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 51",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Quran 13:43",
+          "ar": "الرعد: 43",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "allegations": [
+        "130-a6"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "130-q1",
+      "text": "He was frightened, and the answer must not say he never feared or wondered about himself. Sahih al-Bukhari has 'I fear that something may happen to me', and a report in Musnad Ahmad, whose connection to a Companion is debated, has him fear madness.",
+      "must_keep": true
+    },
+    {
+      "id": "130-q2",
+      "text": "The passage about the mountains is printed in Sahih al-Bukhari (6982). The reply is that it is al-Zuhri's unconnected addition, not that it does not exist.",
+      "must_keep": true
+    },
+    {
+      "id": "130-q3",
+      "text": "Khadija and Waraqa did reassure him, and the authentic account says so.",
+      "must_keep": true
+    },
+    {
+      "id": "130-q4",
+      "text": "The record of fear and the Qur'an's denial of madness speak to his honesty and to what Islam claims. They do not on their own prove that the voice was from God; that case rests on wider evidence.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 19,
+      "why": "the wider case for his prophethood"
+    },
+    {
+      "article": 16,
+      "why": "whether he wrote the Qur'an himself"
+    },
+    {
+      "article": 74,
+      "why": "what his conduct says about his claim"
+    },
+    {
+      "article": 127,
+      "why": "Did Muhammad ﷺ recite the \"Satanic verses\"?"
+    }
+  ],
+  "further_reading": []
+}

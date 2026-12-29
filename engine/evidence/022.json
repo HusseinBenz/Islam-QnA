@@ -1,0 +1,418 @@
+{
+  "id": 22,
+  "question": "What does Islam say about Jesus?",
+  "question_ar": "ماذا يقول الإسلام عن المسيح عيسى عليه السلام؟",
+  "opposing_view": {
+    "claim": "Islam honours a Jesus of its own: it denies that he is the Son of God and that he was crucified, the two things at the centre of Christian faith, and expects him to return on the side of Islam against Christianity.",
+    "fair_concern": "A person's faith should be described as it is, and warm words about a shared figure should not be used to hide a deep disagreement."
+  },
+  "items": [
+    {
+      "id": "022-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Believing in Jesus as God's servant and messenger is part of being a Muslim, and Muslims may make no distinction by rejecting any of the prophets.",
+      "quote": "and what was given to Moses and Jesus and what was given to the prophets from their Lord. We make no distinction between any of them",
+      "quote_ar": "وما أوتي موسى وعيسى وما أوتي النبيون من ربهم لا نفرق بين أحد منهم",
+      "cite": [
+        {
+          "en": "Quran 2:136",
+          "ar": "البقرة: 136"
+        },
+        {
+          "en": "Sahih al-Bukhari 3435",
+          "ar": "صحيح البخاري 3435",
+          "url": "https://sunnah.com/bukhari:3435",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3443",
+          "ar": "صحيح البخاري 3443",
+          "url": "https://sunnah.com/bukhari:3443",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 3435 puts 'Jesus is Allah's Slave and His Apostle' into the testimony that leads to Paradise. In Bukhari 3443 the Prophet calls himself the nearest of all people to Jesus and says the prophets' religion is one.",
+      "checked": "lookup.py, quran 2:136, bukhari:3435 and bukhari:3443"
+    },
+    {
+      "id": "022-e2",
+      "kind": "quran",
+      "strength": "background",
+      "claim": "Jesus is named in the Qur'an some twenty-five times; Mary is the only woman it mentions by name, and its nineteenth chapter is called after her.",
+      "cite": []
+    },
+    {
+      "id": "022-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says Mary was chosen above the women of the worlds and bore Jesus though no man had touched her, calls him the Messiah, God's word and a spirit from Him, and reports his healing and raising of the dead by God's permission and his speaking in the cradle.",
+      "cite": [
+        {
+          "en": "Quran 3:42",
+          "ar": "آل عمران: 42"
+        },
+        {
+          "en": "Quran 3:45–47",
+          "ar": "آل عمران: 45–47"
+        },
+        {
+          "en": "Quran 3:49",
+          "ar": "آل عمران: 49"
+        },
+        {
+          "en": "Quran 4:171",
+          "ar": "النساء: 171"
+        },
+        {
+          "en": "Quran 19:29–33",
+          "ar": "مريم: 29–33"
+        }
+      ],
+      "note": "4:171 gives these titles in a verse that also tells the People of the Scripture not to say 'Three' and denies that God has a son.",
+      "checked": "lookup.py, quran 3:42, 3:45-47, 3:49, 4:171 and 19:29-33"
+    },
+    {
+      "id": "022-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an holds Jesus to be a human messenger: he and his mother ate food, and Ibn Kathir explains that they needed it and were servants like other people, not gods.",
+      "quote": "The Messiah, son of Mary, was no more than a messenger; other messengers had passed away before him. And his mother was a woman of truth. They both used to eat food.",
+      "quote_ar": "ما المسيح ابن مريم إلا رسول قد خلت من قبله الرسل وأمه صديقة كانا يأكلان الطعام",
+      "cite": [
+        {
+          "en": "Quran 5:75",
+          "ar": "المائدة: 75"
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on Quran 5:75",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير المائدة: 75",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "checked": "lookup.py, quran 5:75; https://api.quran.com/api/v4/tafsirs/14/by_ayah/5:75"
+    },
+    {
+      "id": "022-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A miraculous birth does not make Jesus divine: Adam had neither father nor mother and was created by God's word.",
+      "quote": "The example of Jesus before Allah is like that of Adam. He created him from dust, then said to him, 'Be', and he was.",
+      "quote_ar": "إن مثل عيسى عند الله كمثل آدم خلقه من تراب ثم قال له كن فيكون",
+      "cite": [
+        {
+          "en": "Quran 3:59",
+          "ar": "آل عمران: 59"
+        }
+      ],
+      "checked": "lookup.py, quran 3:59"
+    },
+    {
+      "id": "022-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Qur'an the first thing Jesus says of himself, speaking from the cradle, is that he is God's servant and prophet.",
+      "quote": "He said: I am the servant of Allah. He has given me the Scripture and made me a prophet.",
+      "quote_ar": "قال إني عبد الله آتاني الكتاب وجعلني نبيا",
+      "cite": [
+        {
+          "en": "Quran 19:30",
+          "ar": "مريم: 30"
+        }
+      ],
+      "checked": "lookup.py, quran 19:30"
+    },
+    {
+      "id": "022-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an states that Jesus was not killed or crucified, though it was made to appear so, and that God raised him to Himself.",
+      "cite": [
+        {
+          "en": "Quran 4:157–158",
+          "ar": "النساء: 157–158"
+        }
+      ],
+      "note": "This goes against Christian belief and the judgement of historians. The answer on the crucifixion (159) treats it in full.",
+      "checked": "lookup.py, quran 4:157-158"
+    },
+    {
+      "id": "022-e8",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Words attributed to Jesus in the Gospels affirm that the Lord is one, that God alone is good, call the Father 'the only true God' and 'my God', and show him praying face to the ground.",
+      "quote": "I am ascending to my Father and your Father, to my God and your God",
+      "quote_ar": "إني أصعد إلى أبي وأبيكم وإلهي وإلهكم",
+      "cite": [
+        {
+          "en": "Mark 12:29",
+          "ar": "مرقس 12: 29"
+        },
+        {
+          "en": "Mark 10:18",
+          "ar": "مرقس 10: 18"
+        },
+        {
+          "en": "John 17:3",
+          "ar": "يوحنا 17: 3"
+        },
+        {
+          "en": "John 20:17",
+          "ar": "يوحنا 20: 17"
+        },
+        {
+          "en": "Matthew 26:39",
+          "ar": "متى 26: 39"
+        }
+      ],
+      "note": "Christians read these as spoken by the Son in his human life, within belief in one God. They support the Muslim picture but do not settle the question alone. Muslims still pray with their faces to the ground."
+    },
+    {
+      "id": "022-e9",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The Gospel of John also opens by saying the Word was God and became flesh, a text Christians read as affirming that Jesus is divine.",
+      "quote": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+      "cite": [
+        {
+          "en": "John 1:1, 14",
+          "ar": "يوحنا 1: 1، 14"
+        }
+      ],
+      "note": "World English Bible wording. It counts against reading e8 as the whole of what the Gospels say. Muslims do not take every Gospel statement as Jesus' own preserved words.",
+      "checked": "https://bible-api.com/john+1:1,14?translation=web"
+    },
+    {
+      "id": "022-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The verse that states the Trinity most plainly in older Bibles, 1 John 5:7, is absent from the earliest Greek manuscripts, and the doctrine was defined in church councils centuries after Jesus.",
+      "cite": [
+        {
+          "en": "Bart Ehrman, *Misquoting Jesus*, on 1 John 5:7",
+          "ar": "بارت إيرمان، *سوء اقتباس يسوع*، في الكلام على رسالة يوحنا الأولى 5: 7",
+          "source": "ehrman-misquoting"
+        }
+      ],
+      "note": "Christians argue for the doctrine from other passages, so the textual point shows only that this verse cannot support it."
+    },
+    {
+      "id": "022-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The early biography records that when Ja'far recited from the chapter of Mary to the Christian king of Abyssinia, the king wept and said that this and what Jesus brought came from one source.",
+      "quote_ar": "إن هذا والذي جاء به عيسى ليخرج من مشكاة واحدة",
+      "cite": [
+        {
+          "en": "Ibn Hisham, *al-Sira al-Nabawiyya*",
+          "ar": "ابن هشام، *السيرة النبوية*",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "A report from the sira literature (through Ibn Ishaq), not from al-Bukhari or Muslim. It shows how the first Muslims presented Jesus to a Christian; it does not show that Christians in general agree."
+    },
+    {
+      "id": "022-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet foretold that the son of Mary will return before the end of time as a just judge, break the cross, kill the pig and end the jizya, amid such wealth that no one will take it.",
+      "quote": "son of Mary (Jesus) will shortly descend amongst you people (Muslims) as a just ruler and will break the Cross and kill the pig and abolish the Jizya",
+      "quote_ar": "أَنْ يَنْزِلَ فِيكُمُ ابْنُ مَرْيَمَ حَكَمًا مُقْسِطًا فَيَكْسِرَ الصَّلِيبَ، وَيَقْتُلَ الْخِنْزِيرَ، وَيَضَعَ الْجِزْيَةَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2222",
+          "ar": "صحيح البخاري 2222",
+          "url": "https://sunnah.com/bukhari:2222",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3448",
+          "ar": "صحيح البخاري 3448",
+          "url": "https://sunnah.com/bukhari:3448",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 155",
+          "ar": "صحيح مسلم 155",
+          "url": "https://sunnah.com/muslim:155",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "A narration in Muslim 155 adds that spite, hatred and envy will disappear. In Bukhari 3448 Abu Huraira links the report to Quran 4:159.",
+      "checked": "lookup.py, bukhari:2222, bukhari:3448 and muslim:155"
+    },
+    {
+      "id": "022-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "At Jesus' return no religion but Islam will remain: one narration says he will fight people for Islam, and Ibn Kathir explains that ending the jizya means he will no longer accept it from anyone, only Islam.",
+      "quote": "He will fight the people for the cause of Islam. He will break the cross, kill swine, and abolish jizyah. Allah will perish all religions except Islam.",
+      "quote_ar": "فيقاتل الناس على الإسلام",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4324",
+          "ar": "سنن أبي داود 4324",
+          "url": "https://sunnah.com/abudawud:4324",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on Quran 4:159",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير النساء: 159",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Abu Dawud 4324 is graded sahih by al-Albani. Ahmad's narration of the same hadith, quoted by Ibn Kathir, says he 'calls people to Islam' where this one says he fights. Ibn Kathir's gloss is 'only Islam or the sword'. This supports the critic on the fact.",
+      "checked": "lookup.py, abudawud:4324; https://api.quran.com/api/v4/tafsirs/14/by_ayah/4:159"
+    },
+    {
+      "id": "022-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The change belongs to Jesus himself and to that time: Ibn Kathir says the Prophet's words authorise it for him then, when people's doubts are removed by Jesus' own presence and they follow him.",
+      "quote_ar": "وهذا إخبار من النبي صلى الله عليه وسلم بذلك ، وتقرير وتشريع وتسويغ له على ذلك في ذلك الزمان ، حيث تنزاح عللهم ، وترتفع شبههم من أنفسهم",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on Quran 4:159",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير النساء: 159",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "That it gives Muslims no licence before then is the plain consequence of a ruling tied to his descent; Ibn Kathir does not discuss present-day politics here.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/4:159"
+    },
+    {
+      "id": "022-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Until then Muslims are bound by present rules: no compulsion in religion, justice and kindness to those who do not fight them, and a grave warning against killing anyone under treaty.",
+      "quote": "There shall be no compulsion in [acceptance of] the religion.",
+      "quote_ar": "لا إكراه في الدين",
+      "cite": [
+        {
+          "en": "Quran 2:256",
+          "ar": "البقرة: 256"
+        },
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        },
+        {
+          "en": "Quran 5:48",
+          "ar": "المائدة: 48"
+        },
+        {
+          "en": "Sahih al-Bukhari 3166",
+          "ar": "صحيح البخاري 3166",
+          "url": "https://sunnah.com/bukhari:3166",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "5:48 speaks of differing communities and says God will inform them, when they return to Him, about what they differed over.",
+      "checked": "lookup.py, quran 2:256, 60:8, 5:48 and bukhari:3166"
+    }
+  ],
+  "objections": [
+    {
+      "id": "022-o1",
+      "objection": "Islam's final hope is not living side by side. Jesus will come back to break the cross, kill the pigs, abolish the jizya, rule by the Qur'an and leave no religion but Islam, so the protection given to Christians and Jews is only for the time being.",
+      "answer": "The reports say this, and they are authentic. The classical reading, stated by Ibn Kathir, is that Jesus will then accept nothing but Islam, and one narration speaks of fighting for it. Islam does expect its truth to prevail at the end of history, and the protected status is not a theory of permanent religious equality. What does not follow is that the protection is a truce Muslims may drop. The act is assigned to Jesus, at a time marked by his own return, which no ruler or movement can bring about or stand in for. Until then the duties of no compulsion, justice and keeping covenants bind Muslims.",
+      "evidence": [
+        "022-e12",
+        "022-e13",
+        "022-e14",
+        "022-e15"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 179–180",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 179–180",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "022-a1"
+      ]
+    },
+    {
+      "id": "022-o2",
+      "objection": "A man born of a virgin, who raised the dead and is called God's word and a spirit from Him, is plainly more than a prophet, on the Qur'an's own account.",
+      "answer": "The Qur'an gives him these honours and draws the line in the same places. The miracles are by God's permission. A birth without a father does not make him divine, since Adam had no father or mother. He ate food and called himself God's servant. 'Word' and 'spirit' stand beside a plain denial that God has a son.",
+      "evidence": [
+        "022-e3",
+        "022-e4",
+        "022-e5",
+        "022-e6"
+      ]
+    },
+    {
+      "id": "022-o3",
+      "objection": "Muslims pick the Gospel verses that suit them and pass over those where Jesus is called God.",
+      "answer": "The verses quoted are real and show Jesus praying to God and calling Him his God. But John also says the Word was God, and Christians read all these together. The quotations show that the Muslim picture has a footing in the Gospels; they do not by themselves prove it, and Muslims' reason for holding it is the Qur'an.",
+      "evidence": [
+        "022-e8",
+        "022-e9",
+        "022-e10"
+      ]
+    },
+    {
+      "id": "022-o4",
+      "objection": "You cannot claim to honour Jesus while denying the crucifixion, the best-attested event of his life and the heart of his mission as Christians understand it.",
+      "answer": "The disagreement is real and should not be softened. The Qur'an denies that he was killed or crucified and says God raised him. Islam honours him as a messenger rescued by God, not as a saviour who died for sins. The historical question is taken up in the answer on the crucifixion.",
+      "evidence": [
+        "022-e7"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "022-q1",
+      "text": "Honouring Jesus does not close the gap: Islam denies that he is God or God's Son and denies that he was crucified, which are central to Christian faith.",
+      "must_keep": true
+    },
+    {
+      "id": "022-q2",
+      "text": "The Gospel sayings quoted are read differently by Christians, and the same Gospels contain passages, such as the opening of John, that they read as affirming his divinity.",
+      "must_keep": true
+    },
+    {
+      "id": "022-q3",
+      "text": "The missing words of 1 John 5:7 show only that this verse cannot carry the doctrine of the Trinity; they do not by themselves disprove it.",
+      "must_keep": true
+    },
+    {
+      "id": "022-q4",
+      "text": "The authentic reports of Jesus' return say that only Islam will then remain and the jizya will no longer be accepted; this is what Muslims expect of the end, and it should not be explained away.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 159,
+      "why": "why the Qur'an says Jesus was not crucified"
+    },
+    {
+      "article": 158,
+      "why": "the Qur'an on the Trinity and Mary"
+    },
+    {
+      "article": 146,
+      "why": "Was Allah originally a pagan god?"
+    },
+    {
+      "article": 148,
+      "why": "Why does the Qur'an call Mary \"sister of Aaron\"?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Taymiyya, *al-Jawab al-Sahih li-man Baddala Din al-Masih*",
+      "ar": "ابن تيمية، *الجواب الصحيح لمن بدّل دين المسيح*",
+      "source": "ibn-taymiyya-jawab"
+    },
+    {
+      "en": "Bart Ehrman, *Misquoting Jesus*",
+      "ar": "بارت إيرمان، *سوء اقتباس يسوع*",
+      "source": "ehrman-misquoting"
+    }
+  ]
+}

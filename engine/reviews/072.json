@@ -1,0 +1,9 @@
+{
+  "id": 72,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier, second paragraph", "problem": "The note to 072-e8 says some quotations of the al-Jalalayn passage add that the flat reading is the view of the scholars of the religious law. The page stops at the clause about pillars of the religion. A critic who knows the longer wording could say the disagreement is made to look narrower than the commentary presents it. The wording is only reported second hand, so it must be given as such.", "fix": "Add: 'Some quotations of the passage add that this was the view of the scholars of the religious law.'", "small": true},
+    {"part": "pillar 2, 'An older way of reading them'", "problem": "Only al-Razi is reading the spreading verses. Ibn Hazm and Ibn Taymiyya, as recorded here, speak about the shape of the earth, Ibn Hazm with Quran 39:5.", "fix": "Open the Ibn Hazm paragraph with a few words such as 'On the shape itself,'.", "small": true}
+  ]
+}

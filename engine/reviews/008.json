@@ -1,0 +1,10 @@
+{
+  "id": 8,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, response, second paragraph", "problem": "The hadith of those taken out of Hell is offered as a limit on the warning, but the page does not say that the person described may be a sinner. A reader may miss that it answers the 'few decades of wrongdoing' half of the objection.", "fix": "Open the sentence with 'A believer punished for sins is not kept there for ever:' and then give the hadith as it stands.", "small": true},
+    {"part": "qualifier, second paragraph", "problem": "After 'Nor is mercy automatic', only repentance and the unforgiven sin are named. The evidence also records that God forgives lesser sins for whom He wills (4:48), so a reader could think repentance is the only route.", "fix": "After the 4:48 sentence add 'while lesser sins He forgives for whom He wills'.", "small": true},
+    {"part": "pillar 1, lead", "problem": "'A wait that cannot be undone' is unclear: what cannot be undone is the passage, with no way back.", "fix": "Write 'First, a wait with no way back'.", "small": true}
+  ]
+}

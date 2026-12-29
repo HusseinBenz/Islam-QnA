@@ -1,0 +1,283 @@
+{
+  "id": 121,
+  "question": "Can science answer every question about reality?",
+  "question_ar": "هل يجيب العلم التجريبي عن كل أسئلتنا حول الوجود؟",
+  "opposing_view": {
+    "claim": "Science is the only method that has reliably told us what is real, so a question it cannot settle, even in principle, has no knowable answer, and what religion offers in its place is not knowledge.",
+    "fair_concern": "Claims about reality should be testable and open to correction, and nobody should be asked to accept something merely because an authority says it or because science has not yet explained it."
+  },
+  "items": [
+    {
+      "id": "121-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The claim that science is the only route to knowledge, called scientism, is not itself a scientific finding: no experiment shows that only experiments yield knowledge, so by its own standard it would have to be rejected.",
+      "quote": "That claim cannot itself be established by science.",
+      "quote_ar": "هذه الدعوى نفسها لا يمكن أن يثبتها العلم.",
+      "cite": [],
+      "note": "This applies to the strict form of the claim. See the qualifiers for the modest form."
+    },
+    {
+      "id": "121-e2",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya argues that any proof reached by inquiry must end in necessary, innate premises, since knowledge that always rested on earlier inquiry could never begin.",
+      "quote": "A demonstration by which knowledge is gained through inquiry must end in necessary, innate premises.",
+      "quote_ar": "البرهان الذي ينال بالنظر فيه العلم لا بد أن ينتهي إلى مقدمات ضرورية فطرية",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, Dar' Ta'arud al-'Aql wa-l-Naql, vol. 3, p. 309",
+          "ar": "ابن تيمية، درء تعارض العقل والنقل، ج 3، ص 309",
+          "url": "https://shamela.ws/book/21506/1109",
+          "source": "ibn-taymiyya-dar"
+        }
+      ],
+      "note": "English quote is a translation from the Arabic. He is writing about theological proofs, not laboratory science; applying it to say experiment presupposes such first principles is the original's use of him.",
+      "checked": "https://shamela.ws/book/21506/1109"
+    },
+    {
+      "id": "121-e3",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Science proceeds on a prior trust that nature follows stable laws waiting to be found; that order is presupposed by the method, not produced by it, and the existence of laws itself asks for explanation.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, Encyclopedia of Responses to Arab Atheists, PDF pp. 177–178, 190",
+          "ar": "هيثم طلعت علي سرور، موسوعة الرد على الملحدين العرب، ص 177–178، 190 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "Do not add that scientific progress proves there is no chance: statistical laws are lawful too.",
+      "checked": "lead in the brief, Surur PDF pp. 177–178, 190"
+    },
+    {
+      "id": "121-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an invites investigation of the world, and repeatedly points to the heavens, the earth, living things and the human body as signs worth studying.",
+      "quote": "Say: Travel through the land and observe how He began creation",
+      "quote_ar": "قُلْ سِيرُوا فِي الْأَرْضِ فَانظُرُوا كَيْفَ بَدَأَ الْخَلْقَ",
+      "cite": [
+        {
+          "en": "Quran 29:20",
+          "ar": "العنكبوت: 20"
+        }
+      ],
+      "note": "An invitation to look and reflect. It should not be presented as a statement of modern scientific method."
+    },
+    {
+      "id": "121-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "For centuries Muslim scholars were among the world's leading scientists, and in Islamic civilisation the study of nature was often understood as a religious act.",
+      "cite": [
+        {
+          "en": "Jim Al-Khalili, The House of Wisdom",
+          "ar": "جيم الخليلي، بيت الحكمة",
+          "source": "alkhalili-house"
+        }
+      ],
+      "note": "Al-Khalili's book supports the scientific achievement. The point about religious motive is the original's."
+    },
+    {
+      "id": "121-e6",
+      "kind": "history",
+      "strength": "background",
+      "claim": "The story of an eternal war between science and religion grew largely out of European disputes such as the trial of Galileo in 1633, and historians of science now regard even that narrative as oversimplified; it is not a template for every religion.",
+      "cite": [],
+      "note": "The original names no historian."
+    },
+    {
+      "id": "121-e7",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Stephen Hawking and Leonard Mlodinow argue that a law such as gravity lets the universe create itself from nothing, and present this as the reason there is something rather than nothing.",
+      "quote": "Because there is a law such as gravity, the universe can and will create itself from nothing.",
+      "quote_ar": "لأن هناك قانونًا كالجاذبية، فإن الكون يستطيع أن يخلق نفسه من لا شيء، وسيفعل",
+      "cite": [
+        {
+          "en": "Stephen Hawking and Leonard Mlodinow, The Grand Design (2010), ch. 8",
+          "ar": "ستيفن هوكينغ وليونارد ملوديناو، التصميم العظيم (2010)، الفصل الثامن"
+        }
+      ],
+      "note": "The next sentence reads 'Spontaneous creation is the reason there is something rather than nothing, why the universe exists, why we exist.' So the authors do claim to answer the why question; meet that claim, do not say they ignored it.",
+      "checked": "https://www.nbcnews.com/science/cosmic-log/hawking-says-gods-not-needed-so-flna6C10403849"
+    },
+    {
+      "id": "121-e8",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A law of gravity is not nothing, and it presupposes something for gravity to act on, so even if the model is correct the question why those laws and that reality exist remains.",
+      "quote": "\"Something governed by laws\" is not \"nothing.\"",
+      "quote_ar": "و«شيء تحكمه قوانين» ليس «لا شيء».",
+      "cite": []
+    },
+    {
+      "id": "121-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A causal explanation and a purpose answer different questions and do not exclude each other: a person climbs a mountain because muscles burn food and also because he wants the view.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, Encyclopedia of Responses to Arab Atheists, PDF p. 188",
+          "ar": "هيثم طلعت علي سرور، موسوعة الرد على الملحدين العرب، ص 188 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "Shows that finding a mechanism does not remove purpose. It does not by itself show that the universe has one.",
+      "checked": "lead in the brief, Surur PDF p. 188"
+    },
+    {
+      "id": "121-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Some real questions are reasoned about and not settled by experiment, such as why there is something rather than nothing, why the universe is intelligible, whether cruelty for its own sake is wrong and what a human life is for; an experiment can report what happens but not by itself what ought to happen.",
+      "cite": [],
+      "note": "Some philosophers argue that science can inform or even ground ethics. That argument is itself philosophical, which is the point."
+    },
+    {
+      "id": "121-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Much that sensible people hold cannot be demonstrated in a laboratory, such as that there is an outer world, that other minds exist and that the future will resemble the past, so demanding such proof for every belief sets a standard nobody lives by.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, Encyclopedia of Responses to Arab Atheists, PDF pp. 185–186",
+          "ar": "هيثم طلعت علي سرور، موسوعة الرد على الملحدين العرب، ص 185–186 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "This removes a bad standard. It does not prove that God exists, and it does not make every unproven belief reasonable.",
+      "checked": "lead in the brief, Surur PDF pp. 185–186"
+    },
+    {
+      "id": "121-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A scientist's expertise gives great weight to a claim within that science; a wider conclusion about God, meaning or morality has to be examined on its own reasoning, whoever draws it, by separating observation, model and conclusion.",
+      "cite": [],
+      "note": "The same test applies to religious writers who draw large conclusions from science."
+    }
+  ],
+  "objections": [
+    {
+      "id": "121-o1",
+      "objection": "Science has an unmatched record; questions once handed to religion have been explained, and there is no reason to think the rest will not be.",
+      "answer": "The record is real and should be granted. It is a record of explaining events within nature by laws and causes. A forecast that the same method will settle why there are laws at all, or what is right, is not itself an experimental result; it needs an argument. And explaining how something happens does not by itself show that nothing lies behind it.",
+      "evidence": [
+        "121-e3",
+        "121-e9",
+        "121-e10"
+      ]
+    },
+    {
+      "id": "121-o2",
+      "objection": "The self-refutation charge hits a straw man: a thoughtful naturalist only says that science, with the logic and mathematics it uses, is our most reliable guide to what exists.",
+      "answer": "Fair: that modest view does not refute itself, and much of it about the study of nature can be accepted. But once reasoning such as logic is admitted as a source, arguments about why anything exists or what is right cannot be dismissed just for not being experiments. They have to be judged as arguments.",
+      "evidence": [
+        "121-e1",
+        "121-e2",
+        "121-e11"
+      ]
+    },
+    {
+      "id": "121-o3",
+      "objection": "Physics does now answer why there is something rather than nothing: Hawking showed that the laws let a universe arise by itself.",
+      "answer": "Hawking and Mlodinow do claim this. The 'nothing' in the sentence still includes a law such as gravity and whatever it applies to, so the step from the model to 'from nothing' adds a premise the physics does not supply. That is a criticism of the conclusion drawn, not of their physics.",
+      "evidence": [
+        "121-e7",
+        "121-e8",
+        "121-e12"
+      ]
+    },
+    {
+      "id": "121-o4",
+      "objection": "Even if science has limits, that shows nothing about God; religion is just filling the gap with a claim nobody can check.",
+      "answer": "The first half is right. A limit of science leaves a question open; it does not decide it. Muslims hold that reason and revelation together address these questions, and that claim must be examined on its merits, as scientism is. The case does not need a gap in the physics: a known mechanism and a purpose behind it are not rivals.",
+      "evidence": [
+        "121-e9",
+        "121-e2",
+        "121-e4"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "121-q1",
+      "text": "Experiments test claims about the observable world extraordinarily well; nothing here disputes a scientific finding.",
+      "must_keep": true
+    },
+    {
+      "id": "121-q2",
+      "text": "That science cannot answer a question does not show that religion's answer is true; the claim that reason and revelation address these questions has to be examined on its merits.",
+      "must_keep": true
+    },
+    {
+      "id": "121-q3",
+      "text": "The self-refutation argument answers the strict claim that only science gives knowledge, not the modest view that science is the most reliable way to study nature.",
+      "must_keep": true
+    },
+    {
+      "id": "121-q4",
+      "text": "The reply to Hawking and Mlodinow concerns the move to 'from nothing', even granting that their model is correct.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 18,
+      "why": "Muslim scholars and science"
+    },
+    {
+      "article": 45,
+      "why": "the sources of knowledge"
+    },
+    {
+      "article": 61,
+      "why": "the laws of nature"
+    },
+    {
+      "article": 122,
+      "why": "claims that science and Islam conflict"
+    },
+    {
+      "article": 126,
+      "why": "quantum physics and a creator"
+    },
+    {
+      "article": 149,
+      "why": "Is religion just an opium for the suffering?"
+    },
+    {
+      "article": 150,
+      "why": "Is there any reason to believe we have a soul?"
+    },
+    {
+      "article": 174,
+      "why": "If God exists, why can we not see Him?"
+    },
+    {
+      "article": 175,
+      "why": "Can there be morality without God?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Jim Al-Khalili, *The House of Wisdom* (*Pathfinders*)",
+      "ar": "جيم الخليلي، *بيت الحكمة*",
+      "source": "alkhalili-house"
+    },
+    {
+      "en": "Sami 'Ameri, *Al-'Ilmawiyya*, and his lecture *Al-'Ilmawiyya: 'Ard wa-Naqd*",
+      "ar": "سامي عامري، *العلموية*، ومحاضرته *العلموية: عرض ونقد*"
+    },
+    {
+      "en": "Sultan al-'Umayri, the section on scientism in his doctoral dissertation",
+      "ar": "سلطان العميري، مبحث العلموية في أطروحته للدكتوراه"
+    },
+    {
+      "en": "Abdullah al-'Ujayri, *Milishiya al-Ilhad*, 2nd ed., pp. 141 ff.",
+      "ar": "عبد الله العجيري، *ميليشيا الإلحاد*، ط2، ص 141 وما بعدها"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": 124,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 124-o2", "problem": "The last sentence, 'The charge about such laws elsewhere is not dealt with here', points to a charge the page never states. The claim above it does not mention Islamophobia, so a reader cannot tell what is being left out and may think the page is declining to discuss blasphemy laws.", "fix": "Replace it with: 'The critic also says that the charge of Islamophobia stands in for such laws elsewhere; this answer does not take that up.' Or delete the sentence.", "small": true},
+    {"part": "more, 124-o2", "problem": "The claim says many Muslim states have blasphemy laws and the reply answers that several do, although the page's own Pew figure is 18 of 20 countries in the Middle East and North Africa. It reads as a quiet downgrade.", "fix": "In this reply, write 'and many Muslim states do punish blasphemy'.", "small": true},
+    {"part": "more, 124-o5", "problem": "The evidence says the men expelled had been mocking the Muslims and their religion. The reply keeps only 'mocking the worshippers', which drops the part that bears on speech about the faith.", "fix": "Write 'men said to be mocking the worshippers and their religion'.", "small": true},
+    {"part": "pillar 2, second paragraph", "problem": "'His stated reason' follows sentences about Ibn Ubayy and Umar, so 'His' is unclear for a moment.", "fix": "Write 'The reason the Prophet gave was how it would look'.", "small": true}
+  ]
+}

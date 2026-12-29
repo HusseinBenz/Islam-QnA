@@ -1,0 +1,9 @@
+{
+  "id": 174,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation response, paragraphs 1 and 2", "problem": "The reply grants that God could remove all doubt and then gives the test and 6:158, but never says in words that He holds such proof back on purpose, which is the centre of the answer to 174-o1. The reader has to supply the link, and 'Belief that begins only under those signs does not count' only repeats the sentence before it.", "fix": "Replace the repeated sentence with the link, marked as a reading of the passages together (see the note on 174-e5), for example: 'Read together, these suggest that He holds such proof back on purpose while the test lasts.' Keep the admission that this does not by itself explain why God does not make His existence plain.", "small": true},
+    {"part": "inoculation response, third paragraph", "problem": "'Theologians differ on what reason alone requires' does not say requires of whom or of what, so a general reader will not see that the dispute is about whether someone no revelation reached must still recognise God.", "fix": "Write 'though theologians differ on whether reason alone obliges them to recognise God'.", "small": true}
+  ]
+}

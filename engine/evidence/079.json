@@ -1,0 +1,527 @@
+{
+  "id": 79,
+  "question": "What kinds of evidence are there for Muhammad's reported miracles?",
+  "question_ar": "ما الأدلة على المعجزات المروية عن محمد؟",
+  "opposing_view": {
+    "claim": "Muhammad worked no miracle: when challenged he pointed to the Quran instead, the wonder stories in the hadith books are later reports that cannot be trusted, and in any case a lawful universe leaves no room for miracles.",
+    "fair_concern": "Extraordinary claims should not be accepted just because a community repeats them. They need reliable witnesses, and awkward passages should be faced rather than passed over.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "079-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "When the Meccans asked for signs, the Quran answered that signs are with God, that the Prophet is a warner, and that the recited Book should be enough for them.",
+      "quote": "Is it not sufficient for them that We have sent down to you the Book which is recited to them?",
+      "quote_ar": "أَوَلَمْ يَكْفِهِمْ أَنَّا أَنزَلْنَا عَلَيْكَ الْكِتَابَ يُتْلَىٰ عَلَيْهِمْ",
+      "cite": [
+        {
+          "en": "Quran 29:50-51",
+          "ar": "العنكبوت: 50-51",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "29:50: 'The signs are only with Allāh, and I am only a clear warner.' The Quran's central sign is the Quran itself.",
+      "checked": "lookup.py, quran 29:50-51"
+    },
+    {
+      "id": "079-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet himself said that earlier prophets were given signs and that what he in particular was given was revelation.",
+      "quote": "Every Prophet was given miracles because of which people believed, but what I have been given, is Divine Inspiration which Allah has revealed to me.",
+      "quote_ar": "مَا مِنَ الأَنْبِيَاءِ نَبِيٌّ إِلاَّ أُعْطِيَ مَا مِثْلُهُ آمَنَ عَلَيْهِ الْبَشَرُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4981",
+          "ar": "صحيح البخاري 4981",
+          "url": "https://sunnah.com/bukhari:4981",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Also Sahih Muslim 152. It marks the Quran as the main sign. It does not say there were no others.",
+      "checked": "lookup.py, bukhari:4981 and muslim:152"
+    },
+    {
+      "id": "079-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Two Companions, Jabir and Ibn Umar, report that the palm trunk the Prophet used to preach beside cried out when he moved to a pulpit, and quietened when he came to it.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3584",
+          "ar": "صحيح البخاري 3584",
+          "url": "https://sunnah.com/bukhari:3584",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3583",
+          "ar": "صحيح البخاري 3583",
+          "url": "https://sunnah.com/bukhari:3583",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Jabir (3584): the trunk cried like a child. Ibn Umar (3583): he went to it and passed his hand over it. A Friday sermon is a public setting. The original adds that there are other routes.",
+      "checked": "lookup.py, bukhari:3584 and bukhari:3583"
+    },
+    {
+      "id": "079-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Water flowing from between the Prophet's fingers is reported by more than one Companion: Jabir, of the day of al-Hudaybiya with about fifteen hundred people, and Ibn Mas'ud, who says he saw it on a journey.",
+      "quote": "I saw the water flowing from among the fingers of Allah's Messenger",
+      "quote_ar": "فَلَقَدْ رَأَيْتُ الْمَاءَ يَنْبُعُ مِنْ بَيْنِ أَصَابِعِ رَسُولِ اللَّهِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3576",
+          "ar": "صحيح البخاري 3576",
+          "url": "https://sunnah.com/bukhari:3576",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3579",
+          "ar": "صحيح البخاري 3579",
+          "url": "https://sunnah.com/bukhari:3579",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The quoted words are Ibn Mas'ud's (3579). The two reports may describe different occasions; do not present them as two witnesses to one event.",
+      "checked": "lookup.py, bukhari:3576 and bukhari:3579"
+    },
+    {
+      "id": "079-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Food sufficing for many is reported by Jabir, who was the host during the digging of the trench, and by Anas, of a separate meal with Abu Talha.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4101",
+          "ar": "صحيح البخاري 4101",
+          "url": "https://sunnah.com/bukhari:4101",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3578",
+          "ar": "صحيح البخاري 3578",
+          "url": "https://sunnah.com/bukhari:3578",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "In 4101 the emigrants and helpers ate their fill from a small kid and barley, and food was left over. These are two different occasions.",
+      "checked": "lookup.py, bukhari:4101 and bukhari:3578"
+    },
+    {
+      "id": "079-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Jabir describes the Prophet seeking privacy in an open valley, and two trees coming together to screen him, then returning to their places.",
+      "cite": [
+        {
+          "en": "Sahih Muslim 3012",
+          "ar": "صحيح مسلم 3012",
+          "url": "https://sunnah.com/muslim:3012",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Taken as the original gives it; lookup.py does not return this number. A single Companion's report."
+    },
+    {
+      "id": "079-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The splitting of the moon is mentioned in the Quran and reported by Companions, among them Ibn Mas'ud, who says he was with the Prophet at Mina when it happened.",
+      "quote": "The Hour has drawn near, and the moon has split",
+      "quote_ar": "اقْتَرَبَتِ السَّاعَةُ وَانشَقَّ الْقَمَرُ",
+      "cite": [
+        {
+          "en": "Quran 54:1-2",
+          "ar": "القمر: 1-2",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 3637",
+          "ar": "صحيح البخاري 3637",
+          "url": "https://sunnah.com/bukhari:3637",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3636",
+          "ar": "صحيح البخاري 3636",
+          "url": "https://sunnah.com/bukhari:3636",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2800",
+          "ar": "صحيح مسلم 2800",
+          "url": "https://sunnah.com/muslim:2800",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Anas (3637) says the Meccans asked for a sign and were shown it, but Anas was a ten-year-old when the Prophet later came to Medina (Bukhari 5166), so he was not the eyewitness; lean on Ibn Mas'ud (Muslim 2800; Bukhari 3636) for that.",
+      "checked": "lookup.py, quran 54:1-2, bukhari:3637, bukhari:3636, bukhari:5166 and muslim:2800"
+    },
+    {
+      "id": "079-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran says its opponents did see signs and dismissed them as magic.",
+      "quote": "And if they see a sign [i.e., miracle], they turn away and say, \"Passing magic.\"",
+      "quote_ar": "وَإِن يَرَوْا آيَةً يُعْرِضُوا وَيَقُولُوا سِحْرٌ مُّسْتَمِرٌّ",
+      "cite": [
+        {
+          "en": "Quran 54:2",
+          "ar": "القمر: 2",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 37:14-15",
+          "ar": "الصافات: 14-15",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "This is the Quran's own account of its opponents, so it answers the claim about what the Quran records; it is not outside confirmation.",
+      "checked": "lookup.py, quran 54:2 and 37:14-15"
+    },
+    {
+      "id": "079-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "These are historical claims passed on by testimony, to be tested like any report: were the transmitters reliable, does the chain reach an eyewitness, are the chains independent, and do the versions agree on the core event?",
+      "cite": [],
+      "note": "The reports vary in strength: some are recorded by al-Bukhari and Muslim through several Companions, others are weaker."
+    },
+    {
+      "id": "079-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "If many independent reports of different events from different Companions share one core, that extraordinary signs occurred at the Prophet's hands, the common core is much better supported than any single report; hadith scholars call this mass transmission in meaning (tawatur ma'nawi).",
+      "cite": [],
+      "note": "The force depends on the reports really being independent; a large count of anecdotes that go back to one source would not do it. The original's comparison: a general's courage is known from many accounts of different battles, though no single anecdote proves it."
+    },
+    {
+      "id": "079-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran openly records that specific wonders the Meccans demanded, such as a gushing spring, a house of gold, an ascent to heaven or an angel, were not produced, and gives reasons.",
+      "quote": "And nothing has prevented Us from sending signs [i.e., miracles] except that the former peoples denied them.",
+      "quote_ar": "وَمَا مَنَعَنَا أَن نُّرْسِلَ بِالْآيَاتِ إِلَّا أَن كَذَّبَ بِهَا الْأَوَّلُونَ",
+      "cite": [
+        {
+          "en": "Quran 17:59",
+          "ar": "الإسراء: 59",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 17:90-93",
+          "ar": "الإسراء: 90-93",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 6:8-9",
+          "ar": "الأنعام: 8-9",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "17:93 answers the list of demands: 'Exalted is my Lord! Was I ever but a human messenger?' 6:8-9 on the angel: had one been sent down the matter would have been decided with no reprieve, and an angel messenger would have had to appear as a man.",
+      "checked": "lookup.py, quran 17:59, 17:90-93 and 6:8-10"
+    },
+    {
+      "id": "079-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Quran signs are not at the Prophet's command: God is able to send one, and a demanded sign would not by itself make the unwilling believe.",
+      "quote": "Indeed, Allāh is Able to send down a sign, but most of them do not know.",
+      "quote_ar": "إِنَّ اللَّهَ قَادِرٌ عَلَىٰ أَن يُنَزِّلَ آيَةً وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ",
+      "cite": [
+        {
+          "en": "Quran 6:37",
+          "ar": "الأنعام: 37",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 6:35",
+          "ar": "الأنعام: 35",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 6:109-111",
+          "ar": "الأنعام: 109-111",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "6:35 addresses the Prophet's distress at their rejection and tells him that he cannot fetch a sign on his own from the earth or the sky.",
+      "checked": "lookup.py, quran 6:35, 6:37 and 6:109-111"
+    },
+    {
+      "id": "079-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report graded sound says the Quraysh asked for al-Safa to be turned to gold, and the Prophet, offered either that sign with severe punishment for anyone who then disbelieved or an open door of repentance and mercy, chose repentance and mercy.",
+      "cite": [
+        {
+          "en": "Musnad Ahmad 2166",
+          "ar": "مسند أحمد 2166",
+          "url": "https://www.abuaminaelias.com/dailyhadithonline/2018/02/05/rather-bab-tawbah-rahmah/",
+          "source": ""
+        }
+      ],
+      "note": "Ibn Abbas; graded sahih by Shu'ayb al-Arna'ut. It confirms that this sign was not given, and states why.",
+      "checked": "https://www.abuaminaelias.com/dailyhadithonline/2018/02/05/rather-bab-tawbah-rahmah/"
+    },
+    {
+      "id": "079-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran distinguishes a prophet's sign from stage magic: the magicians' ropes only seemed to move, while the experts in that craft, on seeing Moses' staff, fell down in belief.",
+      "quote": "What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is.",
+      "quote_ar": "إِنَّمَا صَنَعُوا كَيْدُ سَاحِرٍ ۖ وَلَا يُفْلِحُ السَّاحِرُ حَيْثُ أَتَىٰ",
+      "cite": [
+        {
+          "en": "Quran 20:66-70",
+          "ar": "طه: 66-70",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 7:116",
+          "ar": "الأعراف: 116",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "This shows how the Quran itself understands the difference. It is not independent proof that the event happened.",
+      "checked": "lookup.py, quran 20:66-70 and 7:116"
+    },
+    {
+      "id": "079-e15",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Natural laws describe how things go when nothing from outside intervenes; if God exists and made that order, an act of God within it is not ruled out by the laws themselves, so certainty that miracles cannot happen is a philosophical position and not a historical finding.",
+      "cite": [
+        {
+          "en": "Stanford Encyclopedia of Philosophy, \"Miracles\"",
+          "ar": "موسوعة ستانفورد للفلسفة، مادة \"Miracles\"",
+          "url": "https://plato.stanford.edu/entries/miracles/",
+          "source": ""
+        }
+      ],
+      "note": "The entry reports the view (Mackie) that laws describe how the world runs when not interfered with; it also records philosophers who argue miracles are impossible. If God exists and sends prophets, signs confirming a prophet are what we might expect. This shows possibility only, not that any report is true.",
+      "checked": "https://plato.stanford.edu/entries/miracles/"
+    },
+    {
+      "id": "079-e16",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "David Hume argued that testimony cannot establish a miracle unless its being false would be more miraculous than the event; philosophers have replied that this overstates the case and that enough independent witnesses can, in principle, outweigh the improbability.",
+      "cite": [
+        {
+          "en": "Stanford Encyclopedia of Philosophy, \"Miracles\"",
+          "ar": "موسوعة ستانفورد للفلسفة، مادة \"Miracles\"",
+          "url": "https://plato.stanford.edu/entries/miracles/",
+          "source": ""
+        }
+      ],
+      "note": "The dispute is open. The replies named there include Price and Babbage; the independence of witnesses is itself challenged. Hume also argued that rival religions' miracle reports count against one another.",
+      "checked": "https://plato.stanford.edu/entries/miracles/"
+    }
+  ],
+  "objections": [
+    {
+      "id": "079-o1",
+      "objection": "When his own people asked for a sign, such as gold mountains or a visible angel, Muhammad produced none. He gave reasons for not doing so and said the Quran should be enough.",
+      "answer": "Part of this is true and should be said: the Quran itself records that those demanded wonders were not produced, and it puts the Book forward as the answer. It gives reasons: signs are with God and not at the Prophet's command, earlier peoples denied the signs they demanded, and, in a sound report, he chose an open door of repentance over a sign followed by punishment. What does not follow is that no sign at all was claimed: the Quran speaks of signs dismissed as magic and of the moon splitting, and the hadith books report others.",
+      "evidence": [
+        "079-e11",
+        "079-e12",
+        "079-e13",
+        "079-e1",
+        "079-e2",
+        "079-e7",
+        "079-e8"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 74–75",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 74–75",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "079-a1"
+      ]
+    },
+    {
+      "id": "079-o2",
+      "objection": "Miracles cannot happen: they break the laws of nature, science has no room for them, and stories such as an ant warning its fellows about Solomon's army are fables.",
+      "answer": "Science describes the regular course of nature; it does not by itself show that nothing can act on that course. Whether miracles are possible turns mainly on whether God exists, and then whether a particular report is good enough. The ant of Solomon (27:18) is a Quranic narrative about an earlier prophet: a Muslim accepts it on the Quran's authority, and it cannot be checked by historians, so it should not be offered as proof to a doubter, nor confirmed by appeals to science.",
+      "evidence": [
+        "079-e15"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 129",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 129 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 252",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 252 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 130",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 130 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "079-a3",
+        "079-a4"
+      ]
+    },
+    {
+      "id": "079-o3",
+      "objection": "You argue for God from an unbroken lawful universe, then praise him for breaking it with stage tricks: an unburnt Abraham, a staff turned serpent, a parted sea.",
+      "answer": "A sign is only recognisable against a regular background, so belief in miracles assumes the order rather than denying it: an exception made by the author of the order is not chaos. The argument from order does not require that God can never act otherwise. As for trickery, the Quran draws the line itself between magic that only deceives the eye and a prophet's sign that the magicians recognised as something else.",
+      "evidence": [
+        "079-e15",
+        "079-e14"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 163–164",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 163–164 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "079-a2"
+      ]
+    },
+    {
+      "id": "079-o4",
+      "objection": "Testimony can never be enough for a miracle: error or invention is always more likely. Every religion has its wonder stories, and piling up anecdotes adds nothing.",
+      "answer": "This is Hume's argument in its strong form, and it is a serious one, but it is disputed: it can be pushed so far that no amount of independent testimony could ever count. The fair test is the one applied to each report: reliable transmitters, a chain to an eyewitness, independent routes. Convergence helps only where the routes really are independent. Rival claims call for the same test, not for rejecting all testimony in advance. It does not compel someone who doubts that God exists.",
+      "evidence": [
+        "079-e16",
+        "079-e9",
+        "079-e10"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "079-o5",
+      "objection": "The Quran presents itself as the sign. The trunk, the water and the feasts appear only in books written down generations later, when admirers were enlarging their Prophet.",
+      "answer": "It is true that the Quran does not mention the trunk, the water, the food or the trees, and that al-Bukhari and Muslim compiled in the ninth century. But they give named chains back to Companions, some of whom say they saw the event, and several events come through more than one Companion. The reports are not equal: weak ones exist in larger collections, and each must be weighed on its own.",
+      "evidence": [
+        "079-e3",
+        "079-e4",
+        "079-e5",
+        "079-e9"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "079-o6",
+      "objection": "If the moon had really split, people across the world would have seen and recorded it.",
+      "answer": "This is a fair difficulty, and no outside record is offered here. The support is the Quranic verse and Companion reports, including one from a man who says he was there. It should be presented as something believed on that testimony, not as confirmed by astronomy.",
+      "evidence": [
+        "079-e7",
+        "079-e8"
+      ],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "079-q1",
+      "text": "The reports are not all of one strength: some are in al-Bukhari and Muslim through several Companions, others are weaker.",
+      "must_keep": true
+    },
+    {
+      "id": "079-q2",
+      "text": "The Quran records that certain wonders the Meccans demanded were not produced, and presents the Quran itself as the central sign.",
+      "must_keep": true
+    },
+    {
+      "id": "079-q3",
+      "text": "Of the events listed, the Quran mentions the splitting of the moon; the trunk, water, food and trees rest on the hadith collections, and no record from outside Muslim transmission is offered for any of them.",
+      "must_keep": true
+    },
+    {
+      "id": "079-q4",
+      "text": "The reports do not stand alone or compel belief: someone certain that miracles are impossible will reject them, and they are best weighed with the other evidence in a cumulative case.",
+      "must_keep": true
+    },
+    {
+      "id": "079-q5",
+      "text": "Anas, who reports the request for a sign before the moon split, was too young and far away to have seen it himself.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 101,
+      "why": "how hadith reports are assessed"
+    },
+    {
+      "article": 58,
+      "why": "the arguments that God exists"
+    },
+    {
+      "article": 75,
+      "why": "the Quran and its challenge"
+    },
+    {
+      "article": 74,
+      "why": "the Prophet's character"
+    },
+    {
+      "article": 78,
+      "why": "his teachings"
+    },
+    {
+      "article": 76,
+      "why": "fulfilled prophecies"
+    },
+    {
+      "article": 161,
+      "why": "Was there a mosque in Jerusalem at the time of the Night Journey?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Al-Bayhaqi, *Dala'il al-Nubuwwa* (The Signs of Prophethood)",
+      "ar": "البيهقي، *دلائل النبوة*",
+      "url": "",
+      "source": "bayhaqi-dalail"
+    },
+    {
+      "en": "Ibn Taymiyya, *Al-Jawab al-Sahih li-man Baddala Din al-Masih*, the section on the signs of prophethood",
+      "ar": "ابن تيمية، *الجواب الصحيح لمن بدّل دين المسيح*، فصل دلائل النبوة",
+      "url": "",
+      "source": "ibn-taymiyya-jawab"
+    }
+  ]
+}

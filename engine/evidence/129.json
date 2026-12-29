@@ -1,0 +1,464 @@
+{
+  "id": 129,
+  "question": "Why did Muhammad ﷺ marry Zaynab, who had been Zayd's wife?",
+  "question_ar": "لماذا تزوج النبي محمد ﷺ زينب بعد أن كانت زوجة زيد؟",
+  "opposing_view": {
+    "claim": "Muhammad came to desire Zaynab, the wife of his adopted son, her husband divorced her when he sensed it, and a revelation then gave her to the Prophet, rebuked him for hesitating and removed the adoption bond that stood in the way.",
+    "fair_concern": "A leader who claims to speak for God should not be able to use that claim to get what he wants, least of all a woman from a man who depends on him, and children's ties to the people who raise them should be protected.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 59–61, 67, 69–71",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 59–61، 67، 69–71",
+        "url": "",
+        "source": "spencer-truth"
+      },
+      {
+        "en": "Quran 33:37",
+        "ar": "الأحزاب: 37"
+      }
+    ],
+    "allegations": [
+      "129-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "129-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an records that the Prophet told Zayd to keep his wife, that he concealed something God would disclose and feared what people would say, and that the marriage to him was meant to end any guilt over marrying the former wives of adopted sons.",
+      "quote": "And [remember, O Muḥammad], when you said to the one on whom Allāh bestowed favor and you bestowed favor, \"Keep your wife and fear Allāh,\" while you concealed within yourself that which Allāh is to disclose. And you feared the people, while Allāh has more right that you fear Him. So when Zayd had no longer any need for her, We married her to you in order that there not be upon the believers any discomfort [i.e., guilt] concerning the wives of their claimed [i.e., adopted] sons when they no longer have need of them.",
+      "quote_ar": "وَإِذْ تَقُولُ لِلَّذِي أَنْعَمَ اللَّهُ عَلَيْهِ وَأَنْعَمْتَ عَلَيْهِ أَمْسِكْ عَلَيْكَ زَوْجَكَ وَاتَّقِ اللَّهَ وَتُخْفِي فِي نَفْسِكَ مَا اللَّهُ مُبْدِيهِ وَتَخْشَى النَّاسَ وَاللَّهُ أَحَقُّ أَن تَخْشَاهُ ۖ فَلَمَّا قَضَىٰ زَيْدٌ مِّنْهَا وَطَرًا زَوَّجْنَاكَهَا لِكَيْ لَا يَكُونَ عَلَى الْمُؤْمِنِينَ حَرَجٌ فِي أَزْوَاجِ أَدْعِيَائِهِمْ إِذَا قَضَوْا مِنْهُنَّ وَطَرًا",
+      "cite": [
+        {
+          "en": "Quran 33:37",
+          "ar": "الأحزاب: 37",
+          "url": "https://quran.com/33/37"
+        }
+      ],
+      "note": "The next verse says there is no blame on the Prophet in what God has imposed on him, and 33:39 praises messengers who fear no one but God. The verse never says what was concealed, beyond that God would make it public; what God did make public in the verse is the marriage.",
+      "checked": "lookup.py, quran 33:37-39"
+    },
+    {
+      "id": "129-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an ended the custom of treating an adopted son as a son by blood and ordered that people be called by their own fathers' names, while keeping them as brothers in faith and dependants to be cared for.",
+      "quote": "Call them by [the names of] their fathers; it is more just in the sight of Allāh. But if you do not know their fathers - then they are [still] your brothers in religion and those entrusted to you.",
+      "quote_ar": "ادْعُوهُمْ لِآبَائِهِمْ هُوَ أَقْسَطُ عِندَ اللَّهِ ۚ فَإِن لَّمْ تَعْلَمُوا آبَاءَهُمْ فَإِخْوَانُكُمْ فِي الدِّينِ وَمَوَالِيكُمْ",
+      "cite": [
+        {
+          "en": "Quran 33:4-5",
+          "ar": "الأحزاب: 4-5",
+          "url": "https://quran.com/33/5"
+        },
+        {
+          "en": "Sahih al-Bukhari 4782",
+          "ar": "صحيح البخاري 4782",
+          "url": "https://sunnah.com/bukhari:4782",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Ibn Umar says they used to call Zayd 'Zayd son of Muhammad' until this verse came down. The Prophet had adopted him before his prophethood.",
+      "checked": "lookup.py, quran 33:4-5 and bukhari:4782"
+    },
+    {
+      "id": "129-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The marriage ban on a son's former wife is limited to sons of one's own body, and the Qur'an states that Muhammad was not the father of any of the men around him.",
+      "quote": "Muḥammad is not the father of [any] one of your men, but [he is] the Messenger of Allāh and seal [i.e., last] of the prophets.",
+      "quote_ar": "مَّا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ اللَّهِ وَخَاتَمَ النَّبِيِّينَ",
+      "cite": [
+        {
+          "en": "Quran 4:23",
+          "ar": "النساء: 23",
+          "url": "https://quran.com/4/23"
+        },
+        {
+          "en": "Quran 33:40",
+          "ar": "الأحزاب: 40",
+          "url": "https://quran.com/33/40"
+        }
+      ],
+      "note": "4:23 forbids 'the wives of your sons who are from your [own] loins'. Ibn Kathir reads that wording as setting adopted sons apart, adoption having been common among the Arabs.",
+      "checked": "lookup.py, quran 4:23 and 33:40; https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-ibn-kathir/33/37.json"
+    },
+    {
+      "id": "129-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In the authentic report, the trouble reaches the Prophet as Zayd's complaint, and the Prophet repeatedly tells him to keep his wife.",
+      "quote": "Zaid bin Haritha came to the Prophet (ﷺ) complaining about his wife. The Prophet (ﷺ) kept on saying (to him), \"Be afraid of Allah and keep your wife.\"",
+      "quote_ar": "جاء زيد بن حارثة يشكو فجعل النبي صلى الله عليه وسلم يقول اتق الله، وأمسك عليك زوجك",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7420",
+          "ar": "صحيح البخاري 7420",
+          "url": "https://sunnah.com/bukhari:7420",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3212",
+          "ar": "جامع الترمذي 3212",
+          "url": "https://sunnah.com/tirmidhi:3212",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Narrated by Anas. Tirmidhi's wording adds that Zayd was minded to divorce her and consulted the Prophet. Neither says anything about the Prophet seeing her beforehand.",
+      "checked": "lookup.py, bukhari:7420 and tirmidhi:3212"
+    },
+    {
+      "id": "129-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Aisha pointed to this very verse as proof that the Prophet hid nothing of the revelation, since it is one a man would most want to hide.",
+      "quote": "If Muhammad were to conceal anything which was sent to him, he would have certainly concealed this verse",
+      "quote_ar": "ولو كان محمد صلى الله عليه وسلم كاتما شيئا مما أنزل عليه لكتم هذه الآية",
+      "cite": [
+        {
+          "en": "Sahih Muslim 177",
+          "ar": "صحيح مسلم 177",
+          "url": "https://sunnah.com/muslim:177",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Anas's report in Bukhari 7420 carries the same remark from Aisha. A longer version in Tirmidhi 3207 is graded very weak; do not use its additions.",
+      "checked": "lookup.py, muslim:177, bukhari:7420 and tirmidhi:3207"
+    },
+    {
+      "id": "129-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The proposal came after Zaynab's waiting period had ended, Zayd himself carried it, and she would not answer until she had prayed for God's guidance.",
+      "quote": "She said: I do not do anything until I solicit the will of my Lord.",
+      "quote_ar": "ما أنا بصانعة شيئا حتى أوامر ربي",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1428",
+          "ar": "صحيح مسلم 1428",
+          "url": "https://sunnah.com/muslim:1428",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Zayd says he could not bring himself to look at her, out of awe that the Prophet had asked for her, and spoke with his back turned. Zaynab later took pride that God had given her in marriage (Bukhari 7420). The report shows what each did; it does not record Zayd's private feelings about the marriage.",
+      "checked": "lookup.py, muslim:1428, nasai:3251 and bukhari:7420"
+    },
+    {
+      "id": "129-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A long line of commentators holds that what the Prophet concealed was God's prior word to him that Zaynab would become his wife, and that he was reproached for holding back out of fear of talk.",
+      "quote_ar": "وَهَذَا الْقَوْلُ أَحْسَنُ مَا قِيلَ فِي تَأْوِيلِ هَذِهِ الْآيَةِ",
+      "cite": [
+        {
+          "en": "al-Qurtubi, *Tafsir*, on Quran 33:37",
+          "ar": "تفسير القرطبي، الأحزاب: 37",
+          "url": "",
+          "source": "qurtubi-tafsir"
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir*, on Quran 33:37",
+          "ar": "تفسير ابن كثير، الأحزاب: 37",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Al-Qurtubi ascribes this reading to al-Zuhri, Bakr ibn al-Ala and Abu Bakr ibn al-Arabi, and calls it the best thing said on the verse. It goes back to a report from Ali ibn al-Husayn, the Prophet's great-grandson; that report runs through Ali ibn Zayd ibn Jud'an, whom hadith critics generally regard as weak, so present it as the commentators' reading, not as a proven report.",
+      "checked": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafseer-al-qurtubi/33/37.json; https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-ibn-kathir/33/37.json"
+    },
+    {
+      "id": "129-e8",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The detailed stories in which the Prophet glimpses Zaynab and is taken with her rest on broken or weak chains, and Ibn Kathir left such reports out as unsound.",
+      "quote_ar": "أَحْبَبْنَا أن نضرب عَنْهَا صفَحا لِعَدَمِ صِحَّتِهَا فَلَا نُورِدُهَا",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on Quran 33:37",
+          "ar": "تفسير ابن كثير، الأحزاب: 37",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        },
+        {
+          "en": "Ibn Sa'd, *al-Tabaqat al-Kubra* 8/101",
+          "ar": "ابن سعد، الطبقات الكبرى 8/101",
+          "url": "",
+          "source": "ibn-sad-tabaqat"
+        }
+      ],
+      "note": "Chains: Ibn Sa'd's version comes through al-Waqidi, whom critics abandoned, from Abdullah ibn Amir al-Aslami, who is weak, from a man born long after the event. Ibn Zayd's version in al-Tabari's commentary has no chain back to any witness, and Ibn Zayd is himself weak. A version from Anas in Ahmad's Musnad has an added sighting of Zaynab from Mu'ammal ibn Ismail, a narrator of poor memory, and Ibn Kathir calls that report odd. The chain details come from a modern review of the routes, which finds all the sighting stories weak. Muqatil's version in al-Qurtubi has no chain. A Yaqeen Institute paper reports that W. M. Watt, *Muhammad at Medina*, pp. 282–83, also doubted the love-struck story; Watt was not read directly.",
+      "checked": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-ibn-kathir/33/37.json; https://mtafsir.net/threads/%D9%82%D8%B5%D8%A9-%D8%B2%D9%88%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%D8%B5%D9%84%D9%89-%D8%A7%D9%84%D9%84%D9%87-%D8%B9%D9%84%D9%8A%D9%87-%D9%88%D8%B3%D9%84%D9%85-%D9%85%D9%86-%D8%B2%D9%8A%D9%86%D8%A8-%D8%A8%D9%86%D8%AA-%D8%AC%D8%AD%D8%B4-%D9%88%D8%A7%D9%84%D8%B4%D8%A8%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AB%D8%A7%D8%B1%D8%A9-%D8%AD%D9%88%D9%84%D9%87%D8%A7.31427/latest; https://yaqeeninstitute.org/read/paper/the-prophets-marriage-to-zaynab-bint-jahsh"
+    },
+    {
+      "id": "129-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Other respected Muslim commentators, among them Qatada, Ibn Zayd, al-Tabari and the Jalalayn, did read the concealed thing as love for Zaynab or a wish that Zayd would leave her so that the Prophet could marry her.",
+      "quote_ar": "وتخفي في نفسك محبة فراقه إياها لتتزوجها إن هو فارقها",
+      "cite": [
+        {
+          "en": "al-Tabari, *Tafsir*, on Quran 33:37",
+          "ar": "تفسير الطبري، الأحزاب: 37",
+          "url": "",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Tafsir al-Jalalayn, on Quran 33:36-37",
+          "ar": "تفسير الجلالين، الأحزاب: 36-37",
+          "url": "",
+          "source": "jalalayn-tafsir"
+        }
+      ],
+      "note": "Al-Tabari introduces the sighting with 'as has been mentioned'. The Jalalayn say that some time after the wedding his eye fell on her, love for her entered his heart and dislike of her entered Zayd's. Al-Qurtubi names this group and then rejects the idea of infatuation as unfitting for a prophet. Even in al-Tabari's reading the Prophet tells Zayd to keep her.",
+      "checked": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-al-tabari/33/37.json; https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-al-jalalayn/33/36.json"
+    },
+    {
+      "id": "129-e10",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Zaynab was no stranger to the Prophet: she was the daughter of his paternal aunt Umayma, and it was he who had arranged her marriage to Zayd.",
+      "quote_ar": "وَكَانَ رَسُولُ اللَّهِ ﷺ قَدْ زَوّجه بِابْنَةِ عَمَّتِهِ زَيْنَبَ بِنْتِ جَحْشٍ",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on Quran 33:37",
+          "ar": "تفسير ابن كثير، الأحزاب: 37",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The argument that follows, that a man who had long known his cousin and could have married her himself is unlikely to have been suddenly struck by her, is an inference, not a report. It does not by itself rule out a later feeling.",
+      "checked": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-ibn-kathir/33/37.json"
+    },
+    {
+      "id": "129-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Losing the name 'son of Muhammad' did not end the bond: the Prophet later called Zayd among the people most beloved to him, defended his fitness to command and gave command to his son Usama.",
+      "quote": "By Allah, he (i.e. Zaid) deserved the leadership indeed, and he used to be one of the most beloved persons to me",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4469",
+          "ar": "صحيح البخاري 4469",
+          "url": "https://sunnah.com/bukhari:4469",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4251",
+          "ar": "صحيح البخاري 4251",
+          "url": "https://sunnah.com/bukhari:4251",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "In Bukhari 4251 the Prophet tells Zayd, 'You are our brother and our mawla.' Zayd is also the one Companion named in the Qur'an, in 33:37.",
+      "checked": "lookup.py, bukhari:4469 and bukhari:4251"
+    },
+    {
+      "id": "129-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The new rule was applied to other families as well: Abu Hudhayfa had adopted Salim just as the Prophet had adopted Zayd, and after the verse such people were called by their own fathers' names.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5088",
+          "ar": "صحيح البخاري 5088",
+          "url": "https://sunnah.com/bukhari:5088",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Aisha explains that before Islam an adopted boy was called the son of the man who adopted him and inherited from him.",
+      "checked": "lookup.py, bukhari:5088"
+    },
+    {
+      "id": "129-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Islam praises raising an orphan in the highest terms; what it refuses is giving the child a new lineage.",
+      "quote": "I and the one who looks after an orphan will be like this in Paradise",
+      "quote_ar": "أنا وكافل اليتيم في الجنة هكذا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5304",
+          "ar": "صحيح البخاري 5304",
+          "url": "https://sunnah.com/bukhari:5304",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Convention on the Rights of the Child, Article 20(3)",
+          "ar": "اتفاقية حقوق الطفل، المادة 20 (3)",
+          "url": "https://www.unicef.org/child-rights-convention/convention-text"
+        }
+      ],
+      "note": "The UN Convention names 'kafalah of Islamic law' beside foster placement and adoption as a form of care for a child without family. Separately, a person may leave up to a third of an estate by bequest (Bukhari 2742), which can provide for a foster child who does not inherit by blood.",
+      "checked": "lookup.py, bukhari:5304 and bukhari:2742; https://www.unicef.org/child-rights-convention/convention-text"
+    },
+    {
+      "id": "129-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that a woman's consent is required for her marriage and annulled a marriage a father had made against his daughter's will.",
+      "quote": "that her father gave her in marriage when she was a matron and she disliked that marriage. So she went to Allah's Messenger (ﷺ) and he declared that marriage invalid",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5136",
+          "ar": "صحيح البخاري 5136",
+          "url": "https://sunnah.com/bukhari:5136",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 5138",
+          "ar": "صحيح البخاري 5138",
+          "url": "https://sunnah.com/bukhari:5138",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "These are general rulings, not reports about Zaynab. On 33:36, commentators report that Zaynab at first refused Zayd, thinking herself above him, and then consented when the verse came (Ibn Kathir, from Ibn Abbas by weak routes, and from Mujahid, Qatada and Muqatil; the Jalalayn). Ibn Zayd says the verse was about a different woman, Umm Kulthum bint Uqba.",
+      "checked": "lookup.py, bukhari:5136 and bukhari:5138; https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-ibn-kathir/33/36.json"
+    }
+  ],
+  "objections": [
+    {
+      "id": "129-o1",
+      "objection": "The early sources say Muhammad saw Zaynab lightly dressed in her home, was struck by her, and that Zayd divorced her once he sensed it.",
+      "answer": "Such stories do exist in Ibn Sa'd and in al-Tabari's commentary, and they were not invented by modern critics. Their chains are broken or run through weak or abandoned narrators, and Ibn Kathir set them aside as unsound. The authentic report from Anas has Zayd arriving with a complaint and the Prophet telling him to keep his wife, with no sighting. She was also his own cousin, whose marriage to Zayd he had arranged. This removes the story's evidential support; it cannot prove what was in anyone's heart.",
+      "evidence": [
+        "129-e4",
+        "129-e8",
+        "129-e10"
+      ],
+      "allegations": [
+        "129-a1"
+      ]
+    },
+    {
+      "id": "129-o2",
+      "objection": "Denying the attraction is a modern rewriting: classical Muslim authorities such as al-Tabari and the Jalalayn say plainly that he loved her and hid it.",
+      "answer": "They do say the concealed thing was love or a wish to marry her, and this must be admitted. But the reading is not a modern replacement: the other explanation, that God had already told him she would be his wife, is reported from Ali ibn al-Husayn, sits in al-Tabari's own list, and is preferred by al-Qurtubi and earlier scholars he names. Scholars differed. The Qur'an does not name what was hidden, and what it says God would disclose, and then did, is the marriage.",
+      "evidence": [
+        "129-e9",
+        "129-e7",
+        "129-e1"
+      ],
+      "allegations": [
+        "129-a1"
+      ]
+    },
+    {
+      "id": "129-o3",
+      "objection": "The verse itself shows he was hiding something and was rebuked for hesitating, and then a convenient revelation gave him what he wanted, as Aisha herself remarked about how quickly his Lord met his wishes.",
+      "answer": "The verse does say he concealed something and feared people, and it is a reproach. Aisha's remark that 'your Lord hastens' was made about a different verse, 33:51, on women who offered themselves in marriage, not about Zaynab. About this verse she said the opposite: if he had hidden anything, he would have hidden this one. A man composing revelation to serve himself has little reason to include a public rebuke of his own hesitation. That is an argument about plausibility, not a proof.",
+      "evidence": [
+        "129-e1",
+        "129-e5"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4788",
+          "ar": "صحيح البخاري 4788",
+          "url": "https://sunnah.com/bukhari:4788",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "129-a1"
+      ]
+    },
+    {
+      "id": "129-o4",
+      "objection": "Adoption was abolished to make this one marriage lawful.",
+      "answer": "The Qur'an gives the reason the other way round: the marriage was so that no believer need feel guilt about marrying an adopted son's former wife. The rule on names and lineage is stated as a matter of justice to the real father and child, and it applied to other households, such as Abu Hudhayfa's with Salim. The marriage did follow from the rule and served the Prophet's own household, so a critic who doubts the revelation will not be persuaded by the stated reason alone.",
+      "evidence": [
+        "129-e1",
+        "129-e2",
+        "129-e3",
+        "129-e12"
+      ],
+      "allegations": [
+        "129-a2"
+      ]
+    },
+    {
+      "id": "129-o5",
+      "objection": "Islam stripped adopted children of their family's name and has weakened adoption in Muslim societies ever since.",
+      "answer": "Islamic law does not allow adoption that replaces a child's lineage, and Zayd did stop being called Zayd son of Muhammad. It does strongly encourage taking in and raising children, and the UN children's convention recognises kafalah as a form of alternative care. Zayd's standing with the Prophet did not fall. Whether children in particular Muslim societies are less often taken in is a factual question this evidence does not settle.",
+      "evidence": [
+        "129-e2",
+        "129-e11",
+        "129-e13"
+      ],
+      "allegations": [
+        "129-a2"
+      ]
+    },
+    {
+      "id": "129-o6",
+      "objection": "Muhammad forced Zayd and Zaynab into a marriage neither wanted, with a verse saying believers have no choice once God and His Messenger decide.",
+      "answer": "The commentators mostly report that 33:36 came down about Zaynab's refusal of Zayd and that she then accepted, so her first reluctance should be admitted; the reports vary in strength and one early commentator ties the verse to another woman. The reports do not show that Zayd objected. The Prophet's general teaching requires a woman's consent and he annulled a forced marriage; on the classical reading, what Zaynab accepted was a proposal she was told carried God's command, which is a weightier pressure than an ordinary suggestion. The marriage ended in divorce despite the Prophet urging Zayd to keep her.",
+      "evidence": [
+        "129-e14",
+        "129-e4"
+      ],
+      "allegations": [
+        "129-a3"
+      ]
+    },
+    {
+      "id": "129-o7",
+      "objection": "A verse could have abolished the custom; the Prophet did not need to marry the woman himself.",
+      "answer": "A verse did state the rule. The Qur'an adds that the marriage was arranged so that believers would feel no guilt in doing the same, and Ibn Kathir reads it as confirming the rule by practice. The Prophet's fear of what people would say shows how strong the custom was. Whether another way could have worked is not something history can test.",
+      "evidence": [
+        "129-e1",
+        "129-e2",
+        "129-e3"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "129-q1",
+      "text": "The Qur'an itself says the Prophet concealed something that God would make public and that he feared what people would say, and it reproaches him for it.",
+      "must_keep": true
+    },
+    {
+      "id": "129-q2",
+      "text": "Some early and respected Muslim commentators, including Qatada, al-Tabari and the Jalalayn, did read the concealed thing as love for Zaynab or a wish to marry her. The attraction story was not made up by modern critics.",
+      "must_keep": true
+    },
+    {
+      "id": "129-q3",
+      "text": "The weakness of the sighting stories removes them as evidence; it does not establish what the Prophet felt.",
+      "must_keep": true
+    },
+    {
+      "id": "129-q4",
+      "text": "Islam does not allow adoption that gives a child a new lineage, which is a real difference from adoption in many legal systems.",
+      "must_keep": true
+    },
+    {
+      "id": "129-q5",
+      "text": "Zaynab is widely reported to have been reluctant to marry Zayd at first, the Prophet had arranged that marriage, and it ended in divorce.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 86,
+      "why": "the Prophet's marriages as a whole"
+    },
+    {
+      "article": 16,
+      "why": "whether he wrote the Qur'an himself, where a verse that reproaches him matters"
+    },
+    {
+      "article": 128,
+      "why": "Did revelations come to suit Muhammad's personal wishes?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Yaqeen Institute, *The Prophet's Marriage to Zaynab bint Jahsh*",
+      "ar": "معهد يقين، *The Prophet's Marriage to Zaynab bint Jahsh* (بالإنجليزية)",
+      "url": "https://yaqeeninstitute.org/read/paper/the-prophets-marriage-to-zaynab-bint-jahsh"
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "id": 28,
+  "question": "Did Islam approve of slavery?",
+  "question_ar": "هل أقرّ الإسلام الرِّق؟",
+  "opposing_view": {
+    "claim": "Islam permitted people to be owned, bought and sold, allowed war captives including women and children to be enslaved and shared out, and let owners take female slaves as concubines; it regulated slavery but never abolished it, and so differs little from other slave societies.",
+    "fair_concern": "No human being should be another's property, and no woman's body should be at someone else's disposal; a moral teaching has to face this directly.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "028-e1",
+      "kind": "history",
+      "strength": "background",
+      "claim": "In the seventh century slavery was practised across Rome, Persia, India, China, Africa and Arabia, people could be enslaved by debt, kidnapping, raiding or sale by their families, and no state of the time had a programme to abolish it.",
+      "cite": [
+        {
+          "en": "Jonathan A. C. Brown, *Slavery and Islam*",
+          "ar": "جوناثان براون، *Slavery and Islam*",
+          "source": "brown-slavery"
+        }
+      ],
+      "note": "Do not write that nobody had objected. Gregory of Nyssa attacked slave-owning fiercely in a fourth-century homily on Ecclesiastes, though scholars note he did not call for abolition as a programme.",
+      "checked": "https://earlychurchtexts.com/public/gregoryofnyss_ecclesiastes_slavery.htm; https://www.cambridge.org/core/journals/scottish-journal-of-theology/article/abs/whole-humanity-gregory-of-nyssas-critique-of-slavery-in-light-of-his-eschatology/529FB6E4046BDA4BBC9D0F5154115720"
+    },
+    {
+      "id": "028-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Enslaving or selling a free person is forbidden: God is the opponent on the Day of Judgment of one who does it.",
+      "quote": "a man who sold a free person and consumed his price",
+      "quote_ar": "ورجل باع حرًّا فأكل ثمنه",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2227",
+          "ar": "صحيح البخاري 2227",
+          "url": "https://sunnah.com/bukhari:2227",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "This protects the free. It does not forbid the sale of someone already a slave.",
+      "checked": "lookup.py, bukhari:2227"
+    },
+    {
+      "id": "028-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "For captives taken in battle the Qur'an names two outcomes, release as a favour or release for ransom; Ibn Kathir reports that most scholars held this verse was not abrogated, while they differed on whether the ruler could also execute or, in al-Shafi'i's view, enslave.",
+      "cite": [
+        {
+          "en": "Quran 47:4",
+          "ar": "محمد: 4"
+        },
+        {
+          "en": "Tafsir Ibn Kathir on Quran 47:4",
+          "ar": "تفسير ابن كثير لسورة محمد: 4",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The verse does not mention enslavement, and it does not forbid it in words. Ibn Kathir also records that some early authorities held the verse abrogated by 9:5.",
+      "checked": "lookup.py, quran 47:4; https://api.quran.com/api/v4/tafsirs/14/by_ayah/47:4 (Ibn Kathir, Arabic)"
+    },
+    {
+      "id": "028-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Freeing a slave is prescribed as expiation, including for accidental killing and for breaking an oath.",
+      "cite": [
+        {
+          "en": "Quran 4:92",
+          "ar": "النساء: 92"
+        },
+        {
+          "en": "Quran 5:89",
+          "ar": "المائدة: 89"
+        }
+      ],
+      "note": "For an oath, freeing a slave is one of three choices (with feeding or clothing ten poor people); fasting is the fallback.",
+      "checked": "lookup.py, quran 4:92, 5:89"
+    },
+    {
+      "id": "028-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Part of the obligatory zakat is assigned to freeing slaves or captives, and a slave may ask for a contract to buy his or her freedom, which owners are told to grant where they see good in the person and to help pay.",
+      "cite": [
+        {
+          "en": "Quran 9:60",
+          "ar": "التوبة: 60"
+        },
+        {
+          "en": "Quran 24:33",
+          "ar": "النور: 33"
+        }
+      ],
+      "note": "The original says a slave could 'demand' the contract. The verse conditions it on the owner knowing good in the person, and jurists differed on whether granting it is obligatory or only recommended.",
+      "checked": "lookup.py, quran 9:60, 24:33"
+    },
+    {
+      "id": "028-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Freeing slaves is counted among the marks of true righteousness and called the steep path to God, and the Prophet promised that whoever frees a Muslim slave is saved from the Fire limb for limb.",
+      "quote": "the steep path",
+      "cite": [
+        {
+          "en": "Quran 2:177",
+          "ar": "البقرة: 177"
+        },
+        {
+          "en": "Quran 90:11–13",
+          "ar": "البلد: 11–13"
+        },
+        {
+          "en": "Sahih al-Bukhari 2517",
+          "ar": "صحيح البخاري 2517",
+          "url": "https://sunnah.com/bukhari:2517",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, quran 2:177, 90:11-13, bukhari:2517"
+    },
+    {
+      "id": "028-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet said that the expiation for slapping or beating one's slave is to set the slave free.",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1657",
+          "ar": "صحيح مسلم 1657",
+          "url": "https://sunnah.com/muslim:1657",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "One wording in Muslim specifies a beating for an offence the slave did not commit, or a slap. Jurists generally read the freeing as strongly recommended, so do not say the slave was automatically freed by law.",
+      "checked": "lookup.py, muslim:1657"
+    },
+    {
+      "id": "028-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Slaves are to be treated as brothers, fed and clothed as their owners are and not overburdened; care for them was among the Prophet's last words.",
+      "quote": "Your slaves are your brothers. God has placed them in your care. So whoever has his brother under his care should feed him from what he eats and clothe him from what he wears, and not burden them with more than they can bear.",
+      "quote_ar": "إخوانكم خَوَلكم، جعلهم الله تحت أيديكم، فمن كان أخوه تحت يده فليطعمه مما يأكل وليلبسه مما يلبس، ولا تكلفوهم ما يغلبهم.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 30",
+          "ar": "صحيح البخاري 30",
+          "url": "https://sunnah.com/bukhari:30",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 5156",
+          "ar": "سنن أبي داود 5156",
+          "url": "https://sunnah.com/abudawud:5156",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "The hadith continues: if you give them a hard task, help them. Abu Dawud 5156 (graded sahih by al-Albani) reports the last words as prayer, and fear of God regarding those your right hands possess.",
+      "checked": "lookup.py, bukhari:30, abudawud:5156"
+    },
+    {
+      "id": "028-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet forbade owners to say 'my slave' or 'my slave girl' and told them to say 'my young man' or 'my young woman'.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2552",
+          "ar": "صحيح البخاري 2552",
+          "url": "https://sunnah.com/bukhari:2552",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:2552"
+    },
+    {
+      "id": "028-e10",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Bilal, an African former slave, became the first caller to prayer and Umar called him 'our master'; Zayd, offered the chance to leave with his brother, chose to stay with the Prophet.",
+      "quote": "our master",
+      "quote_ar": "أبو بكر سيدنا، وأعتق سيدنا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3754",
+          "ar": "صحيح البخاري 3754",
+          "url": "https://sunnah.com/bukhari:3754",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3815",
+          "ar": "جامع الترمذي 3815",
+          "url": "https://sunnah.com/tirmidhi:3815",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Umar's words are 'Abu Bakr is our master, and he freed our master'. The original says Zayd preferred the Prophet to going home with his father; Tirmidhi's report (graded hasan by al-Albani, weak by Zubair Ali Zai) names his brother Jabala. Use the brother if citing Tirmidhi.",
+      "checked": "lookup.py, bukhari:3754, tirmidhi:3815"
+    },
+    {
+      "id": "028-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Prophet freed captives in ways the sources record: he released the chief Thumama without ransom, got the captives of Hawazin returned to their people, and at his death left no male or female slave.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4372",
+          "ar": "صحيح البخاري 4372",
+          "url": "https://sunnah.com/bukhari:4372",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2308",
+          "ar": "صحيح البخاري 2308",
+          "url": "https://sunnah.com/bukhari:2308",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2739",
+          "ar": "صحيح البخاري 2739",
+          "url": "https://sunnah.com/bukhari:2739",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The Hawazin delegation had come as Muslims and had to choose between their property and their captives. Leaving no slave at death does not mean he never owned any.",
+      "checked": "lookup.py, bukhari:4372, bukhari:2308, bukhari:2739"
+    },
+    {
+      "id": "028-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an forbids forcing slave girls into prostitution, tells Muslims to marry off their righteous slaves, and lets a free man marry a slave girl with her people's permission and a dower.",
+      "cite": [
+        {
+          "en": "Quran 24:32–33",
+          "ar": "النور: 32–33"
+        },
+        {
+          "en": "Quran 4:25",
+          "ar": "النساء: 25"
+        }
+      ],
+      "note": "24:33 concerns selling a slave's body to others for gain. It does not address the owner's own sexual access, which the law allowed.",
+      "checked": "lookup.py, quran 24:32-33, 4:25"
+    },
+    {
+      "id": "028-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Sexual relations with a captive or slave woman carried limits: none with a pregnant woman until she gave birth, nor with another until a menstrual cycle had passed, and by Umar's ruling a slave who bore her owner's child could not be sold, given away or inherited, and went free at his death.",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2157",
+          "ar": "سنن أبي داود 2157",
+          "url": "https://sunnah.com/abudawud:2157",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih Muslim 1441",
+          "ar": "صحيح مسلم 1441",
+          "url": "https://sunnah.com/muslim:1441",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Muwatta Malik 1468 (hadith-api numbering)",
+          "ar": "موطأ مالك 1468 (بترقيم hadith-api)"
+        }
+      ],
+      "note": "These limits protect parentage and give the mother a route to freedom. They do not require her consent. Abu Dawud 2157 is graded sahih by al-Albani and weak by Zubair Ali Zai. The Muwatta report is Umar's ruling, not a saying of the Prophet; the hadith to that effect in Ibn Majah 2515 is graded weak.",
+      "checked": "lookup.py, abudawud:2157, muslim:1441, malik:1468, ibnmajah:2515"
+    },
+    {
+      "id": "028-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "In 2014 more than 120 Muslim scholars told the leader of ISIS that reviving slavery is forbidden.",
+      "quote": "The re-introduction of slavery is forbidden in Islam. It was abolished by universal consensus.",
+      "cite": [
+        {
+          "en": "Open Letter to al-Baghdadi (2014), point 12",
+          "ar": "الرسالة المفتوحة إلى أبي بكر البغدادي (2014)، البند 12",
+          "url": ""
+        }
+      ],
+      "note": "'Universal consensus' is the letter's claim. ISIS and some others have rejected it.",
+      "checked": "https://issuu.com/openlettertobaghdadi/docs/booklet-combined"
+    },
+    {
+      "id": "028-e15",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "The approach was to dry up sources, multiply exits and reform treatment, on the reasoning that a sudden ban by one side could not have held in a world whose economy and warfare rested on slavery, and could have left freed people without support; jurists' maxim: the Lawgiver longs for freedom.",
+      "quote": "the Lawgiver longs for freedom",
+      "quote_ar": "الشارع متشوّف إلى الحرية",
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 66–67",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 66–67 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        },
+        {
+          "en": "Jonathan A. C. Brown, *Slavery and Islam*",
+          "ar": "جوناثان براون، *Slavery and Islam*",
+          "source": "brown-slavery"
+        }
+      ],
+      "note": "An explanation of purpose, not something the Qur'an states as a plan to abolish. The same text banned wine and usury outright in the end, so a critic will ask why not slavery.",
+      "checked": "python engine/evidence.py brief 028 (Mahmoud pp. 66-67, lead taken from the book as read)"
+    },
+    {
+      "id": "028-e16",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Islam abolished enslavement by raiding peaceful people, leaving only captives of a lawful war.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2541",
+          "ar": "صحيح البخاري 2541",
+          "url": "https://sunnah.com/bukhari:2541",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1730",
+          "ar": "صحيح مسلم 1730",
+          "url": "https://sunnah.com/muslim:1730",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Too clean as stated. The Banu al-Mustaliq were raided while unaware and their women and children taken (Nafi' explains that inviting the enemy first was required early on), and later slave raiding and trading in Muslim lands often went beyond any lawful war. Say that the law restricted new enslavement to war against non-Muslims, not that raiding ended.",
+      "checked": "lookup.py, bukhari:2541, muslim:1730"
+    },
+    {
+      "id": "028-e17",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Prophet attacked the Banu al-Mustaliq while they were off their guard; their fighting men were killed and their women and children taken captive.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2541",
+          "ar": "صحيح البخاري 2541",
+          "url": "https://sunnah.com/bukhari:2541",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Reported by Nafi' from Ibn Umar, who was in the army. Bukhari 2542 mentions the captives but not the surprise attack.",
+      "checked": "lookup.py, bukhari:2541"
+    }
+  ],
+  "objections": [
+    {
+      "id": "028-o1",
+      "objection": "The Qur'an speaks again and again of 'those your right hands possess'. A book that lets people be owned, bought and inherited approves of slavery, and kind treatment does not make ownership right. It is the same as other slave societies.",
+      "answer": "It is true that the Qur'an permits ownership and nowhere abolishes it. 'No different' goes further than the evidence: the same verse that commands worship of God commands good to those one owns (4:36), freeing is made an expiation and a virtue, public zakat pays for it, a slave can seek a contract to buy freedom, beating is to be answered by release, and the owner is told the slave is his brother. These change the terms of slavery and push toward release. They do not remove the fact of ownership, and the answer should not say they do.",
+      "evidence": [
+        "028-e4",
+        "028-e5",
+        "028-e6",
+        "028-e7",
+        "028-e8",
+        "028-e9"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 134",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 134 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": []
+    },
+    {
+      "id": "028-o2",
+      "objection": "Islam let men have sex with female captives and slaves without marrying them and without asking them, even women who already had husbands. That is sexual exploitation, whatever it is called.",
+      "answer": "The facts the critic relies on are real. The Qur'an exempts 'those their right hands possess' from the limits of marriage (23:5–6, 70:29–30), and Sahih Muslim reports that 4:24 was revealed to permit relations with women captured at Awtas whose pagan husbands were living, after a waiting period. Kecia Ali finds that classical jurists never made an enslaved woman's consent a condition; she notes this is partly an argument from their silence. The law did set limits: a waiting period, nothing with a pregnant captive, no hiring her out, and a child born to the owner made the mother unsellable and free at his death. Those limits are not consent. What a Muslim can honestly say today is that the institution which allowed this has been closed, and that reviving it is forbidden by the scholars' agreement. Brown devotes a chapter to the consent problem; it is the hardest part of the subject and should not be explained away.",
+      "evidence": [
+        "028-e12",
+        "028-e13",
+        "028-e14"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 1456",
+          "ar": "صحيح مسلم 1456",
+          "url": "https://sunnah.com/muslim:1456",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Kecia Ali, \"Concubinage and Consent\", *International Journal of Middle East Studies* 49 (2017)",
+          "ar": "كيشيا علي، «Concubinage and Consent»، *International Journal of Middle East Studies* 49 (2017)",
+          "url": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/concubinage-and-consent/F8E807073C33F403A91C1ACA0CFA47FD"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 134",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 134 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "028-a1"
+      ]
+    },
+    {
+      "id": "028-o3",
+      "objection": "Slaves were property to be traded, and the Prophet himself took part: Bukhari shows him putting a slave up for sale.",
+      "answer": "Yes. Islamic law allowed slaves to be bought and sold, and Bukhari 2141 reports that the Prophet sold a man's slave. The fuller wording in Muslim 997 gives the setting: the owner had promised the slave freedom at the owner's death, had no other property, and the Prophet sold the slave for him, gave him the money and told him to provide for himself first. Muslim 1602 also shows the Prophet buying a slave for two others. The hadith of Bukhari 2227 bars selling a free person, not a slave.",
+      "evidence": [
+        "028-e2"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2141",
+          "ar": "صحيح البخاري 2141",
+          "url": "https://sunnah.com/bukhari:2141",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 997",
+          "ar": "صحيح مسلم 997",
+          "url": "https://sunnah.com/muslim:997",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "cspii.org, “What the books leave out australian university academics”",
+          "ar": "موقع cspii.org، صفحة “What the books leave out australian university academics”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "028-a2"
+      ]
+    },
+    {
+      "id": "028-o4",
+      "objection": "Women and children were enslaved in the Prophet's own campaigns and shared out as booty with the rest of the spoils, at Banu Qurayza, Banu al-Mustaliq and Hunayn, and he owned slaves himself.",
+      "answer": "Much of this is recorded in the soundest collections: the offspring of Banu Qurayza were taken captive on Sa'd's judgment, Banu al-Mustaliq's women and children were taken in a surprise raid, captives of Awtas were shared, and the Prophet had slaves and a concubine. The record also shows other outcomes: captives released without ransom, and Hawazin's captives returned to them. The Qur'an's verse on the fifth of booty (8:41) does not itself order anyone enslaved, and 47:4 names only favour or ransom; yet the jurists did not read it as ending enslavement.",
+      "evidence": [
+        "028-e3",
+        "028-e11",
+        "028-e17"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4121",
+          "ar": "صحيح البخاري 4121",
+          "url": "https://sunnah.com/bukhari:4121",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2541",
+          "ar": "صحيح البخاري 2541",
+          "url": "https://sunnah.com/bukhari:2541",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan al-Nasa'i 3959",
+          "ar": "سنن النسائي 3959",
+          "url": "https://sunnah.com/nasai:3959"
+        }
+      ],
+      "allegations": [
+        "028-a3"
+      ]
+    },
+    {
+      "id": "028-o5",
+      "objection": "God forbade wine and usury outright, in stages or not. If slavery was wrong, why not a final command to end it? Muslims kept slaves for some thirteen centuries afterwards.",
+      "answer": "There is no verse that ends slavery, and this should be said plainly. The reply offered is that slavery, unlike a private habit, was tied to war between peoples and to the livelihood of the slaves themselves, so that a one-sided ban would not have held; meanwhile the law narrowed the entrances and widened the exits, and jurists spoke of the Lawgiver longing for freedom. This explains a direction; it does not prove that the direction was followed, and in much of Muslim history it was not. Modern scholars hold that the agreement to abolish it fulfils that direction.",
+      "evidence": [
+        "028-e15",
+        "028-e14",
+        "028-e4",
+        "028-e5"
+      ],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "028-q1",
+      "text": "Islam did not abolish slavery. It permitted owning, buying, selling and inheriting slaves while restricting and reforming the institution.",
+      "must_keep": true
+    },
+    {
+      "id": "028-q2",
+      "text": "Enslaving war captives, women and children included, happened under the Prophet and remained lawful in classical jurisprudence, although 47:4 names only release or ransom.",
+      "must_keep": true
+    },
+    {
+      "id": "028-q3",
+      "text": "Classical law allowed a man sexual relations with his own female slave without a marriage contract and did not make her consent a condition. The limits on this do not answer the moral question for a modern reader.",
+      "must_keep": true
+    },
+    {
+      "id": "028-q4",
+      "text": "Muslims did not always follow the guidance: slave trades existed in Muslim lands for centuries and wrongs were committed.",
+      "must_keep": true
+    },
+    {
+      "id": "028-q5",
+      "text": "This is a hard question and deserves a straight answer, not a defensive one.",
+      "must_keep": true
+    },
+    {
+      "id": "028-q6",
+      "text": "That slavery in Islamic law was not based on race does not mean the trade or the societies that ran it were free of racial prejudice.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 84,
+      "why": "what happened to Banu Qurayza, including the captives"
+    },
+    {
+      "article": 92,
+      "why": "the limits on fighting"
+    },
+    {
+      "article": 142,
+      "why": "What does Islam say about female captives and concubines?"
+    },
+    {
+      "article": 167,
+      "why": "Did jihad kill 270 million people?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Jonathan A. C. Brown, *Slavery and Islam*",
+      "ar": "جوناثان براون، *Slavery and Islam*",
+      "source": "brown-slavery"
+    },
+    {
+      "en": "Tafsir Ibn Kathir",
+      "ar": "تفسير ابن كثير",
+      "source": "ibn-kathir-tafsir"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": 146,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "close", "problem": "'Asking where a faith's God came from is a fair question to put' is not good English: asking is not a question.", "fix": "Write 'Where a faith's God came from is a fair question to ask.'", "small": true},
+    {"part": "inoculation response", "problem": "The objection is headed 'The oldest Allah', but the response never confirms that these inscriptions are the oldest sure evidence for a deity of that name (146-e11).", "fix": "After 'Part of this stands.' write 'The oldest sure evidence for a god called Allah is in Ancient North Arabian inscriptions.'", "small": true},
+    {"part": "pillar 2, poets", "problem": "'Understood each other when they named Allah or al-ilah' is vaguer than the evidence, which says they recognized each other as referring to the same deity.", "fix": "Write 'pagan and Christian poets took each other to mean the same deity when they named Allah or al-ilah'.", "small": true},
+    {"part": "pillar 2, Arabic Bibles", "problem": "'Arabic Bibles still say Allah' can suggest an unbroken use from before Islam, which the evidence (a Van Dyck opening line) does not show.", "fix": "Drop 'still' and write 'Arabic Bibles use Allah from Genesis 1:1'.", "small": true}
+  ]
+}

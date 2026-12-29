@@ -1,0 +1,515 @@
+{
+  "id": 27,
+  "question": "What is Sharia, really?",
+  "question_ar": "ما الشريعة على الحقيقة؟",
+  "opposing_view": {
+    "claim": "Sharia is a total legal and political code, held to be God's law above all human law, that governs every part of life and is meant to rule non-Muslims as well as Muslims; its severe punishments and unequal rules are part of it, not accidents.",
+    "fair_concern": "No one wants to live under a law he cannot question or change, that punishes harshly or ranks people by religion or sex.",
+    "cite": [
+      {
+        "en": "cspii.org, “Sharia”",
+        "ar": "موقع cspii.org، صفحة “Sharia”",
+        "url": "https://www.cspii.org/learn-political-islam/articles/sharia/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "027-a7"
+    ]
+  },
+  "items": [
+    {
+      "id": "027-e1",
+      "kind": "language",
+      "strength": "background",
+      "claim": "In Arabic a shari'a is a path leading to a watering place; in religion it means the way God has laid down for people to live.",
+      "cite": [],
+      "note": "The original gives no dictionary reference."
+    },
+    {
+      "id": "027-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an uses the word for the way on which God set the Prophet and which he is told to follow.",
+      "quote": "Then We put you, [O Muḥammad], on an ordained way concerning the matter [of religion]; so follow it and do not follow the inclinations of those who do not know.",
+      "quote_ar": "ثُمَّ جَعَلْنَاكَ عَلَىٰ شَرِيعَةٍ مِّنَ الْأَمْرِ فَاتَّبِعْهَا وَلَا تَتَّبِعْ أَهْوَاءَ الَّذِينَ لَا يَعْلَمُونَ",
+      "cite": [
+        {
+          "en": "Quran 45:18",
+          "ar": "الجاثية: 18"
+        }
+      ],
+      "checked": "lookup.py, quran 45:18"
+    },
+    {
+      "id": "027-e3",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Most of the Sharia concerns things no court handles: prayer and fasting, truthfulness, honouring parents, giving to the poor, keeping promises, cleanliness, good treatment of a spouse and kindness to animals.",
+      "cite": [],
+      "note": "The original gives no count or source. Say 'much' or 'most' without a figure."
+    },
+    {
+      "id": "027-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali, and later al-Shatibi, held that the law's aim is to preserve five essentials: religion, life, intellect, progeny and property; whatever destroys them is harm and removing it is benefit.",
+      "cite": [
+        {
+          "en": "al-Ghazali, al-Mustasfa",
+          "ar": "الغزالي، المستصفى",
+          "url": "https://shamela.ws/book/5459/172",
+          "source": "ghazali-mustasfa"
+        },
+        {
+          "en": "al-Shatibi, al-Muwafaqat",
+          "ar": "الشاطبي، الموافقات",
+          "source": "shatibi-muwafaqat"
+        }
+      ],
+      "note": "The original calls the five 'the protection of religion, life, intellect, family and property' and says any reading of the law that destroys them has misread it. The five are a classification drawn from the rulings; they do not by themselves soften any particular ruling.",
+      "checked": "https://shamela.ws/book/5459/172"
+    },
+    {
+      "id": "027-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali's own examples of protecting these essentials include killing the unbeliever who leads others astray and punishing the innovator who calls to his innovation (religion), retaliation (life), the penalty for drinking (intellect) and the penalty for unlawful intercourse (lineage).",
+      "quote_ar": "قضاء الشرع بقتل الكافر المضل وعقوبة المبتدع الداعي إلى بدعته",
+      "cite": [
+        {
+          "en": "al-Ghazali, al-Mustasfa",
+          "ar": "الغزالي، المستصفى",
+          "url": "https://shamela.ws/book/5459/172",
+          "source": "ghazali-mustasfa"
+        }
+      ],
+      "note": "This is the uncomfortable side of the five aims: in classical hands, protecting religion included punishing those who spread unbelief or heresy. 'Protecting intellect' in his example is the ban on intoxicants, not the suppression of ideas.",
+      "checked": "https://shamela.ws/book/5459/172"
+    },
+    {
+      "id": "027-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim held that the Sharia is wholly justice, mercy, benefit and wisdom, and that whatever leaves these is not part of it even if interpretation has read it in.",
+      "quote": "The Sharia is built on wisdom and on the welfare of people in this life and the next. It is all justice, all mercy, all benefit and all wisdom. Any matter that departs from justice to injustice, from mercy to its opposite, from benefit to harm, or from wisdom to folly is not part of the Sharia, even if it has been read into it by interpretation.",
+      "quote_ar": "فإن الشريعة مبناها وأساسها على الحِكَم ومصالح العباد في المعاش والمعاد، وهي عدل كلها، ورحمة كلها، ومصالح كلها، وحكمة كلها؛ فكل مسألة خرجت عن العدل إلى الجور، وعن الرحمة إلى ضدها، وعن المصلحة إلى المفسدة، وعن الحكمة إلى العبث، فليست من الشريعة وإن أُدخلت فيها بالتأويل.",
+      "cite": [
+        {
+          "en": "Ibn al-Qayyim, I'lam al-Muwaqqi'in",
+          "ar": "ابن القيم، إعلام الموقعين",
+          "source": "ibn-qayyim-ilam"
+        }
+      ],
+      "note": "Ibn al-Qayyim also upheld the classical fixed penalties, so do not present this as a rejection of them."
+    },
+    {
+      "id": "027-e7",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Fiqh is the human effort to understand and apply the Sharia; it has produced several schools that agree on foundations and differ on many details, and rulings resting on custom and circumstance can change as these change.",
+      "cite": [
+        {
+          "en": "Ibn al-Qayyim, I'lam al-Muwaqqi'in",
+          "ar": "ابن القيم، إعلام الموقعين",
+          "source": "ibn-qayyim-ilam"
+        }
+      ],
+      "note": "This covers rulings built on custom and circumstance, not every ruling. Clear texts and agreed rulings are not treated as open in the same way."
+    },
+    {
+      "id": "027-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "An accusation of unlawful intercourse needs four witnesses, and an accuser who cannot bring them is flogged and his testimony rejected.",
+      "quote": "And those who accuse chaste women and then do not produce four witnesses - lash them with eighty lashes and do not accept from them testimony ever after.",
+      "quote_ar": "والذين يرمون المحصنات ثم لم يأتوا بأربعة شهداء فاجلدوهم ثمانين جلدة ولا تقبلوا لهم شهادة أبدا",
+      "cite": [
+        {
+          "en": "Quran 24:4",
+          "ar": "النور: 4"
+        }
+      ],
+      "note": "The original says the witnesses must see the act itself, a standard almost impossible to meet. That detail comes from the jurists, not from the wording of 24:4. Confession was the other route to conviction.",
+      "checked": "lookup.py, quran 24:4"
+    },
+    {
+      "id": "027-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Ma'iz came confessing adultery, the Prophet told him to go back and repent, turning him away repeatedly and asking whether he was mad or drunk before the penalty was carried out.",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1695",
+          "ar": "صحيح مسلم 1695",
+          "url": "https://sunnah.com/muslim:1695",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The same report ends with the man stoned to death, and goes on to a woman who was also stoned after giving birth and weaning her child. Do not stop the story at the turning away.",
+      "checked": "lookup.py, muslim:1695"
+    },
+    {
+      "id": "027-e10",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "A long-established legal maxim tells judges to avert the fixed punishments wherever there is doubt.",
+      "quote": "avert the fixed punishments wherever there is doubt",
+      "quote_ar": "ادرؤوا الحدود بالشبهات",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 1424",
+          "ar": "جامع الترمذي 1424",
+          "url": "https://sunnah.com/tirmidhi:1424",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Use it as a legal maxim, not as a saying of the Prophet: the version attributed to him in Tirmidhi 1424 is graded weak, and al-Tirmidhi says similar words are reported from several Companions.",
+      "checked": "lookup.py, tirmidhi:1424"
+    },
+    {
+      "id": "027-e11",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Umar did not apply the penalty for theft in a year of famine.",
+      "cite": [
+        {
+          "en": "Abd al-Razzaq, al-Musannaf 18371",
+          "ar": "مصنف عبد الرزاق 18371",
+          "url": "https://abuaminaelias.com/dailyhadithonline/2012/09/18/umar-hudud-suspended-famine/",
+          "source": "abd-al-razzaq-musannaf"
+        }
+      ],
+      "note": "The report is quoted from Yahya ibn Abi Kathir, a much later narrator than Umar, and no grading of the chain was found. Ahmad ibn Hanbal is reported to have acted on the principle that there is no cutting in times of need and famine. If used, say 'it is reported'.",
+      "checked": "https://abuaminaelias.com/dailyhadithonline/2012/09/18/umar-hudud-suspended-famine/"
+    },
+    {
+      "id": "027-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Jonathan Brown shows that across Islamic history the fixed penalties were rarely carried out, their main role being to declare how seriously the law regards certain wrongs, in a society that has first met people's needs.",
+      "cite": [
+        {
+          "en": "Jonathan Brown, Misquoting Muhammad",
+          "ar": "جوناثان براون، Misquoting Muhammad",
+          "source": "brown-misquoting"
+        }
+      ],
+      "note": "No page is given in the original. 'Rarely' is a historian's judgement about the past; it says nothing about modern states that apply these penalties."
+    },
+    {
+      "id": "027-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "When Jews brought a case to the Prophet, the Qur'an gave him the choice to judge it justly or to turn away, and pointed out that they had their own Torah.",
+      "quote": "So if they come to you, [O Muḥammad], judge between them or turn away from them.",
+      "quote_ar": "فإن جاءوك فاحكم بينهم أو أعرض عنهم",
+      "cite": [
+        {
+          "en": "Quran 5:42-43",
+          "ar": "المائدة: 42–43"
+        }
+      ],
+      "note": "The original says classical law did not impose its religious rules on other faiths and that Jewish and Christian communities kept their own courts and family laws. Some commentators held that 5:49, 'judge between them by what Allah has revealed', later limited the choice.",
+      "checked": "lookup.py, quran 5:42-43"
+    },
+    {
+      "id": "027-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Sharia commands believers to keep their contracts, which includes keeping the law of a land in which they have agreed to live.",
+      "quote": "O you who believe, fulfil your contracts",
+      "quote_ar": "يا أيها الذين آمنوا أوفوا بالعقود",
+      "cite": [
+        {
+          "en": "Quran 5:1",
+          "ar": "المائدة: 1"
+        }
+      ],
+      "note": "The application to the law of one's country is the original's reading of the verse.",
+      "checked": "lookup.py, quran 5:1"
+    },
+    {
+      "id": "027-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "On government the Qur'an states broad principles, consultation among the believers and judging with justice, without setting out a fixed constitution.",
+      "quote": "whose affair is [determined by] consultation among themselves",
+      "quote_ar": "وأمرهم شورى بينهم",
+      "cite": [
+        {
+          "en": "Quran 42:38",
+          "ar": "الشورى: 38"
+        },
+        {
+          "en": "Quran 4:58",
+          "ar": "النساء: 58"
+        },
+        {
+          "en": "Mostafa Mahmoud, Dialogue with an Atheist, p. 54",
+          "ar": "مصطفى محمود، حوار مع صديقي الملحد، ص 54 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "This does not cover the detailed legal rulings, which the Qur'an and hadith do contain.",
+      "checked": "lookup.py, quran 42:38 and 4:58"
+    },
+    {
+      "id": "027-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Jews of Medina brought a man and a woman guilty of adultery to the Prophet, who asked what their Torah prescribed and had the two stoned.",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1699",
+          "ar": "صحيح مسلم 1699",
+          "url": "https://sunnah.com/muslim:1699",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Shows other faiths could be judged by the Muslim ruler when they came to him, here by their own scripture. It is also a case of stoning.",
+      "checked": "lookup.py, muslim:1699"
+    },
+    {
+      "id": "027-e17",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report in Sahih Muslim says that whoever dies with no pledge of allegiance dies a death of the time of ignorance.",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1851",
+          "ar": "صحيح مسلم 1851",
+          "url": "https://sunnah.com/muslim:1851",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Allegiance is treated as an obligation, not only as a promise already made. Arabic: «ومن مات وليس في عنقه بيعة مات ميتة جاهلية».",
+      "checked": "lookup.py, muslim:1851"
+    },
+    {
+      "id": "027-e18",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself prescribes a hundred lashes for unlawful sexual intercourse and the cutting off of a thief's hand.",
+      "cite": [
+        {
+          "en": "Quran 24:2",
+          "ar": "النور: 2"
+        },
+        {
+          "en": "Quran 5:38",
+          "ar": "المائدة: 38"
+        }
+      ],
+      "note": "These are harder to defend than the penalty for unproven accusation in 24:4 and should not be left out when the Qur'anic penalties are discussed.",
+      "checked": "lookup.py, quran 24:2 5:38"
+    }
+  ],
+  "objections": [
+    {
+      "id": "027-o1",
+      "objection": "The talk of protecting religion, life, intellect, family and property is a gloss: in practice it means shielding Islam from criticism, suppressing heresy and keeping unequal family laws.",
+      "answer": "Partly true. Al-Ghazali's own example of protecting religion is killing the unbeliever who leads others astray and punishing the preaching innovator, and the family rulings of classical law are not identical for men and women. Not all of it holds: his example for protecting intellect is the ban on intoxicants. The aims describe what jurists took the rulings to serve; they are not modern rights under the same names. Ibn al-Qayyim's test of justice and mercy gives a ground within the tradition to challenge readings that fail it.",
+      "evidence": [
+        "027-e4",
+        "027-e5",
+        "027-e6"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “How the Media Defends Sharia: From Doctrine to Personal Stories”",
+          "ar": "موقع cspii.org، صفحة “How the Media Defends Sharia: From Doctrine to Personal Stories”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/how-the-media-defends-sharia-from-doctrine-to-personal-stories/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "027-a1"
+      ]
+    },
+    {
+      "id": "027-o2",
+      "objection": "Separating a perfect Sharia from fallible fiqh is an evasion: Sharia only exists through jurists and courts, so every harsh ruling can be dismissed as interpretation while the ideal is praised.",
+      "answer": "The distinction is real but limited. Jurists openly disagree and rulings tied to custom can change, so a given ruling can be criticised as a mistaken or outdated reading. It cannot be used to disown everything hard: penalties such as flogging and stoning rest on the Qur'an or sound hadith and were upheld by the classical schools, including by Ibn al-Qayyim. Those are fair to question as part of the Sharia as Muslims have understood it.",
+      "evidence": [
+        "027-e6",
+        "027-e7",
+        "027-e8",
+        "027-e9"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “How the Media Defends Sharia: From Doctrine to Personal Stories”",
+          "ar": "موقع cspii.org، صفحة “How the Media Defends Sharia: From Doctrine to Personal Stories”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/how-the-media-defends-sharia-from-doctrine-to-personal-stories/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "027-a4"
+      ]
+    },
+    {
+      "id": "027-o3",
+      "objection": "Islam is a political system as much as a religion: a caliphate under Sharia, owed allegiance, fused with religion and aiming at universal rule, incompatible with secular democracy.",
+      "answer": "Islam does have rules about government, war, tax and punishment, and the Prophet led a state in Medina; reports tell Muslims to keep the pledge of allegiance to their ruler and warn against dying without one. Much of the law, though, is personal worship and conduct, and the Qur'an gives principles of consultation and justice rather than a constitution. Muslims differ today on how these relate to democracy and the nation state. Muslims who have agreed to live under another state's law are bound to keep their agreement. Warfare is treated in the answers on jihad and the limits of fighting.",
+      "evidence": [
+        "027-e3",
+        "027-e14",
+        "027-e15"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 1842",
+          "ar": "صحيح مسلم 1842",
+          "url": "https://sunnah.com/muslim:1842",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1851",
+          "ar": "صحيح مسلم 1851",
+          "url": "https://sunnah.com/muslim:1851",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "cspii.org, “Political Islam”",
+          "ar": "موقع cspii.org، صفحة “Political Islam”",
+          "url": "https://www.cspii.org/methodology/statistical-analysis-political-islam/amount-text-devoted-kafir/political-islam/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "027-a5",
+        "027-a6"
+      ]
+    },
+    {
+      "id": "027-o4",
+      "objection": "Muhammad joined religion to government and taught holy war, unlike Jesus, who said to turn the other cheek and give Caesar what is Caesar's, so Islam's militancy cannot be compared with Christians' lapses.",
+      "answer": "The difference in founders is real and need not be denied: the Prophet governed a community, made laws and led it in war, and the Gospels record no such role for Jesus. A law that governs public life has to say when force may be used and to limit it. A sound report says that one who dies without having fought or thought of fighting dies with a branch of hypocrisy; Ibn al-Mubarak, who transmits it, thought this applied to the Prophet's own time. Whether Islam's rules of war are just is a separate question, answered where jihad and the limits of fighting are treated.",
+      "evidence": [
+        "027-e15"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, The Truth about Muhammad, pp. 10–11",
+          "ar": "روبرت سبنسر، الحقيقة حول محمد، ص 10–11",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Sahih Muslim 1910",
+          "ar": "صحيح مسلم 1910",
+          "url": "https://sunnah.com/muslim:1910",
+          "source": "muslim-sahih"
+        }
+      ],
+      "allegations": [
+        "027-a3"
+      ]
+    },
+    {
+      "id": "027-o5",
+      "objection": "Islam is politically reactionary and offers nothing to match modern principles of government and individual rights.",
+      "answer": "The Qur'an commands consultation and justice and leaves the political arrangements open, so later generations can work them out. That does not make classical law match modern equal rights: it ranked non-Muslims below Muslims, gave men and women different rules in places and prescribed severe penalties. Scholars today differ over which of these rulings depend on circumstances.",
+      "evidence": [
+        "027-e7",
+        "027-e15"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, Dialogue with an Atheist, pp. 50–54",
+          "ar": "مصطفى محمود، حوار مع صديقي الملحد، ص 50–54 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "027-a8"
+      ]
+    },
+    {
+      "id": "027-o6",
+      "objection": "Saying the punishments are rare does not make them humane: stoning, flogging and amputation remain in the law, and some states carry them out.",
+      "answer": "They do remain in classical law. What the evidence shows is a high bar of proof, a penalty for unproven accusation, a Prophet who turned a confessor away more than once and a maxim of avoiding the penalty in doubt. The same hadith ends with an execution. Why the penalties exist is treated in the answers on stoning and theft.",
+      "evidence": [
+        "027-e8",
+        "027-e9",
+        "027-e10",
+        "027-e12"
+      ]
+    }
+  ],
+  "set_aside": [
+    {
+      "allegation": "027-a2",
+      "why": "Its main evidence is the CSPII statistic that most of the Qur'an, Sira and Hadith concerns non-Muslims and politics, which answer 156 deals with; the claim that Islam is a political and legal system with rules for non-Muslims is met here by objection 027-o3 and in answer 137."
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "027-q1",
+      "text": "The Sharia does include fixed penalties, among them flogging, amputation and stoning, and the classical schools upheld them; the conditions make them hard to apply but do not remove them.",
+      "must_keep": true
+    },
+    {
+      "id": "027-q2",
+      "text": "The fixed penalties presuppose a just society that has first met people's needs.",
+      "must_keep": true
+    },
+    {
+      "id": "027-q3",
+      "text": "In classical jurisprudence protecting religion included punishing those who spread unbelief or heresy; it did not mean religious freedom in the modern sense.",
+      "must_keep": true
+    },
+    {
+      "id": "027-q4",
+      "text": "Non-Muslims under Muslim rule kept their own courts and family law but were not equals of Muslims.",
+      "must_keep": true
+    },
+    {
+      "id": "027-q5",
+      "text": "Not all of the Sharia is private devotion: it also has rules of government, war, tax and punishment.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 26,
+      "why": "jihad and the sword verse"
+    },
+    {
+      "article": 92,
+      "why": "the limits of fighting"
+    },
+    {
+      "article": 106,
+      "why": "why jurists prescribed stoning"
+    },
+    {
+      "article": 110,
+      "why": "the punishment for theft"
+    },
+    {
+      "article": 137,
+      "why": "jizya and dhimmi status"
+    },
+    {
+      "article": 156,
+      "why": "the statistic about unbelievers and jihad"
+    },
+    {
+      "article": 166,
+      "why": "Muslims and the laws of non-Muslim countries"
+    },
+    {
+      "article": 153,
+      "why": "Is halal slaughter cruel to animals?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Jonathan Brown, *Misquoting Muhammad*",
+      "ar": "جوناثان براون، *Misquoting Muhammad*",
+      "source": "brown-misquoting"
+    }
+  ]
+}

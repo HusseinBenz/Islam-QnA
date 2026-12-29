@@ -1,0 +1,393 @@
+{
+  "id": 74,
+  "question": "What does Muhammad's conduct tell us about his claim to prophethood?",
+  "question_ar": "ماذا تكشف سيرة محمد عن دعواه النبوّة؟",
+  "opposing_view": {
+    "claim": "Conduct proves little: a sincere man can be deluded and a shrewd one can act honest, the favourable stories were preserved by his own followers, and some revelations served his interests.",
+    "fair_concern": "Admiration for a man's character should not be allowed to stand in for evidence that what he claimed about God is true.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "074-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When the sun was eclipsed on the day his infant son Ibrahim died and people linked the two, the Prophet corrected them and turned them to prayer, giving up a ready-made sign in his favour.",
+      "quote": "The sun and the moon do not eclipse for the death or life of anyone. They are two of the signs of God. When you see them, pray and call upon God.",
+      "quote_ar": "إن الشمس والقمر لا ينكسفان لموت أحد ولا لحياته، ولكنهما آيتان من آيات الله، فإذا رأيتموهما فصلوا وادعوا الله",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1043",
+          "ar": "صحيح البخاري 1043",
+          "url": "https://sunnah.com/bukhari:1043",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 901",
+          "ar": "صحيح مسلم 901",
+          "url": "https://sunnah.com/muslim:901a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The quoted wording blends narrations: Bukhari 1043 lacks the clause about two signs, which is in 1044. That narration also urges takbir and charity. The original says he led the eclipse prayer and urged people to seek forgiveness and give charity.",
+      "checked": "lookup.py, bukhari:1043, bukhari:1044, muslim:901"
+    },
+    {
+      "id": "074-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When he first called the clans of Quraysh from Mount Safa, they acknowledged that they had never known him to lie, and Abu Lahab rejected him on the spot.",
+      "quote": "We have never known you to lie",
+      "quote_ar": "ما جربنا عليك إلا صدقًا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4971",
+          "ar": "صحيح البخاري 4971",
+          "url": "https://sunnah.com/bukhari:4971",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 208",
+          "ar": "صحيح مسلم 208",
+          "url": "https://sunnah.com/muslim:208a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "He asked whether they would believe him if he warned of horsemen in the valley. Their trust in his word did not make them accept his message.",
+      "checked": "lookup.py, bukhari:4971 and muslim:208"
+    },
+    {
+      "id": "074-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Abu Sufyan, then leading the opposition to him, told the emperor Heraclius that they had never accused Muhammad of lying before his claim, and Heraclius drew the inference that such a man would not then lie about God.",
+      "quote": "He would not refrain from lying about people and then lie about God",
+      "quote_ar": "لم يكن ليذر الكذب على الناس ويكذب على الله",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7",
+          "ar": "صحيح البخاري 7",
+          "url": "https://sunnah.com/bukhari:7",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Abu Sufyan says in the same report that only fear of being called a liar by his companions kept him from lying about the Prophet, and that the one doubt he could slip in was that they did not yet know what he would do during the truce. He later became a Muslim and narrated this afterwards.",
+      "checked": "lookup.py, bukhari:7"
+    },
+    {
+      "id": "074-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "At the first revelation, when he was frightened, his wife Khadija, who knew him at close quarters, reassured him from his record of kindness to kin, the poor and guests.",
+      "quote": "Never! By Allah, Allah will never disgrace you. You keep good relations with your kith and kin, help the poor and the destitute, serve your guests generously and assist the deserving calamity-afflicted ones.",
+      "quote_ar": "كلا والله ما يخزيك الله أبدا، إنك لتصل الرحم، وتحمل الكل، وتكسب المعدوم، وتقري الضيف، وتعين على نوائب الحق",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3",
+          "ar": "صحيح البخاري 3",
+          "url": "https://sunnah.com/bukhari:3",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The same report shows him afraid for himself, not triumphant, and surprised to hear that his people would drive him out.",
+      "checked": "lookup.py, bukhari:3"
+    },
+    {
+      "id": "074-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When 'A'isha was slandered, about a month passed with no revelation about her, while he consulted his Companions and questioned her, although a quick verse would have ended the crisis.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2661",
+          "ar": "صحيح البخاري 2661",
+          "url": "https://sunnah.com/bukhari:2661",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 24:11-20",
+          "ar": "النور: 11–20"
+        }
+      ],
+      "note": "'A'isha herself narrates the anguish of that month. The verses declaring her innocence came only after it.",
+      "checked": "lookup.py, bukhari:2661 and quran 24:11-12"
+    },
+    {
+      "id": "074-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an he recited in public rebukes or corrects him: over the blind man, over excusing men from a campaign, over the captives of Badr, over forbidding himself something lawful, and over what he concealed for fear of people. 'A'isha said that had he hidden anything, he would have hidden this last verse.",
+      "quote": "And you concealed within yourself what God would disclose, and you feared the people, while God has more right that you fear Him",
+      "quote_ar": "وَتُخْفِي فِي نَفْسِكَ مَا اللَّهُ مُبْدِيهِ وَتَخْشَى النَّاسَ وَاللَّهُ أَحَقُّ أَن تَخْشَاهُ",
+      "cite": [
+        {
+          "en": "Quran 80:1-3",
+          "ar": "عبس: 1–3"
+        },
+        {
+          "en": "Quran 9:43",
+          "ar": "التوبة: 43"
+        },
+        {
+          "en": "Quran 8:67",
+          "ar": "الأنفال: 67"
+        },
+        {
+          "en": "Quran 66:1",
+          "ar": "التحريم: 1"
+        },
+        {
+          "en": "Quran 33:37",
+          "ar": "الأحزاب: 37"
+        },
+        {
+          "en": "Sahih Muslim 177",
+          "ar": "صحيح مسلم 177",
+          "url": "https://sunnah.com/muslim:177a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Original wording of other lines: \"He frowned and turned away because the blind man came to him\" (80:1-3); \"May God pardon you; why did you give them leave?\" (9:43); \"It is not for a prophet to have captives until he has thoroughly subdued the land\" (8:67); \"O Prophet, why do you forbid what God has made lawful for you?\" (66:1). The blind man was Ibn Umm Maktum (Tirmidhi 3331, graded sound), who came while the Prophet was speaking to a Meccan leader. 33:37 goes on to say God married Zaynab to him, which critics read the other way; see 074-e12.",
+      "checked": "lookup.py, quran 80:1-10 9:43 8:67-68 66:1 33:37; muslim:177; tirmidhi:3331"
+    },
+    {
+      "id": "074-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "He did not die rich: his armour was pledged to a Jew for barley, and he left no coin or slave, only his white mule, his weapons and land given as charity.",
+      "quote": "Allah's Messenger (ﷺ) did not leave a Dinar or a Dirham or a male or a female slave. He left only his white mule on which he used to ride, and his weapons, and a piece of land which he gave in charity for the needy travelers",
+      "quote_ar": "ما ترك رسول الله صلى الله عليه وسلم دينارا ولا درهما ولا عبدا ولا أمة، إلا بغلته البيضاء التي كان يركبها، وسلاحه، وأرضا جعلها لابن السبيل صدقة",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4461",
+          "ar": "صحيح البخاري 4461",
+          "url": "https://sunnah.com/bukhari:4461",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2916",
+          "ar": "صحيح البخاري 2916",
+          "url": "https://sunnah.com/bukhari:2916",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "This tells against a motive of amassing wealth. It does not show that leadership brought him nothing: by the end he had wide authority.",
+      "checked": "lookup.py, bukhari:4461 and bukhari:2916"
+    },
+    {
+      "id": "074-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "He is told to say that he does not know what will be done with him or his hearers, and to point to the lifetime he had already spent among them before reciting any of this.",
+      "quote": "Say, \"I am not something original among the messengers, nor do I know what will be done with me or with you. I only follow that which is revealed to me, and I am not but a clear warner.\"",
+      "quote_ar": "قل ما كنت بدعا من الرسل وما أدري ما يفعل بي ولا بكم",
+      "cite": [
+        {
+          "en": "Quran 46:9",
+          "ar": "الأحقاف: 9"
+        },
+        {
+          "en": "Quran 10:16",
+          "ar": "يونس: 16"
+        }
+      ],
+      "note": "10:16: \"I had remained among you a lifetime before it. Then will you not reason?\" The appeal is to their knowledge of him.",
+      "checked": "lookup.py, quran 46:9 and 10:15-16"
+    },
+    {
+      "id": "074-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali held that if one doubts whether a particular person is a prophet, certainty comes from knowing his states, by observation or widespread report, as one recognises a physician or a jurist, and from many indications together rather than from a single wonder such as a staff turning into a serpent.",
+      "quote_ar": "فإن وقع لك الشك في شخص معين ، أنه نبي أم لا ؟ فلا يحصل اليقين إلا بمعرفة أحواله",
+      "cite": [
+        {
+          "en": "al-Ghazali, al-Munqidh min al-Dalal",
+          "ar": "الغزالي، المنقذ من الضلال",
+          "source": "ghazali-munqidh"
+        }
+      ],
+      "note": "The analogy assumes one knows something of medicine or law, or of prophecy, well enough to judge. He applies it to someone who already grants that prophethood is possible.",
+      "checked": "https://raw.githubusercontent.com/OpenITI/0525AH/master/data/0505Ghazali/0505Ghazali.Munqidh/0505Ghazali.Munqidh.ShamAY0033739-ara1"
+    },
+    {
+      "id": "074-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya and Ibn Abi al-'Izz argued that a prophet's character, message and course of life are themselves evidence: a claim to prophethood is made either by the most truthful of people or the most lying, and their circumstances show which.",
+      "quote_ar": "فإن النبوة إنما يدعيها أصدق الصادقين أو أكذب الكاذبين، ولا يلتبس هذا بهذا إلا على أجهل الجاهلين",
+      "cite": [
+        {
+          "en": "Ibn Abi al-'Izz, Sharh al-'Aqida al-Tahawiyya, p. 109",
+          "ar": "ابن أبي العز، شرح العقيدة الطحاوية، ص 109",
+          "url": "https://ar.wikisource.org/wiki/%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9_%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9/%D9%82%D9%88%D9%84%D9%87:(%D9%88%D8%A5%D9%86_%D9%85%D8%AD%D9%85%D8%AF%D8%A7_%D8%B9%D8%A8%D8%AF%D9%87_%D8%A7%D9%84%D9%85%D8%B5%D8%B7%D9%81%D9%89%D8%8C_%D9%88%D9%86%D8%A8%D9%8A%D9%87_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D8%A8%D9%89%D8%8C_%D9%88%D8%B1%D8%B3%D9%88%D9%84%D9%87_%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%B6%D9%89)",
+          "source": "ibn-abi-al-izz-tahawiyya"
+        },
+        {
+          "en": "Ibn Taymiyya, Sharh al-'Aqida al-Asfahaniyya, 1:138",
+          "ar": "ابن تيمية، شرح العقيدة الأصفهانية 1/138",
+          "source": "ibn-taymiyya-asfahaniyya"
+        },
+        {
+          "en": "Ibn Taymiyya, al-Nubuwwat",
+          "ar": "ابن تيمية، النبوات",
+          "source": "ibn-taymiyya-nubuwwat"
+        }
+      ],
+      "note": "The either-or speaks to deliberate fraud; it leaves sincere error to be answered on other grounds. The quoted sentence is from the commentary on al-Tahawi.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9_%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9/%D9%82%D9%88%D9%84%D9%87:(%D9%88%D8%A5%D9%86_%D9%85%D8%AD%D9%85%D8%AF%D8%A7_%D8%B9%D8%A8%D8%AF%D9%87_%D8%A7%D9%84%D9%85%D8%B5%D8%B7%D9%81%D9%89%D8%8C_%D9%88%D9%86%D8%A8%D9%8A%D9%87_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D8%A8%D9%89%D8%8C_%D9%88%D8%B1%D8%B3%D9%88%D9%84%D9%87_%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%B6%D9%89)"
+    },
+    {
+      "id": "074-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The non-Muslim historian W. Montgomery Watt rejected the charge of imposture, pointing to Muhammad's endurance of hardship and the quality of the people devoted to him, while not accepting that sincerity made him right.",
+      "quote": "If in some respects he was mistaken, his mistakes were not due to deliberate lying or imposture.",
+      "cite": [
+        {
+          "en": "W. Montgomery Watt, Muhammad: Prophet and Statesman",
+          "ar": "و. مونتغمري وات، Muhammad: Prophet and Statesman",
+          "url": "https://sourcebooks.web.fordham.edu/med/watt.asp"
+        }
+      ],
+      "note": "Watt also disputed Qur'anic historical claims, so he is a witness to sincerity only, not to prophethood.",
+      "checked": "https://sourcebooks.web.fordham.edu/med/watt.asp"
+    },
+    {
+      "id": "074-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Some revelations did grant him particular permissions, and 'A'isha herself once remarked on how quickly his Lord answered his wishes.",
+      "quote": "I feel that your Lord hastens in fulfilling your wishes and desires",
+      "quote_ar": "ما أرى ربك إلا يسارع في هواك",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4788",
+          "ar": "صحيح البخاري 4788",
+          "url": "https://sunnah.com/bukhari:4788",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 33:52",
+          "ar": "الأحزاب: 52"
+        }
+      ],
+      "note": "Her remark concerned 33:51, on his wives. It is in the same collection as the reports in his favour. 33:52 by contrast forbids him further marriages. The wider question is treated in other answers.",
+      "checked": "lookup.py, bukhari:4788 and quran 33:52"
+    }
+  ],
+  "objections": [
+    {
+      "id": "074-o1",
+      "objection": "All of this shows at most that he believed what he said. Many sincere people have been convinced that God spoke to them.",
+      "answer": "Correct. These episodes weigh against deliberate fraud; they do not by themselves rule out error. That question has to be met by what the message contains and by the other lines of evidence. Watt is an example of a historian who granted sincerity and did not accept the whole claim.",
+      "evidence": [
+        "074-e9",
+        "074-e10",
+        "074-e11"
+      ]
+    },
+    {
+      "id": "074-o2",
+      "objection": "These stories come from his followers, written down and collected after him, so naturally they make him look good.",
+      "answer": "The reports are Muslim ones, preserved with chains in collections compiled later, and a reader who rejects that transmission will give them less weight. But they also keep material no flatterer needs: his fear at the first revelation, a month of silence over his wife, rebukes in the Qur'an's own text, and 'A'isha's sharp remark. The Qur'anic rebukes do not depend on the hadith collections.",
+      "evidence": [
+        "074-e4",
+        "074-e5",
+        "074-e6",
+        "074-e12"
+      ]
+    },
+    {
+      "id": "074-o3",
+      "objection": "Revelation came conveniently for him, as with his marriage to Zaynab and special permissions on marriage. Even his wife noticed.",
+      "answer": "The reports say this and should not be hidden. Some verses did give him permissions. Others restrict or reproach him, and the verse about Zaynab itself speaks of what he had concealed and his fear of people, which he had reason to leave unsaid. The episodes pull in more than one direction and need to be examined one by one.",
+      "evidence": [
+        "074-e6",
+        "074-e12"
+      ]
+    },
+    {
+      "id": "074-o4",
+      "objection": "A clever leader would refuse an obvious false sign and include a few mild self-rebukes, to look honest. He also gained power.",
+      "answer": "Staged modesty is possible in any single case. It is harder to sustain across many: admitting he did not know his own fate, waiting through a damaging month, and dying with his armour pledged. This is a judgment from accumulated indications, not a demonstration.",
+      "evidence": [
+        "074-e1",
+        "074-e5",
+        "074-e7",
+        "074-e8"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "074-q1",
+      "text": "Character is not proof on its own. A sincere person could be mistaken.",
+      "must_keep": true
+    },
+    {
+      "id": "074-q2",
+      "text": "These reports belong beside the other evidence (the Qur'an's challenge, its prophecies, the teachings, the reported miracles); readers may weigh the strands differently, and the case is cumulative.",
+      "must_keep": true
+    },
+    {
+      "id": "074-q3",
+      "text": "These are selected episodes. Critics point to others, including his marriages and warfare and verses granting him particular permissions, which need their own answers.",
+      "must_keep": true
+    },
+    {
+      "id": "074-q4",
+      "text": "The reports come from Muslim collections; Abu Sufyan's account was given by him after he had become a Muslim.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 75,
+      "why": "the Qur'an's literary challenge"
+    },
+    {
+      "article": 76,
+      "why": "its prophecies"
+    },
+    {
+      "article": 78,
+      "why": "the teachings he conveyed"
+    },
+    {
+      "article": 79,
+      "why": "the reported miracles"
+    },
+    {
+      "article": 128,
+      "why": "whether revelation came to suit his wishes"
+    },
+    {
+      "article": 129,
+      "why": "the marriage to Zaynab"
+    },
+    {
+      "article": 127,
+      "why": "Did Muhammad ﷺ recite the \"Satanic verses\"?"
+    },
+    {
+      "article": 130,
+      "why": "Did Muhammad ﷺ think he was possessed when revelation first came?"
+    },
+    {
+      "article": 135,
+      "why": "Does Islam allow Muslims to lie to non-Muslims?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "W. Montgomery Watt, *Muhammad: Prophet and Statesman*",
+      "ar": "و. مونتغمري وات، *Muhammad: Prophet and Statesman*"
+    },
+    {
+      "en": "Ibn Taymiyya, Sharh al-'Aqida al-Asfahaniyya, 1:138",
+      "ar": "ابن تيمية، شرح العقيدة الأصفهانية 1/138",
+      "source": "ibn-taymiyya-asfahaniyya"
+    }
+  ]
+}

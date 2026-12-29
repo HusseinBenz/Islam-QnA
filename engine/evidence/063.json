@@ -1,0 +1,187 @@
+{
+  "id": 63,
+  "question": "Would a multiverse explain why our universe supports life?",
+  "question_ar": "هل تفسّر فرضية الأكوان المتعددة ملاءمة كوننا للحياة؟",
+  "opposing_view": {
+    "claim": "The fine-tuning of the constants needs no designer: there may be a vast number of universes with different constants, and we naturally find ourselves in one that permits life.",
+    "fair_concern": "One should not reach for a Creator while a physical explanation is still possible, and it is no surprise that observers find themselves where observers can exist.",
+    "cite": [
+      {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 309–311", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 309–311 من ملف PDF", "url": "", "source": "surur-atheism"}
+    ],
+    "allegations": ["063-a1"]
+  },
+  "items": [
+    {
+      "id": "063-e1",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Several features of our universe, such as the strength of gravity, the masses of particles and the energy of empty space, fall within ranges that permit complex chemistry and life, and on current models small changes in some of them would leave no stars, atoms or life.",
+      "quote": "Small changes in some of them would, on current models, produce a universe without stars, atoms or life.",
+      "quote_ar": "وتغيير بعضها تغييرًا صغيرًا يؤدي، بحسب النماذج الحالية، إلى كون بلا نجوم ولا ذرات ولا حياة.",
+      "cite": [{"en": "Stanford Encyclopedia of Philosophy, 'Fine-Tuning', section 1", "ar": "موسوعة ستانفورد للفلسفة، مدخل «الضبط الدقيق»، القسم 1", "url": "https://plato.stanford.edu/entries/fine-tuning/"}],
+      "note": "The entry gives gravity as an example: had it been absent or much weaker, galaxies, stars and planets would not have formed. It also reports that Fred Adams (2019) cautions against claims of extreme fine-tuning (063-q4). Say 'some of them' and 'on current models'.",
+      "checked": "https://plato.stanford.edu/entries/fine-tuning/"
+    },
+    {
+      "id": "063-e2",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A multiverse with a selection effect can explain why observers find life-permitting constants, since they could not find themselves anywhere else, but only if a suitable multiverse exists.",
+      "quote": "A selection effect explains why we *observe* a life-permitting universe, **if** a suitable multiverse exists.",
+      "quote_ar": "يفسر أثر الانتقاء لماذا *نرصد* كونًا ملائمًا للحياة، **إن** وُجدت أكوان متعددة مناسبة.",
+      "cite": [],
+      "note": "Image from the original: a fisherman whose net has holes ten centimetres wide should not be surprised that every fish he catches is longer than ten centimetres. The reasoning is valid as far as it goes; grant it."
+    },
+    {
+      "id": "063-e3",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "By most definitions the other universes cannot be observed directly, and whether multiverse models can be tested is debated; concrete scenarios such as the string 'landscape' are very hard to test.",
+      "quote": "By most definitions they cannot be observed directly.",
+      "quote_ar": "لا يمكن رصدها مباشرة بحسب أكثر التعريفات",
+      "cite": [{"en": "Stanford Encyclopedia of Philosophy, 'Fine-Tuning', section 4", "ar": "موسوعة ستانفورد للفلسفة، مدخل «الضبط الدقيق»، القسم 4", "url": "https://plato.stanford.edu/entries/fine-tuning/"}],
+      "note": "Hard to test does not mean false, and some physicists argue that typicality assumptions make multiverse theories testable in principle. Do not call the multiverse unscientific.",
+      "checked": "https://plato.stanford.edu/entries/fine-tuning/"
+    },
+    {
+      "id": "063-e4",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Proposals usually rely on a mechanism that produces the universes, such as inflation with a landscape of physical states; it has its own laws and conditions, so one can ask why it exists and why it can produce a life-permitting universe at all. If it is itself finely balanced, the question has only moved back a level.",
+      "quote": "That mechanism has its own laws and conditions. Why does *it* exist, and why is it of a kind that can produce a life-permitting universe at all?",
+      "quote_ar": "ولهذه الآلية قوانينها وشروطها. فلماذا توجد *هي*؟ ولماذا هي من نوع يستطيع أن ينتج كونًا ملائمًا للحياة أصلًا؟",
+      "cite": [],
+      "note": "Keep the 'if': it has not been shown that every multiverse generator is itself finely tuned."
+    },
+    {
+      "id": "063-e5",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "To say that life-permitting universes are rare but inevitable, a model needs a well-defined way to count universes and their properties (the 'measure problem'), which is still open.",
+      "quote": "That is a serious open problem in cosmology.",
+      "quote_ar": "وهذه مشكلة مفتوحة جادة في علم الكون.",
+      "cite": [{"en": "Stanford Encyclopedia of Philosophy, 'Fine-Tuning', section 4", "ar": "موسوعة ستانفورد للفلسفة، مدخل «الضبط الدقيق»، القسم 4", "url": "https://plato.stanford.edu/entries/fine-tuning/"}],
+      "checked": "https://plato.stanford.edu/entries/fine-tuning/"
+    },
+    {
+      "id": "063-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A collection of universes together with the mechanism that generates them is still a dependent, law-governed reality whose existence needs explaining, so a multiverse, if it exists, would not make a Creator unnecessary.",
+      "quote": "A collection of universes, and the mechanism that generates them, is still a dependent, law-governed reality whose existence needs explaining",
+      "quote_ar": "فمجموعة الأكوان والآلية المولدة لها واقع مفتقر تحكمه قوانين، ويحتاج وجوده إلى تفسير",
+      "cite": [],
+      "note": "The same argument as for laws of nature (article 61) and for why the question 'who created God?' does not apply to an independent being (article 60). A critic may hold that the whole needs no explanation; that is where the real disagreement lies."
+    },
+    {
+      "id": "063-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Fakhr al-Din al-Razi, commenting on 1:2, argued that nothing prevents God from creating a thousand thousand worlds beyond this one, each larger than ours, and that the arguments some philosophers gave against this were weak.",
+      "cite": [{"en": "Fakhr al-Din al-Razi, *Mafatih al-Ghayb*, commentary on Quran 1:2", "ar": "فخر الدين الرازي، *مفاتيح الغيب*، تفسير الفاتحة: 2", "url": "", "source": "razi-tafsir"}],
+      "note": "Al-Razi was speaking of what God is able to create. He was not describing the multiverse of modern physics or claiming that other worlds exist in fact; do not present it as a scientific prediction."
+    },
+    {
+      "id": "063-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir explains al-'alamin, 'the worlds', as all that exists other than God, in all its kinds.",
+      "cite": [{"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on Quran 1:2", "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير الفاتحة: 2", "url": "", "source": "ibn-kathir-tafsir"}]
+    },
+    {
+      "id": "063-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an opens by calling God Lord of the worlds, so Muslim belief has no quarrel with the idea of more worlds than the one we see.",
+      "quote": "Lord of the worlds",
+      "quote_ar": "رَبِّ الْعَالَمِينَ",
+      "cite": [{"en": "Quran 1:2", "ar": "الفاتحة: 2"}],
+      "note": "The verse does not teach a multiverse. The point is only that Lordship covers whatever worlds there are."
+    },
+    {
+      "id": "063-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an's statement that God created everything and gave it its measure covers every world there is.",
+      "quote": "He created everything and determined it with precise measure",
+      "quote_ar": "وَخَلَقَ كُلَّ شَيْءٍ فَقَدَّرَهُ تَقْدِيرًا",
+      "cite": [{"en": "Quran 25:2", "ar": "الفرقان: 2"}, {"en": "Quran 54:49", "ar": "القمر: 49"}],
+      "note": "The quoted words are from 25:2; 54:49 says that all things were created by measure."
+    },
+    {
+      "id": "063-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "An improbable outcome does not by itself call for explanation, but it can when there is a candidate explanation under which it would be far less surprising; so 'we could not have observed anything else' does not by itself remove the surprise, as John Leslie's firing-squad case is meant to show.",
+      "cite": [
+        {"en": "Stanford Encyclopedia of Philosophy, 'Fine-Tuning', sections 2 and 3", "ar": "موسوعة ستانفورد للفلسفة، مدخل «الضبط الدقيق»، القسمان 2 و3", "url": "https://plato.stanford.edu/entries/fine-tuning/"},
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 307", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 307 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ],
+      "note": "The case: a prisoner facing a firing squad finds himself alive, and may fairly suspect the marksmen meant to miss, although he could only notice anything if he survived. The number of marksmen in the book is fifty. Philosophers dispute this: Elliott Sober defends the selection-effect objection and others, such as Jonathan Weisberg, answer him. The case does not by itself defeat a multiverse.",
+      "checked": "https://plato.stanford.edu/entries/fine-tuning/"
+    },
+    {
+      "id": "063-e12",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Cyclic cosmology has a long-known problem of entropy building up from cycle to cycle, and whether newer cyclic models can solve it and still reach back for ever is disputed among cosmologists.",
+      "cite": [
+        {"en": "William Kinney and Nina Stein, 'Cyclic Cosmology and Geodesic Completeness', arXiv:2110.15380", "ar": "ويليام كيني ونينا ستاين، «علم الكون الدوري والاكتمال الجيوديسي»، arXiv:2110.15380", "url": "https://arxiv.org/abs/2110.15380"},
+        {"en": "Petar Pavlović and Marko Sossich, 'Geodesically complete cyclic cosmologies and entropy', arXiv:2305.06719", "ar": "بيتار بافلوفيتش وماركو سوسيتش، «علم كونيات دوري مكتمل جيوديسيًا والإنتروبيا»، arXiv:2305.06719", "url": "https://arxiv.org/abs/2305.06719"}
+      ],
+      "note": "Kinney and Stein argue that a bouncing universe that sheds entropy by growing must be incomplete towards the past, so not endlessly cyclic. Pavlović and Sossich argue that some cyclic models can avoid this. Report both; do not say cyclic models are ruled out. Tolman raised the entropy problem in the 1930s.",
+      "checked": "https://arxiv.org/abs/2110.15380 and https://arxiv.org/abs/2305.06719"
+    }
+  ],
+  "objections": [
+    {
+      "id": "063-o1",
+      "objection": "With enough universes, one like ours is bound to occur, and of course we are in it; nothing is left for a designer to explain.",
+      "answer": "Grant the logic: if a suitable multiverse exists, a selection effect explains why we observe life-permitting constants. But the 'if' carries the weight. The other universes cannot be observed directly, testing the models is very hard, the way to count universes is unsettled, and the generating mechanism has its own laws. Even a confirmed multiverse would be a dependent reality whose existence still needs explaining.",
+      "evidence": ["063-e2", "063-e3", "063-e4", "063-e5", "063-e6"],
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 309–311", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 309–311 من ملف PDF", "url": "", "source": "surur-atheism"}],
+      "allegations": ["063-a1"]
+    },
+    {
+      "id": "063-o2",
+      "objection": "The universe may have expanded and collapsed endlessly, so that sooner or later one cycle had constants that allow life, with no need for other universes or a designer.",
+      "answer": "This is a multiverse spread out in time, and the same questions apply: is there evidence for the other cycles, what makes the constants change between them, and why is there a cycling universe with such laws at all? There is also the problem of entropy building up, and whether newer models escape it while reaching back for ever is disputed. So the model is not ruled out, but even an endless one would still be a dependent reality.",
+      "evidence": ["063-e12", "063-e4", "063-e6"],
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 309", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 309 من ملف PDF", "url": "", "source": "surur-atheism"}],
+      "allegations": ["063-a2"]
+    },
+    {
+      "id": "063-o3",
+      "objection": "A life-permitting universe could simply be luck. Every outcome is improbable in some sense, and an improbable outcome needs no intention behind it.",
+      "answer": "It is true that improbability alone proves nothing: any long run of coin tosses is improbable. What calls for a second look is an outcome that stands out and that a rival explanation would make much less surprising, as with a prisoner who survives a firing squad. Chance remains a logically possible answer, and philosophers dispute how much weight fine-tuning carries, which is why it is offered as one clue and not a proof.",
+      "evidence": ["063-e11", "063-e1"],
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 309", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 309 من ملف PDF", "url": "", "source": "surur-atheism"}],
+      "allegations": ["063-a3"]
+    },
+    {
+      "id": "063-o4",
+      "objection": "Believers only attack the multiverse because it threatens their argument from design.",
+      "answer": "Islamic belief does not depend on there being one universe. Al-Razi held centuries ago that God could create many worlds, and the Qur'an calls God Lord of the worlds. Whether other universes exist is for physics to investigate; the religious question is only whether they would remove the need for a Creator.",
+      "evidence": ["063-e7", "063-e8", "063-e9", "063-e10", "063-e6"]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "063-q1", "text": "Fine-tuning by itself does not prove God. It is one of several clues, alongside origin, order and providence, that a wise Creator explains naturally.", "must_keep": true},
+    {"id": "063-q2", "text": "If a multiverse model gained strong observational support, it would explain some features of our universe, and that would be a real scientific achievement. Nothing here shows that there is no multiverse; whether it has a further explanation would remain a philosophical question.", "must_keep": true},
+    {"id": "063-q3", "text": "An improbable outcome does not by itself need an explanation; chance is not logically excluded.", "must_keep": true},
+    {"id": "063-q4", "text": "How finely tuned the universe is remains disputed: Fred Adams cautions against claims that it is extremely fine-tuned for life.", "must_keep": false},
+    {"id": "063-q5", "text": "The question of cyclic universes is not settled: some cosmologists argue that certain cyclic models can overcome the entropy problem.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 61, "why": "do the laws of nature make a creator unnecessary?"},
+    {"article": 60, "why": "who created God?"},
+    {"article": 58, "why": "origin, order and providence"}
+  ],
+  "further_reading": [
+    {"en": "Stanford Encyclopedia of Philosophy, 'Fine-Tuning'", "ar": "موسوعة ستانفورد للفلسفة، مدخل «الضبط الدقيق» (بالإنجليزية)", "url": "https://plato.stanford.edu/entries/fine-tuning/"},
+    {"en": "Richard Dawkins and Steven Weinberg, conversation excerpt", "ar": "ريتشارد دوكنز وستيفن واينبرغ، مقتطف من حوار (بالإنجليزية)", "url": "https://www.youtube.com/watch?v=deM1zfy0v0g"},
+    {"en": "Further viewing (Arabic): Mohammed al-Awadi and Mohammed Salem al-Ta'i on multiple and parallel universes", "ar": "محمد العوضي ومحمد سالم الطائي عن الأكوان المتعددة والمتوازية", "url": "https://youtu.be/wiZLCu3QPtM"},
+    {"en": "Mustafa Qudayh, 'A Question About the Multiverse' (Arabic)", "ar": "مصطفى قديح، «سؤال عن الأكوان المتعددة»", "url": "https://youtu.be/HHs--gVsvmc"}
+  ]
+}

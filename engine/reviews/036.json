@@ -1,0 +1,11 @@
+{
+  "id": 36,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3, first paragraph", "problem": "The lead promises objections quoted and answered, but 25:33 quotes no objection, so a sceptic sees only the Qur'an saying that it answers well. The next paragraph leaves out that 25:32 replies to a question the disbelievers asked (036-e10), which is the example the lead needs.", "fix": "Say that 25:32 records the disbelievers asking why the Qur'an was not sent down all at once, gives the answer, and that 25:33 then states the general rule.", "small": true},
+    {"part": "warrant", "problem": "It offers the staged revelation as 'other ground' for the habits, while pillar 3 and 036-e10 say that applying it to a learner is itself a reflection.", "fix": "Rest the warrant on the Qur'an answering arguments, and add that the staged revelation points the same way only by reflection.", "small": true},
+    {"part": "inoculation response, second paragraph", "problem": "'The commentary helps here' can read as if Qatada's point about the weight of armour were about yielding to a fair point. The step from a light coat to a mind that can move is this page's own reflection.", "fix": "Write 'The image helps here', or say that the lesson drawn from the commentary's balance is ours.", "small": true},
+    {"part": "inoculation evidence list", "problem": "036-e9 is listed but the response does not use it.", "fix": "Remove it, or add one sentence on the Qur'an answering its opponents.", "small": true}
+  ]
+}

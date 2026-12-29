@@ -1,0 +1,19 @@
+{
+  "id": 149,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {
+      "part": "mirror, second paragraph",
+      "problem": "Marx is quoted with a year but no work, and the printed reference list does not include the work either, so a reader cannot check the quotation from the page.",
+      "fix": "Name the source after the quotation: (Marx, *A Contribution to the Critique of Hegel's Philosophy of Right*, Introduction, 1844).",
+      "small": true
+    },
+    {
+      "part": "inoculation, second paragraph",
+      "problem": "'the other route lacks the words' does not say the other route of what, and a reader may take it to mean the Bukhari report just quoted.",
+      "fix": "Write 'and the other route of the same hadith in Muslim lacks the words.'",
+      "small": true
+    }
+  ]
+}

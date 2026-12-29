@@ -1,0 +1,158 @@
+{
+  "id": 46,
+  "question": "How should I choose what to read about criticisms of Islam?",
+  "question_ar": "كيف أختار ما أقرؤه من نقد للإسلام؟",
+  "opposing_view": {
+    "claim": "An honest seeker should read every criticism in its own words; advice to choose carefully, learn the basics first and consult trusted people is a way of keeping believers from the strongest case against their faith.",
+    "fair_concern": "A truth worth holding should be able to face examination, and nobody should have their reading policed by people with a stake in the answer.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "046-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "There is far more criticism online than anyone could read, and much of it repeats the same few claims, so reading 'everything' is not a method and mostly lets algorithms choose what you think about; it is better to start from the question you actually have.",
+      "cite": [],
+      "note": "A well-known objection is also better covered than an obscure one, so starting with what you have met is practical."
+    },
+    {
+      "id": "046-e2",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Needs differ: someone researching or teaching a controversy needs the original books, articles and talks, the history of the claim and its strongest versions, while someone who has met a common objection usually needs a clear statement of it, the evidence and a careful answer.",
+      "cite": []
+    },
+    {
+      "id": "046-e3",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Al-Ghazali studied the philosophers' works, by his own account for two years, before writing his critique of them.",
+      "cite": [
+        {"en": "Stanford Encyclopedia of Philosophy, “al-Ghazali” (on his autobiography, Deliverance from Error)", "ar": "موسوعة ستانفورد للفلسفة، مادة «الغزالي» (عن سيرته الذاتية *المنقذ من الضلال*)", "url": "https://plato.stanford.edu/entries/al-ghazali/", "source": ""}
+      ],
+      "note": "The encyclopedia thinks he probably met philosophy earlier, under al-Juwayni, and reads his timeline as partly a defence against critics. Either way he studied it before answering it.",
+      "checked": "https://plato.stanford.edu/entries/al-ghazali/"
+    },
+    {
+      "id": "046-e4",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Ibn Taymiyya read the logicians and the Christian polemicists of his time in their own words.",
+      "cite": [],
+      "note": "Stated by the original without a source. Usable as context only."
+    },
+    {
+      "id": "046-e5",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Three checks help choose material: is the question common or relevant to you; does the author state the objection briefly and fairly, in a form its holders would recognise, and then spend most effort on evidence; and do qualified people consider the response sound, or does it cite primary sources you can verify.",
+      "cite": []
+    },
+    {
+      "id": "046-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Mustafa al-Siba'i's book on the Sunnah is an example of this approach: it sets out the objections raised against hadith and answers them.",
+      "cite": [
+        {"en": "Mustafa al-Siba'i, *Al-Sunna wa-Makanatuha fi al-Tashri' al-Islami*", "ar": "مصطفى السباعي، *السنة ومكانتها في التشريع الإسلامي*", "url": "", "source": "sibai-sunna"}
+      ],
+      "note": "The original calls it 'a classic example' and says it answers 'each one'; do not stress the 'each'."
+    },
+    {
+      "id": "046-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Dhahabi records that most of the early imams warned against listening to innovators because they saw hearts as weak and doubts as quick to seize them.",
+      "quote": "hearts are weak, and doubts snatch",
+      "quote_ar": "القلوب ضعيفة، والشُّبَه خطّافة",
+      "cite": [
+        {"en": "Al-Dhahabi, *Siyar A'lam al-Nubala'*, 7:261", "ar": "الذهبي، *سير أعلام النبلاء* 7/261", "url": "https://ar.wikisource.org/wiki/%D8%B3%D9%8A%D8%B1_%D8%A3%D8%B9%D9%84%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D8%A8%D9%84%D8%A7%D8%A1/%D8%B3%D9%81%D9%8A%D8%A7%D9%86", "source": "dhahabi-siyar"}
+      ],
+      "note": "The line is al-Dhahabi's comment on Sufyan al-Thawri's advice not to pass on an innovation one has heard. It gives the reasoning of 'most of the early imams' and concerns innovation (bid'a) among Muslims. The original draws from it that sequence matters: a challenge can lodge before a person has the tools to assess it, so learn the basics first.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%B3%D9%8A%D8%B1_%D8%A3%D8%B9%D9%84%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D8%A8%D9%84%D8%A7%D8%A1/%D8%B3%D9%81%D9%8A%D8%A7%D9%86 (wording; the page number is the original's)"
+    },
+    {
+      "id": "046-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an tells believers to turn away from mockery of its verses until the talk changes, which separates ridicule from sincere inquiry.",
+      "quote": "When you see those who engage in mocking Our verses, turn away from them until they enter into another conversation",
+      "quote_ar": "وَإِذَا رَأَيْتَ الَّذِينَ يَخُوضُونَ فِي آيَاتِنَا فَأَعْرِضْ عَنْهُمْ حَتَّىٰ يَخُوضُوا فِي حَدِيثٍ غَيْرِهِ",
+      "cite": [{"en": "Quran 6:68", "ar": "الأنعام: 68", "url": "", "source": ""}],
+      "note": "The instruction is to leave while the offensive talk lasts, not to avoid the people or the subject for good. 4:140 says the same of gatherings where the verses are denied and ridiculed. Sincere inquiry is welcome.",
+      "checked": "lookup.py, quran 6:68 and 4:140"
+    },
+    {
+      "id": "046-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Writing down the specific point that troubles you makes it researchable: 'this book made me uneasy' cannot be looked into, but 'the author says hadith were not written for two centuries' can.",
+      "cite": []
+    },
+    {
+      "id": "046-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Notice how much is new (the same claims reworded mean you have probably reached the end of what that source can teach), then look for the best reply to that specific point and give it the same attention you gave the critique.",
+      "cite": []
+    },
+    {
+      "id": "046-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "If reading leaves you anxious rather than informed, step back; some looping thoughts are not really questions.",
+      "cite": [],
+      "note": "Practical advice on one's state, not a reason to drop a real question. Answer 53 deals with looping thoughts."
+    },
+    {
+      "id": "046-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Sirin's rule to look at whom you take your religion from applies to critics as much as to defenders.",
+      "quote": "This knowledge is religion, so look carefully at whom you take your religion from",
+      "quote_ar": "إن هذا العلم دين، فانظروا عمن تأخذون دينكم",
+      "cite": [{"en": "Sahih Muslim, Introduction", "ar": "صحيح مسلم، المقدمة", "url": "https://ar.wikisource.org/wiki/%D8%B5%D8%AD%D9%8A%D8%AD_%D9%85%D8%B3%D9%84%D9%85/%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9", "source": "muslim-sahih"}],
+      "note": "Ibn Sirin was speaking of hadith narrators and their chains; the saying is his, not the Prophet's. Extending it to critics is the original's application.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%B5%D8%AD%D9%8A%D8%AD_%D9%85%D8%B3%D9%84%D9%85/%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9"
+    }
+  ],
+  "objections": [
+    {
+      "id": "046-o1",
+      "objection": "Choosing what to read is a polite name for avoiding the best criticism.",
+      "answer": "The advice does not forbid it: a researcher or teacher needs the originals and their strongest form, and al-Ghazali studied the philosophers before answering them. For a general reader the point is order and focus: take up the question you have, see it stated fairly, and give the reply the same attention as the critique.",
+      "evidence": ["046-e2", "046-e3", "046-e5", "046-e10"]
+    },
+    {
+      "id": "046-o2",
+      "objection": "Asking a trusted teacher or 'qualified people' means letting only defenders of Islam decide which criticisms and replies are sound.",
+      "answer": "A teacher's view is one check and can be mistaken. The other is one a reader can apply himself: does the author state the objection in a form its holders would recognise, and cite primary sources that can be verified? The same scrutiny applies to defenders as to critics.",
+      "evidence": ["046-e5", "046-e12"]
+    },
+    {
+      "id": "046-o3",
+      "objection": "The warnings quoted were about heretics and hadith narrators, so using them to steer people away from critics of Islam stretches them.",
+      "answer": "Their first setting is as the objection says. They are used here by analogy, for two modest points: a doubt can take hold before one can assess it, and it matters whom one learns from. Neither says that ideas are to be shunned.",
+      "evidence": ["046-e7", "046-e12"]
+    },
+    {
+      "id": "046-o4",
+      "objection": "The Qur'an itself tells Muslims to walk away when its verses are attacked.",
+      "answer": "Verse 6:68 speaks of turning away from mocking talk about the verses until the subject changes. A stream of ridicule is not inquiry and need not be watched, but a sincere question or a reasoned objection is something else and is welcome.",
+      "evidence": ["046-e8"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "046-q1", "text": "Someone preparing to research or teach a controversy does need the original critiques in their strongest form; the advice to focus is for the general reader.", "must_keep": true},
+    {"id": "046-q2", "text": "The point is not that ideas are dangerous and should be avoided, but that sequence matters: learn the basics first.", "must_keep": true},
+    {"id": "046-q3", "text": "Al-Dhahabi's line concerns the early imams' warning about innovators, and Ibn Sirin's rule concerns hadith transmitters; applying them to critics of Islam is an extension.", "must_keep": true},
+    {"id": "046-q4", "text": "These are practical guidelines, not a ruling that fits every reader, and a real question that keeps troubling you still deserves an answer.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 44, "why": "which basics to learn first"},
+    {"article": 100, "why": "whether hadith went unwritten for two centuries"},
+    {"article": 53, "why": "looping thoughts that are not really questions"}
+  ],
+  "further_reading": []
+}

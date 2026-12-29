@@ -1,0 +1,265 @@
+{
+  "id": 31,
+  "question": "Why does Islam allow polygamy?",
+  "question_ar": "لماذا أباح الإسلام تعدد الزوجات؟",
+  "opposing_view": {
+    "claim": "Letting a man have several wives while a woman may have only one husband treats women as unequal and lesser; it injures their dignity and belongs to a past that should be left behind.",
+    "fair_concern": "A woman should not have to share her marriage against her will, be neglected, or be trapped, and the law should not give one sex a freedom it denies the other without very good reason.",
+    "cite": [{"en": "UN Human Rights Committee, General Comment No. 28, para. 24 (2000), as quoted by the Department of Justice Canada", "ar": "اللجنة المعنية بحقوق الإنسان التابعة للأمم المتحدة، التعليق العام رقم 28، الفقرة 24 (2000)، كما نقلته وزارة العدل الكندية", "url": "https://www.justice.gc.ca/eng/rp-pr/other-autre/poly/chap8.html"}]
+  },
+  "items": [
+    {
+      "id": "031-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse permits up to four wives in a passage about justice to orphan girls, and orders a man who fears he will not be just to marry only one, or those he owns.",
+      "quote": "And if you fear that you will not deal justly with the orphan girls, then marry those that please you of [other] women, two or three or four. But if you fear that you will not be just, then [marry only] one or those your right hands possess [i.e., slaves]. That is more suitable that you may not incline [to injustice].",
+      "quote_ar": "وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا فِي الْيَتَامَىٰ فَانكِحُوا مَا طَابَ لَكُم مِّنَ النِّسَاءِ مَثْنَىٰ وَثُلَاثَ وَرُبَاعَ ۖ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا فَوَاحِدَةً أَوْ مَا مَلَكَتْ أَيْمَانُكُمْ ۚ ذَٰلِكَ أَدْنَىٰ أَلَّا تَعُولُوا",
+      "cite": [{"en": "Quran 4:3", "ar": "النساء: 3"}],
+      "note": "The original quotes a shortened form: 'Marry women of your choice, two, three or four. But if you fear that you will not be just, then only one.' That cut drops the orphans at the start and the mention of slave women. Do not present the short form as if it were the whole verse.",
+      "checked": "lookup.py, quran 4:3"
+    },
+    {
+      "id": "031-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an warns that perfect equality between wives is beyond a man's power, and forbids him to lean so far to one that another is left neither married in practice nor free.",
+      "quote": "And you will never be able to be equal [in feeling] between wives, even if you should strive [to do so]. So do not incline completely [toward one] and leave another hanging.",
+      "quote_ar": "وَلَن تَسْتَطِيعُوا أَن تَعْدِلُوا بَيْنَ النِّسَاءِ وَلَوْ حَرَصْتُمْ ۖ فَلَا تَمِيلُوا كُلَّ الْمَيْلِ فَتَذَرُوهَا كَالْمُعَلَّقَةِ",
+      "cite": [{"en": "Quran 4:129", "ar": "النساء: 129"}],
+      "note": "The bracketed words '[in feeling]' are the translator's, following the usual classical reading. The verse does not cancel the permission; it assumes men with more than one wife and limits them.",
+      "checked": "lookup.py, quran 4:129"
+    },
+    {
+      "id": "031-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Four is a ceiling: men who entered Islam with ten or eight wives were told to keep four, and jurists agree a free man may not combine more.",
+      "quote_ar": "وليس للحر أن يجمع بين أكثر من أربع زوجات",
+      "cite": [
+        {"en": "Jami' al-Tirmidhi 1128", "ar": "جامع الترمذي 1128", "url": "https://sunnah.com/tirmidhi:1128", "source": "tirmidhi-jami"},
+        {"en": "Sunan Abi Dawud 2241", "ar": "سنن أبي داود 2241", "url": "https://sunnah.com/abudawud:2241", "source": "abu-dawud-sunan"},
+        {"en": "Ibn Qudama, *al-Mughni*, Book of Marriage", "ar": "ابن قدامة، *المغني*، كتاب النكاح", "source": "ibn-qudama-mughni"}
+      ],
+      "note": "Tirmidhi 1128: Ghaylan ibn Salama had ten wives; graded sahih by al-Albani and Ahmad Shakir, though al-Bukhari held this chain not sound. Abu Dawud 2241 (eight wives): sahih for al-Albani, weak for Zubair Ali Zai. Ibn Qudama reports consensus on four, noting a dissent attributed to al-Qasim ibn Ibrahim which he rejects. So pre-Islamic Arabs could exceed four.",
+      "checked": "lookup.py, tirmidhi:1128 abudawud:2241; https://ar.wikisource.org/wiki/المغني_-_كتاب_النكاح"
+    },
+    {
+      "id": "031-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Aisha explained the verse: guardians wanted to marry orphan girls in their care for their wealth and beauty without giving a fair bridal gift; they were forbidden unless they were just, and told to marry other women.",
+      "quote": "Her guardian, being attracted by her wealth and beauty, would intend to marry her without giving her a just Mahr",
+      "quote_ar": "فَنُهُوا عَنْ أَنْ يَنْكِحُوهُنَّ، إِلاَّ أَنْ يُقْسِطُوا لَهُنَّ",
+      "cite": [{"en": "Sahih al-Bukhari 4574", "ar": "صحيح البخاري 4574", "url": "https://sunnah.com/bukhari:4574", "source": "bukhari-sahih"}],
+      "note": "This is the authentic account of what the verse addresses: protecting orphan girls from exploitation.",
+      "checked": "lookup.py, bukhari:4574"
+    },
+    {
+      "id": "031-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Favouring one wife is a sin to be answered for, and the Prophet did not favour one wife over another in the time he spent with them.",
+      "quote": "When a man has two wives and he is inclined to one of them, he will come on the Day of resurrection with a side hanging down",
+      "quote_ar": "مَنْ كَانَتْ لَهُ امْرَأَتَانِ فَمَالَ إِلَى إِحْدَاهُمَا جَاءَ يَوْمَ الْقِيَامَةِ وَشِقُّهُ مَائِلٌ",
+      "cite": [
+        {"en": "Sunan Abi Dawud 2133", "ar": "سنن أبي داود 2133", "url": "https://sunnah.com/abudawud:2133", "source": "abu-dawud-sunan"},
+        {"en": "Sunan Abi Dawud 2135", "ar": "سنن أبي داود 2135", "url": "https://sunnah.com/abudawud:2135", "source": "abu-dawud-sunan"}
+      ],
+      "note": "2133 is graded sahih by al-Albani and al-Arna'ut, weak by Zubair Ali Zai; 2135 (Aisha, on the Prophet's equal division) is graded hasan sahih by al-Albani. The legal duty covers time, housing and support; a man able to support only one household should not take a second.",
+      "checked": "lookup.py, abudawud:2133 abudawud:2135"
+    },
+    {
+      "id": "031-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A woman may stipulate in her marriage contract that her husband will not take another wife; on the Hanbali view and that of several early authorities, if he breaks it she may dissolve the marriage.",
+      "quote_ar": "فهذا يلزمه الوفاء لها به فإن لم يفعل فلها فسخ النكاح",
+      "cite": [
+        {"en": "Ibn Qudama, *al-Mughni*, Book of Marriage, on conditions in the contract", "ar": "ابن قدامة، *المغني*، كتاب النكاح، باب الشروط في النكاح", "source": "ibn-qudama-mughni"},
+        {"en": "Sahih al-Bukhari 2721", "ar": "صحيح البخاري 2721", "url": "https://sunnah.com/bukhari:2721", "source": "bukhari-sahih"}
+      ],
+      "note": "Ibn Qudama names Umar, Sa'd ibn Abi Waqqas, Mu'awiya, Amr ibn al-As, Shurayh, Tawus, al-Awza'i and Ishaq for this. Malik, al-Shafi'i, the Hanafis, al-Thawri, al-Layth, al-Zuhri and others held the condition does not bind. So 'many jurists' is fair only if the disagreement is stated: it is not the view of most schools. Bukhari 2721: the conditions most deserving to be kept are those of the marriage contract.",
+      "checked": "lookup.py, bukhari:2721; https://ar.wikisource.org/wiki/المغني_-_كتاب_النكاح"
+    },
+    {
+      "id": "031-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A woman is not to be married without her consent, so she can refuse to become a second wife, and a wife who cannot bear her marriage may seek release by returning the bridal gift.",
+      "quote": "A matron should not be given in marriage except after consulting her; and a virgin should not be given in marriage except after her permission.",
+      "quote_ar": "لاَ تُنْكَحُ الأَيِّمُ حَتَّى تُسْتَأْمَرَ وَلاَ تُنْكَحُ الْبِكْرُ حَتَّى تُسْتَأْذَنَ",
+      "cite": [
+        {"en": "Sahih al-Bukhari 5136", "ar": "صحيح البخاري 5136", "url": "https://sunnah.com/bukhari:5136", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 5273", "ar": "صحيح البخاري 5273", "url": "https://sunnah.com/bukhari:5273", "source": "bukhari-sahih"},
+        {"en": "Quran 4:128–130", "ar": "النساء: 128–130"}
+      ],
+      "note": "5273: the wife of Thabit ibn Qays returned his garden and the Prophet told him to divorce her (khul'). 4:128 allows a settlement when a wife fears neglect, and 4:130 speaks of separation. These are general rights, not special to polygamy; release by khul' has a cost to her.",
+      "checked": "lookup.py, bukhari:5136 bukhari:5273 quran 4:128 4:130"
+    },
+    {
+      "id": "031-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Among the pre-Islamic unions Aisha says Islam abolished were ones in which several men shared one woman and a child's father was assigned afterwards; Islam forbids marrying a woman who is already married and has children called by their fathers.",
+      "quote": "he abolished all the types of marriages observed in pre-Islamic period of Ignorance except the type of marriage the people recognize today",
+      "quote_ar": "هَدَمَ نِكَاحَ الْجَاهِلِيَّةِ كُلَّهُ، إِلاَّ نِكَاحَ النَّاسِ الْيَوْمَ",
+      "cite": [
+        {"en": "Sahih al-Bukhari 5127", "ar": "صحيح البخاري 5127", "url": "https://sunnah.com/bukhari:5127", "source": "bukhari-sahih"},
+        {"en": "Quran 4:24", "ar": "النساء: 24"},
+        {"en": "Quran 33:5", "ar": "الأحزاب: 5"}
+      ],
+      "note": "These texts support the explanation that ruling out several husbands protects known fatherhood and a child's claim on a father. The texts do not state that as the sole reason for the rule. 4:24 excepts captives ('except those your right hands possess'); see answer 142.",
+      "checked": "lookup.py, bukhari:5127 quran 4:24 33:5"
+    },
+    {
+      "id": "031-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "There are situations in which a second marriage may serve those involved better than the alternative: many widows after war, or a wife with a chronic illness or unable to have children where both prefer it to divorce.",
+      "quote": "In such cases, the choice for many women is between sharing a husband with full rights and having no family at all.",
+      "quote_ar": "وعندئذ يكون الخيار أمام كثير من النساء بين زوج تشاركها فيه أخرى مع حقوق كاملة، وبين ألا تكون لها أسرة أصلًا.",
+      "cite": [],
+      "note": "Shows why a permission can be reasonable, not that every use of it is. The law does not limit the permission to these cases. 'No family at all' is overstated as a universal; say it can be the choice for some."
+    },
+    {
+      "id": "031-e10",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "Banning polygamy does not end relationships with a second woman; an open marriage gives her and her children rights that a secret relationship does not.",
+      "quote": "Men have secret relationships with women who then have no legal rights, no security and no recognition for their children.",
+      "quote_ar": "فللرجال علاقات سرية بنساء لا حقوق لهن ولا أمان، ولا اعتراف بأولادهن.",
+      "cite": [],
+      "note": "Stated without evidence; some countries now give unmarried partners and children legal rights, and nothing shows polygamy reduces affairs. A supporting point only."
+    },
+    {
+      "id": "031-e11",
+      "kind": "history",
+      "strength": "background",
+      "claim": "The Prophet was married to Khadija alone for about twenty-five years, through his youth; his later marriages, mostly to widows, came in his last years, amid alliances and care for the families of fallen Companions.",
+      "quote": "was married to one woman, Khadija, for about twenty-five years, through all of his youth, and took no other wife while she lived",
+      "quote_ar": "مع زوجة واحدة، خديجة رضي الله عنها، نحو خمس وعشرين سنة، هي شبابه كله، ولم يتزوج عليها حتى ماتت",
+      "cite": [],
+      "note": "The original gives no source. Answer 86 deals with the marriages."
+    },
+    {
+      "id": "031-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Ali proposed to Abu Jahl's daughter while married to Fatima, the Prophet objected publicly, saying what hurts her hurts him, while also saying he did not forbid what was lawful; Ali withdrew.",
+      "quote": "I do not make a legal thing illegal, nor do I make an illegal thing legal",
+      "quote_ar": "وَإِنِّي لَسْتُ أُحَرِّمُ حَلاَلاً وَلاَ أُحِلُّ حَرَامًا",
+      "cite": [
+        {"en": "Sahih al-Bukhari 3110", "ar": "صحيح البخاري 3110", "url": "https://sunnah.com/bukhari:3110", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 5230", "ar": "صحيح البخاري 5230", "url": "https://sunnah.com/bukhari:5230", "source": "bukhari-sahih"}
+      ],
+      "note": "The same report gives a particular reason: the daughter of God's Messenger and the daughter of God's enemy should not be joined under one man (3110, 3729). It also shows that a wife's distress was taken seriously. Do not use it as a general ban.",
+      "checked": "lookup.py, bukhari:3110 bukhari:3729 bukhari:5230"
+    },
+    {
+      "id": "031-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Prophet was married to more than four women at once, under a permission the Qur'an says was for him only.",
+      "quote": "[this is] only for you, excluding the [other] believers",
+      "quote_ar": "خَالِصَةً لَّكَ مِن دُونِ الْمُؤْمِنِينَ",
+      "cite": [
+        {"en": "Quran 33:50", "ar": "الأحزاب: 50"},
+        {"en": "Quran 33:52", "ar": "الأحزاب: 52"},
+        {"en": "Ibn Qudama, *al-Mughni*, Book of Marriage", "ar": "ابن قدامة، *المغني*، كتاب النكاح", "source": "ibn-qudama-mughni"}
+      ],
+      "note": "The quoted words sit in 33:50 after the clause on a woman who gives herself to the Prophet; that the number above four was special to him is the jurists' reading (Ibn Qudama). 33:52 then barred him from further wives. A critic will raise this.",
+      "checked": "lookup.py, quran 33:50 33:52; https://ar.wikisource.org/wiki/المغني_-_كتاب_النكاح"
+    },
+    {
+      "id": "031-e14",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Islam did not start polygamy: it was practised in Arabia and much of the ancient world, and the Bible describes Abraham, Jacob, David and Solomon as having more than one wife.",
+      "quote": "The Bible describes Abraham, Jacob, David and Solomon as having more than one wife.",
+      "quote_ar": "والكتاب المقدس يذكر أن إبراهيم ويعقوب وداود وسليمان عليهم السلام كان لهم أكثر من زوجة.",
+      "cite": [],
+      "note": "Context, not a defence: that others did it does not show it is right. The original's 'as many women as he wished, with no obligations and no limit' is broader than the evidence; say men could exceed four (031-e3)."
+    },
+    {
+      "id": "031-e15",
+      "kind": "scripture",
+      "strength": "weak",
+      "claim": "The Qur'an is the only major scripture that says 'marry only one'.",
+      "quote": "this is the only place in any major scripture where the words \"marry only one\" appear",
+      "quote_ar": "ليس في كتاب من كتب الأديان الكبرى نص يأمر بالاقتصار على واحدة غير هذا",
+      "cite": [],
+      "note": "Weak: an unprovable claim about all scriptures, turning on exact wording; a critic can point to texts elsewhere read as requiring one wife. Leave it out."
+    },
+    {
+      "id": "031-e16",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Quran 4:3 was revealed after the battle of Uhud to provide for widows left by the dead.",
+      "quote": "The verse was revealed after the battle of Uhud, when many Muslim men had been killed, leaving widows and orphans without protectors.",
+      "quote_ar": "نزلت الآية بعد غزوة أُحد، وقد استُشهد كثير من رجال المسلمين وتركوا أرامل وأيتامًا بلا عائل.",
+      "cite": [],
+      "note": "Weak as a stated occasion of revelation: no report was found tying this verse to Uhud, and the authentic explanation (Bukhari 4574) is about guardians and orphan girls. The verse speaks of orphans, not widows. At most say the surah belongs to the Medinan years when war left orphans."
+    }
+  ],
+  "objections": [
+    {
+      "id": "031-o1",
+      "objection": "The rule is one-sided: a man may have four wives, and slave women besides, while a woman may have only one husband.",
+      "answer": "On the facts this is right. The law is not symmetrical, and classical law set no number on slave women a man owned (answer 142 deals with that). Within marriage there is a ceiling of four, a duty to be just, and an order to stop at one if a man fears he cannot. A woman's side has its own protections: her consent, a contract condition on the Hanbali view, and ways to leave. Several husbands are ruled out; the usual explanation is that a child's father must be known. A critic may answer that DNA tests now settle paternity; Muslims hold the rule as revealed law, not resting on that reason alone. This does not make the two sides equal, and the answer should not claim it does.",
+      "evidence": ["031-e1", "031-e3", "031-e8", "031-e7", "031-e6"],
+      "cite": [
+        {"en": "cspii.org, “Sexual Behavior”", "ar": "موقع cspii.org، صفحة “Sexual Behavior”", "url": "https://www.cspii.org/methodology/research-reports/sexual-behaviour/", "source": "cspii"},
+        {"en": "Ibn Qudama, *al-Mughni*, Book of Marriage (no numerical limit on slave women)", "ar": "ابن قدامة، *المغني*، كتاب النكاح (لا حصر في الإماء)", "url": "", "source": "ibn-qudama-mughni"}
+      ],
+      "allegations": ["031-a1"]
+    },
+    {
+      "id": "031-o2",
+      "objection": "Allowing a man several wives degrades women; it is a reactionary custom that ought to be abolished.",
+      "answer": "The harm feared is real where a wife is neglected, deceived or left with no way out, and the Qur'an itself warns how hard justice is. Islam did not create the practice: it capped it, made it conditional on justice and support, and made a neglectful husband answerable. A second wife chooses the marriage, and there are circumstances in which it serves women better than the alternative. It is a permission, not a duty. Whether it can be dignified at all is a disagreement about values; human rights bodies such as the UN Human Rights Committee say it cannot, and the answer should not pretend that conditions on paper are always kept.",
+      "evidence": ["031-e3", "031-e2", "031-e5", "031-e7", "031-e9"],
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 61", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 61 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"},
+        {"en": "Robert Spencer, *The Truth about Muhammad*, p. 173", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 173", "url": "", "source": "spencer-truth"}
+      ],
+      "allegations": ["031-a2"]
+    },
+    {
+      "id": "031-o3",
+      "objection": "The Qur'an says a man can never be just between wives (4:129), so the permission is empty, or else it asks only for a justice it admits will not happen.",
+      "answer": "The classical reading distinguishes two things. Equal love is not in a man's power, and 4:129 says so. Fair treatment in time, housing and support is, and 4:3 requires it. The same verse goes on to forbid leaning wholly to one wife, which only makes sense if the marriages continue. So it is a serious warning, not a prohibition.",
+      "evidence": ["031-e1", "031-e2", "031-e5"]
+    },
+    {
+      "id": "031-o4",
+      "objection": "Muhammad would not let Ali take a second wife while married to his daughter Fatima, so he knew it wounds women and applied a different rule to his own family.",
+      "answer": "The report is authentic. He said her distress was his distress, and also that he was not making anything lawful unlawful; he named a particular reason, that she should not be joined with the daughter of an enemy of God. It does show that the hurt to a first wife is real and worth weighing. It does not show a general ban.",
+      "evidence": ["031-e12", "031-e6"]
+    },
+    {
+      "id": "031-o5",
+      "objection": "Muhammad himself broke the limit of four and gave himself a special permission.",
+      "answer": "He did have more than four wives at once, and Muslims read 33:50 and the law as giving him an exception that no one else has; he was also later barred from adding more (33:52). His long monogamy with Khadija and the widows among his later wives are relevant context. Whether one accepts an exception for him depends on whether one accepts that he was a prophet, which this answer does not settle; answer 86 treats the marriages.",
+      "evidence": ["031-e13", "031-e11"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "031-q1", "text": "The permission is one-sided: men may marry up to four wives, and a woman may not have more than one husband.", "must_keep": true},
+    {"id": "031-q2", "text": "Besides four wives, 4:3 mentions slave women, whom classical law did not limit in number; this is treated in answer 142.", "must_keep": true},
+    {"id": "031-q3", "text": "The verse sets no condition of the first wife's consent, and most schools held that a contract clause against a second wife does not bind.", "must_keep": true},
+    {"id": "031-q4", "text": "The Prophet had more than four wives at once, as an exception specific to him.", "must_keep": true},
+    {"id": "031-q5", "text": "Conditions of justice can be broken in practice, and a second marriage can cause real hurt to a first wife.", "must_keep": true},
+    {"id": "031-q6", "text": "It is a permission, not an obligation, and most Muslim men have one wife.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 86, "why": "the Prophet's multiple marriages"},
+    {"article": 142, "why": "female captives and concubines"},
+    {"article": 4, "why": "women's rights in general"}
+  ],
+  "further_reading": [
+    {"en": "Jamal Badawi, *Gender Equity in Islam*", "ar": "جمال بدوي، *العدل بين الجنسين في الإسلام*", "source": "badawi-gender"},
+    {"en": "Zakir Naik, *Answers to Non-Muslims' Common Questions about Islam*", "ar": "ذاكر نايك، *إجابات عن أسئلة غير المسلمين الشائعة حول الإسلام*", "source": "naik-answers"},
+    {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*", "ar": "ابن كثير، *تفسير القرآن العظيم*", "source": "ibn-kathir-tafsir"}
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "id": 131,
+  "question": "Did Muhammad ﷺ have poets and critics killed?",
+  "question_ar": "هل أمر النبي محمد ﷺ بقتل الشعراء ومن انتقدوه؟",
+  "opposing_view": {
+    "claim": "Muhammad had people killed for what they said about him, poets above all, sometimes at night and by deception, and so he left a precedent for answering criticism with the sword.",
+    "fair_concern": "Nobody should lose their life for a poem or an insult, and those who criticise the powerful should be able to speak.",
+    "allegations": [
+      "131-a5"
+    ]
+  },
+  "items": [
+    {
+      "id": "131-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an foretold that the believers would hear much abuse and called patience the resolute course; it told the Prophet to disregard the annoyance of disbelievers and hypocrites.",
+      "quote": "And you will surely hear from those who were given the Scripture before you and from those who associate others with Allāh much abuse. But if you are patient and fear Allāh - indeed, that is of the matters [worthy] of resolve.",
+      "quote_ar": "وَلَتَسْمَعُنَّ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ مِن قَبْلِكُمْ وَمِنَ الَّذِينَ أَشْرَكُوا أَذًى كَثِيرًا ۚ وَإِن تَصْبِرُوا وَتَتَّقُوا فَإِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ",
+      "cite": [
+        {
+          "en": "Quran 3:186",
+          "ar": "آل عمران: 186"
+        },
+        {
+          "en": "Quran 33:48",
+          "ar": "الأحزاب: 48"
+        },
+        {
+          "en": "Quran 73:10",
+          "ar": "المزمل: 10"
+        }
+      ],
+      "note": "4:140 likewise tells believers to leave a gathering where revelation is ridiculed, not to attack it. Other verses (9:12) command fighting treaty partners who break their oaths and defame the religion, and jurists used that verse against insult; do not present patience as the Qur'an's only word.",
+      "checked": "lookup.py, quran 3:186, 33:48, 73:10, 4:140, 9:12"
+    },
+    {
+      "id": "131-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet asked who would kill Ka'b ibn al-Ashraf because he had harmed God and His Messenger, allowed Muhammad ibn Maslama to say misleading things to him, and Ka'b was lured out at night and killed.",
+      "quote": "Who is willing to kill Ka`b bin Al-Ashraf who has hurt Allah and His Apostle?",
+      "quote_ar": "مَنْ لِكَعْبِ بْنِ الأَشْرَفِ فَإِنَّهُ قَدْ آذَى اللَّهَ وَرَسُولَهُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4037",
+          "ar": "صحيح البخاري 4037",
+          "url": "https://sunnah.com/bukhari:4037",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1801",
+          "ar": "صحيح مسلم 1801",
+          "url": "https://sunnah.com/muslim:1801",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Uncomfortable and authentic. 'Harmed' is not spelled out in this wording; the next items say what it consisted of.",
+      "checked": "lookup.py, bukhari:4037, muslim:1801, bukhari:2510, bukhari:3031"
+    },
+    {
+      "id": "131-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report from the family of Ka'b ibn Malik says that Ka'b ibn al-Ashraf satirised the Prophet and incited the Quraysh against him, that the Muslims had at first been commanded to bear such harm patiently, and that he was killed after he refused to stop.",
+      "quote": "used to satire the Prophet (ﷺ) and incited the infidels of the Quraish against him",
+      "quote_ar": "وَكَانَ كَعْبُ بْنُ الأَشْرَفِ يَهْجُو النَّبِيَّ صلى الله عليه وسلم وَيُحَرِّضُ عَلَيْهِ كُفَّارَ قُرَيْشٍ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 3000",
+          "ar": "سنن أبي داود 3000",
+          "url": "https://sunnah.com/abudawud:3000",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded sound of chain by al-Albani and Muhyi al-Din Abd al-Hamid, weak by Zubair Ali Zai. It names satire together with incitement. It also says a written agreement with the Jews and others was drawn up after the killing, so it cannot itself prove that Ka'b broke an earlier treaty. W. M. Watt (Encyclopaedia of Islam) notes that after Badr Ka'b was angered by the deaths of Meccan notables and is said to have stirred up the Quraysh with a lament.",
+      "checked": "lookup.py, abudawud:3000; https://en.wikipedia.org/wiki/Ka%27b_ibn_al-Ashraf"
+    },
+    {
+      "id": "131-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The commentator al-Mazari, quoted by al-Nawawi, explained that Ka'b was killed in that way because he had broken his covenant with the Prophet, as well as satirising and insulting him.",
+      "quote_ar": "لأنه نقض عهد النبي وهجاه وسبَّه",
+      "cite": [
+        {
+          "en": "al-Nawawi, al-Minhaj (commentary on Muslim), 12:160–161, quoting al-Mazari",
+          "ar": "النووي، المنهاج (شرح مسلم)، 12/160–161، نقلًا عن المازري",
+          "source": "nawawi-sharh-muslim"
+        }
+      ],
+      "note": "A classical Muslim reading, not independent proof of the covenant. It names the insult as one of the grounds, alongside the breach.",
+      "checked": "https://shamela.ws/book/53/27"
+    },
+    {
+      "id": "131-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The other night killings in the reports were of men described as helping or gathering forces against the Muslims: Abu Rafi' harmed the Prophet and aided his enemies, and Khalid ibn Sufyan al-Hudhali was said to be raising an army.",
+      "quote": "Abu Rafi` used to hurt Allah's Messenger (ﷺ) and help his enemies against him.",
+      "quote_ar": "وَكَانَ أَبُو رَافِعٍ يُؤْذِي رَسُولَ اللَّهِ صلى الله عليه وسلم وَيُعِينُ عَلَيْهِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4039",
+          "ar": "صحيح البخاري 4039",
+          "url": "https://sunnah.com/bukhari:4039",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 1249",
+          "ar": "سنن أبي داود 1249",
+          "url": "https://sunnah.com/abudawud:1249",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Abu Dawud 1249 is graded weak by al-Albani and hasan by Shu'ayb al-Arna'ut and Zubair Ali Zai. Bukhari 4038 says Abu Rafi' was killed while asleep.",
+      "checked": "lookup.py, bukhari:4039, bukhari:4038, abudawud:1249"
+    },
+    {
+      "id": "131-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The stories of the poets Abu 'Afak and 'Asma' bint Marwan come from the biographical literature (Ibn Ishaq, al-Waqidi, Ibn Sa'd), not from the major hadith collections, and hadith critics have rejected the chains offered for 'Asma'.",
+      "cite": [
+        {
+          "en": "Ibn Sa'd, al-Tabaqat al-Kubra (the account through al-Waqidi, whose chain al-Albani judged weak)",
+          "ar": "ابن سعد، الطبقات الكبرى (الرواية من طريق الواقدي، وقد ضعّف الألباني إسنادها)",
+          "url": "https://en.wikipedia.org/wiki/Asma_bint_Marwan",
+          "source": "ibn-sad-tabaqat"
+        }
+      ],
+      "note": "Ibn 'Adi and others also questioned the connected chain through Muhammad ibn al-Hajjaj. In the story, her verses urged someone to kill the Prophet. Weak transmission does not prove that nothing happened.",
+      "checked": "https://en.wikipedia.org/wiki/Asma_bint_Marwan"
+    },
+    {
+      "id": "131-e7",
+      "kind": "history",
+      "strength": "background",
+      "claim": "The historian W. Montgomery Watt treated the killings of 'Asma' and Abu 'Afak as historical, noting that the killers came from their own or related clans and that no blood feud followed.",
+      "quote": "were killed by persons belonging to their own or related clans, but nothing was said and no blood feud followed.",
+      "cite": [
+        {
+          "en": "W. Montgomery Watt, Muhammad at Medina (1956), pp. 15, 18",
+          "ar": "مونتغمري وات، محمد في المدينة (1956)، ص 15 و18"
+        }
+      ],
+      "note": "Quoted at second hand from a polemical site; the book itself was not checked. It cuts against relying on weak chains to say the events never happened.",
+      "checked": "https://answering-islam.org/Responses/Menj/asma_afak1.htm"
+    },
+    {
+      "id": "131-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "At the conquest of Mecca the Prophet gave safety to the people except four men and two women; of the men, two were killed, while 'Ikrima came, accepted Islam and lived, and Ibn Abi al-Sarh was accepted when 'Uthman interceded for him.",
+      "quote": "Kill them, even if you find them clinging to the covers of Ka'bah.",
+      "quote_ar": "اقْتُلُوهُمْ وَإِنْ وَجَدْتُمُوهُمْ مُتَعَلِّقِينَ بِأَسْتَارِ الْكَعْبَةِ",
+      "cite": [
+        {
+          "en": "Sunan al-Nasa'i 4067",
+          "ar": "سنن النسائي 4067"
+        }
+      ],
+      "note": "Graded sound by al-Albani. The Prophet first withheld his hand from Ibn Abi al-Sarh and said he had hoped a Companion would kill him, yet refused to signal it. The killing of Ibn Khatal at the Ka'ba is also in Sahih al-Bukhari 1846 and 4286.",
+      "checked": "lookup.py, nasai:4067, abudawud:2683, bukhari:1846, bukhari:4286"
+    },
+    {
+      "id": "131-e9",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The biographical tradition gives acts behind the names: Ibn Khatal killed a servant and abandoned Islam, his two singing girls sang satire of the Prophet and the Muslims, and al-Huwayrith had harmed the Prophet in Mecca and goaded the camel carrying his daughters so that they fell.",
+      "quote_ar": "وكان له قينتان فرتنى وصاحبتها فكانتا تغنيان بهجاء رسول الله ﷺ والمسلمين",
+      "cite": [
+        {
+          "en": "Ibn Kathir, al-Bidaya wa'l-Nihaya, 4:298",
+          "ar": "ابن كثير، البداية والنهاية، 4/298",
+          "url": "https://shamela.ws/book/23708/1337",
+          "source": "ibn-kathir-bidaya"
+        }
+      ],
+      "note": "These rest on Ibn Ishaq's accounts, not on the two Sahihs. The text says the singing girls' blood was declared forfeit because of their songs. A report that one of the two was killed and the other escaped and became Muslim (Abu Dawud 2684) is graded weak.",
+      "checked": "https://shamela.ws/book/23708/1337; lookup.py, abudawud:2684"
+    },
+    {
+      "id": "131-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A blind man killed his slave concubine, the mother of his two sons, because she kept insulting the Prophet, and when the Prophet heard his account he ruled that no retaliation was due for her.",
+      "quote": "Oh be witness, no retaliation is payable for her blood",
+      "quote_ar": "أَلاَ اشْهَدُوا أَنَّ دَمَهَا هَدَرٌ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4361",
+          "ar": "سنن أبي داود 4361",
+          "url": "https://sunnah.com/abudawud:4361",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Uncomfortable. Graded sound by al-Albani, Muhyi al-Din Abd al-Hamid and Zubair Ali Zai; also al-Nasa'i 4070. Here the only reason given is insult. The similar report of a Jewish woman (Abu Dawud 4362) is graded weak.",
+      "checked": "lookup.py, abudawud:4361, nasai:4070, abudawud:4362"
+    },
+    {
+      "id": "131-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet often refused to have people killed for what they said to him: he forbade killing a man who greeted him with 'death be upon you', and left alive men who accused him to his face of dividing wealth unjustly.",
+      "quote": "Shall we kill him?\" The Prophet, said, \"No.",
+      "quote_ar": "قَالُوا يَا رَسُولَ اللَّهِ أَلاَ نَقْتُلُهُ قَالَ ‏\"‏ لاَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6926",
+          "ar": "صحيح البخاري 6926",
+          "url": "https://sunnah.com/bukhari:6926",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6933 and 3405",
+          "ar": "صحيح البخاري 6933 و3405",
+          "url": "https://sunnah.com/bukhari:6933",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4905",
+          "ar": "صحيح البخاري 4905",
+          "url": "https://sunnah.com/bukhari:4905",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "In 4905 he stopped 'Umar from killing Ibn Ubayy, who had insulted the emigrants, giving as reason that people would say Muhammad kills his companions. In 6933 the reason given concerns the man's companions. Do not claim forbearance was his only motive in each case.",
+      "checked": "lookup.py, bukhari:6926, bukhari:6933, bukhari:3405, bukhari:4905, bukhari:6024"
+    },
+    {
+      "id": "131-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Satire was a weapon in that war, and the Prophet's usual answer to enemy poets was verse: he asked Hassan ibn Thabit and others to satirise the Quraysh, saying it struck them harder than arrows.",
+      "quote": "Satirise against the (non-believing amongst the) Quraish, for (the satire) is more grievous to them than the hurt of an arrow.",
+      "quote_ar": "اهْجُوا قُرَيْشًا فَإِنَّهُ أَشَدُّ عَلَيْهَا مِنْ رَشْقٍ بِالنَّبْلِ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2490",
+          "ar": "صحيح مسلم 2490",
+          "url": "https://sunnah.com/muslim:2490",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3213",
+          "ar": "صحيح البخاري 3213",
+          "url": "https://sunnah.com/bukhari:3213",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, muslim:2490, bukhari:3213"
+    },
+    {
+      "id": "131-e13",
+      "kind": "history",
+      "strength": "background",
+      "claim": "The poet Ka'b ibn Zuhayr, who had been marked for death for his hostile verse, came repentant after the conquest of Mecca, recited the poem known as Banat Su'ad and was pardoned.",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya",
+          "ar": "ابن هشام، السيرة النبوية",
+          "url": "https://seekersguidance.org/answers/history-answers/is-the-report-about-kab-ibn-zuhayrs-brother-warning-him-that-the-prophet-was-killing-those-who-mocked-him-authentic/",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "The page read calls the story authentic but gives no chain analysis. It shows both that hostile verse could put a poet under sentence and that repentance lifted it; his pardon came with accepting Islam.",
+      "checked": "https://seekersguidance.org/answers/history-answers/is-the-report-about-kab-ibn-zuhayrs-brother-warning-him-that-the-prophet-was-killing-those-who-mocked-him-authentic/"
+    },
+    {
+      "id": "131-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical law took insult of the Prophet as a capital offence: Ibn al-Mundhir reported general agreement of scholars on it, naming Malik, al-Layth, Ahmad, Ishaq and al-Shafi'i, while Abu Hanifa was reported to hold that a protected non-Muslim is not killed for it.",
+      "quote_ar": "اجمع عوام اهل العلم على ان حد من سب النبي القتل",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, al-Sarim al-Maslul, first issue, quoting Ibn al-Mundhir",
+          "ar": "ابن تيمية، الصارم المسلول على شاتم الرسول، المسألة الأولى، نقلًا عن ابن المنذر",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B5%D8%A7%D8%B1%D9%85_%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%88%D9%84_%D8%B9%D9%84%D9%89_%D8%B4%D8%A7%D8%AA%D9%85_%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%84"
+        }
+      ],
+      "note": "This is juristic opinion, built partly on the reports above; it must not be hidden. Whether repentance saves the offender was further disputed (not checked here, so do not detail it).",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B5%D8%A7%D8%B1%D9%85_%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%88%D9%84_%D8%B9%D9%84%D9%89_%D8%B4%D8%A7%D8%AA%D9%85_%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%84"
+    },
+    {
+      "id": "131-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When a Companion offered to behead a man who had angered Abu Bakr, Abu Bakr refused and said that this was not for any human being after Muhammad.",
+      "quote": "No, I swear by Allah, this is not allowed for any man after Muhammad (ﷺ).",
+      "quote_ar": "لاَ وَاللَّهِ مَا كَانَتْ لِبَشَرٍ بَعْدَ مُحَمَّدٍ صلى الله عليه وسلم",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4363",
+          "ar": "سنن أبي داود 4363",
+          "url": "https://sunnah.com/abudawud:4363",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded sound by al-Albani, hasan by al-Arna'ut. Cuts both ways. It denies any later ruler the right to kill for angering him, and Ahmad ibn Hanbal, as quoted there, limits a caliph to the three recognised capital grounds. But it says the Prophet had a right no one else has, and Abu Dawud places it among the reports on insulting the Prophet, so it must not be offered as proof that insulting the Prophet was lawful or unpunished.",
+      "checked": "lookup.py, abudawud:4363"
+    },
+    {
+      "id": "131-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet is reported to have said that faith restrains treacherous killing and that a believer does not kill by treachery.",
+      "quote": "Faith prevented assassination. A believer should not assassinate",
+      "quote_ar": "الإِيمَانُ قَيَّدَ الْفَتْكَ لاَ يَفْتِكُ مُؤْمِنٌ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2769",
+          "ar": "سنن أبي داود 2769",
+          "url": "https://sunnah.com/abudawud:2769",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded sound by al-Albani, hasan by Zubair Ali Zai. 'Fatk' is the surprise killing of someone who does not expect it; jurists did not take this to condemn the killing of Ka'b, whom they treated as an enemy who had lost his security.",
+      "checked": "lookup.py, abudawud:2769"
+    }
+  ],
+  "objections": [
+    {
+      "id": "131-o1",
+      "objection": "Ka'b ibn al-Ashraf was a poet. The Prophet asked for him to be killed because of his insulting verses, and was told of the death with approval.",
+      "answer": "The killing is authentic, the Prophet asked for it, and satire of him is named among the reasons. It was not named alone: the reports also say Ka'b incited the Quraysh, who had just fought the Muslims, to war, and al-Mazari adds breach of covenant. So the fair description is the killing of a hostile political figure whose verse was one of his weapons, during a war. Whether and when a written treaty bound him is disputed. The more lurid details, such as the head being brought back, are not in the Bukhari or Muslim wording and were not checked.",
+      "evidence": [
+        "131-e2",
+        "131-e3",
+        "131-e4",
+        "131-e12"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4037",
+          "ar": "صحيح البخاري 4037",
+          "url": "https://sunnah.com/bukhari:4037",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "131-a1"
+      ]
+    },
+    {
+      "id": "131-o2",
+      "objection": "Ka'b was trapped by lies and killed at night, so deception and assassination are part of jihad and can be used against critics.",
+      "answer": "The ruse happened and the Prophet allowed it; he also said war is deceit, and Abu Rafi' was killed in his sleep. These were operations against men treated as enemies in an armed conflict, ordered by the head of the community. Another report says a believer does not kill by treachery, and jurists distinguished an enemy at war from a person who has been given security. Nothing here licenses a private person to kill a critic.",
+      "evidence": [
+        "131-e2",
+        "131-e5",
+        "131-e16"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3030",
+          "ar": "صحيح البخاري 3030",
+          "url": "https://sunnah.com/bukhari:3030",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "131-a6"
+      ]
+    },
+    {
+      "id": "131-o3",
+      "objection": "The very old Abu 'Afak and the mother 'Asma' bint Marwan were killed just for mocking him in verse, she with her child, and he praised her killer.",
+      "answer": "These stories are told by the biographers, not by the major hadith collections, and hadith critics reject the chains for 'Asma' as weak or worse, so they cannot carry a ruling or a confident accusation. That is not proof they never happened: historians such as Watt accept them, and in the story her verses called for the Prophet to be killed. The sound hadith also records that he forbade killing women and children after a woman was found dead on a campaign.",
+      "evidence": [
+        "131-e6",
+        "131-e7"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3015",
+          "ar": "صحيح البخاري 3015",
+          "url": "https://sunnah.com/bukhari:3015",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "131-a2"
+      ]
+    },
+    {
+      "id": "131-o4",
+      "objection": "The amnesty at Mecca was not general: he named people to be killed even at the Ka'ba, among them former Muslims, a man who had insulted him and girls who sang against him.",
+      "answer": "True that there were named exceptions, with the order to kill them even at the Ka'ba. The reports attach other wrongs to several of them, such as homicide, desertion and attacks on his family, but the singing of satire is given as the reason in the case of the two singers. Several of those named were then spared on coming to him, 'Ikrima and Ibn Abi al-Sarh among them.",
+      "evidence": [
+        "131-e8",
+        "131-e9",
+        "131-e13"
+      ],
+      "allegations": [
+        "131-a4"
+      ]
+    },
+    {
+      "id": "131-o5",
+      "objection": "He had his enemies assassinated and was glad of their deaths, which the accounts of his forgiveness leave out.",
+      "answer": "The accounts should not leave it out: he did order particular enemies killed, and welcomed the news in cases such as Abu Rafi'. The same sources show the other side at least as fully: patience commanded under abuse, men spared who insulted him to his face, hostile poets pardoned when they came to him. The pattern in the stronger reports is that the death orders fall on people also tied to war, incitement or other crimes, while the blind man's case shows that insult alone was not treated as harmless.",
+      "evidence": [
+        "131-e1",
+        "131-e5",
+        "131-e11",
+        "131-e13",
+        "131-e10"
+      ],
+      "allegations": [
+        "131-a7"
+      ]
+    },
+    {
+      "id": "131-o6",
+      "objection": "On the Prophet's own precedent Islam requires that whoever insults him be killed, which is why mockers are threatened and murdered today and why criticism is silenced.",
+      "answer": "Classical jurists did hold insult of the Prophet to be capital, with a disagreement over non-Muslims, and they appealed to reports like those above. What can be said against reading this as a licence to kill critics: the Qur'an commands patience and leaving the company of mockers, the Prophet repeatedly refused to kill people who abused or accused him, and the main killings took place amid war. Abu Bakr also denied that anyone after the Prophet may kill someone for angering him, which protects critics of rulers, though it leaves the Prophet's own case apart. These do not erase the classical ruling, and the answer should not pretend that they do.",
+      "evidence": [
+        "131-e14",
+        "131-e1",
+        "131-e11",
+        "131-e15"
+      ],
+      "allegations": [
+        "131-a3"
+      ]
+    },
+    {
+      "id": "131-o7",
+      "objection": "He even excused a man who stabbed the mother of his own children for insulting him. That is private killing for words, approved.",
+      "answer": "The report is graded sound and it does say that no retaliation was due. Jurists who held insult to be capital, Ibn Taymiyya among them, cite it to show that her repeated reviling had removed her protection. It is not a case of war or incitement, and it is the hardest report on this question; the honest course is to state it and not to explain it away. What can be added is that it records a ruling the Prophet gave after the fact, not a command to kill.",
+      "evidence": [
+        "131-e10",
+        "131-e14"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "131-q1",
+      "text": "The Prophet did order certain individuals killed, in reports that are authentic, and satire or insult is named among the reasons for some of them. It cannot be said that words played no part.",
+      "must_keep": true
+    },
+    {
+      "id": "131-q2",
+      "text": "Ka'b ibn al-Ashraf was killed at night by a ruse that the Prophet permitted.",
+      "must_keep": true
+    },
+    {
+      "id": "131-q3",
+      "text": "A report graded sound says the Prophet ruled that nothing was owed for a woman killed by her master for repeatedly insulting him.",
+      "must_keep": true
+    },
+    {
+      "id": "131-q4",
+      "text": "Classical Sunni jurists generally held that a Muslim who insults the Prophet is to be executed; Abu Hanifa was reported to exempt protected non-Muslims.",
+      "must_keep": true
+    },
+    {
+      "id": "131-q5",
+      "text": "The chains for the stories of Abu 'Afak and 'Asma' are not sound, but that does not prove the events did not happen, and some non-Muslim historians accept them.",
+      "must_keep": true
+    },
+    {
+      "id": "131-q6",
+      "text": "Whether Ka'b was bound by a treaty, and when, is not settled by the sound reports.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 20,
+      "why": "how the Prophet treated his enemies"
+    },
+    {
+      "article": 92,
+      "why": "the limits on fighting, including women, children and treachery"
+    },
+    {
+      "article": 124,
+      "why": "private belief and public speech in classical law"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Hisham, *al-Sira al-Nabawiyya*",
+      "ar": "ابن هشام، *السيرة النبوية*",
+      "source": "ibn-hisham-sira"
+    }
+  ]
+}

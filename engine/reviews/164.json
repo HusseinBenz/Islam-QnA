@@ -1,0 +1,9 @@
+{
+  "id": 164,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1, first quotation", "problem": "The quotation stops just before the clause on the keys of the world's treasures, with no ellipsis, although the next paragraph speaks of 'the treasures it also mentions'.", "fix": "End the quoted words with an ellipsis, or quote the treasures clause as well.", "small": true},
+    {"part": "inoculation, response, paragraph 4", "problem": "Quran 47:4 is offered without saying how scholars treated it. The evidence records that most held it still in force and that some said it was abrogated.", "fix": "Add that most classical scholars held this verse still in force.", "small": true}
+  ]
+}

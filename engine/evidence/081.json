@@ -1,0 +1,169 @@
+{
+  "id": 81,
+  "question": "Is the Valley of Baca in Psalm 84 a reference to Mecca?",
+  "question_ar": "هل «وادي بكا» في المزمور 84 إشارة إلى مكة؟",
+  "opposing_view": {
+    "claim": "Psalm 84 is a song of pilgrimage to God's house on Zion in Jerusalem; finding Mecca in the 'Valley of Baca' rests on a likeness of sound and reads a later faith into the text.",
+    "fair_concern": "A text should be read in its own setting and not bent to fit what a reader already believes.",
+    "cite": [{"en": "Psalm 84:6–8 (New American Bible)", "ar": "المزمور 84:6–8 (الترجمة الأمريكية الجديدة)", "url": "https://bible.usccb.org/bible/psalms/84"}]
+  },
+  "items": [
+    {
+      "id": "081-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an calls the place of the first House established for mankind Bakka.",
+      "quote": "Indeed, the first House established for mankind was that at Bakka, blessed and a guidance for the worlds.",
+      "quote_ar": "إِنَّ أَوَّلَ بَيْتٍ وُضِعَ لِلنَّاسِ لَلَّذِي بِبَكَّةَ مُبَارَكًا وَهُدًى لِّلْعَالَمِينَ",
+      "cite": [{"en": "Quran 3:96", "ar": "آل عمران: 96", "url": "https://quran.com/3/96"}],
+      "note": "The original calls Bakka an older name for Mecca; the verse gives the name but does not itself say it is older."
+    },
+    {
+      "id": "081-e2",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir reports that Bakka is, on the well-known view, one of the names of Mecca, with other early authorities applying it to the site of the Ka'ba, and records explanations linking the name to crowding or to the humbling of tyrants.",
+      "quote_ar": "بكة : من أسماء مكة على المشهور",
+      "cite": [{"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 3:96", "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير آل عمران 96", "source": "ibn-kathir-tafsir"}],
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/3:96"
+    },
+    {
+      "id": "081-e3",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Psalm 84 describes pilgrims passing through the Baca valley, finding spring water and early rain, and going on to see God on Zion.",
+      "quote": "Blessed are those whose strength is in you, in whose heart are pilgrim roads. As they pass through the Baca valley, they find spring water to drink. The early rain covers it with blessings. They will go from strength to strength and see the God of gods on Zion.",
+      "quote_ar": "طوبى لأناس عزهم بك، طرق بيتك في قلوبهم. عابرين في وادي البكاء يصيّرونه ينبوعًا، أيضًا ببركات يغطون مورة. يذهبون من قوة إلى قوة، يُرَون قدام الله في صهيون.",
+      "cite": [{"en": "Psalm 84:6–8 (New American Bible)", "ar": "المزمور 84:6–8 (بترقيم الترجمة الأمريكية الجديدة)", "url": "https://bible.usccb.org/bible/psalms/84"}],
+      "note": "The Arabic wording is a common Arabic translation, which numbers these verses 84:5–7."
+    },
+    {
+      "id": "081-e4",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The psalm opens with longing for the dwelling and courts of the LORD, which in the Psalms means the Temple, and the journey ends on Zion, which in the Hebrew Bible is Jerusalem.",
+      "quote": "see the God of gods on Zion",
+      "quote_ar": "يُرَون قدام الله في صهيون",
+      "cite": [
+        {"en": "Psalm 84:2–3 (New American Bible)", "ar": "المزمور 84:2–3 (بترقيم الترجمة الأمريكية الجديدة)", "url": "https://bible.usccb.org/bible/psalms/84"},
+        {"en": "Psalm 84:8 (New American Bible)", "ar": "المزمور 84:8 (بترقيم الترجمة الأمريكية الجديدة)", "url": "https://bible.usccb.org/bible/psalms/84"}
+      ],
+      "note": "Some versions read 'highways to Zion' in the earlier verse (ESV 84:5), where their own footnote says the Hebrew lacks 'to Zion'. The naming of Zion in the later verse (NAB 84:8, ESV 84:7) does not depend on that.",
+      "checked": "https://www.biblegateway.com/passage/?search=2+Samuel+5%3A22-25%3B+Psalm+84%3A5-7&version=ESV"
+    },
+    {
+      "id": "081-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The notes of the New American Bible take the valley to be probably on the way to Jerusalem.",
+      "cite": [{"en": "New American Bible, note on Psalm 84", "ar": "حواشي الترجمة الأمريكية الجديدة على المزمور 84", "url": "https://bible.usccb.org/bible/psalms/84"}]
+    },
+    {
+      "id": "081-e6",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "The Hebrew 'emeq ha-bakha' is translated variously as the Valley of Baca, of weeping, or of balsam trees; the variety reflects a difficult word, not hidden certainty, and Arabic translations differ likewise.",
+      "cite": [{"en": "Psalm 84:6 (New American Bible)", "ar": "المزمور 84:6 (بترقيم الترجمة الأمريكية الجديدة)", "url": "https://bible.usccb.org/bible/psalms/84"}]
+    },
+    {
+      "id": "081-e7",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The same Hebrew word, in the plural, names the trees (usually rendered balsam trees) beside which David fought the Philistines in the Valley of Rephaim, a valley that borders Jerusalem.",
+      "quote": "come against them opposite the balsam trees.",
+      "cite": [
+        {"en": "2 Samuel 5:22–24 (ESV)", "ar": "صموئيل الثاني 5: 22–24", "url": "https://www.biblegateway.com/passage/?search=2+Samuel+5%3A22-25&version=ESV"},
+        {"en": "Joshua 15:8", "ar": "يشوع 15: 8", "url": "https://www.biblegateway.com/passage/?search=Joshua+15%3A8&version=ESV"}
+      ],
+      "note": "This does not prove the psalm's valley is Rephaim; it shows that the word and the trees are at home near Jerusalem. KJV renders the trees 'mulberry trees', so their exact species is uncertain.",
+      "checked": "https://biblehub.com/hebrew/1057.htm ; https://www.biblegateway.com/passage/?search=2+Samuel+5%3A22-25&version=ESV ; https://www.biblegateway.com/passage/?search=Joshua+15%3A8&version=ESV"
+    },
+    {
+      "id": "081-e8",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Munqidh al-Saqqar and earlier Muslim writers point to the closeness of 'Baca' and 'Bakka', the imagery of pilgrimage to God's house, and water found in a dry valley.",
+      "cite": [{"en": "Munqidh al-Saqqar, *Hal Bashsharat al-Kutub bi-Muhammad?*, p. 55", "ar": "منقذ السقار، *هل بشر الكتاب المقدس بمحمد ﷺ؟*، ص 55", "source": "saqqar-bible"}],
+      "note": "These are suggestive likenesses, the case for a possibility only."
+    },
+    {
+      "id": "081-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In Islamic sources Mecca's valley was barren: Abraham speaks of settling his family in an uncultivated valley by the sacred House, and the hadith tradition tells of Hagar, Ishmael and the spring of Zamzam there.",
+      "cite": [
+        {"en": "Quran 14:37", "ar": "إبراهيم: 37", "url": "https://quran.com/14/37"},
+        {"en": "Sahih al-Bukhari 3364", "ar": "صحيح البخاري 3364", "url": "https://sunnah.com/bukhari:3364", "source": "bukhari-sahih"}
+      ],
+      "note": "This explains why Muslims think of Zamzam when they read the psalm. It is not evidence about what the psalm meant.",
+      "checked": "lookup.py, quran 14:37, bukhari:3364"
+    },
+    {
+      "id": "081-e10",
+      "kind": "language",
+      "strength": "weak",
+      "claim": "The bakha' is a balsam-like tree associated with the Hejaz, which would point to Mecca.",
+      "cite": [{"en": "Munqidh al-Saqqar, *Hal Bashsharat al-Kutub bi-Muhammad?*, p. 55, quoting the Arabic *Encyclopedia of the Bible*, 2:187", "ar": "منقذ السقار، *هل بشر الكتاب المقدس بمحمد ﷺ؟*، ص 55، نقلًا عن *دائرة المعارف الكتابية* 2/187", "source": "saqqar-bible"}],
+      "note": "The same word is used for trees near Jerusalem (081-e7), so the plant cannot single out the Hejaz."
+    },
+    {
+      "id": "081-e11",
+      "kind": "language",
+      "strength": "weak",
+      "claim": "One Arabic translation words the phrase in a way some read as evoking the running between Safa and Marwa.",
+      "cite": [],
+      "note": "The translation is not named, and a translator's wording is not evidence for what the Hebrew means."
+    },
+    {
+      "id": "081-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A likeness in sound between two names cannot by itself locate a place, and the Qur'an's statement about Mecca rests on its own authority and on the case for Muhammad's prophethood, not on this psalm.",
+      "cite": [],
+      "note": "Overstating weaker arguments can make stronger ones look weak."
+    }
+  ],
+  "objections": [
+    {
+      "id": "081-o1",
+      "objection": "The psalm says where the pilgrims are going: Zion, the Temple in Jerusalem. So the valley cannot be Mecca.",
+      "answer": "The text does end the journey on Zion and longs for the courts of the LORD, and the New American Bible places the valley probably on the road to Jerusalem. On its own terms the psalm describes a pilgrimage to Jerusalem. That is the strongest reason the Mecca reading remains only a possibility.",
+      "evidence": ["081-e3", "081-e4", "081-e5"]
+    },
+    {
+      "id": "081-o2",
+      "objection": "Baca and Bakka merely sound alike; they are different words in different languages.",
+      "answer": "The likeness is real and explains why the link was proposed, but sound alone cannot fix a location. The Hebrew word is tied to balsam or to weeping, and the explanations Ibn Kathir records for Bakka are of another kind, so the two should not be treated as shown to be one word.",
+      "evidence": ["081-e2", "081-e6", "081-e12"]
+    },
+    {
+      "id": "081-o3",
+      "objection": "The bakha' trees appear elsewhere in the Bible right next to Jerusalem, so there is no need to look to Arabia.",
+      "answer": "This is correct about the word: David's battle at the balsam trees is in the Valley of Rephaim, which borders Jerusalem. It does not prove which valley the psalmist meant, but it removes the balsam as a pointer to the Hejaz.",
+      "evidence": ["081-e7"]
+    },
+    {
+      "id": "081-o4",
+      "objection": "If this prophecy-style reading fails, the Muslim claim about Mecca fails with it.",
+      "answer": "It does not. The Qur'an's statement about Bakka does not depend on the psalm, and the Muslim case for Muhammad's prophethood is made on other grounds.",
+      "evidence": ["081-e1", "081-e12"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "081-q1", "text": "The Baca–Bakka link is an interesting possibility, not a proof and not one of the strong arguments.", "must_keep": true},
+    {"id": "081-q2", "text": "The psalm itself ends the pilgrims' journey on Zion in Jerusalem.", "must_keep": true},
+    {"id": "081-q3", "text": "A similarity in sound alone cannot locate the valley.", "must_keep": true},
+    {"id": "081-q4", "text": "Muslims do not need this argument; the Qur'an's claim about Mecca does not rest on the psalm.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 19, "why": "the evidence for Muhammad's prophethood"},
+    {"article": 80, "why": "the Advocate in John"},
+    {"article": 82, "why": "Mount Paran"}
+  ],
+  "further_reading": [
+    {"en": "Munqidh al-Saqqar, *Hal Bashsharat al-Kutub bi-Muhammad?*", "ar": "منقذ السقار، *هل بشر الكتاب المقدس بمحمد ﷺ؟*", "source": "saqqar-bible"},
+    {"en": "Rahmatullah Kairanawi, *Izhar al-Haqq*", "ar": "رحمة الله الهندي، *إظهار الحق*", "source": "kairanawi-izhar"},
+    {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*", "ar": "ابن كثير، *تفسير القرآن العظيم*", "source": "ibn-kathir-tafsir"},
+    {"en": "Fadel Soliman's discussion of the passage", "ar": "فاضل سليمان في مناقشة النص", "url": "https://www.youtube.com/watch?v=TNMR51a19Fo"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": 120,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1", "problem": "'Reason is how a person comes to trust a revelation at all' is slightly more emphatic than 120-e1, which says reason is how one comes to trust it.", "fix": "Delete 'at all'.", "small": true},
+    {"part": "warrant (objection 176-o3 equivalent: 120-o3, circularity)", "problem": "The circularity charge is answered in substance but never named, so a reader may not see that it has been met.", "fix": "Open the warrant by naming it: using reason to accept revelation and then telling it to be quiet would be circular, but reason is not told to be quiet.", "small": true},
+    {"part": "more, reply to 120-o1", "problem": "'How reports are judged matters here' adds nothing to the argument.", "fix": "Turn it into a plain pointer, such as 'See how reports are judged', keeping the link.", "small": true}
+  ]
+}

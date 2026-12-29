@@ -1,0 +1,82 @@
+{
+  "id": 147,
+  "question": "Can historians know anything about Muhammad ﷺ?",
+  "summary": "Yes, in outline. The Qur'an comes from his lifetime, and a writer outside Islam names him within about a decade of his death. Historians have good grounds that he lived and preached. The full biographies are much later and debated in detail, and history alone does not settle whether he was a prophet.",
+  "mirror": [
+    "Communities remember their founders fondly, and fondness is a weak witness. The full lives of Muhammad ﷺ were written long after him, by people who already believed, and they carry wonders a historian would question anywhere else. A new Arab empire also had good reason to want a sacred beginning.",
+    "So the man in those books may be a composite, put together afterwards, with Mecca and Medina painted in behind him. Robert Spencer reports this doubt in *The Truth about Muhammad* (p. 31), though he himself thinks Muhammad probably did exist. Its root is a sound rule: holding something sacred should not excuse it from the test of evidence."
+  ],
+  "pivot": "The fair test is the one used for anyone in the distant past. What should we expect to find if he lived and preached, and what if he was assembled generations later?",
+  "core": {
+    "heading": "What the early witnesses can carry",
+    "claim": "**The early evidence gives strong grounds that Muhammad lived, preached as a prophet and led a community**, while much of the detail of his life remains open to argument.",
+    "pillars": [
+      {
+        "lead": "A text from his own lifetime",
+        "body": [
+          "The Qur'an names him four times (Quran 3:144, 33:40, 47:2, 48:29) and speaks to him far more often. He appears as a mortal who could be killed:",
+          "> *\"So if he was to die or be killed, would you turn back on your heels [to unbelief]?\"* (Quran 3:144)",
+          "It also alludes in passing to the victory at Badr and to a Byzantine defeat (Quran 3:123, 30:2-4). Quran leaves at Birmingham, with parts of suras 18 to 20, are on parchment radiocarbon dated between 568 and 645. That dates the skin, not the ink, but it points to very early writing.",
+          "Patricia Crone, deeply sceptical of the Muslim sources, wrote that *\"There is no doubt that Mohammed existed\"* (*What do we actually know about Mohammed?*, openDemocracy). She found it hard to doubt that he uttered all or most of the Qur'an."
+        ],
+        "evidence": ["147-e2", "147-e3", "147-e4", "147-e1"]
+      },
+      {
+        "lead": "Outsiders with no wish to honour him",
+        "body": [
+          "A hostile Greek tract, the *Doctrina Iacobi*, usually dated to about 634, reports talk of a prophet among the Saracens and calls him false. It does not name him. About 640, Thomas the Presbyter does, recording that in 634 *\"there was a battle between the Romans and the Arabs of Muḥammad\"* near Gaza.",
+          "In the 660s an Armenian history attributed to Sebeos describes Muhammad by name as a merchant who taught the Arabs to know the God of Abraham and forbade them carrion, wine, lying and fornication."
+        ],
+        "evidence": ["147-e5", "147-e6", "147-e7"]
+      },
+      {
+        "lead": "A treaty, coins and a monument",
+        "body": [
+          "Muslim and Western historians widely accept the Constitution of Medina, an agreement between his community and the Jews there, as early and authentic, although it survives only in later works such as Ibn Ishaq's. Coins name him God's messenger from the 680s, and the Dome of the Rock does so in 691–692."
+        ],
+        "evidence": ["147-e9", "147-e8"]
+      }
+    ],
+    "warrant": {
+      "lead": "Why separate witnesses matter",
+      "body": [
+        "Any one of these can be questioned. Together they are hard to explain away, because a Muslim scripture and Christian writers in Greek, Syriac and Armenian did not share one author or one aim. A figure invented decades later would not already be named in a chronicle of about 640."
+      ]
+    },
+    "qualifier": {
+      "lead": "Where the evidence stops",
+      "body": [
+        "Apart from the Qur'an, **no surviving text naming him comes from his lifetime**. Outsiders support only a bare outline and can differ from the Muslim account: the Greek tract seems to speak of him as alive after the traditional death date of 632. Some historians also question the Meccan setting.",
+        "The full biographies are much later, contain miracle reports and edits, and are not accepted in every detail even by Muslim historians. Critical study of Islam's origins has met real hostility and legal penalties in parts of the Muslim world. And showing that he preached does not show that [he was a prophet](article.html?id=19)."
+      ],
+      "keeps": ["147-q1", "147-q2", "147-q3", "147-q4", "147-q5"]
+    }
+  },
+  "inoculation": {
+    "heading": "Is the life story any use?",
+    "objection": "Fine, there was a man. But the life Muslims tell rests on Ibn Ishaq, who died about 135 years after him. It survives mainly as Ibn Hisham trimmed it, Malik denounced its author, and it is full of miracles. That is devotion, not history.",
+    "response": [
+      "Much of this has a basis. Ibn Hisham says openly that he left things out, including reports he was told were untrustworthy and *\"matters which would distress certain people\"*. Malik did attack Ibn Ishaq, though one modern study reads this as a quarrel between contemporaries that Malik later dropped.",
+      "Yet hadith critics weighed him too. Ahmad ibn Hanbal accepted him on the campaigns but not on law, and al-Dhahabi judged his hadith generally *hasan*, or good, except where he alone reports something. They also ranked him below the strictest standard and faulted him for sometimes leaving a link in a chain unclear (*tadlis*).",
+      "Hadith with chains report wonders too: a rock at the trench turning to sand (Sahih al-Bukhari 4101), a poisoned sheep informing the Prophet (Sunan Abi Dawud 4512). A historian who does not assume miracles will set them aside, which does not by itself remove the siege or the poisoning, also told without wonder (Sahih al-Bukhari 2617).",
+      "Andreas Görke and Gregor Schoeler argue that reports traced to 'Urwa ibn al-Zubayr, who died about 713, preserve the basics of major events; Stephen Shoemaker disputes this. So the biography is a source to sift, not to accept or discard whole."
+    ],
+    "evidence": ["147-e11", "147-e12", "147-e14", "147-e10"]
+  },
+  "close": "Testing what people hold sacred is a fair thing to do. Here the test leaves a real man, plenty still to argue about, and good reason to keep reading with care.",
+  "handled": ["147-o1", "147-o2"],
+  "more": [
+    {
+      "objection": "147-o5",
+      "claim": "Muslims do not allow these accounts to be examined, historical criticism of the kind applied to the Bible hardly exists in the Muslim world, and those who attempt it are threatened.",
+      "reply": "There is real truth here: an Egyptian court declared the scholar Nasr Hamid Abu Zayd an apostate over his writings on interpreting the Qur'an and voided his marriage (1995, upheld 1996). Checking a doubtful informant is commanded (Quran 49:6), and grading narrators is an old discipline. It is not criticism of the kind applied to the Bible, and we cannot measure here how much of that is done. Neither point excuses threats.",
+      "evidence": ["147-e13", "147-e11"]
+    },
+    {
+      "objection": "147-o3",
+      "claim": "Even if a man existed, Mecca may be a later setting, since no source outside Arabia mentions it before the conquests.",
+      "reply": "No source outside Arabia does mention Mecca that early, and Crone thought some farming and geographical details in the Qur'an fit northwest Arabia better. That is a live argument about place, not about whether he existed. The Qur'an does name Mecca (Quran 48:24), though a name alone does not settle where the place was.",
+      "evidence": ["147-e3", "147-e1"]
+    }
+  ]
+}

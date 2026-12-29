@@ -1,0 +1,10 @@
+{
+  "id": 102,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2 heading", "problem": "'A report that did not get through' sounds like a final rejection, but the body says many later scholars kept Umar's wording.", "fix": "Use 'A report Aisha would not accept'.", "small": true},
+    {"part": "warrant", "problem": "The worry in the mirror, that reconciliation can explain anything away, is answered by a rule (both statements must be able to be true) without saying that the rule can be applied in a forced way. The admission is only implied, in the qualifier and the contagion case.", "fix": "After the sentence on reconciliation, add: 'The risk of a forced reading is real, and an honest reader may leave a question open.'", "small": true},
+    {"part": "mirror, paragraph 1", "problem": "The opposing claim names reason as well as observation; the mirror lists only a verse, another report and observation.", "fix": "Write 'a verse, another report, reason or plain observation says something else'.", "small": true}
+  ]
+}

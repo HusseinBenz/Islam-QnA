@@ -1,0 +1,11 @@
+{
+  "id": 107,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation response, first paragraph", "problem": "The loyalty reason is given 'for someone who had entered by choice', and the only exception named is someone compelled to enter. Someone born into Islam falls in neither group, and a hostile reader will notice that the ordinary case is left unmentioned.", "fix": "Write 'That reason cannot cover anyone who was compelled to enter, nor does it explain the case of someone born into the faith, who never made a choice to enter.'", "small": true},
+    {"part": "core qualifier, second paragraph", "problem": "'Only the ruler had the right' is followed two sentences later by a case where anyone could kill, and 'One who had joined enemy territory' can be read for a moment as the private killer just mentioned.", "fix": "Write 'As a rule only the ruler had the right' and 'An apostate who had joined enemy territory'.", "small": true},
+    {"part": "inoculation response, last paragraph", "problem": "'Not the classical majority view' suggests a classical minority held the narrower reading, while the qualifier says it is not what the classical jurists held.", "fix": "Use one wording in both places: 'is not what the classical jurists held'.", "small": true},
+    {"part": "inoculation response, last paragraph, Aisha quotation", "problem": "The quotation stops before 'who should be killed, or crucified, or banished from the land', so the reader cannot see why defenders of the classical rule call it a case of armed rebellion.", "fix": "Quote the sentence to the end, or add that the penalties it lists are those for armed rebellion.", "small": true}
+  ]
+}

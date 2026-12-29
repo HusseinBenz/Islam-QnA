@@ -1,0 +1,12 @@
+{
+  "id": 145,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier, first sentence", "problem": "145-q1 lists the walk between Safa and Marwa among the rites pagans performed. The sentence names the pilgrimage, the circuits and the standing but leaves the walk out. The next sentence says only that some Companions 'regarded' it as a pagan custom, which could be read as their impression.", "fix": "Write 'did perform the pilgrimage, the circuits, the walk between Safa and Marwa and the standing'.", "small": true},
+    {"part": "pillar 2, Ibn al-Kalbi", "problem": "'He wrote about two centuries later' follows a paragraph whose last man named in the running text is the Prophet, and it does not say later than what.", "fix": "Write 'Ibn al-Kalbi wrote about two centuries after the Prophet, and historians use him with caution.'", "small": true},
+    {"part": "pillar 3, Hagar", "problem": "Hagar's seven runs are stated as plain fact, while the page says elsewhere that the Abraham account rests on revelation and tradition.", "fix": "Write 'recalls Hagar, who in the Prophet's tradition ran between them seven times'.", "small": true},
+    {"part": "more, 145-o5", "problem": "The quoted words are 'It is Satan you stone', and the reply never says that the act is a re-enactment, which is the point of the answer in 145-o5. 'With nothing to say Satan lives in it' also reads awkwardly.", "fix": "Write 'The act re-enacts Abraham's refusal of Satan. The pillar marks a place; nothing here says Satan lives in it.'", "small": true},
+    {"part": "more, 145-o6", "problem": "'Nothing here gives seven any' is hard to parse. The ban on shirts and trousers is put on 'the pilgrim' without saying which pilgrims it covers, and the cited question and answer speak of a man.", "fix": "Write 'and the evidence here gives the number seven no such power'. Consider 'a man on pilgrimage is told not to wear shirts or trousers'.", "small": true}
+  ]
+}

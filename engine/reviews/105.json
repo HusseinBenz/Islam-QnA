@@ -1,0 +1,9 @@
+{
+  "id": 105,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3, 24:2 paragraph, conclusion", "problem": "'So the word reaches relations between the unmarried that the proposal leaves out' is drawn straight after Muslim 1690, which shows that unmarried couples are covered but says nothing about private or public. The proposal leaves out only the private ones, so the conclusion needs the secrecy step from the al-Tabari paragraph, which the sentence does not name.", "fix": "Join the two steps: 'So the word is not limited to the married, and if the secret kind counts too, private relations between the unmarried are hard to leave outside it.'", "small": true},
+    {"part": "pillar 3, 4:25 sentence", "problem": "'Describes her as chaste' reads as a statement about every such woman, while the quoted translation has '[They should be] chaste'.", "fix": "Write that the Qur'an speaks of such women as to be chaste, then give the quotation.", "small": true}
+  ]
+}

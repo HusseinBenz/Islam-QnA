@@ -1,0 +1,9 @@
+{
+  "id": 152,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1, third paragraph", "problem": "'His verdict does not concern the report about Aisha's family' is firmer than 152-e6, whose note says only that the verdict concerns reports that speak of cutting girls in particular and not the bathing hadith. It does not record that Azimabadi set the Aisha report aside.", "fix": "Write instead that the report about Aisha's family, below, is not a saying of the Prophet.", "small": true},
+    {"part": "pillar 2 (152-o2)", "problem": "The reply to 'he never stopped it, so he approved' is left for the reader to draw from 'gives no order' and 'commands nobody'. The point in the 152-o2 answer, that tolerating a custom is not the same as making it a duty, is not said outright.", "fix": "End the pillar with one sentence saying that tolerating an existing custom is not the same as making it a religious duty.", "small": true}
+  ]
+}

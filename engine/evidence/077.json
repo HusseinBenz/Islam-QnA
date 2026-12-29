@@ -1,0 +1,702 @@
+{
+  "id": 77,
+  "question": "Why does the Qur'an share stories with earlier scriptures?",
+  "question_ar": "لماذا يشترك القرآن والكتب السابقة في بعض القصص؟",
+  "opposing_view": {
+    "claim": "The Qur'an's stories were borrowed: Muhammad heard biblical narratives, rabbinic legend, apocryphal gospels and Persian imagery from people around him and retold them, sometimes confusedly, as revelation.",
+    "fair_concern": "A claim of revelation should be tested honestly against what was already being told, and a likeness should not be explained away.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 47–55",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 47–55",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "077-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an announces the overlap itself: it says it confirms what came before it, and that the messenger is told what earlier messengers were told and is to follow their guidance.",
+      "cite": [
+        {
+          "en": "Quran 3:3",
+          "ar": "آل عمران: 3",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 87:18–19",
+          "ar": "الأعلى: 18–19",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 41:43",
+          "ar": "فصلت: 43",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 6:90",
+          "ar": "الأنعام: 90",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "quote": "He has sent down upon you the Book in truth, confirming what was before it, and He sent down the Torah and the Gospel before.",
+      "quote_ar": "نَزَّلَ عَلَيْكَ الْكِتَابَ بِالْحَقِّ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ التَّوْرَاةَ وَالْإِنجِيلَ",
+      "note": "87:18–19 says of its message that it is 'in the former scriptures, the scriptures of Abraham and Moses'. 41:43: nothing is said to Muhammad except what was said to messengers before him.",
+      "checked": "lookup.py, quran 3:3, 87:18-19, 41:43, 6:90"
+    },
+    {
+      "id": "077-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an and authentic reports state openly that some practice is shared with earlier communities: fasting was prescribed as for those before, Muslims first prayed toward Jerusalem, and the Prophet liked to agree with the People of the Book where he had no command.",
+      "cite": [
+        {
+          "en": "Quran 2:183",
+          "ar": "البقرة: 183",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 4492",
+          "ar": "صحيح البخاري 4492",
+          "url": "https://sunnah.com/bukhari:4492",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 5917",
+          "ar": "صحيح البخاري 5917",
+          "url": "https://sunnah.com/bukhari:5917",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2004",
+          "ar": "صحيح البخاري 2004",
+          "url": "https://sunnah.com/bukhari:2004",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "quote": "decreed upon you is fasting as it was decreed upon those before you",
+      "quote_ar": "كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِن قَبْلِكُمْ",
+      "note": "Bukhari 4492: sixteen or seventeen months toward Jerusalem, then the direction was changed by command (Quran 2:142–144). Bukhari 2004: on seeing Jews fast Ashura he said Muslims had more claim to Moses, and fasted it.",
+      "checked": "lookup.py, quran 2:183, bukhari:4492, bukhari:5917, bukhari:2004"
+    },
+    {
+      "id": "077-e3",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "If one God sent prophets through history, their messages and stories should be expected to overlap; a parallel alone therefore cannot show whether a story came by copying or from a shared source, or how it reached a particular speaker.",
+      "cite": [],
+      "note": "This removes the inference from likeness to borrowing. It does not by itself prove revelation."
+    },
+    {
+      "id": "077-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does not present itself as a summary of earlier texts: it calls itself a guardian or criterion over earlier scripture and says it settles much of what the Children of Israel disputed.",
+      "cite": [
+        {
+          "en": "Quran 5:48",
+          "ar": "المائدة: 48",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 27:76",
+          "ar": "النمل: 76",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "quote_ar": "وَمُهَيْمِنًا عَلَيْهِ",
+      "note": "The original uses the word muhaymin, 'guardian' or 'criterion'.",
+      "checked": "lookup.py, quran 5:48, 27:76"
+    },
+    {
+      "id": "077-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Where the accounts overlap they can differ on substance: in Exodus 32 Aaron makes the golden calf, while in the Qur'an al-Samiri makes it and Aaron tries to stop the people; and the Qur'an denies that Solomon disbelieved, against 1 Kings 11.",
+      "cite": [
+        {
+          "en": "Quran 20:85–94",
+          "ar": "طه: 85–94",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 2:102",
+          "ar": "البقرة: 102",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Exodus 32",
+          "ar": "سفر الخروج 32",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "1 Kings 11",
+          "ar": "سفر الملوك الأول 11",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "quote": "Solomon did not disbelieve",
+      "quote_ar": "وَمَا كَفَرَ سُلَيْمَانُ",
+      "note": "Saheeh International words 2:102 as 'It was not Solomon who disbelieved'. A difference shows the Qur'an is not a straight copy; it does not show which account is historical."
+    },
+    {
+      "id": "077-e6",
+      "kind": "quran",
+      "strength": "weak",
+      "claim": "The Qur'an leaves out grave sins that some biblical narratives attribute to prophets, though it does record their slips and repentance.",
+      "cite": [
+        {
+          "en": "Quran 20:121–122",
+          "ar": "طه: 121–122",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 28:15–16",
+          "ar": "القصص: 15–16",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 38:24–25",
+          "ar": "ص: 24–25",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 21:87–88",
+          "ar": "الأنبياء: 87–88",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The original words this as prophets upright 'without the moral failings' found elsewhere. That is overstated: Adam disobeys, Moses kills a man, David seeks forgiveness, Jonah leaves in anger. Say only that the portraits differ.",
+      "checked": "lookup.py, quran 20:121-122, 28:15-16, 38:24-25, 21:87-88"
+    },
+    {
+      "id": "077-e7",
+      "kind": "quran",
+      "strength": "weak",
+      "claim": "Some Qur'anic material is not in the Bible, such as Moses and al-Khidr, the people of the Cave, Hud and Salih, and the detail of Mary's birth and upbringing.",
+      "cite": [
+        {
+          "en": "Quran 18:60–82",
+          "ar": "الكهف: 60–82",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 3:35–37",
+          "ar": "آل عمران: 35–37",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Weak as proof of independence. 'Not in the Bible' is not the same as 'not found earlier anywhere': informed critics point to Christian writings outside the Bible for some of these, and this research did not check each one. Use only to show that the Qur'an is not a retelling of the Bible."
+    },
+    {
+      "id": "077-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "After some of these stories the Qur'an tells Muhammad that he was not there and that neither he nor his people knew them; Ibn Kathir reads this as a direct challenge to an audience who knew his life.",
+      "cite": [
+        {
+          "en": "Quran 11:49",
+          "ar": "هود: 49",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 28:44–46",
+          "ar": "القصص: 44–46",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 3:44",
+          "ar": "آل عمران: 44",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 11:49 and 28:44–46",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير هود 49 والقصص 44–46",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "quote": "That is from the news of the unseen which We reveal to you. You did not know it, neither you nor your people, before this.",
+      "quote_ar": "تِلْكَ مِنْ أَنبَاءِ الْغَيْبِ نُوحِيهَا إِلَيْكَ ۖ مَا كُنتَ تَعْلَمُهَا أَنتَ وَلَا قَوْمُكَ مِن قَبْلِ هَٰذَا",
+      "checked": "lookup.py, quran 3:44, 11:49, 28:44-46"
+    },
+    {
+      "id": "077-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an states, before an audience that knew him, that Muhammad had not been reading or writing scripture, and calls him the unlettered prophet.",
+      "cite": [
+        {
+          "en": "Quran 29:48",
+          "ar": "العنكبوت: 48",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 7:157",
+          "ar": "الأعراف: 157",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 1913",
+          "ar": "صحيح البخاري 1913",
+          "url": "https://sunnah.com/bukhari:1913",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3",
+          "ar": "صحيح البخاري 3",
+          "url": "https://sunnah.com/bukhari:3",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "quote": "You did not recite any scripture before it, nor did you write one with your right hand.",
+      "quote_ar": "وَمَا كُنتَ تَتْلُو مِن قَبْلِهِ مِن كِتَابٍ وَلَا تَخُطُّهُ بِيَمِينِكَ",
+      "note": "Bukhari 3: at the first revelation he answered that he could not read. Being unable to read does not rule out hearing stories.",
+      "checked": "lookup.py, quran 29:48, 7:157, bukhari:1913, bukhari:3"
+    },
+    {
+      "id": "077-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Meccan opponents said a human was teaching him, and the Qur'an answered that the man they pointed to spoke a foreign tongue while the Qur'an is clear Arabic.",
+      "cite": [
+        {
+          "en": "Quran 16:103",
+          "ar": "النحل: 103",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "quote": "The tongue of the one they refer to is foreign, and this is a clear Arabic tongue",
+      "quote_ar": "لِّسَانُ الَّذِي يُلْحِدُونَ إِلَيْهِ أَعْجَمِيٌّ وَهَٰذَا لِسَانٌ عَرَبِيٌّ مُّبِينٌ",
+      "note": "The reply bears on who could have composed the Arabic wording. It does not by itself settle whether information could have been passed on."
+    },
+    {
+      "id": "077-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself preserves the charge that it was old tales that others helped with and dictated, and answers it partly by asserting that God revealed it and partly by challenging the objectors to produce a surah like it.",
+      "cite": [
+        {
+          "en": "Quran 25:4–6",
+          "ar": "الفرقان: 4–6",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 8:31",
+          "ar": "الأنفال: 31",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 10:38",
+          "ar": "يونس: 38",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "quote": "Then bring forth a sūrah like it",
+      "quote_ar": "فَأْتُوا بِسُورَةٍ مِّثْلِهِ",
+      "note": "8:31 records them saying they could say the like of it if they wished; 10:38 takes up exactly that. In 23:83 the 'legends of the former peoples' remark is about the promise of resurrection.",
+      "checked": "lookup.py, quran 25:4-6, 8:31, 10:38, 23:83"
+    },
+    {
+      "id": "077-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse on killing one soul does not claim to be new: it says this was decreed upon the Children of Israel, and a matching saying stands in the Mishnah, a Jewish work older than the Qur'an.",
+      "cite": [
+        {
+          "en": "Quran 5:32",
+          "ar": "المائدة: 32",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Mishnah Sanhedrin 4:5",
+          "ar": "المشنا، سنهدرين 4: 5",
+          "url": "https://www.sefaria.org/Mishnah_Sanhedrin.4.5",
+          "source": ""
+        }
+      ],
+      "quote": "Because of that, We decreed upon the Children of Israel that whoever kills a soul",
+      "quote_ar": "مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِي إِسْرَائِيلَ أَنَّهُ مَن قَتَلَ نَفْسًا",
+      "note": "The Mishnah reads the plural 'bloods' of Genesis 4:10 and says that one who destroys a single soul is as one who destroyed a whole world; the edition read says 'one soul from the Jewish people'. The Qur'an's wording is 'a soul'.",
+      "checked": "lookup.py, quran 5:32; https://www.sefaria.org/api/texts/Mishnah_Sanhedrin.4.5?context=0"
+    },
+    {
+      "id": "077-e13",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Some Qur'anic episodes absent from the Hebrew Bible or the New Testament do have older written parallels: Abraham in Nimrod's furnace in Genesis Rabbah, and clay birds given life by the child Jesus in the second-century Infancy Gospel of Thomas.",
+      "cite": [
+        {
+          "en": "Genesis Rabbah 38:13",
+          "ar": "بريشيت ربا 38: 13",
+          "url": "https://www.sefaria.org/Bereishit_Rabbah.38.13",
+          "source": ""
+        },
+        {
+          "en": "Infancy Gospel of Thomas",
+          "ar": "إنجيل الطفولة لتوما",
+          "url": "https://wikipedia.com/wiki/Infancy_Gospel_of_Thomas",
+          "source": ""
+        },
+        {
+          "en": "Quran 21:68–69",
+          "ar": "الأنبياء: 68–69",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 5:110",
+          "ar": "المائدة: 110",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The critic is right on this. The likeness is in the episode; the Qur'an's telling differs, for instance by saying twice that the bird lived by God's permission.",
+      "checked": "https://www.sefaria.org/api/texts/Bereishit_Rabbah.38.13?context=0 ; https://wikipedia.com/wiki/Infancy_Gospel_of_Thomas ; lookup.py, quran 21:68-69, 5:110"
+    },
+    {
+      "id": "077-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "For other parallels the direction of borrowing is not established: the raven story in Pirqe de-Rabbi Eliezer (where the pupil is Adam) stands in a work usually dated to the eighth or ninth century, after Islam, and the priority of the Arabic Infancy Gospel's speech from the cradle is unresolved.",
+      "cite": [
+        {
+          "en": "Pirqe de-Rabbi Eliezer, chapter 21",
+          "ar": "فصول الربي أليعازر، الفصل 21",
+          "url": "https://en.wikipedia.com/wiki/Pirqe_Rabbi_Eliezer",
+          "source": ""
+        },
+        {
+          "en": "Arabic Infancy Gospel",
+          "ar": "إنجيل الطفولة العربي",
+          "url": "https://en.wikipedia.org/wiki/Infancy_gospels",
+          "source": ""
+        }
+      ],
+      "note": "A story can circulate orally before it is written down, so a late book does not prove the Jewish tradition took it from the Qur'an. The Arabic Infancy Gospel may go back to the sixth century; its surviving Arabic manuscripts are much later.",
+      "checked": "web search, https://en.wikipedia.com/wiki/Pirqe_Rabbi_Eliezer ; https://en.wikipedia.org/wiki/Infancy_gospels"
+    },
+    {
+      "id": "077-e15",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Most surviving Zoroastrian books in Middle Persian were compiled from older material after the Muslim conquest, so a likeness found in them does not by itself show that the Qur'an took from them.",
+      "cite": [
+        {
+          "en": "Encyclopaedia Iranica, entry on Zoroaster",
+          "ar": "الموسوعة الإيرانية، مادة «زرادشت»",
+          "url": "https://www.iranicaonline.org/?p=10767",
+          "source": ""
+        }
+      ],
+      "note": "Older material lies behind these books, and the Avestan Hadhokht Nask already has the righteous soul meet a beautiful maiden who is its own religion (daena). Admit that; do not claim there were no earlier Persian images of this kind.",
+      "checked": "web search, https://www.iranicaonline.org/?p=10767 and https://en.wikipedia.org/wiki/Houri"
+    },
+    {
+      "id": "077-e16",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says its stories are told for a purpose and were sent down in stages: to steady the Prophet's heart and give a lesson, not to give a complete chronicle, with some messengers not told of at all.",
+      "cite": [
+        {
+          "en": "Quran 11:120",
+          "ar": "هود: 120",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 12:111",
+          "ar": "يوسف: 111",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 4:164",
+          "ar": "النساء: 164",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 25:32",
+          "ar": "الفرقان: 32",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 39:23",
+          "ar": "الزمر: 23",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 4993",
+          "ar": "صحيح البخاري 4993",
+          "url": "https://sunnah.com/bukhari:4993",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "quote": "And each [story] We relate to you from the news of the messengers is that by which We make firm your heart.",
+      "quote_ar": "وَكُلًّا نَّقُصُّ عَلَيْكَ مِنْ أَنبَاءِ الرُّسُلِ مَا نُثَبِّتُ بِهِ فُؤَادَكَ",
+      "note": "39:23 describes a consistent Book with reiteration. In Bukhari 4993 Aisha says passages on Paradise and the Fire came first and the lawful and forbidden later, once people had embraced Islam.",
+      "checked": "lookup.py, quran 11:120, 12:111, 4:164, 25:32, 39:23, bukhari:4993"
+    }
+  ],
+  "objections": [
+    {
+      "id": "077-o1",
+      "objection": "The raven that shows Cain how to bury Abel, and the rule that killing one soul is like killing all mankind, come from rabbinic writing; only the rabbis explain why the rule follows from the murder (the plural 'bloods' in Genesis 4:10), which shows who borrowed.",
+      "answer": "The saying about one soul is in the Mishnah, which is older than the Qur'an, and the Mishnah's link to Cain is real. But the Qur'an does not claim the rule as new: 5:32 says it was decreed upon the Children of Israel, so finding it in Jewish tradition is what the verse leads one to expect. The raven is a different case: the text cited is usually dated after Islam and gives the lesson to Adam, so it cannot be shown to be the source, though an older oral story cannot be excluded.",
+      "evidence": [
+        "077-e12",
+        "077-e14",
+        "077-e3"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 48–50",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 48–50",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "077-a1"
+      ]
+    },
+    {
+      "id": "077-o2",
+      "objection": "The Qur'an's stories of biblical figures are post-biblical Jewish legend that Muhammad heard from Arabian Jews, for instance Abraham thrown into the fire after smashing idols.",
+      "answer": "It is true that the furnace story is not in Genesis and that it appears in Genesis Rabbah, and that the Qur'an shares it. A story's appearing in midrash does not settle whether it is legend or memory, or how it reached Muhammad; the Qur'an claims a shared source and also differs from earlier accounts on substance. That Arabian Jews knew such stories is possible; that they taught them to him is an inference from likeness.",
+      "evidence": [
+        "077-e13",
+        "077-e3",
+        "077-e5",
+        "077-e8"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 47–50",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 47–50",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "077-a5"
+      ]
+    },
+    {
+      "id": "077-o3",
+      "objection": "The infant Jesus speaking from the cradle and giving life to clay birds come from apocryphal Christian writing, not from revelation or history.",
+      "answer": "The clay birds are in the Infancy Gospel of Thomas, centuries older than the Qur'an; say so. The cradle speech is paralleled in the Arabic Infancy Gospel, whose priority is unresolved. A church's rejection of a book shows it is not in its canon, not that every episode in it is false; but the Muslim's belief that these two happened rests on trust in the Qur'an, not on those books.",
+      "evidence": [
+        "077-e13",
+        "077-e14",
+        "077-e3"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 53–55",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 53–55",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "077-a7"
+      ]
+    },
+    {
+      "id": "077-o4",
+      "objection": "Muhammad's own listeners recognised the material as old tales and said others were helping him and dictating it; the Qur'an only asserts divine origin or blames their hardened hearts.",
+      "answer": "The charge was made and the Qur'an quotes it openly. It does more than assert: it says he had not read or written scripture, that he and his people did not know these accounts, that the man pointed to spoke a foreign tongue, and it challenges the objectors to produce a surah like it. These bear on the case without proving it; a sceptic can still hold that he heard things orally, and some verses, such as 6:25, do speak of covered hearts.",
+      "evidence": [
+        "077-e11",
+        "077-e10",
+        "077-e9",
+        "077-e8"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 50–51",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 50–51",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "077-a3"
+      ]
+    },
+    {
+      "id": "077-o5",
+      "objection": "Muhammad borrowed heavily from Judaism: the line of prophets, the ban on pork, daily prayers and other ritual, and at first prayer toward Jerusalem, partly to win Jewish recognition.",
+      "answer": "The shared items are real, and Muslims prayed toward Jerusalem for sixteen or seventeen months. The Qur'an and the Sunnah say so themselves, and present it as one line of prophets and one God commanding, with laws that can be kept or changed. The direction was later turned to Mecca. Calling it a bid for recognition is a reading of motive that the texts cited here do not state.",
+      "evidence": [
+        "077-e2",
+        "077-e1",
+        "077-e3"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 90",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 90",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "077-a4"
+      ]
+    },
+    {
+      "id": "077-o6",
+      "objection": "The imagery of paradise, the houris and the youths, and words such as houri, jinn and the word for paradise, were borrowed from Zoroastrian and Hindu sources.",
+      "answer": "Likeness of imagery does not show transmission, and much of the Persian literature used for comparison was written down after Islam, although older Zoroastrian texts do have a beautiful maiden meeting the righteous soul. On words: hur is commonly explained from the Arabic root h-w-r, to do with whiteness, though some scholars, Arthur Jeffery among them, have proposed an Iranian origin. A borrowed word, where there is one, shows the history of a language, not the source of a teaching.",
+      "evidence": [
+        "077-e15",
+        "077-e3"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 58",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 58",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Wikipedia, “Houri”",
+          "ar": "ويكيبيديا، مادة «Houri»",
+          "url": "https://en.wikipedia.org/wiki/Houri",
+          "source": ""
+        }
+      ],
+      "allegations": [
+        "077-a6"
+      ]
+    },
+    {
+      "id": "077-o7",
+      "objection": "The Qur'an is confused on its own: no chronological order, highly repetitive, stories incomplete with details that change between tellings, unintelligible without Muhammad's biography.",
+      "answer": "Much of the description is accurate: the Qur'an is not arranged by date or as a continuous narrative, it repeats, and it tells parts of stories where they serve the point, with wording that varies between tellings. It says as much about its aim: reiteration, staged revelation, and stories told to steady and to teach. Knowing when and why passages were revealed, and the Prophet's explanation, does help with many of them. None of this amounts to contradiction, which would have to be shown passage by passage.",
+      "evidence": [
+        "077-e16"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “The Koran”",
+          "ar": "موقع cspii.org، صفحة “The Koran”",
+          "url": "https://www.cspii.org/learn-political-islam/articles/koran/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "077-a2"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "077-q1",
+      "text": "The resemblance is real, and it reaches beyond the Bible: some episodes have older parallels in the Mishnah, in midrash and in apocryphal gospels (the saying on one soul, Abraham in the furnace, the clay birds).",
+      "must_keep": true
+    },
+    {
+      "id": "077-q2",
+      "text": "Historical inquiry can legitimately ask what stories circulated orally in seventh-century Arabia. The presence of a parallel alone cannot settle how a story reached a speaker, and answering the borrowing argument does not by itself prove revelation.",
+      "must_keep": true
+    },
+    {
+      "id": "077-q3",
+      "text": "Material being absent from the Bible does not show that it is absent from all earlier writing or speech.",
+      "must_keep": true
+    },
+    {
+      "id": "077-q4",
+      "text": "Muhammad was not cut off from people who knew earlier scriptures: Khadija took him to her Christian cousin Waraqa after the first revelation, and there were Jews in Medina. The reply in 16:103 addresses the Arabic wording, not every possible route of information.",
+      "must_keep": true
+    },
+    {
+      "id": "077-q5",
+      "text": "Some practices really are shared with Judaism, including an early period of prayer toward Jerusalem.",
+      "must_keep": true
+    },
+    {
+      "id": "077-q6",
+      "text": "The Qur'an is not arranged chronologically, repeats its stories in parts and with varying wording, and many passages are better understood with the Sunnah and the occasions of revelation.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 75,
+      "why": "the literary challenge"
+    },
+    {
+      "article": 21,
+      "why": "whether Muhammad is mentioned in the Bible"
+    },
+    {
+      "article": 16,
+      "why": "whether Muhammad wrote the Qur'an himself"
+    },
+    {
+      "article": 148,
+      "why": "Why does the Qur'an call Mary \"sister of Aaron\"?"
+    },
+    {
+      "article": 158,
+      "why": "Does the Qur'an misunderstand the Trinity?"
+    },
+    {
+      "article": 159,
+      "why": "Why does the Qur'an say Jesus was not crucified?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Taymiyya, *Al-Jawab al-Sahih li-man Baddala Din al-Masih*",
+      "ar": "ابن تيمية، *الجواب الصحيح لمن بدّل دين المسيح*",
+      "url": "",
+      "source": "ibn-taymiyya-jawab"
+    },
+    {
+      "en": "Rahmatullah Kairanawi, *Izhar al-Haqq*",
+      "ar": "رحمة الله الهندي، *إظهار الحق*",
+      "url": "",
+      "source": "kairanawi-izhar"
+    }
+  ]
+}

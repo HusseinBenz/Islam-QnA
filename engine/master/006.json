@@ -1,0 +1,66 @@
+{
+  "id": 6,
+  "question": "What is the Quran?",
+  "summary": "Muslims hold that the Quran is God's speech, revealed in Arabic to Muhammad ﷺ over about 23 years as guidance. Its standard text was collected after his death and has been handed down with remarkable stability, alongside recognised readings. That history alone does not prove where it came from.",
+  "mirror": [
+    "Seen from outside, this is a book from seventh-century Arabia, gathered together after the man who recited it had died. A later ruler had other written material burnt. Some words are still recited in more than one way, and a manuscript found in Sanaa carries a different wording underneath.",
+    "Yet believers often call it unchanged and beyond imitation. A sacred book deserves the same honesty as any other old text: say no more about it than the evidence allows, and tell its history openly, including the awkward parts."
+  ],
+  "pivot": "Two matters need separating: what Muslims believe this book is, and how its words have reached us. What can someone who does not share the belief actually check?",
+  "core": {
+    "heading": "A revelation with a history",
+    "claim": "**To Muslims the Quran is God's own speech, sent as guidance, and the history of its standard text shows remarkable stability.**",
+    "pillars": [
+      {
+        "lead": "What it says it is",
+        "body": [
+          "The Quran calls itself the word of God (Quran 9:6), brought down by the angel Gabriel upon the Prophet's heart in Arabic (Quran 26:192-195). It came in stages over about 23 years, in Mecca and then Medina (Sahih al-Bukhari 3902).",
+          "Above all it presents itself as guidance (Quran 2:185), touching belief, worship, law, conduct and the purpose of life. It also challenges doubters to [produce one chapter like it](article.html?id=75) (Quran 2:23)."
+        ],
+        "evidence": ["006-e1", "006-e2", "006-e10", "006-e11"]
+      },
+      {
+        "lead": "Kept on the page and by heart",
+        "body": [
+          "Under Abu Bakr, the first caliph, a scribe of the revelation named Zayd ibn Thabit collected it from written pieces and from people who had memorised it (Sahih al-Bukhari 4986). Under Uthman, the third, copies of that collection went to the provinces and other written material was burnt (Sahih al-Bukhari 4987).",
+          "Memory ran alongside writing. Gabriel reviewed the text with the Prophet every year, and twice in his last (Sahih al-Bukhari 4998). Many Companions were known as reciters, and Muslims still learn it by heart."
+        ],
+        "evidence": ["006-e4", "006-e5"]
+      },
+      {
+        "lead": "What old manuscripts and readings show",
+        "body": [
+          "Marijn van Putten compared how fourteen early manuscripts spell a recurring phrase, \"the grace of God\". They agree place by place, which points to one written ancestor (BSOAS 82, 2019). Nicolai Sinai concludes that dating the standard consonantal text to 650 or earlier should remain the default view (BSOAS 77, 2014).",
+          "Variety in recitation is part of the Muslim account itself. The Prophet ﷺ said:",
+          "> *\"This Qur'an has been revealed to be recited in seven different ways, so recite of it whichever (way) is easier for you\"* (Sahih al-Bukhari 4992)"
+        ],
+        "evidence": ["006-e6", "006-e7"]
+      }
+    ],
+    "warrant": {
+      "lead": "Why these fit together",
+      "body": [
+        "A text held both in writing and in many memories is harder to alter unnoticed than one held in either alone. The manuscript studies matter because they reach a similar early date from physical pages, without asking the reader to share any Muslim belief."
+      ]
+    },
+    "qualifier": {
+      "lead": "What should not be claimed",
+      "body": [
+        "Stability does not mean that wording and letters never varied anywhere. Recognised readings differ, mostly in vowels, dots and word forms, and the two studies concern the consonant outline of the standard text, not its vowel marks.",
+        "Faithful copying also cannot show that a text is from God. A Muslim reads *\"We will be its guardian\"* (Quran 15:9) as a divine promise, but that persuades those who already trust the speaker. Muslims judge the literary challenge unmet, though no agreed neutral test of likeness exists."
+      ],
+      "keeps": ["006-q1", "006-q2", "006-q3"]
+    }
+  },
+  "inoculation": {
+    "heading": "The fire and the erased page",
+    "objection": "Your most trusted collection admits that Uthman had other writings burnt. An erased text at Sanaa, which can still be read, disagrees with your book. A ruler chose one version and destroyed its rivals, so naturally the later copies agree.",
+    "response": [
+      "Both facts are real. The report of the burning gives its reason: soldiers from different regions were quarrelling over recitation (Sahih al-Bukhari 4987). The copies came from the sheets gathered under Abu Bakr, prepared by a committee including Zayd while many who had learnt from the Prophet were alive.",
+      "The lower text at Sanaa does differ in words and phrases. Scholars debate what it is; one view is that it witnesses a Companion's collection of the kind set aside under Uthman.",
+      "So part of the charge holds. Material was destroyed, and agreement among later copies cannot tell us all that was in it. What can be defended is [the faithful passing on](article.html?id=17) of the Uthmanic text, resting on that first collection and the living memory around it."
+    ],
+    "evidence": ["006-e4", "006-e6", "006-e7"]
+  },
+  "close": "A book that asks to be pondered (Quran 38:29) can bear having its history told in full. Believer and doubter can start from the same record and then read the thing itself."
+}

@@ -1,0 +1,9 @@
+{
+  "id": 66,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3, second paragraph", "problem": "Sahih al-Bukhari 6340 says a prayer is answered so long as the person is not hasty. The page only says the Prophet 'warned against haste', and the reader learns that it bears on the answer only from the next paragraph's 'also name obstacles'.", "fix": "Write: 'The Prophet taught that haste stands in the way of an answer (Sahih al-Bukhari 6340).' Keep the definition from Sahih Muslim 2735 as it is.", "small": true},
+    {"part": "more, 066-o3, reply", "problem": "The claim says small requests are unworthy of God. The most direct answer in the evidence, that in Sahih Muslim 2577 God invites people to ask Him even for food and clothing (066-e14), is not used.", "fix": "Add one sentence: 'In the same hadith He invites people to ask Him even for food and clothing.'", "small": true}
+  ]
+}

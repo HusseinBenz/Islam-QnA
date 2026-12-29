@@ -1,0 +1,10 @@
+{
+  "id": 51,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation", "problem": "A Trinitarian also says there is one God and no god but He, so \"There is no god except Me\" and \"God is only one God\" do not on their own meet the richer-unity reading. The words that do, \"Do not say 'Three'\", are cut from the 4:171 quotation here, though pillar 2 has them.", "fix": "Quote \"Do not say 'Three.' Desist; it is better for you. God is only one God\" in the response.", "small": true},
+    {"part": "qualifier", "problem": "The stated tendency is \"I\" about God's own being and worship, and the exception offered is \"I\" of His forgiveness and mercy. A reader will say that is about His own being, so it fits the tendency and is no exception.", "fix": "Say the \"I\" is not kept to worship, for example \"God also says 'I' of His forgiveness and mercy, where worship is not the subject (Quran 15:49)\", and describe the tendency as \"I\" when addressing a creature about His oneness in worship.", "small": true},
+    {"part": "pillar 1", "problem": "\"Each of which stands in the place of one individual\" is quoted without explanation and could be read as granting several persons under the name of attributes.", "fix": "Add one plain sentence: the point is that a being with many attributes may be spoken of with a plural while remaining one being.", "small": true}
+  ]
+}

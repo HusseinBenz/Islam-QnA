@@ -1,0 +1,566 @@
+{
+  "id": 134,
+  "question": "Why did the early Muslims raid Meccan caravans?",
+  "question_ar": "لماذا اعترض المسلمون الأوائل قوافل مكة؟",
+  "opposing_view": {
+    "claim": "The Muslims, not the Meccans, started the armed conflict: once settled in Medina they attacked the trade caravans of Quraysh for revenge and income, and this aggression for booty led to Badr.",
+    "fair_concern": "Traders should be able to travel without being robbed or killed, and no religion should make plunder look holy.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 97–98",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 97–98",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "134-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Permission to fight came as a response to wrong already done: it was given to people who were being fought and had been driven from their homes for saying their Lord is God. Ibn Abbas reports that this was the first verse on fighting, revealed when the Prophet was forced out of Mecca.",
+      "quote": "Permission [to fight] has been given to those who are being fought, because they were wronged. And indeed, Allāh is competent to give them victory. [They are] those who have been evicted from their homes without right - only because they say, \"Our Lord is Allāh.\"",
+      "quote_ar": "أذن للذين يقاتلون بأنهم ظلموا ۚ وإن الله على نصرهم لقدير الذين أخرجوا من ديارهم بغير حق إلا أن يقولوا ربنا الله",
+      "cite": [
+        {
+          "en": "Quran 22:39–40",
+          "ar": "الحج: 39-40"
+        },
+        {
+          "en": "Sunan al-Nasa'i 3085",
+          "ar": "سنن النسائي 3085",
+          "url": "https://sunnah.com/nasai:3085",
+          "source": ""
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3171",
+          "ar": "جامع الترمذي 3171",
+          "url": "https://sunnah.com/tirmidhi:3171",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "The Ibn Abbas report is graded with a sound chain by al-Albani. Al-Tirmidhi calls it hasan and notes that others narrated it without naming Ibn Abbas.",
+      "checked": "lookup.py, quran 22:39-40, nasai:3085 and tirmidhi:3171"
+    },
+    {
+      "id": "134-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In Mecca the idolaters tortured Muslims who had no protector, and a leading man of Quraysh tried to strangle the Prophet while he prayed.",
+      "quote": "the idolators seized them and made them wear coats of chain-mail and exposed them to the intense heat of the sun",
+      "quote_ar": "فأخذهم المشركون وألبسوهم أدراع الحديد وصهروهم في الشمس",
+      "cite": [
+        {
+          "en": "Sunan Ibn Majah 150",
+          "ar": "سنن ابن ماجه 150",
+          "url": "https://sunnah.com/ibnmajah:150",
+          "source": "ibn-majah-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 3856",
+          "ar": "صحيح البخاري 3856",
+          "url": "https://sunnah.com/bukhari:3856",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Ibn Majah 150 is graded hasan (al-Albani: hasan sahih). The quotation is from Ibn Majah 150; the strangling by Uqba ibn Abi Mu'ayt is Bukhari 3856.",
+      "checked": "lookup.py, ibnmajah:150 and bukhari:3856"
+    },
+    {
+      "id": "134-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "While in Mecca the Prophet told companions who felt humiliated and wanted to act that he had been ordered to pardon and that they must not fight.",
+      "quote": "I have been commanded to pardon, so do not fight.",
+      "quote_ar": "إني أمرت بالعفو فلا تقاتلوا",
+      "cite": [
+        {
+          "en": "Sunan al-Nasa'i 3086",
+          "ar": "سنن النسائي 3086",
+          "url": "https://sunnah.com/nasai:3086",
+          "source": ""
+        }
+      ],
+      "note": "Ibn Abbas; graded with a sound chain by al-Albani. The same report says that some held back once fighting was ordered in Medina.",
+      "checked": "lookup.py, nasai:3086"
+    },
+    {
+      "id": "134-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an forbids Muslims to insult what others worship.",
+      "quote": "And do not insult those they invoke other than Allāh, lest they insult Allāh in enmity without knowledge.",
+      "quote_ar": "ولا تسبوا الذين يدعون من دون الله فيسبوا الله عدوا بغير علم",
+      "cite": [
+        {
+          "en": "Quran 6:108",
+          "ar": "الأنعام: 108"
+        }
+      ],
+      "note": "Rejecting and arguing against idols is not the same as insulting them, but Quraysh complained of both (see e5).",
+      "checked": "lookup.py, quran 6:108"
+    },
+    {
+      "id": "134-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The early sources say Quraysh did not turn against the Prophet until he spoke against their gods, and that on one occasion, after they had taunted him repeatedly as he circled the Ka'ba, he told them he had brought them slaughter.",
+      "quote_ar": "لم يبعد منه قومه ، ولم يردوا عليه - فيما بلغني - حتى ذكر آلهتهم وعابها",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, on the Prophet's public call to his people",
+          "ar": "ابن هشام، السيرة النبوية، مباداة رسول الله صلى الله عليه وسلم قومه",
+          "url": "https://www.islamweb.net/ar/library/content/58/291/",
+          "source": "ibn-hisham-sira"
+        },
+        {
+          "en": "Musnad Ahmad 7036",
+          "ar": "مسند أحمد 7036",
+          "url": "https://hadithprophet.com/hadith-11329.html",
+          "source": "ahmad-musnad"
+        }
+      ],
+      "note": "The slaughter words are: أما والذي نفس محمد بيده، لقد جئتكم بالذبح. The chain in Musnad Ahmad is judged hasan in the edition's commentary. In the same report Quraysh list their grievances: he mocked their judgement, insulted their forefathers, faulted their religion, split their community and reviled their gods; the next day they surrounded him and Abu Bakr defended him. No killing by Muslims followed these words.",
+      "checked": "https://www.islamweb.net/ar/library/content/58/291/ and https://hadithprophet.com/hadith-11329.html"
+    },
+    {
+      "id": "134-e6",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Ibn Ishaq's report of the 'first blood shed in Islam' says that idolaters came upon Muslims praying secretly in a ravine, denounced them and fought them, and Sa'd ibn Abi Waqqas struck one with a camel's jawbone and wounded him.",
+      "quote_ar": "فضرب سعد بن أبي وقاص يومئذ رجلا من المشركين بلحي بعير ، فشجه ، فكان أول دم أهريق في الإسلام",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, on Sa'd and the prayer in the ravines of Mecca",
+          "ar": "ابن هشام، السيرة النبوية، خروج الرسول بأصحابه إلى شعاب مكة وما فعله سعد",
+          "url": "https://www.islamweb.net/ar/library/content/58/290/",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "The man was wounded, not killed. The report is given without a full chain, so it is context and not proof. It is the critic's own source.",
+      "checked": "https://www.islamweb.net/ar/library/index.php?page=bookcontents&ID=290&flag=1&bk_no=58"
+    },
+    {
+      "id": "134-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an describes the emigrants as people expelled from their homes and their property.",
+      "quote": "For the poor emigrants who were expelled from their homes and their properties",
+      "quote_ar": "للفقراء المهاجرين الذين أخرجوا من ديارهم وأموالهم",
+      "cite": [
+        {
+          "en": "Quran 59:8",
+          "ar": "الحشر: 8"
+        }
+      ],
+      "note": "This verse was revealed about a later distribution of property, but it states the emigrants' situation.",
+      "checked": "lookup.py, quran 59:8"
+    },
+    {
+      "id": "134-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Soon after the emigration Abu Jahl told a Medinan leader, Sa'd ibn Mu'adh, that he could not have gone round the Ka'ba safely without a Meccan's protection, because Medina had sheltered the Muslims; Sa'd answered that if Mecca barred him, Medina would bar Quraysh's road past it.",
+      "quote": "if you should stop me from doing this (i.e. performing Tawaf) I would certainly prevent you from something which is more valuable for you, that is, your passage through Medina.",
+      "quote_ar": "لئن منعتني هذا لأمنعنك ما هو أشد عليك منه طريقك على المدينة",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3950",
+          "ar": "صحيح البخاري 3950",
+          "url": "https://sunnah.com/bukhari:3950",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Shows that access to the Sanctuary and the trade route past Medina were already treated as pressure each side held over the other.",
+      "checked": "lookup.py, bukhari:3950"
+    },
+    {
+      "id": "134-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Before Badr the pagans of Quraysh wrote to Ibn Ubayy and the idolaters of Medina: fight the man you have sheltered or drive him out, or we will march on you, kill your fighting men and take your women.",
+      "quote": "You gave protection to our companion. We swear by Allah, you should fight him or expel him, or we shall come to you in full force, until we kill your fighters and appropriate your women.",
+      "quote_ar": "إنكم آويتم صاحبنا وإنا نقسم بالله لتقاتلنه أو لتخرجنه أو لنسيرن إليكم بأجمعنا حتى نقتل مقاتلتكم ونستبيح نساءكم",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 3004",
+          "ar": "سنن أبي داود 3004",
+          "url": "https://sunnah.com/abudawud:3004",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded sahih by al-Albani and Shu'ayb al-Arna'ut; Zubair Ali Zai grades it weak. The report dates the letter before Badr but not before or after particular raids.",
+      "checked": "lookup.py, abudawud:3004"
+    },
+    {
+      "id": "134-e10",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Before Badr, Kurz ibn Jabir al-Fihri raided Medina's grazing herds, and the Prophet went out after him but did not catch him.",
+      "quote_ar": "حتى أغار كرز بن جابر الفهري على سرح المدينة ، فخرج رسول الله صلى الله عليه وسلم في طلبه",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, the expedition of Safwan (the first Badr)",
+          "ar": "ابن هشام، السيرة النبوية، غزوة سفوان وهي غزوة بدر الأولى",
+          "url": "https://www.islamweb.net/ar/library/content/58/690/",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "Ibn Ishaq places this after the first Muslim expeditions, so it cannot be offered as what started them. It shows the raiding went both ways. Fihr is a clan of Quraysh, but the report does not say Mecca's leaders sent him.",
+      "checked": "https://www.islamweb.net/ar/library/content/58/690/"
+    },
+    {
+      "id": "134-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet did set out to intercept a Quraysh caravan; the battle at Badr arose when the two sides met without appointment, and the Qur'an says some believers had hoped for the unarmed group.",
+      "quote": "for Allah's Messenger (ﷺ) had gone out to meet the caravans of (Quraish, but Allah caused them (i.e. Muslims) to meet their enemy unexpectedly (with no previous intention)",
+      "quote_ar": "إنما خرج رسول الله صلى الله عليه وسلم يريد عير قريش، حتى جمع الله بينهم وبين عدوهم على غير ميعاد",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3951",
+          "ar": "صحيح البخاري 3951",
+          "url": "https://sunnah.com/bukhari:3951",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Ka'b ibn Malik adds that no one was blamed for staying behind from Badr. See also Sahih Muslim 1901 (a scout sent to watch Abu Sufyan's caravan) and Quran 8:7: 'you wished that the unarmed one would be yours' (وتودون أن غير ذات الشوكة تكون لكم). Bukhari 3950 adds that Abu Jahl called Mecca out to protect its caravan.",
+      "checked": "lookup.py, bukhari:3951, muslim:1901, bukhari:3950 and quran 8:7"
+    },
+    {
+      "id": "134-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The party sent to Nakhla was sent to watch Quraysh and bring news, not ordered to fight, and when they returned after killing a man the Prophet told them he had not ordered them to fight in the sacred month and held back the goods and captives.",
+      "quote_ar": "ما أمرتكم بقتال في الشهر الحرام",
+      "cite": [
+        {
+          "en": "al-Bayhaqi, al-Sunan al-Kubra 18046 (from Urwa ibn al-Zubayr)",
+          "ar": "البيهقي، السنن الكبرى 18046 (عن عروة بن الزبير)",
+          "url": "https://dorar.net/h/OoQkf8ce",
+          "source": ""
+        },
+        {
+          "en": "Report of Urwa as judged in al-Albani's notes on Fiqh al-Sira, p. 215",
+          "ar": "رواية عروة، تخريج الألباني لفقه السيرة، ص 215",
+          "url": "https://dorar.net/h/N72IoCW3",
+          "source": ""
+        },
+        {
+          "en": "Report of Jundub ibn Abdullah, al-Nasa'i, al-Sunan al-Kubra 8752",
+          "ar": "رواية جندب بن عبد الله، النسائي، السنن الكبرى 8752",
+          "url": "https://dorar.net/h/PC8QVgTB",
+          "source": ""
+        }
+      ],
+      "note": "Urwa's report has a sound chain but is mursal: he was not an eyewitness (Shu'ayb al-Arna'ut). Its words: ولم يأمره بقتال، وذلك في الشهر الحرام. Jundub's report, judged sound in chain by al-Suyuti, says the party did not know whether that day was in Rajab or Jumada. The man killed was Amr ibn al-Hadrami.",
+      "checked": "https://dorar.net/h/OoQkf8ce , https://dorar.net/h/N72IoCW3 , https://dorar.net/h/PC8QVgTB"
+    },
+    {
+      "id": "134-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse revealed about Nakhla does not call the act right: it says fighting in the sacred month is a grave wrong, and that what Quraysh were doing (barring people from God's way and the Sacred Mosque and expelling its people) was graver.",
+      "quote": "Say, \"Fighting therein is great [sin], but averting [people] from the way of Allāh and disbelief in Him and [preventing access to] al-Masjid al-Ḥarām and the expulsion of its people therefrom are greater [evil] in the sight of Allāh.",
+      "quote_ar": "قل قتال فيه كبير ۖ وصد عن سبيل الله وكفر به والمسجد الحرام وإخراج أهله منه أكبر عند الله",
+      "cite": [
+        {
+          "en": "Quran 2:217",
+          "ar": "البقرة: 217"
+        },
+        {
+          "en": "Quran 2:218",
+          "ar": "البقرة: 218"
+        }
+      ],
+      "note": "The next verse, 2:218, holds out hope of God's mercy to those who emigrated and strove; Jundub's report ties it to the men of this party.",
+      "checked": "lookup.py, quran 2:217-218"
+    },
+    {
+      "id": "134-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "War booty was made lawful to the Muslims, unlike earlier prophets' communities, with a fifth set apart for the Messenger, his relatives, orphans, the needy and travellers, and it was mentioned among what a fighter might bring home.",
+      "quote": "So consume what you have taken of war booty [as being] lawful and good, and fear Allāh.",
+      "quote_ar": "فكلوا مما غنمتم حلالا طيبا ۚ واتقوا الله",
+      "cite": [
+        {
+          "en": "Quran 8:69",
+          "ar": "الأنفال: 69"
+        },
+        {
+          "en": "Quran 8:41",
+          "ar": "الأنفال: 41"
+        },
+        {
+          "en": "Sahih al-Bukhari 335",
+          "ar": "صحيح البخاري 335",
+          "url": "https://sunnah.com/bukhari:335",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3123",
+          "ar": "صحيح البخاري 3123",
+          "url": "https://sunnah.com/bukhari:3123",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 3123: the one who goes out only to strive for God is promised Paradise or a return with reward or booty. This is the critic's evidence and it says what he says about the promise.",
+      "checked": "lookup.py, quran 8:41, 8:69, bukhari:335 and bukhari:3123"
+    },
+    {
+      "id": "134-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Booty was not an acceptable purpose: the Prophet said the one in God's cause is the one who fights so that God's word be highest, that a man seeking worldly gain through jihad has no reward, and the Qur'an rebuked believers after Badr for wanting worldly goods.",
+      "quote": "He who fights that Allah's Word (i.e. Islam) should be superior, fights in Allah's Cause",
+      "quote_ar": "من قاتل لتكون كلمة الله هي العليا فهو في سبيل الله",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2810",
+          "ar": "صحيح البخاري 2810",
+          "url": "https://sunnah.com/bukhari:2810",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2516",
+          "ar": "سنن أبي داود 2516",
+          "url": "https://sunnah.com/abudawud:2516",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Quran 8:67",
+          "ar": "الأنفال: 67"
+        }
+      ],
+      "note": "Abu Dawud 2516 is graded hasan. Quran 8:67 concerns the taking of captives at Badr: 'You desire the commodities of this world, but Allāh desires [for you] the Hereafter' (تريدون عرض الدنيا والله يريد الآخرة).",
+      "checked": "lookup.py, bukhari:2810, abudawud:2516 and quran 8:67"
+    },
+    {
+      "id": "134-e16",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Fighting is limited to those who fight and may not go beyond bounds.",
+      "quote": "Fight in the way of Allāh those who fight against you but do not transgress. Indeed, Allāh does not like transgressors.",
+      "quote_ar": "وقاتلوا في سبيل الله الذين يقاتلونكم ولا تعتدوا ۚ إن الله لا يحب المعتدين",
+      "cite": [
+        {
+          "en": "Quran 2:190",
+          "ar": "البقرة: 190"
+        }
+      ],
+      "note": "Classical exegetes differ on the scope and later status of this verse; do not present it as the only verse on war.",
+      "checked": "lookup.py, quran 2:190"
+    },
+    {
+      "id": "134-e17",
+      "kind": "history",
+      "strength": "background",
+      "claim": "The non-Muslim historian W. Montgomery Watt is reported to have judged the early raids to be generally offensive.",
+      "cite": [
+        {
+          "en": "W. Montgomery Watt, *Muhammad: Prophet and Statesman*, p. 105, as cited by Wikipedia, 'Early Muslim–Meccan conflict'",
+          "ar": "مونتغمري وات، *محمد: النبي ورجل الدولة*، ص 105، نقلًا عن ويكيبيديا",
+          "url": "https://en.wikipedia.org/wiki/Early_Muslim%E2%80%93Meccan_conflict",
+          "source": ""
+        }
+      ],
+      "note": "Watt's page was not read directly; do not quote him. This counts against calling the raids purely defensive in the narrow sense.",
+      "checked": "https://en.wikipedia.org/wiki/Early_Muslim%E2%80%93Meccan_conflict"
+    }
+  ],
+  "objections": [
+    {
+      "id": "134-o1",
+      "objection": "The Muslims started the armed conflict: they went after trade caravans for booty, this led to Badr, and followers who did not want to fight were rebuked by revelation, so the war was not simply defensive.",
+      "answer": "The facts about the caravans are right: the Prophet set out to intercept one, and Muslim expeditions left Medina before Mecca marched an army against them. Some believers were unwilling and hoped for the unarmed caravan (Quran 8:5–7). What the account leaves out is that the conflict did not begin at Medina. Muslims had been tortured and driven out, the permission to fight names that wrong, Quraysh had threatened Medina with war for sheltering the Prophet, and Abu Jahl treated access to the Ka'ba as something to deny Medina. The raids were acts in an open conflict with a city that had expelled them; they were not attacks on neutral traders. That is a different claim from saying every step was a reply to an attack already under way, which the sources do not show. Verse 47:20 speaks of hypocrites' dread when fighting is mentioned; reluctance being rebuked does not by itself settle who was the aggressor.",
+      "evidence": [
+        "134-e1",
+        "134-e2",
+        "134-e8",
+        "134-e9",
+        "134-e10",
+        "134-e11",
+        "134-e16",
+        "134-e17"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 103–104",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 103–104",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 97–98",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 97–98",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "134-a1",
+        "134-a5"
+      ]
+    },
+    {
+      "id": "134-o2",
+      "objection": "Violence began on the Muslim side in Mecca: Sa'd shed the first blood, and the Meccans were reacting to Muhammad's sharpening attacks on their gods and ancestors and his warnings that they would be destroyed.",
+      "answer": "Ibn Ishaq does report that Sa'd shed the first blood. In the same passage the idolaters had come upon Muslims at prayer, denounced them and fought them, and Sa'd wounded a man; he did not kill him. It is also true that Quraysh's hostility began when the Prophet spoke against their gods, and that once, taunted repeatedly, he told them he had brought them slaughter; that should be admitted. The Qur'an's warnings about ruined cities (such as 21:11–15) speak of God's punishment, not of an order to Muslims to attack. Criticism of a religion, even sharp, is not an armed attack, and it does not justify torturing converts. The Muslims in Mecca were told not to fight and not to insult the idols.",
+      "evidence": [
+        "134-e2",
+        "134-e3",
+        "134-e4",
+        "134-e5",
+        "134-e6"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 75–76",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 75–76",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "cspii.org, “Hijra—Islamic Political Migration”",
+          "ar": "موقع cspii.org، صفحة “Hijra—Islamic Political Migration”",
+          "url": "https://www.cspii.org/methodology/research-reports/hijra-islamic-political-migration/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "134-a2",
+        "134-a4"
+      ]
+    },
+    {
+      "id": "134-o3",
+      "objection": "At Nakhla the Prophet's men killed, took captives and seized goods in a sacred month on a mission he had sent; he disowned it under public criticism, then received a convenient revelation and accepted the spoils.",
+      "answer": "A man was killed, two were captured and goods were taken, by a party the Prophet had sent; in the end the goods were accepted. The reports say the orders were to watch and bring news, not to fight, one says the men were unsure whether the sacred month had begun, and the Prophet first refused what they brought. The revelation (2:217) did not declare the killing good: it called fighting in that month a grave sin, then set Quraysh's barring of the Sanctuary and expulsion of its people as graver, answering those who used the month's sanctity against the Muslims while doing those things. Whether one finds the timing convenient depends on whether one accepts that the Qur'an is revelation, which this report alone cannot decide.",
+      "evidence": [
+        "134-e12",
+        "134-e13"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 98–99",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 98–99",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "134-a3"
+      ]
+    },
+    {
+      "id": "134-o4",
+      "objection": "In Medina the community lived by raiding: it attacked caravans and tribes, took their goods, enslaved the defeated and used a fifth of the spoils to pay for more jihad.",
+      "answer": "Booty was lawful, was divided, and a fifth went to the Messenger and to the public purposes the verse lists; captives were enslaved in some later campaigns, which other answers take up. The evidence here does not show that the community lived chiefly from raiding, and the verse does not describe the fifth as a war fund. The caravan expeditions in question were against a city that had driven the emigrants out of their homes and property, and the law that followed forbids going beyond bounds.",
+      "evidence": [
+        "134-e7",
+        "134-e14",
+        "134-e16"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Hijra—Islamic Political Migration”",
+          "ar": "موقع cspii.org، صفحة “Hijra—Islamic Political Migration”",
+          "url": "https://www.cspii.org/methodology/research-reports/hijra-islamic-political-migration/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "134-a6"
+      ]
+    },
+    {
+      "id": "134-o5",
+      "objection": "Jihad was driven by material gain: plunder belongs to God and the Messenger, it is a constant theme, and it is promised to fighters along with paradise; Islam makes plunder legitimate.",
+      "answer": "It is true that Islam permitted war booty and that the texts mention it as something a fighter may return with. It is also true that they refuse it as a motive: fighting for booty is not fighting in God's cause, seeking worldly gain brings no reward, and believers who wanted worldly goods at Badr were rebuked. 'For God and the Messenger' in 8:1 settles who decides the division, after a dispute over it, and 8:41 sends a share to orphans and the needy. A permitted gain and a motive are different things, though nobody can claim that no fighter ever wanted it; the Qur'an itself says some did.",
+      "evidence": [
+        "134-e14",
+        "134-e15",
+        "134-e11"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Violent Jihad”",
+          "ar": "موقع cspii.org، صفحة “Violent Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/violent-jihad/",
+          "source": "cspii"
+        },
+        {
+          "en": "cspii.org, “The Badr Pact: A Military Agreement Named After Islam’s First Jihad Battle”",
+          "ar": "موقع cspii.org، صفحة “The Badr Pact: A Military Agreement Named After Islam’s First Jihad Battle”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/the-badr-pact-a-military-agreement-named-after-islams-first-jihad-battle/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "134-a7",
+        "134-a8"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "134-q1",
+      "text": "The Muslims did go out from Medina to intercept Quraysh caravans, and they sent expeditions before Quraysh marched against them. The raids cannot be described as only warding off an attack in progress.",
+      "must_keep": true
+    },
+    {
+      "id": "134-q2",
+      "text": "At Nakhla a man was killed, two were taken captive and goods were seized, in or at the edge of a sacred month, and the Qur'an calls fighting in that month a grave sin.",
+      "must_keep": true
+    },
+    {
+      "id": "134-q3",
+      "text": "War booty was made lawful and was a real material benefit; some believers did want it, and the Qur'an says so.",
+      "must_keep": true
+    },
+    {
+      "id": "134-q4",
+      "text": "The early sources say Quraysh's opposition began when the Prophet spoke against their gods, and that he once told them he had brought them slaughter.",
+      "must_keep": true
+    },
+    {
+      "id": "134-q5",
+      "text": "Much of the detail on the early expeditions comes from sira reports of uneven strength; the report that the Nakhla party was not ordered to fight has a sound chain only back to Urwa, a later-generation narrator.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 26,
+      "why": "what jihad means and when fighting is allowed"
+    },
+    {
+      "article": 92,
+      "why": "limits on fighting and treatment of captives"
+    },
+    {
+      "article": 25,
+      "why": "whether Islam was spread by the sword"
+    },
+    {
+      "article": 20,
+      "why": "how the Prophet treated his enemies, including Mecca at its conquest"
+    },
+    {
+      "article": 28,
+      "why": "captivity and slavery"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Hisham, *al-Sira al-Nabawiyya*",
+      "ar": "ابن هشام، *السيرة النبوية*",
+      "url": "",
+      "source": "ibn-hisham-sira"
+    }
+  ]
+}

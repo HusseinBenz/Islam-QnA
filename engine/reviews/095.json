@@ -1,0 +1,8 @@
+{
+  "id": 95,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more 095-o4", "problem": "'There are two limits' counts 'Umar's handling of conquered land as a limit, though it shows that a ruler may act differently when circumstances differ. The count also reads as if no other limits applied, just before the link to the limits on fighting.", "fix": "Replace 'There are two limits.' with 'Two things qualify this.'", "small": true}
+  ]
+}

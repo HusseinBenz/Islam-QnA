@@ -1,0 +1,9 @@
+{
+  "id": 18,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation response, causes of decline", "problem": "Qualifier 018-q1 says historians also debate the part played by religious authorities. The page gives Chaney's finding, says his measure has limits and that Saliba dates the decline much later, but never says in plain words that the part played by religious authority is itself debated.", "fix": "After 'His measure has limits' add that historians also debate how large a part religious authorities played.", "small": true},
+    {"part": "pillar 3, last paragraph", "problem": "'A sensible historical reading' has the page vouch for an explanation that 018-e4 records as given without a source. 'Not a proven one' keeps it from being read as proof.", "fix": "Write 'a possible historical explanation, not a proven one'.", "small": true}
+  ]
+}

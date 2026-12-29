@@ -1,0 +1,11 @@
+{
+  "id": 151,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "core claim", "problem": "'That does not make them empty' asserts a little more than 151-e12, which only removes the inference from unexplained to empty. The summary words this correctly.", "fix": "Write 'yet that does not show they are empty'.", "small": true},
+    {"part": "pillar 2, challenge paragraph", "problem": "Says the challenge appears in suras that open with letters and is silent on the note to 151-e4 that it also appears elsewhere. A critic could say the link was picked to fit.", "fix": "Add a short clause: 'It appears elsewhere too, so this shows only that the reading fits.'", "small": true},
+    {"part": "pillar 3, names of suras", "problem": "151-e8 calls this a widely held view (al-Zamakhshari, as reported by Ibn Kathir, says most scholars agree on it). The page lists it only as something 'others proposed'.", "fix": "Call it a widely held reading.", "small": true},
+    {"part": "inoculation, second paragraph", "problem": "The qualifier says the dispute with the critic is whether an attention-catching effect makes the letters empty or a trick, but the reply mostly reports why Ibn Kathir rejected the theory and only indirectly answers the 'trick' charge.", "fix": "Add one sentence from 151-o2: an arresting opening is not in itself a deception, and the text attaches no promise of hidden power to the letters.", "small": true}
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "id": 138,
+  "question": "Did Muhammad ﷺ break the Treaty of Hudaybiyya?",
+  "question_ar": "هل نقض النبي محمد ﷺ صلح الحديبية؟",
+  "opposing_view": {
+    "claim": "Muslims may abandon a treaty with non-Muslims when something more advantageous appears, and the Prophet did this: he declared the truce of Hudaybiyya broken and marched on Mecca once he was strong enough, two years into a ten-year term.",
+    "fair_concern": "A treaty is worth nothing if the stronger party can drop it when it suits him; people who sign agreements with Muslims need to know they will be kept.",
+    "cite": [
+      {
+        "en": "cspii.org, “Jihad”",
+        "ar": "موقع cspii.org، صفحة “Jihad”",
+        "url": "https://www.cspii.org/methodology/research-reports/jihad/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "138-a2"
+    ]
+  },
+  "items": [
+    {
+      "id": "138-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The two sides agreed to lay down war for ten years, so that people would be safe, with no theft and no treachery.",
+      "quote": "They agreed to abandon war for ten years during which the people which have security on the basis that there should be sincerity between them and that there should be not theft or treachery",
+      "quote_ar": "أنهم اصطلحوا على وضع الحرب عشر سنين يأمن فيهن الناس وعلى أن بيننا عيبة مكفوفة وأنه لا إسلال ولا إغلال",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2766",
+          "ar": "سنن أبي داود: 2766",
+          "url": "",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded hasan by al-Albani, al-Arnaut and others. It is a truce with a fixed term, not a permanent peace. The English rendering is clumsy; translate from the Arabic if quoting.",
+      "checked": "lookup.py, abudawud:2766"
+    },
+    {
+      "id": "138-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet kept the hardest clause at once and at real cost: he returned Abu Jandal, a tortured Muslim, to his father, and later handed Abu Basir to the men Quraysh sent for him.",
+      "quote": "Allah has made you fulfill your obligations by your returning me to them",
+      "quote_ar": "قد والله أوفى الله ذمتك، قد رددتني إليهم",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2731",
+          "ar": "صحيح البخاري: 2731",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The quote is Abu Basir speaking to the Prophet after escaping his escort, having killed one of them. The same long report records the Companions' anger and Umar's protest, and the Prophet saying at the outset that he had not come to fight anyone and that war had worn Quraysh out, so he was willing to give them a truce.",
+      "checked": "lookup.py, bukhari:2731"
+    },
+    {
+      "id": "138-e3",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The treaty let any tribe join either side: Khuza'a entered the Prophet's pact and Banu Bakr entered that of Quraysh.",
+      "quote_ar": "من شاء أن يدخل في عقد محمد وعهده دخل، ومن شاء أن يدخل في عقد قريش وعهدهم",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *al-Bidaya wa'l-Nihaya*, chapter on the conquest of Mecca (from Ibn Ishaq)",
+          "ar": "ابن كثير، *البداية والنهاية*، غزوة الفتح (عن ابن إسحاق)",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9/%D8%BA%D8%B2%D9%88%D8%A9_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D8%A3%D8%B9%D8%B8%D9%85_%D9%88%D9%83%D8%A7%D9%86%D8%AA_%D9%81%D9%8A_%D8%B1%D9%85%D8%B6%D8%A7%D9%86_%D8%B3%D9%86%D8%A9_%D8%AB%D9%85%D8%A7%D9%86",
+          "source": "ibn-kathir-bidaya"
+        }
+      ],
+      "note": "Ibn Ishaq narrates it from al-Zuhri, from Urwa, from al-Miswar ibn Makhrama and Marwan: the same line of transmission as al-Bukhari's account of the treaty.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9/%D8%BA%D8%B2%D9%88%D8%A9_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D8%A3%D8%B9%D8%B8%D9%85_%D9%88%D9%83%D8%A7%D9%86%D8%AA_%D9%81%D9%8A_%D8%B1%D9%85%D8%B6%D8%A7%D9%86_%D8%B3%D9%86%D8%A9_%D8%AB%D9%85%D8%A7%D9%86"
+    },
+    {
+      "id": "138-e4",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "During the truce Banu Bakr attacked Khuza'a by night at al-Watir near Mecca, and Quraysh supplied Banu Bakr with weapons while some of their men secretly fought beside them.",
+      "quote_ar": "ورفدت قريش بني بكر بالسلاح، وقاتل معهم من قريش من قاتل بالليل مستخفيا",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *al-Bidaya wa'l-Nihaya*, chapter on the conquest of Mecca (from Ibn Ishaq)",
+          "ar": "ابن كثير، *البداية والنهاية*، غزوة الفتح (عن ابن إسحاق)",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9/%D8%BA%D8%B2%D9%88%D8%A9_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D8%A3%D8%B9%D8%B8%D9%85_%D9%88%D9%83%D8%A7%D9%86%D8%AA_%D9%81%D9%8A_%D8%B1%D9%85%D8%B6%D8%A7%D9%86_%D8%B3%D9%86%D8%A9_%D8%AB%D9%85%D8%A7%D9%86",
+          "source": "ibn-kathir-bidaya"
+        }
+      ],
+      "note": "This is the heart of the answer. It comes from the biography literature, not from al-Bukhari or Muslim. The raid is dated to Sha'ban of the year 8.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9/%D8%BA%D8%B2%D9%88%D8%A9_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D8%A3%D8%B9%D8%B8%D9%85_%D9%88%D9%83%D8%A7%D9%86%D8%AA_%D9%81%D9%8A_%D8%B1%D9%85%D8%B6%D8%A7%D9%86_%D8%B3%D9%86%D8%A9_%D8%AB%D9%85%D8%A7%D9%86 ; https://islamqa.info/ar/answers/126253 (date)"
+    },
+    {
+      "id": "138-e5",
+      "kind": "history",
+      "strength": "background",
+      "claim": "After the raid Quraysh sent Abu Sufyan to Medina to have the truce renewed, and he went home without it.",
+      "cite": [
+        {
+          "en": "islamqa.info, answer 126253, on who broke the Treaty of Hudaybiyya",
+          "ar": "موقع الإسلام سؤال وجواب، الفتوى 126253: من الذي نقض صلح الحديبية",
+          "url": "https://islamqa.info/ar/answers/126253",
+          "source": ""
+        }
+      ],
+      "note": "From the biography literature; no graded chain was checked. It suggests Quraysh themselves saw that the truce was in trouble.",
+      "checked": "https://islamqa.info/ar/answers/126253"
+    },
+    {
+      "id": "138-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Qurtubi holds that when betrayal is certain no notice of ending the treaty is needed, and gives as his example the march on Mecca, because Quraysh's breach had become well known.",
+      "quote_ar": "وقد سار النبي صلى الله عليه وسلم إلى أهل مكة عام الفتح ، لما اشتهر منهم نقض العهد من غير أن ينبذ إليهم عهدهم",
+      "cite": [
+        {
+          "en": "al-Qurtubi, *Tafsir*, on Quran 8:58",
+          "ar": "تفسير القرطبي، الأنفال: 58",
+          "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura8-aya58.html",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "The same page records Ibn al-Arabi's question of how a treaty can be ended on fear alone, and the answer that the signs of betrayal must have appeared and their evidence be established.",
+      "checked": "https://quran.ksu.edu.sa/tafseer/qortobi/sura8-aya58.html"
+    },
+    {
+      "id": "138-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Even where betrayal is feared, the Muslim side may not strike while the other side believes the treaty holds: it must openly give the treaty back so that both stand on equal terms.",
+      "quote": "If you [have reason to] fear from a people betrayal, throw [their treaty] back to them, [putting you] on equal terms. Indeed, Allāh does not like traitors.",
+      "quote_ar": "وإما تخافن من قوم خيانة فانبذ إليهم على سواء ۚ إن الله لا يحب الخائنين",
+      "cite": [
+        {
+          "en": "Quran 8:58",
+          "ar": "الأنفال: 58"
+        }
+      ],
+      "note": "Verse 8:56, just before, speaks of people who break their pledge every time.",
+      "checked": "lookup.py, quran 8:55-58"
+    },
+    {
+      "id": "138-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet ruled that a treaty may not be altered or undone until its term ends or it is openly thrown back on equal terms; a Companion cited this to stop Mu'awiya, who was marching towards Byzantine land to strike as a truce expired, and Mu'awiya turned back.",
+      "quote": "When one has covenant with people he must not strengthen or loosen it till its term comes to an end or he brings it to an end",
+      "quote_ar": "من كان بينه وبين قوم عهد فلا يشد عقدة ولا يحلها حتى ينقضي أمدها أو ينبذ إليهم على سواء",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2759",
+          "ar": "سنن أبي داود: 2759",
+          "url": "",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 1580",
+          "ar": "جامع الترمذي: 1580",
+          "url": "",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Sahih per al-Albani; al-Tirmidhi calls it hasan sahih. The English rendering's 'in agreement with them' is loose: the Arabic means throwing the treaty back so that both know.",
+      "checked": "lookup.py, abudawud:2759 and tirmidhi:1580"
+    },
+    {
+      "id": "138-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the very passage that renounces treaties with polytheists, those who had kept theirs are excepted and their treaties are to be completed to the end of the term.",
+      "quote": "so complete for them their treaty until their term [has ended]. Indeed, Allāh loves the righteous [who fear Him].",
+      "quote_ar": "فأتموا إليهم عهدهم إلىٰ مدتهم ۚ إن الله يحب المتقين",
+      "cite": [
+        {
+          "en": "Quran 9:4",
+          "ar": "التوبة: 4"
+        },
+        {
+          "en": "Quran 9:7",
+          "ar": "التوبة: 7"
+        }
+      ],
+      "note": "9:4 sets two conditions: they have not fallen short toward the Muslims and have not supported anyone against them. 9:7: as long as they are upright toward you, be upright toward them.",
+      "checked": "lookup.py, quran 9:1-4 and 9:7"
+    },
+    {
+      "id": "138-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A treaty limits even the duty to help fellow believers: Muslims who had not emigrated are to be helped for their religion, but not against a people who have a treaty with the Muslim community.",
+      "quote": "And if they seek help of you for the religion, then you must help, except against a people between yourselves and whom is a treaty.",
+      "quote_ar": "وإن استنصروكم في الدين فعليكم النصر إلا علىٰ قوم بينكم وبينهم ميثاق",
+      "cite": [
+        {
+          "en": "Quran 8:72",
+          "ar": "الأنفال: 72"
+        }
+      ],
+      "note": "This cuts directly against the idea that good is simply whatever benefits Islam.",
+      "checked": "lookup.py, quran 8:72"
+    },
+    {
+      "id": "138-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "At Badr, badly outnumbered, the Prophet told Hudhayfa and his father to keep a promise Quraysh had extracted from them not to fight beside him.",
+      "quote": "we will fulfil the covenant made with them and seek God's help against them",
+      "quote_ar": "نفي لهم بعهدهم ونستعين الله عليهم",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1787",
+          "ar": "صحيح مسلم: 1787",
+          "url": "",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The report does not itself say the army was outnumbered; that is the well-known setting of Badr.",
+      "checked": "lookup.py, muslim:1787"
+    },
+    {
+      "id": "138-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Umm Kulthum bint Uqba emigrated to Medina and her family asked for her, the Prophet did not return her, because the verse on believing women emigrants had been revealed.",
+      "quote": "Her relative came to the Prophet (ﷺ) and asked him to return her, but the Prophet (ﷺ) did not return her to them",
+      "quote_ar": "فجاء أهلها يسألون النبي صلى الله عليه وسلم أن يرجعها إليهم، فلم يرجعها إليهم لما أنزل الله فيهن",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2711",
+          "ar": "صحيح البخاري: 2711",
+          "url": "",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 60:10",
+          "ar": "الممتحنة: 10"
+        }
+      ],
+      "note": "The wording of the clause differs: al-Bukhari 2711 has 'no one of us will come to you' (أحد), while al-Bukhari 2731 and Abu Dawud 2765 have 'no man of us' (رجل). The verse also orders that the unbelieving husbands be repaid what they had spent.",
+      "checked": "lookup.py, bukhari:2711, bukhari:2731, abudawud:2765 and quran 60:10"
+    },
+    {
+      "id": "138-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The men later received in Medina were taken in at Quraysh's own request: after Abu Basir's band raided their caravans, Quraysh pleaded with the Prophet to send for them and said whoever came to him would be safe.",
+      "quote_ar": "فأرسلت قريش إلى النبي صلى الله عليه وسلم تناشده بالله والرحم لما أرسل، فمن أتاه فهو آمن",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2731",
+          "ar": "صحيح البخاري: 2731",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "So the party that had demanded the return clause asked for it to be lifted.",
+      "checked": "lookup.py, bukhari:2731"
+    },
+    {
+      "id": "138-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an forbids breaking oaths after they are confirmed, and forbids using them as a device of deceit because one community has grown stronger than another.",
+      "quote": "do not break oaths after their confirmation",
+      "quote_ar": "ولا تنقضوا الأيمان بعد توكيدها",
+      "cite": [
+        {
+          "en": "Quran 16:91-92",
+          "ar": "النحل: 91-92"
+        }
+      ],
+      "note": "Verse 92 names exactly the abuse the critic describes: oaths used as deceit because one community is more numerous or wealthy than another.",
+      "checked": "lookup.py, quran 16:91-92"
+    },
+    {
+      "id": "138-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The renunciation of Surat Bara'a (chapter 9) was proclaimed openly at the pilgrimage led by Abu Bakr, after Mecca had already been taken, so it is not what ended Hudaybiyya.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4655",
+          "ar": "صحيح البخاري: 4655",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Ali was sent to recite it publicly at Mina. The report does not state the year; it is the year after the conquest.",
+      "checked": "lookup.py, bukhari:4655"
+    },
+    {
+      "id": "138-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Abu Basir came back after killing one of his escort, the Prophet called him a kindler of war if only he had supporters; Abu Basir understood that he would be handed back again and left for the sea coast, where others joined him and they raided Quraysh caravans.",
+      "quote": "Woe to his mother! what excellent war kindler he would be, should he only have supporters.",
+      "quote_ar": "ويل أمه مسعر حرب، لو كان له أحد",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2731",
+          "ar": "صحيح البخاري: 2731",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The report says the band attacked, killed and took property. It records no step to restrain them before Quraysh asked the Prophet to take them in.",
+      "checked": "lookup.py, bukhari:2731"
+    },
+    {
+      "id": "138-e17",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The report on breaking an oath for something better concerns a person's own oath to do something and requires expiation; it says nothing about treaties.",
+      "quote": "If you ever take an oath to do something and later on you find that something else is better, then you should expiate your oath and do what is better",
+      "quote_ar": "وإذا حلفت على يمين فرأيت غيرها خيرا منها، فكفر يمينك، وأت الذي هو خير",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7146",
+          "ar": "صحيح البخاري: 7146",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Said to Abd al-Rahman ibn Samura, together with advice not to ask for office.",
+      "checked": "lookup.py, bukhari:7146"
+    }
+  ],
+  "objections": [
+    {
+      "id": "138-o1",
+      "objection": "Muhammad broke the treaty first. He had agreed to send back anyone who came to him, then refused to return Umm Kulthum by producing a new revelation, and later took in men from Quraysh as well.",
+      "answer": "The fact about Umm Kulthum is true: he did not return her, and he relied on Quran 60:10. Narrations differ on whether the clause said 'no one' or 'no man'; on the first wording the verse took women out of a general clause. The verse did not simply pocket the gain: it ordered that husbands be repaid. The reports checked here do not show Quraysh treating this as the end of the truce. As for the men, he returned Abu Jandal and handed over Abu Basir; those received later came at the request of Quraysh themselves.",
+      "evidence": [
+        "138-e12",
+        "138-e13",
+        "138-e2"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2711",
+          "ar": "صحيح البخاري: 2711",
+          "url": "",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 138–139",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 138–139",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "138-a4"
+      ]
+    },
+    {
+      "id": "138-o2",
+      "objection": "Hudaybiyya set the pattern: a truce with non-Muslims is only a temporary arrangement of convenience, at most ten years, to let weak Muslims regain strength, and it may be broken when that pays, since good is whatever benefits Islam.",
+      "answer": "Part is true: it was a truce with a fixed term, ten years, and the Prophet weighed the state of the war when he offered it. How long jurists allow a truce to last is a legal question this answer does not settle. The last step does not follow. A treaty bound the Muslims to stand aside even when fellow believers asked for help, a forced promise was kept in wartime, and treaty partners who kept faith were to have their full term.",
+      "evidence": [
+        "138-e1",
+        "138-e10",
+        "138-e11",
+        "138-e9",
+        "138-e8"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 136–139",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 136–139",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "138-a1"
+      ]
+    },
+    {
+      "id": "138-o3",
+      "objection": "The Qur'an lets Muslims drop a treaty merely because they fear the other side may betray them, and Muhammad used that permission against the Banu Qaynuqa while a truce was in force.",
+      "answer": "8:58 does allow a treaty to be ended on a fear of betrayal, and that is a real power. But it requires the treaty to be given back openly so both sides stand equal, which rules out a surprise attack under cover of the agreement, and commentators require visible, established signs, not bare suspicion. The Banu Qaynuqa are a separate case with their own facts, treated in the answer on their expulsion; they are not part of Hudaybiyya.",
+      "evidence": [
+        "138-e7",
+        "138-e6",
+        "138-e8"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 111–112",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 111–112",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "138-a3"
+      ]
+    },
+    {
+      "id": "138-o4",
+      "objection": "The Prophet himself said that if you swear an oath and then see something better, you should expiate and do the better thing, and chapter 9 opens by disowning treaties.",
+      "answer": "The hadith of the better course (al-Bukhari 7146) concerns a person's own oath to do or not do something, and it requires expiation; the report says nothing about treaties, which have their own rules: keep them to the term or end them openly. Chapter 9 does announce an end to certain treaties, with four months' notice, but it excepts those who had kept faith, and it was proclaimed after Mecca had been taken.",
+      "evidence": [
+        "138-e14",
+        "138-e8",
+        "138-e9",
+        "138-e15",
+        "138-e17"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7146",
+          "ar": "صحيح البخاري: 7146",
+          "url": "",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 9:1-2",
+          "ar": "التوبة: 1-2"
+        }
+      ]
+    },
+    {
+      "id": "138-o5",
+      "objection": "Only some Quraysh helped in a tribal night raid, Quraysh wanted to repair the damage, and Muhammad refused and marched on their city in secret. The raid was a pretext.",
+      "answer": "He did refuse to renew, and he did keep the march secret. The accounts speak of weapons supplied by Quraysh and of some of their men fighting, against a tribe that was inside the Prophet's pact by the treaty's own terms. That is the kind of act 9:4 names: supporting others against you. Al-Qurtubi holds that no notice was owed once the breach was widely known. Whether he ought to have accepted a new truce is a judgement about mercy and policy, not about who broke the old one.",
+      "evidence": [
+        "138-e3",
+        "138-e4",
+        "138-e5",
+        "138-e6",
+        "138-e9"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4274",
+          "ar": "صحيح البخاري: 4274",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ]
+    },
+    {
+      "id": "138-o6",
+      "objection": "Muslims under Abu Basir killed and robbed Quraysh during the truce, and the Prophet let it happen, even calling Abu Basir a kindler of war who only needed followers.",
+      "answer": "The raids happened and the report says so. Abu Basir had been handed back as the treaty required; after escaping he lived on the coast, outside Medina, and understood from the Prophet's words that he would be returned if he stayed. Quran 8:72 distinguishes Muslims who had not joined the community from those under its authority. It was Quraysh who then asked the Prophet to take the band in.",
+      "evidence": [
+        "138-e2",
+        "138-e10",
+        "138-e13",
+        "138-e16"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2731",
+          "ar": "صحيح البخاري: 2731",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "138-q1",
+      "text": "The account of the raid and of Quraysh's help comes from the biography literature (Ibn Ishaq and those who quote him), not from al-Bukhari or Muslim. The answer rests on it.",
+      "must_keep": true
+    },
+    {
+      "id": "138-q2",
+      "text": "The reports say Quraysh supplied weapons and some of their men fought secretly, not that Quraysh as a body declared war.",
+      "must_keep": true
+    },
+    {
+      "id": "138-q3",
+      "text": "The Prophet marched on Mecca without announcing it and tried to keep his intention from them. The justification is that the breach had already happened and was known.",
+      "must_keep": true
+    },
+    {
+      "id": "138-q4",
+      "text": "The Prophet did not return the believing women, Umm Kulthum among them, on the strength of a revelation that came after the treaty, and some narrations of the clause are worded to cover anyone.",
+      "must_keep": true
+    },
+    {
+      "id": "138-q5",
+      "text": "Hudaybiyya was a truce for a fixed term, made with an eye to the state of the war, not a permanent peace.",
+      "must_keep": true
+    },
+    {
+      "id": "138-q6",
+      "text": "Chapter 9 did later end some treaties, with four months' notice; this answer does not settle which ones.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 133,
+      "why": "why the Banu Qaynuqa and Banu al-Nadir were expelled"
+    },
+    {
+      "article": 92,
+      "why": "What limits does Islamic law place on fighting?"
+    },
+    {
+      "article": 20,
+      "why": "How did the Prophet ﷺ treat his enemies?"
+    },
+    {
+      "article": 132,
+      "why": "What happened at Khaybar, and was Kinana tortured?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Kathir, *al-Bidaya wa'l-Nihaya*",
+      "ar": "ابن كثير، *البداية والنهاية*",
+      "url": "",
+      "source": "ibn-kathir-bidaya"
+    }
+  ]
+}

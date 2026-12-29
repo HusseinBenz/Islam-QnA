@@ -1,0 +1,10 @@
+{
+  "id": 139,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more: 139-o2", "problem": "In 'She complained that he was impotent', 'he' has no one to point to; the sentence before it is about the English translator.", "fix": "Write 'She complained that her husband was impotent; he answered that she was disobedient and wanted to return to her first husband.'", "small": true},
+    {"part": "more: 139-o6", "problem": "Allegation 139-a4 calls the beating rule itself the worst of the Qur'an's rules on women. The claim here moves that phrase to men's charge over women, so the entry no longer says what the critic said. The beating is answered by the rest of the page.", "fix": "Word the claim as: the Qur'an puts men in charge of women and tells husbands to beat wives whose disobedience they fear, the worst of its rules on women. Add that the striking is taken up above.", "small": true},
+    {"part": "more: 139-o4", "problem": "The claim drops 'even briefly' from the critic's 'disobeys even briefly'.", "fix": "Restore 'disobeys even briefly'.", "small": true}
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "id": 165,
+  "question": "Does Islam tell Muslims to migrate in order to take over?",
+  "question_ar": "هل يأمر الإسلام المسلمين بالهجرة للسيطرة على البلاد؟",
+  "opposing_view": {
+    "claim": "Hijra is a religious method of gaining power: following the move to Medina, Muslims are to settle in a non-Muslim land, build mosques, a community and a parallel law, and press for dominance once they are strong, with Paradise promised for it.",
+    "fair_concern": "A society may rightly ask whether newcomers mean to live with their neighbours on equal terms and keep the law, or to rule over them.",
+    "cite": [
+      {
+        "en": "cspii.org, “Hijra—Islamic Political Migration”",
+        "ar": "موقع cspii.org، صفحة “Hijra—Islamic Political Migration”",
+        "url": "https://www.cspii.org/methodology/research-reports/hijra-islamic-political-migration/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "165-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "165-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an praises those who emigrated for God and promises them reward, and in several verses joins emigration to striving and fighting.",
+      "quote": "But those who have believed and emigrated and fought in the cause of Allāh and those who gave shelter and aided - it is they who are the believers, truly. For them is forgiveness and noble provision.",
+      "quote_ar": "وَالَّذِينَ آمَنُوا وَهَاجَرُوا وَجَاهَدُوا فِي سَبِيلِ اللَّهِ وَالَّذِينَ آوَوا وَّنَصَرُوا أُولَٰئِكَ هُمُ الْمُؤْمِنُونَ حَقًّا ۚ لَّهُم مَّغْفِرَةٌ وَرِزْقٌ كَرِيمٌ",
+      "cite": [
+        {
+          "en": "Quran 8:74",
+          "ar": "الأنفال: 74"
+        },
+        {
+          "en": "Quran 9:20",
+          "ar": "التوبة: 20"
+        },
+        {
+          "en": "Quran 4:100",
+          "ar": "النساء: 100"
+        },
+        {
+          "en": "Quran 22:58",
+          "ar": "الحج: 58"
+        }
+      ],
+      "note": "These are the critic's verses and they say what he says about reward. 'Those who gave shelter and aided' are the people of Medina who received the emigrants. 4:100 promises the emigrant places of refuge and abundance, and a reward even if he dies on the way; 22:58 speaks of those killed or dead after emigrating. None of the four names taking over a host country.",
+      "checked": "lookup.py, quran 8:74, 9:20, 4:100 and 22:58"
+    },
+    {
+      "id": "165-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an ties the duty to emigrate to oppression: it blames those who could have left a place where they were oppressed and did not, excuses those unable to leave, and speaks of emigrants as people who had been wronged.",
+      "quote": "We were oppressed in the land.\" They [the angels] will say, \"Was not the earth of Allāh spacious [enough] for you to emigrate therein?",
+      "quote_ar": "قَالُوا كُنَّا مُسْتَضْعَفِينَ فِي الْأَرْضِ ۚ قَالُوا أَلَمْ تَكُنْ أَرْضُ اللَّهِ وَاسِعَةً فَتُهَاجِرُوا فِيهَا",
+      "cite": [
+        {
+          "en": "Quran 4:97-99",
+          "ar": "النساء: 97-99"
+        },
+        {
+          "en": "Quran 16:41",
+          "ar": "النحل: 41"
+        }
+      ],
+      "note": "16:41: 'those who emigrated for [the cause of] Allāh after they had been wronged'. 4:98 excepts men, women and children who find no way out. The verse concerns people who failed to leave, not people sent out to gain ground.",
+      "checked": "lookup.py, quran 4:97-99 and 16:41"
+    },
+    {
+      "id": "165-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Permission to fight was given to people who were being fought and had been driven from their homes for their faith, and the same passage names monasteries, churches and synagogues among the places that such defence protects.",
+      "quote": "Permission [to fight] has been given to those who are being fought, because they were wronged. And indeed, Allāh is competent to give them victory.",
+      "quote_ar": "أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا ۚ وَإِنَّ اللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ",
+      "cite": [
+        {
+          "en": "Quran 22:39-40",
+          "ar": "الحج: 39-40"
+        }
+      ],
+      "note": "22:40: 'those who have been evicted from their homes without right - only because they say, \"Our Lord is Allāh.\"' This is the reason the text itself gives for the fighting that followed the Hijra. It is not a claim that every later Muslim campaign was defensive.",
+      "checked": "lookup.py, quran 22:39-40"
+    },
+    {
+      "id": "165-e4",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The emigrants to Medina were welcomed by local people who had already embraced the faith, in a city whose leading tribes had been broken by their own war.",
+      "quote": "They love those who emigrated to them",
+      "quote_ar": "يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ",
+      "cite": [
+        {
+          "en": "Quran 59:9",
+          "ar": "الحشر: 9"
+        },
+        {
+          "en": "Sahih al-Bukhari 3777",
+          "ar": "صحيح البخاري 3777",
+          "url": "https://sunnah.com/bukhari:3777",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Aisha says the day of Bu'ath, a battle between Aws and Khazraj, left their leaders divided and killed before the Prophet arrived, which opened the way to their accepting Islam. The emigrants joined people who had already accepted the faith, in a city whose leaders were divided.",
+      "checked": "lookup.py, quran 59:9 and bukhari:3777"
+    },
+    {
+      "id": "165-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Muslims persecuted in Mecca also sought refuge abroad: one group lived under the Christian ruler of Abyssinia until they left to join the Prophet, and Abu Bakr set out for that land to be free to worship.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4230",
+          "ar": "صحيح البخاري 4230",
+          "url": "https://sunnah.com/bukhari:4230",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3905",
+          "ar": "صحيح البخاري 3905",
+          "url": "https://sunnah.com/bukhari:3905",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Abu Musa's group reached the Negus by ship, stayed with Ja'far ibn Abi Talib, and came to Medina when Khaybar was conquered, years after the Muslim state had begun. The report shows no attempt to take power in Abyssinia. Abu Bakr was turned back by a chief, Ibn al-Daghina, who gave him protection in Mecca.",
+      "checked": "lookup.py, bukhari:4230 and bukhari:3905"
+    },
+    {
+      "id": "165-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Aisha explained hijra as flight with one's religion from persecution, and said that once that danger had passed a believer could worship his Lord wherever he liked.",
+      "quote": "A believer used to run away with his religion to Allah and His Apostle lest he should be put to trial because of his religion. Today Allah has made Islam triumphant, and today a believer can worship his Lord wherever he likes.",
+      "quote_ar": "كَانَ الْمُؤْمِنُونَ يَفِرُّ أَحَدُهُمْ بِدِينِهِ إِلَى اللَّهِ تَعَالَى وَإِلَى رَسُولِهِ صلى الله عليه وسلم مَخَافَةَ أَنْ يُفْتَنَ عَلَيْهِ، فَأَمَّا الْيَوْمَ فَقَدْ أَظْهَرَ اللَّهُ الإِسْلاَمَ، وَالْيَوْمَ يَعْبُدُ رَبَّهُ حَيْثُ شَاءَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3900",
+          "ar": "صحيح البخاري 3900",
+          "url": "https://sunnah.com/bukhari:3900",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The report continues: 'but jihad and intention'. She was speaking of Arabia after Islam had prevailed there.",
+      "checked": "lookup.py, bukhari:3900"
+    },
+    {
+      "id": "165-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "On the day Mecca was conquered the Prophet declared that there was no more emigration after the conquest, while striving and intention remained, and that Muslims must march when called up.",
+      "quote": "There is no emigration after the Conquest but Jihad and intentions. When you are called (by the Muslim ruler) for fighting, go forth immediately.",
+      "quote_ar": "لاَ هِجْرَةَ بَعْدَ الْفَتْحِ وَلَكِنْ جِهَادٌ وَنِيَّةٌ، وَإِذَا اسْتُنْفِرْتُمْ فَانْفِرُوا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2825",
+          "ar": "صحيح البخاري 2825",
+          "url": "https://sunnah.com/bukhari:2825",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1864",
+          "ar": "صحيح مسلم 1864",
+          "url": "https://sunnah.com/muslim:1864",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The words in brackets, 'by the Muslim ruler', are the translator's. Jihad here includes armed service in a state's army. It is a call from a ruler, not a task given to settlers abroad.",
+      "checked": "lookup.py, bukhari:2825 and muslim:1864"
+    },
+    {
+      "id": "165-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Other reports say that emigration does not end: it lasts as long as repentance is open, and as long as the unbelievers are being fought.",
+      "quote": "Migration will not end until repentance ends, and repentance will not end until the sun rises in the west",
+      "quote_ar": "لاَ تَنْقَطِعُ الْهِجْرَةُ حَتَّى تَنْقَطِعَ التَّوْبَةُ وَلاَ تَنْقَطِعُ التَّوْبَةُ حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2479",
+          "ar": "سنن أبي داود 2479",
+          "url": "https://sunnah.com/abudawud:2479",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sunan al-Nasa'i 4172",
+          "ar": "سنن النسائي 4172",
+          "url": "https://sunnah.com/nasai:4172",
+          "source": ""
+        }
+      ],
+      "note": "Both are graded sahih. They must be read beside 'no emigration after the conquest': the usual reconciliation is that the duty to leave Mecca ended, while leaving a place where one cannot practise the religion remains (see e12).",
+      "checked": "lookup.py, abudawud:2479 and nasai:4172"
+    },
+    {
+      "id": "165-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Two reports the critic cites are about the Hijra to the Prophet: one says Medina, the town he was ordered to, would overcome other towns; the other says emigration wipes out earlier sins, as embracing Islam and the pilgrimage do.",
+      "quote": "I have been commanded (to migrate) to a town (Medina) which would overpower other towns.",
+      "quote_ar": "أُمِرْتُ بِقَرْيَةٍ تَأْكُلُ الْقُرَى",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1382",
+          "ar": "صحيح مسلم 1382",
+          "url": "https://sunnah.com/muslim:1382",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih Muslim 121",
+          "ar": "صحيح مسلم 121",
+          "url": "https://sunnah.com/muslim:121",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The first names one town, Yathrib, and did foretell its rise. The second was said to Amr ibn al-As when he came to pledge allegiance and asked to be forgiven for his past enmity.",
+      "checked": "lookup.py, muslim:1382 and muslim:121"
+    },
+    {
+      "id": "165-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When a Bedouin asked about emigrating, the Prophet asked about his camels and their alms and told him to carry on doing good where he was, however far away.",
+      "quote": "Work beyond the seas and Allah will not decrease (waste) any of your good deeds.",
+      "quote_ar": "فَاعْمَلْ مِنْ وَرَاءِ الْبِحَارِ فَإِنَّ اللَّهَ لَنْ يَتِرَكَ مِنْ عَمَلِكَ شَيْئًا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1452",
+          "ar": "صحيح البخاري 1452",
+          "url": "https://sunnah.com/bukhari:1452",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The Bedouin was asking about moving to the Prophet's city. The point is that he was not required to move at all.",
+      "checked": "lookup.py, bukhari:1452"
+    },
+    {
+      "id": "165-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that the real emigrant is one who leaves what God forbids, and that a move made for worldly gain or marriage counts only as that.",
+      "quote": "a Muhajir (emigrant) is the one who gives up (abandons) all what Allah has forbidden",
+      "quote_ar": "وَالْمُهَاجِرُ مَنْ هَجَرَ مَا نَهَى اللَّهُ عَنْهُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 10",
+          "ar": "صحيح البخاري 10",
+          "url": "https://sunnah.com/bukhari:10",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1",
+          "ar": "صحيح البخاري 1",
+          "url": "https://sunnah.com/bukhari:1",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "This moral meaning stands beside the physical Hijra and does not cancel it.",
+      "checked": "lookup.py, bukhari:10 and bukhari:1"
+    },
+    {
+      "id": "165-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The classical law of hijra is about leaving non-Muslim rule for Muslim lands: obligatory for one who cannot practise the religion and is able to leave, and only recommended for one who can practise openly.",
+      "quote_ar": "قَادِرٌ لَكِنَّهُ يُمْكِنُهُ إِظْهَارُ دِينِهِ وَأَدَاءُ وَاجِبَاتِهِ … فَمُسْتَحَبَّةٌ لِتَكْثِيرِ الْمُسْلِمِينَ",
+      "cite": [
+        {
+          "en": "Ibn Hajar, Fath al-Bari 6/190",
+          "ar": "ابن حجر، فتح الباري 6/190",
+          "url": "https://www.abuaminaelias.com/dailyhadithonline/2019/04/29/no-obligatory-hijrah/",
+          "source": "ibn-hajar-fath"
+        },
+        {
+          "en": "Ibn Qudama, al-Mughni, on hijra",
+          "ar": "ابن قدامة، المغني، أحكام الهجرة",
+          "url": "https://islamqa.info/en/answers/47672",
+          "source": "ibn-qudama-mughni"
+        },
+        {
+          "en": "Sunan Abi Dawud 2645",
+          "ar": "سنن أبي داود 2645",
+          "url": "https://sunnah.com/abudawud:2645",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Ibn Qudama's reason for recommending the move is uncomfortable and must not be hidden: 'ليتمكن من جهادهم، وتكثير المسلمين ومعونتهم' (so as to be able to fight them, and to add to the Muslims' numbers and help them). The direction of that move is out of non-Muslim land. A report, 'I am free of every Muslim who stays among the polytheists', was said after Muslims living among an enemy tribe were killed by mistake; al-Albani grades it sahih, Zubair Ali Zai weak, and Abu Dawud notes that several narrators left out the Companion. Some later scholars allow or prefer staying where one can practise and teach the faith.",
+      "checked": "https://www.abuaminaelias.com/dailyhadithonline/2019/04/29/no-obligatory-hijrah/; https://islamqa.info/ar/answers/47672; lookup.py, abudawud:2645"
+    },
+    {
+      "id": "165-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "When Christian rule took over in Iberia, the jurist al-Wansharisi ruled in 1491 that the Muslims there had to emigrate, not stay under it; a later fatwa by al-Wahrani instead guided those who remained to keep their faith in secret.",
+      "cite": [
+        {
+          "en": "Ahmad al-Wansharisi, Asna al-Matajir (1491)",
+          "ar": "أحمد الونشريسي، أسنى المتاجر (1491)",
+          "url": "https://etd.library.emory.edu/concern/etds/6m311p42q",
+          "source": ""
+        }
+      ],
+      "note": "Scholars did not all agree. The point for this question is that the strictest ruling told Muslims to get out of non-Muslim rule, not to stay and capture it.",
+      "checked": "web search summaries of https://etd.library.emory.edu/concern/etds/6m311p42q and https://en.wikipedia.org/wiki/Oran_fatwa"
+    },
+    {
+      "id": "165-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A treaty with non-Muslims binds Muslims even against the plea of fellow believers for help, treachery is forbidden, and a treaty feared broken must be openly renounced on equal terms.",
+      "quote": "And if they seek help of you for the religion, then you must help, except against a people between yourselves and whom is a treaty.",
+      "quote_ar": "وَإِنِ اسْتَنصَرُوكُمْ فِي الدِّينِ فَعَلَيْكُمُ النَّصْرُ إِلَّا عَلَىٰ قَوْمٍ بَيْنَكُمْ وَبَيْنَهُم مِّيثَاقٌ",
+      "cite": [
+        {
+          "en": "Quran 8:72",
+          "ar": "الأنفال: 72"
+        },
+        {
+          "en": "Quran 8:58",
+          "ar": "الأنفال: 58"
+        },
+        {
+          "en": "Quran 17:34",
+          "ar": "الإسراء: 34"
+        },
+        {
+          "en": "Sahih al-Bukhari 3166",
+          "ar": "صحيح البخاري 3166",
+          "url": "https://sunnah.com/bukhari:3166",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1735",
+          "ar": "صحيح مسلم 1735",
+          "url": "https://sunnah.com/muslim:1735",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 3594",
+          "ar": "سنن أبي داود 3594",
+          "url": "https://sunnah.com/abudawud:3594",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "17:34 'fulfill [every] commitment'; Bukhari 3166: whoever kills a person under treaty will not smell Paradise; Muslim 1735: every treacherous person gets a flag on the Day of Judgment; Abu Dawud 3594: Muslims keep their conditions (hasan sahih). Treating a visa, residence or citizenship as such a commitment is a modern application.",
+      "checked": "lookup.py, quran 8:72, 8:58, 17:34, bukhari:3166, muslim:1735, abudawud:3594"
+    },
+    {
+      "id": "165-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verses about God reducing the land from its borders are addressed against those who rejected the Prophet and state what God does; Ibn Kathir records early commentators reading them as the Muslims gaining ground over the idolaters.",
+      "quote": "Have they not seen that We set upon the land, reducing it from its borders? And Allāh decides; there is no adjuster of His decision.",
+      "quote_ar": "أَوَلَمْ يَرَوْا أَنَّا نَأْتِي الْأَرْضَ نَنقُصُهَا مِنْ أَطْرَافِهَا ۚ وَاللَّهُ يَحْكُمُ لَا مُعَقِّبَ لِحُكْمِهِ",
+      "cite": [
+        {
+          "en": "Quran 13:40-41",
+          "ar": "الرعد: 40-41"
+        },
+        {
+          "en": "Quran 21:44",
+          "ar": "الأنبياء: 44"
+        },
+        {
+          "en": "Tafsir Ibn Kathir on 13:41",
+          "ar": "تفسير ابن كثير للآية 41 من سورة الرعد",
+          "url": "https://quran.com/13:41/tafsirs/en-tafisr-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir reports Ibn Abbas, al-Hasan and al-Dahhak in this sense. The verse before (13:40) tells the Prophet: 'upon you is only the [duty of] notification, and upon Us is the account.' Neither verse gives an instruction to migrate.",
+      "checked": "lookup.py, quran 13:40-41 and 21:44; https://quran.com/13:41/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "id": "165-e16",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Pew Research counts about 3.7 million Muslims who moved to Europe from mid-2010 to mid-2016: some 2.5 million as workers, students, family members and other regular migrants, and some 1.3 million as refugees or people expected to be recognised as such.",
+      "cite": [
+        {
+          "en": "Pew Research Center, Europe's Growing Muslim Population (2017)",
+          "ar": "مركز بيو للأبحاث، «تزايد أعداد المسلمين في أوروبا» (2017)",
+          "url": "https://www.pewresearch.org/religion/2017/11/29/europes-growing-muslim-population/",
+          "source": ""
+        }
+      ],
+      "note": "Pew projects the Muslim share of Europe, 4.9% in 2016, to reach 7.4% in 2050 with no further migration, 11.2% with regular migration only, and 14% with continued refugee flows as well. These figures show why people move and how numbers may grow; they cannot show what each migrant intends.",
+      "checked": "https://www.pewresearch.org/religion/2017/11/29/europes-growing-muslim-population/"
+    }
+  ],
+  "objections": [
+    {
+      "id": "165-o1",
+      "objection": "The Qur'an and hadith promise forgiveness and Paradise for emigrating, so a believer who moves to a non-Muslim country is doing a religious act of jihad.",
+      "answer": "The promises are real. But the emigration praised was to join the Prophet's community, or to escape oppression, and the sin-erasing report was said to a man coming to pledge allegiance to him. The Prophet also said a move for worldly gain counts only as that, and called the true emigrant one who leaves what God forbids. A job, a degree or asylum is not made a campaign by these texts.",
+      "evidence": [
+        "165-e1",
+        "165-e2",
+        "165-e9",
+        "165-e11"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 121",
+          "ar": "صحيح مسلم 121",
+          "url": "https://sunnah.com/muslim:121",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1",
+          "ar": "صحيح البخاري 1",
+          "url": "https://sunnah.com/bukhari:1",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "165-a1"
+      ]
+    },
+    {
+      "id": "165-o2",
+      "objection": "The Hijra turned a preacher into a ruler and general, with the mosque as his base. It is the model: settle, build an institution, gather power.",
+      "answer": "It is true that in Medina the Prophet became head of a community that fought, and the Muslim calendar starts from that move. But he went to people who had accepted him and welcomed the emigrants, and the permission to fight is explained by the wrong already done: they were attacked and expelled from their homes. Other Muslims lived as refugees in Abyssinia and left it without seeking power there.",
+      "evidence": [
+        "165-e3",
+        "165-e4",
+        "165-e5"
+      ],
+      "cite": [
+        {
+          "en": "Quran 22:39-40",
+          "ar": "الحج: 39-40"
+        },
+        {
+          "en": "cspii.org, “Jihad”",
+          "ar": "موقع cspii.org، صفحة “Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/jihad/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "165-a2"
+      ]
+    },
+    {
+      "id": "165-o3",
+      "objection": "Islam's pattern is to migrate, keep quiet while weak, and use force once strong. Peaceful settlement and promises are only a stage.",
+      "answer": "The sequence of Hijra, Badr and later campaigns happened, and Muslim states did conquer. But conquest was carried out by rulers and armies, not ordered of private settlers. A Muslim under a covenant may not betray it at any strength: help even for fellow believers yields to a treaty, and a treaty that must end is renounced openly, not broken by surprise.",
+      "evidence": [
+        "165-e14",
+        "165-e3",
+        "165-e7"
+      ],
+      "cite": [
+        {
+          "en": "Quran 8:58",
+          "ar": "الأنفال: 58"
+        },
+        {
+          "en": "cspii.org, “The Badr Pact: A Military Agreement Named After Islam’s First Jihad Battle”",
+          "ar": "موقع cspii.org، صفحة “The Badr Pact: A Military Agreement Named After Islam’s First Jihad Battle”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/the-badr-pact-a-military-agreement-named-after-islams-first-jihad-battle/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "165-a3"
+      ]
+    },
+    {
+      "id": "165-o4",
+      "objection": "You cannot say the Hijra ended at the conquest of Mecca: sound reports say it will not end until the sun rises in the west, or while unbelievers are being fought, and 'no hijra' is followed by 'but jihad'.",
+      "answer": "Correct that hijra as a category did not end. What ended was the duty to move from Mecca to Medina; the duty to leave a place where one cannot practise the faith remains in classical law. That is a move away from pressure on one's religion, toward where it can be practised, and Aisha and the Prophet's answer to the Bedouin show that one who can worship where he is need not move.",
+      "evidence": [
+        "165-e8",
+        "165-e6",
+        "165-e10",
+        "165-e12",
+        "165-e7"
+      ],
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2479",
+          "ar": "سنن أبي داود 2479",
+          "url": "https://sunnah.com/abudawud:2479",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 2825",
+          "ar": "صحيح البخاري 2825",
+          "url": "https://sunnah.com/bukhari:2825",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "165-a2"
+      ]
+    },
+    {
+      "id": "165-o5",
+      "objection": "The texts foretell conquest: Medina would overpower other towns, and God says He is reducing the unbelievers' land from its edges.",
+      "answer": "These are statements that the Prophet's cause would prevail over its opponents, and early commentators did read the land verses that way. They describe an outcome God decrees, about a named town and about those then rejecting him. They do not instruct anyone to settle abroad in order to take a country.",
+      "evidence": [
+        "165-e9",
+        "165-e15"
+      ],
+      "cite": [
+        {
+          "en": "Quran 13:41",
+          "ar": "الرعد: 41"
+        },
+        {
+          "en": "Sahih Muslim 1382",
+          "ar": "صحيح مسلم 1382",
+          "url": "https://sunnah.com/muslim:1382",
+          "source": "muslim-sahih"
+        }
+      ],
+      "allegations": [
+        "165-a1"
+      ]
+    },
+    {
+      "id": "165-o6",
+      "objection": "Migrants are told to build mosques and a parallel law, and in time to make the host country Islamic.",
+      "answer": "Mosques and religious family practice are how any faith lives among others, and many Muslims do hope their neighbours will come to accept Islam. That hope is pursued by persuasion, under the covenant of the land. The classical texts on hijra recommend moving toward Muslim lands, and al-Wansharisi told Muslims under Christian rule to leave, not to replace it from within.",
+      "evidence": [
+        "165-e12",
+        "165-e13",
+        "165-e14"
+      ],
+      "allegations": [
+        "165-a1"
+      ]
+    },
+    {
+      "id": "165-o7",
+      "objection": "Muslim activists have themselves written of settlement in the West as a political project, so the plan is not the critic's invention.",
+      "answer": "There is such a text: a 1991 memorandum attributed to Mohamed Akram of the Muslim Brotherhood in North America, a government exhibit in the Holy Land Foundation trial, speaks of a 'civilization-jihadist' settlement process. It shows what its author wanted. It is not revelation or a ruling binding Muslims, and nothing checked here shows that ordinary migrants know or follow it; their recorded routes are work, study, family and asylum.",
+      "evidence": [
+        "165-e16",
+        "165-e11"
+      ],
+      "cite": [
+        {
+          "en": "1991 Muslim Brotherhood memorandum (Holy Land Foundation exhibit)",
+          "ar": "مذكرة الإخوان المسلمين لعام 1991 (من أحراز قضية مؤسسة الأرض المقدسة)",
+          "url": "https://encyc.org/wiki/1991_Muslim_Brotherhood_memorandum",
+          "source": ""
+        }
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "165-q1",
+      "text": "It must be admitted that the Hijra led to a state that fought wars and grew, that several verses join emigration to striving and fighting, and that later Muslim rulers conquered lands. The answer is that this gives no private migrant a commission to take over the country that receives him, not that Islam has no political history.",
+      "must_keep": true
+    },
+    {
+      "id": "165-q2",
+      "text": "Classical jurists wrote for a world of Muslim and non-Muslim realms. Ibn Qudama gave fighting the unbelievers and adding to Muslim numbers as reasons for moving to Muslim lands. Muslims also openly hope that others will accept Islam, and seeking that by word and example is part of the faith.",
+      "must_keep": true
+    },
+    {
+      "id": "165-q3",
+      "text": "Hijra has not been abolished: leaving a place where the religion cannot be practised remains a duty for those able, and scholars have differed on who may or must stay in non-Muslim lands.",
+      "must_keep": true
+    },
+    {
+      "id": "165-q4",
+      "text": "This does not show that no Muslim or Muslim group has ever had political ambitions of the kind described; a 1991 memorandum attributed to a Muslim Brotherhood member uses such language. It shows that the religion does not make migration a method of takeover.",
+      "must_keep": true
+    },
+    {
+      "id": "165-q5",
+      "text": "The Muslim share of some Western societies is growing and is projected to keep growing. Growth in numbers is a fact; a coordinated plan is a different claim that the numbers do not prove.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 166,
+      "why": "whether a Muslim in a non-Muslim country must obey its laws"
+    },
+    {
+      "article": 135,
+      "why": "whether Muslims may lie to non-Muslims, the usual reply to the appeal to covenants"
+    },
+    {
+      "article": 136,
+      "why": "whether war is commanded until the whole world submits"
+    },
+    {
+      "article": 25,
+      "why": "whether Islam was spread by the sword"
+    }
+  ],
+  "further_reading": []
+}

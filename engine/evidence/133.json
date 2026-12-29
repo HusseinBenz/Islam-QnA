@@ -1,0 +1,531 @@
+{
+  "id": 133,
+  "question": "Why were the Banu Qaynuqa and Banu al-Nadir expelled from Medina?",
+  "question_ar": "لماذا أُخرج بنو قينقاع وبنو النضير من المدينة؟",
+  "opposing_view": {
+    "claim": "Muhammad removed two Jewish tribes because they would not accept him and stood in the way of his power; the charges of broken agreements came from the side that won and took their land, and whole communities paid for what a few had said or done.",
+    "fair_concern": "A religious minority should not lose its homes because it declines the ruler's faith, and families should not be punished for the acts of their leaders.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 112–113, 121–122",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 112–113، 121–122",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "133-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an's account of al-Nadir's removal says they trusted their fortresses, were made to leave, and were expelled because they opposed God and His Messenger.",
+      "quote": "That is because they opposed Allāh and His Messenger.",
+      "quote_ar": "ذَٰلِكَ بِأَنَّهُمْ شَاقُّوا اللَّهَ وَرَسُولَهُ",
+      "cite": [
+        {
+          "en": "Quran 59:2–4",
+          "ar": "الحشر: 2–4"
+        }
+      ],
+      "note": "The surah does not narrate the plot or name the tribe; the link to al-Nadir comes from the reports and the commentators. Verse 3 says that had God not decreed exile for them, He would have punished them in this world.",
+      "checked": "lookup.py, quran 59:1-9"
+    },
+    {
+      "id": "133-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an's rule for a treaty partner from whom betrayal is feared is to renounce the treaty openly, on equal terms, and not to betray in turn.",
+      "quote": "If you [have reason to] fear from a people betrayal, throw [their treaty] back to them, [putting you] on equal terms. Indeed, Allāh does not like traitors.",
+      "quote_ar": "وَإِمَّا تَخَافَنَّ مِن قَوْمٍ خِيَانَةً فَانبِذْ إِلَيْهِمْ عَلَىٰ سَوَاءٍ ۚ إِنَّ اللَّهَ لَا يُحِبُّ الْخَائِنِينَ",
+      "cite": [
+        {
+          "en": "Quran 8:58",
+          "ar": "الأنفال: 58"
+        }
+      ],
+      "note": "A general rule. Do not say on this evidence that the verse was revealed about either tribe.",
+      "checked": "lookup.py, quran 8:58"
+    },
+    {
+      "id": "133-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ibn Umar reports that al-Nadir and Qurayza fought the Prophet, that he exiled al-Nadir while letting Qurayza stay, and that the Banu Qaynuqa were also exiled.",
+      "quote": "Bani An-Nadir and Bani Quraiza fought (against the Prophet (ﷺ) violating their peace treaty), so the Prophet exiled Bani An-Nadir and allowed Bani Quraiza to remain at their places",
+      "quote_ar": "حَارَبَتِ النَّضِيرُ وَقُرَيْظَةُ، فَأَجْلَى بَنِي النَّضِيرِ، وَأَقَرَّ قُرَيْظَةَ وَمَنَّ عَلَيْهِمْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4028",
+          "ar": "صحيح البخاري 4028",
+          "url": "https://sunnah.com/bukhari:4028",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1766",
+          "ar": "صحيح مسلم 1766",
+          "url": "https://sunnah.com/muslim:1766",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The words 'violating their peace treaty' are the translator's gloss; the Arabic says they fought. The same report ends by saying the Prophet exiled all the Jews of Medina, naming the Qaynuqa and Banu Haritha, and it does not say what the Qaynuqa did.",
+      "checked": "lookup.py, bukhari:4028 and muslim:1766"
+    },
+    {
+      "id": "133-e4",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Ibn Ishaq reports that the Qaynuqa were the first Jews to break the agreement and fought between Badr and Uhud, that they surrendered after a fifteen-night siege, and that Abdullah ibn Ubayy pressed for them until the Prophet gave them to him and they were made to leave.",
+      "quote_ar": "أن بني قينقاع كانوا أول يهود نقضوا العهد، وحاربوا فيما بين بدر وأحد",
+      "cite": [
+        {
+          "en": "Ibn Hisham and Ibn Ishaq, quoted in Ibn Kathir, al-Bidaya wa al-Nihaya, vol. 4, Banu Qaynuqa",
+          "ar": "ابن هشام وابن إسحاق، كما في ابن كثير، البداية والنهاية، الجزء الرابع، خبر بني قينقاع",
+          "url": "",
+          "source": "ibn-kathir-bidaya"
+        }
+      ],
+      "note": "Ibn Ishaq gives the breach and the siege from Asim ibn Umar ibn Qatada, and the chain as quoted stops with him; he names no eyewitness. A second report, from Ubada ibn al-Walid, also says the Qaynuqa went to war, and that Ubada ibn al-Samit gave up his own alliance with them. In Ibn Ubayy's plea he says they are seven hundred men whom the Prophet would 'mow down in one morning', and he seizes the Prophet's armour.",
+      "checked": "https://ar.wikisource.org/wiki/البداية_والنهاية/الجزء_الرابع/خبر_يهود_بني_قينقاع_في_المدينة"
+    },
+    {
+      "id": "133-e5",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Two popular details about the Qaynuqa, the assault on a woman in their market and the Prophet's warning that they accept Islam or suffer as Quraysh had, rest on defective chains.",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 3001",
+          "ar": "سنن أبي داود 3001",
+          "url": "https://sunnah.com/abudawud:3001",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Ibn Hisham, quoted in Ibn Kathir, al-Bidaya wa al-Nihaya, vol. 4, Banu Qaynuqa",
+          "ar": "ابن هشام، كما في ابن كثير، البداية والنهاية، الجزء الرابع، خبر بني قينقاع",
+          "url": "",
+          "source": "ibn-kathir-bidaya"
+        }
+      ],
+      "note": "Weak: Abu Dawud 3001, the warning and the tribe's taunting reply, is graded weak by al-Albani, Shuaib al-Arnaut and others. The market story (a goldsmith humiliates a woman, a Muslim kills him, the man is killed in turn) is given by Ibn Hisham from Abu Awn, who was no witness to it.",
+      "checked": "lookup.py, abudawud:3001; https://ar.wikisource.org/wiki/البداية_والنهاية/الجزء_الرابع/خبر_يهود_بني_قينقاع_في_المدينة"
+    },
+    {
+      "id": "133-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report in Abu Dawud says that after Badr, under pressure from Quraysh, al-Nadir resolved on treachery; the Prophet besieged them and asked for a fresh pledge, which they refused and Qurayza gave, and Qurayza were left alone while al-Nadir in the end accepted exile with what their camels could carry.",
+      "quote": "you will have no peace from me until you conclude a treaty with me. But they refused to conclude a treaty with him.",
+      "quote_ar": "إِنَّكُمْ وَاللَّهِ لاَ تَأْمَنُونَ عِنْدِي إِلاَّ بِعَهْدٍ تُعَاهِدُونِي عَلَيْهِ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 3004",
+          "ar": "سنن أبي داود 3004",
+          "url": "https://sunnah.com/abudawud:3004",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded sahih by al-Albani and Shuaib al-Arnaut; Zubair Ali Zai graded it weak. The treachery in this version is an invitation to a meeting of scholars; Ibn Hajar quotes a fuller text in which the Jewish delegates carried daggers and a woman of al-Nadir warned her Muslim brother (Fath al-Bari 7/331).",
+      "checked": "lookup.py, abudawud:3004; https://shamela.ws/book/1673/4159"
+    },
+    {
+      "id": "133-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Most early biographers give a different occasion: when the Prophet came to ask al-Nadir to help pay blood money, some of them planned to drop a rock on him; he was warned, left, and ordered them out.",
+      "cite": [
+        {
+          "en": "al-Tabari, History, vol. 2, pp. 550–553",
+          "ar": "تاريخ الطبري 2/550–553",
+          "url": "https://shamela.ws/book/9783/1176",
+          "source": "tabari-tarikh"
+        },
+        {
+          "en": "Ibn Hajar, Fath al-Bari 7/331–332",
+          "ar": "ابن حجر، فتح الباري 7/331–332",
+          "url": "https://shamela.ws/book/1673/4160",
+          "source": "ibn-hajar-fath"
+        }
+      ],
+      "note": "Ibn Ishaq gives it from Yazid ibn Ruman, who names no eyewitness. Ibn Hajar judges the Abu Dawud type of report stronger in chain but notes that most biographers agree with Ibn Ishaq. In the biographers' versions al-Nadir are given days to leave (ten in Ibn Sa'd), Ibn Ubayy promises them help, they reply that they will not go, and fighting follows.",
+      "checked": "https://shamela.ws/book/9783/1176 to /1179; https://shamela.ws/book/1673/4159 and /4160"
+    },
+    {
+      "id": "133-e8",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Musa ibn Uqba, an early biographer, reports that al-Nadir had secretly contacted Quraysh, urged them to fight the Prophet and pointed out the weak spots.",
+      "quote_ar": "كَانَتِ النَّضِيرُ قَدْ دَسُّوا إِلَى قُرَيْشٍ وَحَضُّوهُمْ عَلَى قِتَالِ رَسُولِ اللَّهِ ﷺ وَدَلُّوهُمْ عَلَى الْعَوْرَةِ",
+      "cite": [
+        {
+          "en": "Musa ibn Uqba, quoted in Ibn Hajar, Fath al-Bari 7/332",
+          "ar": "موسى بن عقبة، كما في فتح الباري 7/332",
+          "url": "https://shamela.ws/book/1673/4160",
+          "source": "ibn-hajar-fath"
+        }
+      ],
+      "note": "Ibn Hajar quotes it without a chain. Use it only as an additional report.",
+      "checked": "https://shamela.ws/book/1673/4160"
+    },
+    {
+      "id": "133-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Some of al-Nadir's date palms were cut and burned during the siege and others left standing, and the Qur'an declares that both were by God's permission.",
+      "quote": "Whatever you have cut down of [their] palm trees or left standing on their trunks - it was by permission of Allāh",
+      "quote_ar": "مَا قَطَعْتُم مِّن لِّينَةٍ أَوْ تَرَكْتُمُوهَا قَائِمَةً عَلَىٰ أُصُولِهَا فَبِإِذْنِ اللَّهِ",
+      "cite": [
+        {
+          "en": "Quran 59:5",
+          "ar": "الحشر: 5"
+        },
+        {
+          "en": "Sahih al-Bukhari 4032",
+          "ar": "صحيح البخاري 4032",
+          "url": "https://sunnah.com/bukhari:4032",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1746",
+          "ar": "صحيح مسلم 1746",
+          "url": "https://sunnah.com/muslim:1746",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3303",
+          "ar": "جامع الترمذي 3303",
+          "url": "https://sunnah.com/tirmidhi:3303",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Ibn Abbas (Tirmidhi 3303) says the order caused unease among the Muslims themselves, who had cut some and left some and asked whether they had done wrong. Ibn Ishaq records al-Nadir's protest that the Prophet used to forbid destruction.",
+      "checked": "lookup.py, quran 59:5, bukhari:4032, muslim:1746, tirmidhi:3303; https://shamela.ws/book/9783/1177"
+    },
+    {
+      "id": "133-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical jurists disagreed about destroying trees in war: al-Awza'i disliked it, citing Abu Bakr's order not to cut fruit trees, al-Shafi'i permitted it, and Ahmad allowed it where unavoidable but not wantonly.",
+      "quote_ar": "وَقَدْ تَكُونُ فِي مَوَاضِعَ لاَ يَجِدُونَ مِنْهُ بُدًّا فَأَمَّا بِالْعَبَثِ فَلاَ تُحَرَّقُ",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 1552, al-Tirmidhi's comment",
+          "ar": "جامع الترمذي 1552، تعليق الترمذي",
+          "url": "https://sunnah.com/tirmidhi:1552",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Ishaq ibn Rahuyah went further and counted burning a sunna where it weakens the enemy more. Do not present restraint as the only view.",
+      "checked": "lookup.py, tirmidhi:1552"
+    },
+    {
+      "id": "133-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The charter Ibn Ishaq preserves calls Jewish clans one community with the believers, each keeping its own religion, binds the parties to help one another against whoever attacks them, and refers disputes to God and Muhammad.",
+      "quote_ar": "وإن يهود بنى عوف أمة مع المؤمنين، لليهود دينهم وللمسلمين دينهم",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, vol. 2, pp. 106–108",
+          "ar": "ابن هشام، السيرة النبوية 2/106–108",
+          "url": "https://shamela.ws/book/433/393",
+          "source": "ibn-hisham-sira"
+        },
+        {
+          "en": "Wikipedia, “Constitution of Medina” (surveying Watt, Serjeant, Lecker and Donner)",
+          "ar": "ويكيبيديا الإنجليزية، مادة «صحيفة المدينة» (تعرض آراء وات وسرجنت ولِكَر ودونر)",
+          "url": "https://en.wikipedia.org/wiki/Constitution_of_Medina",
+          "source": ""
+        }
+      ],
+      "note": "Ibn Ishaq gives no chain; Abu Ubayd's version goes back to al-Zuhri. Historians widely accept the document as genuine, some seeing it as several agreements of different dates. It does not name the Qaynuqa, al-Nadir or Qurayza. It also says a believer is not killed for an unbeliever.",
+      "checked": "https://shamela.ws/book/433/393 (quoting Ibn Hisham); https://en.wikipedia.org/wiki/Constitution_of_Medina"
+    },
+    {
+      "id": "133-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When al-Nadir were expelled, Ansar parents wanted to keep back their children who had been raised as Jews, and Ibn Abbas reports that the verse forbidding compulsion in religion was revealed about this.",
+      "quote": "There shall be no compulsion in [acceptance of] the religion.",
+      "quote_ar": "لَا إِكْرَاهَ فِي الدِّينِ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2682",
+          "ar": "سنن أبي داود 2682",
+          "url": "https://sunnah.com/abudawud:2682",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Quran 2:256",
+          "ar": "البقرة: 256"
+        }
+      ],
+      "note": "Graded sahih by al-Albani.",
+      "checked": "lookup.py, abudawud:2682 and quran 2:256"
+    },
+    {
+      "id": "133-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an tells the Prophet that when Jews bring him a case he may judge it justly or turn away, and asks why they come to him when they have the Torah.",
+      "quote": "So if they come to you, [O Muḥammad], judge between them or turn away from them.",
+      "quote_ar": "فَإِن جَاءُوكَ فَاحْكُم بَيْنَهُمْ أَوْ أَعْرِضْ عَنْهُمْ",
+      "cite": [
+        {
+          "en": "Quran 5:42–43",
+          "ar": "المائدة: 42–43"
+        }
+      ],
+      "note": "This concerns cases between Jews. Disputes across communities went to him under the charter.",
+      "checked": "lookup.py, quran 5:42-43"
+    },
+    {
+      "id": "133-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Modern historians differ: F. E. Peters and Fred Donner hold that the sources do not clearly explain the Qaynuqa's expulsion, while Norman Stillman sees a move against Medina's Jews made possible by the victory at Badr.",
+      "cite": [
+        {
+          "en": "Wikipedia, “Banu Qaynuqa” (citing F. E. Peters, *Muhammad and the Origins of Islam*, p. 218; Fred Donner, *Muslim World* 69, pp. 231–232; Norman Stillman, *The Jews of Arab Lands*, p. 13)",
+          "ar": "ويكيبيديا الإنجليزية، مادة «بنو قينقاع» (نقلًا عن F. E. Peters ص 218، وFred Donner ص 231–232، وNorman Stillman ص 13)",
+          "url": "https://en.wikipedia.org/wiki/Banu_Qaynuqa",
+          "source": ""
+        }
+      ],
+      "note": "Donner suggests the tribe's trade ties with Mecca made it a target. The books themselves were not consulted; this rests on the summary.",
+      "checked": "https://en.wikipedia.org/wiki/Banu_Qaynuqa"
+    }
+  ],
+  "objections": [
+    {
+      "id": "133-o1",
+      "objection": "Muhammad told the Qaynuqa to become Muslims or share the fate of Quraysh, besieged them when they scoffed, meant to kill their men, and spared them only because Ibn Ubayy forced his hand.",
+      "answer": "The warning and the taunting reply come from a report graded weak, and Quran 3:12 names no tribe. Ibn Ishaq gives the cause as a breach of the agreement and warfare. What is true in the charge: the same biography says they surrendered to the Prophet's judgment after a siege, and Ibn Ubayy's plea, made while gripping his armour, shows he feared they would be put to death. The Prophet then spared their lives and they lost their homes. The sources do not state clearly what the breach consisted of.",
+      "evidence": [
+        "133-e4",
+        "133-e5",
+        "133-e14"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 112–113",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 112–113",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "133-a1"
+      ]
+    },
+    {
+      "id": "133-o2",
+      "objection": "A whole tribe was driven out over a plot by a few, no one asked for the culprits, the old covenants were declared cancelled by Islam, and their refusal to leave was called a Jewish declaration of war.",
+      "answer": "The Abu Dawud report speaks of al-Nadir as a body resolving on treachery, and says the Prophet first asked for a new pledge, which would have let them stay, as it did Qurayza. They refused it. The remark that Islam had wiped out the covenants is Muhammad ibn Maslama's, in al-Waqidi's account, for which al-Tabari gives no chain; it answers their surprise that a man of the Aws carried the order, so it reads most naturally as speaking of old tribal ties, not of the Prophet's own agreement with them. The order in the same account gives its reason as the treachery they had intended, not the faith they held. The words about war follow their reply that they would not move. It is true that the expulsion fell on everyone, including people with no part in any plot; al-Waqidi even has one of their leaders, Sallam ibn Mishkam, warning against it.",
+      "evidence": [
+        "133-e6",
+        "133-e7",
+        "133-e2",
+        "133-e8"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 121–122",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 121–122",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "al-Tabari, History, vol. 2, pp. 552–553 (from al-Waqidi)",
+          "ar": "تاريخ الطبري 2/552–553 (عن الواقدي)",
+          "url": "https://shamela.ws/book/9783/1177",
+          "source": "tabari-tarikh"
+        }
+      ],
+      "allegations": [
+        "133-a2"
+      ]
+    },
+    {
+      "id": "133-o3",
+      "objection": "He broke his own ban on wanton destruction by cutting and burning al-Nadir's palms, the source of their livelihood, then had a revelation approve it, and set a precedent for laying waste an enemy's land.",
+      "answer": "The burning is not in dispute: it is in Bukhari and Muslim, and the Qur'an permits it. Al-Nadir protested at the time and some Muslims were uneasy. The reports say some trees were cut and others left, as a measure in a siege of fortresses. Jurists disagreed over whether it may be repeated: some forbade it on the strength of Abu Bakr's later instructions, others allowed it only for military need or to weaken an enemy.",
+      "evidence": [
+        "133-e9",
+        "133-e10"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 121–122",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 121–122",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "cspii.org, “Violent Jihad”",
+          "ar": "موقع cspii.org، صفحة “Violent Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/violent-jihad/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "133-a4",
+        "133-a7"
+      ]
+    },
+    {
+      "id": "133-o4",
+      "objection": "The Constitution of Medina is no charter of equal citizenship: it ranks believers above unbelievers, its promises to Jews were soon overtaken, and it may never have existed.",
+      "answer": "It is not a modern charter of equality: it forbids killing a believer for an unbeliever and sends disputes to Muhammad. It does recognise the Jews' religion and mutual duties of defence. Ibn Ishaq gives no chain, yet historians widely accept the text as genuine. It does not name the three large Jewish tribes, so it cannot by itself show what they signed; the evidence for agreements with them is the other reports.",
+      "evidence": [
+        "133-e11",
+        "133-e3",
+        "133-e4",
+        "133-e6"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 90–92",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 90–92",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "133-a3"
+      ]
+    },
+    {
+      "id": "133-o5",
+      "objection": "Jews and pagans in Medina were driven into Islam by threats: convert or suffer what Quraysh suffered, and some professed Islam only to save their lives.",
+      "answer": "The warning after Badr in that form is weakly reported. At al-Nadir's departure the Qur'an forbade compelling even the Muslims' own children raised as Jews. The pressure was still real: Sahih reports have the Prophet telling Jews of Medina to accept Islam and be safe, because he intended to expel them, while letting them sell their property; the report names no tribe. Ibn Ishaq says only two of al-Nadir became Muslim, and they kept their property. Conversion changed one's standing, but the reports of these two expulsions show the tribes leaving with their lives, not converting at sword point.",
+      "evidence": [
+        "133-e12",
+        "133-e5",
+        "133-e6"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Hijra—Islamic Political Migration”",
+          "ar": "موقع cspii.org، صفحة “Hijra—Islamic Political Migration”",
+          "url": "https://www.cspii.org/methodology/research-reports/hijra-islamic-political-migration/",
+          "source": "cspii"
+        },
+        {
+          "en": "Sahih al-Bukhari 3167",
+          "ar": "صحيح البخاري 3167",
+          "url": "https://sunnah.com/bukhari:3167",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Ibn Ishaq on the two converts, in Ibn Hajar, Fath al-Bari 7/331",
+          "ar": "ابن إسحاق في المسلِمَين من بني النضير، كما في فتح الباري 7/331",
+          "url": "https://shamela.ws/book/1673/4159",
+          "source": "ibn-hajar-fath"
+        }
+      ],
+      "allegations": [
+        "133-a5"
+      ]
+    },
+    {
+      "id": "133-o6",
+      "objection": "Through the charter Muhammad made himself the only final judge, took political power over Jews and pagans, and treated going to anyone else as false belief.",
+      "answer": "He did become the final referee in disputes under the charter, and so held political authority in Medina. For their own cases the Qur'an lets Jews keep the Torah's judgment and gives him leave to decline them. Quran 4:60, the verse cited, is addressed to people who claimed to believe, not to Jews or pagans who did not.",
+      "evidence": [
+        "133-e11",
+        "133-e13"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Hijra—Islamic Political Migration”",
+          "ar": "موقع cspii.org، صفحة “Hijra—Islamic Political Migration”",
+          "url": "https://www.cspii.org/methodology/research-reports/hijra-islamic-political-migration/",
+          "source": "cspii"
+        },
+        {
+          "en": "Quran 4:60",
+          "ar": "النساء: 60"
+        }
+      ],
+      "allegations": [
+        "133-a6"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "133-q1",
+      "text": "Both removals fell on whole communities, including people who had taken no part in any breach, and they lost their homes and lands. The two men of al-Nadir who became Muslim kept their property.",
+      "must_keep": true
+    },
+    {
+      "id": "133-q2",
+      "text": "For the Qaynuqa the details come from biographical reports with incomplete chains, and they do not say clearly what the breach was. The market story and the warning after Badr are weakly transmitted.",
+      "must_keep": true
+    },
+    {
+      "id": "133-q3",
+      "text": "The reports about al-Nadir differ on the occasion (an invitation to a meeting or a rock at a visit about blood money) and on the date (soon after Badr or after Uhud).",
+      "must_keep": true
+    },
+    {
+      "id": "133-q4",
+      "text": "Every account of these events comes from Muslim transmitters; the two tribes left none of their own.",
+      "must_keep": false
+    },
+    {
+      "id": "133-q5",
+      "text": "Palm trees were burned and cut in the siege of al-Nadir, and the Qur'an approves it.",
+      "must_keep": true
+    },
+    {
+      "id": "133-q6",
+      "text": "The biographers' account of the Qaynuqa suggests their lives were in danger until Ibn Ubayy interceded.",
+      "must_keep": true
+    },
+    {
+      "id": "133-q7",
+      "text": "A sound report has the Prophet telling Jews of Medina to accept Islam and be safe, since he intended to expel them; Ibn Umar says that in the end all the Jews of Medina were exiled.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 84,
+      "why": "what happened to the third tribe, Banu Qurayza"
+    },
+    {
+      "article": 25,
+      "why": "whether Islam was spread by force, and the verse of no compulsion"
+    },
+    {
+      "article": 92,
+      "why": "limits on fighting and on destruction in war"
+    },
+    {
+      "article": 132,
+      "why": "Khaybar, where many of al-Nadir went"
+    },
+    {
+      "article": 24,
+      "why": "How does Islam view people of other faiths?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Hajar, *Fath al-Bari*, the chapter on Banu al-Nadir",
+      "ar": "ابن حجر، *فتح الباري*، باب حديث بني النضير",
+      "url": "https://shamela.ws/book/1673/4159",
+      "source": "ibn-hajar-fath"
+    },
+    {
+      "en": "F. E. Peters, *Muhammad and the Origins of Islam*",
+      "ar": "F. E. Peters، *Muhammad and the Origins of Islam*",
+      "url": "",
+      "source": ""
+    }
+  ]
+}

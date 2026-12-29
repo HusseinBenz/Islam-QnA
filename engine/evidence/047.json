@@ -1,0 +1,172 @@
+{
+  "id": 47,
+  "question": "Why do people disagree about the same Islamic rule?",
+  "question_ar": "لماذا يختلف الناس في تقييم الحكم الإسلامي نفسه؟",
+  "opposing_view": {
+    "claim": "A ruling is either fair or it is not: if an Islamic rule looks unjust to a thoughtful person, its defenders are only excusing it, and if even Muslims disagree about it, the law is whatever each reader wants it to be.",
+    "fair_concern": "Rulings affect real people, so questions about harm, fairness and how a rule was really applied deserve a straight answer and should not be waved away."
+  },
+  "items": [
+    {
+      "id": "047-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Two sincere, intelligent people who disagree about a ruling are often disagreeing about something beneath it: nearly everyone values freedom, security, family, prosperity, pleasure and achievement, but people rank them differently and give different things the final word when they conflict.",
+      "cite": [],
+      "note": "One measure asks whether a law helps people live in devotion to God; a widespread modern one asks whether it protects individual choice or well-being without harm to others. Judged by different measures, the same text gets different verdicts, and arguing about the ruling alone goes in circles."
+    },
+    {
+      "id": "047-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an places worship of God at the centre of human life.",
+      "quote": "I did not create jinn and humankind except to worship Me",
+      "quote_ar": "وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ",
+      "cite": [{"en": "Quran 51:56", "ar": "الذاريات: 56"}],
+      "checked": "lookup.py, quran 51:56"
+    },
+    {
+      "id": "047-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an describes a life organised around that purpose.",
+      "quote": "Say: my prayer, my sacrifice, my living and my dying are for God, Lord of the worlds",
+      "quote_ar": "قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "cite": [{"en": "Quran 6:162", "ar": "الأنعام: 162"}],
+      "checked": "lookup.py, quran 6:162"
+    },
+    {
+      "id": "047-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an also names the alternative, in which a person's own desire has the final word.",
+      "quote": "Have you seen the one who takes his own desire as his god?",
+      "quote_ar": "أَفَرَأَيْتَ مَنِ اتَّخَذَ إِلَٰهَهُ هَوَاهُ",
+      "cite": [{"en": "Quran 45:23", "ar": "الجاثية: 23"}],
+      "note": "This speaks of desire ruling a person. Do not use it to describe everyone who values individual choice or well-being.",
+      "checked": "lookup.py, quran 45:23"
+    },
+    {
+      "id": "047-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical jurists did not treat God's law as arbitrary: al-Shatibi systematised the view that it serves people's welfare in this life and the next and that its rulings protect five essentials.",
+      "quote": "religion, life, intellect, lineage and property",
+      "quote_ar": "الدين، والنفس، والعقل، والنسل، والمال",
+      "cite": [{"en": "al-Shatibi, *al-Muwafaqat*, on the objectives of the law and the five essentials", "ar": "الشاطبي، *الموافقات*، في مقاصد الشريعة والضروريات الخمس", "url": "", "source": "shatibi-muwafaqat"}],
+      "note": "On this view devotion to God and human welfare are not opposites: the law serves both and ranks them in its own order."
+    },
+    {
+      "id": "047-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim devotes a well-known chapter to how legal opinions change with time, place, circumstance and custom: fixed rulings remain, but their application depends on the facts.",
+      "quote_ar": "تغير الفتوى واختلافها بحسب تغير الأزمنة والأمكنة والأحوال والنيات والعوائد",
+      "cite": [{"en": "Ibn al-Qayyim, *I'lam al-Muwaqqi'in*, the chapter on how fatwas change with time, place and circumstance", "ar": "ابن القيم، *إعلام الموقعين*، فصل تغير الفتوى بتغير الأزمنة والأمكنة والأحوال", "url": "", "source": "ibn-qayyim-ilam"}],
+      "note": "So some disagreements are about facts, not about the rule."
+    },
+    {
+      "id": "047-e7",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A dispute can sit at one of four levels, and naming it helps: whether the text or report is authentic, what it means in context and beside related texts, what conditions jurists attached and how they applied them, and whether God's command has authority over our preferences at all.",
+      "cite": [],
+      "note": "Examples of disputed rulings: apostasy, religious taxes, inheritance. Ask which level is in question before arguing."
+    },
+    {
+      "id": "047-e8",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The question of authority is the deepest and leads back to foundations: if the Qur'an is from God a believer reasons within its guidance, and if someone doubts that, the conversation has to begin there rather than with one ruling.",
+      "cite": [],
+      "note": "This locates the disagreement. It does not show that the Qur'an is from God; answer 16 takes that up."
+    },
+    {
+      "id": "047-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Companions who accepted the same instruction from the Prophet read it two ways, some by its wording and some by its aim, and he blamed neither group.",
+      "quote": "he did not blame anyone of them",
+      "quote_ar": "فَلَمْ يُعَنِّفْ وَاحِدًا مِنْهُمْ",
+      "cite": [{"en": "Sahih al-Bukhari 946", "ar": "صحيح البخاري 946", "url": "https://sunnah.com/bukhari:946", "source": "bukhari-sahih"}],
+      "note": "The instruction was to pray the afternoon prayer only at Banu Qurayza; the time came while some were still on the way.",
+      "checked": "lookup.py, bukhari:946"
+    },
+    {
+      "id": "047-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A judge who does his best to reach the right ruling is rewarded even when he errs, so sincere disagreement among qualified people is expected.",
+      "quote_ar": "إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ",
+      "cite": [
+        {"en": "Sahih al-Bukhari 7352", "ar": "صحيح البخاري 7352", "url": "https://sunnah.com/bukhari:7352", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 1716", "ar": "صحيح مسلم 1716", "url": "https://sunnah.com/muslim:1716", "source": "muslim-sahih"}
+      ],
+      "note": "Two rewards if right, one if wrong. It concerns someone qualified who makes the effort, not any opinion whatever.",
+      "checked": "lookup.py, bukhari:7352, muslim:1716"
+    },
+    {
+      "id": "047-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an expects believers to disagree and gives them a shared point of reference for settling it.",
+      "quote": "And if you disagree over anything, refer it to Allāh and the Messenger",
+      "quote_ar": "فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ",
+      "cite": [{"en": "Quran 4:59", "ar": "النساء: 59"}],
+      "note": "A shared reference does not guarantee that everyone reads it the same way.",
+      "checked": "lookup.py, quran 4:59"
+    },
+    {
+      "id": "047-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Mostafa Mahmoud argues that creed, the core of the law and basic moral truths are fixed, while the Qur'an gives general principles and no fixed political programme, leaving much else to fresh reasoning as circumstances and knowledge change.",
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 54", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 54 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"},
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 58", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 58 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "note": "His examples of what stays fixed: murder and lying do not become good. The point about general principles does not address the detailed legal rulings.",
+      "checked": "evidence.py brief 047, lead with page citations"
+    }
+  ],
+  "objections": [
+    {
+      "id": "047-o1",
+      "objection": "Moving the argument to 'what law is for' is a way of dodging: any hard ruling gets a pass once God's authority is assumed.",
+      "answer": "Finding the level of a dispute does not end it. Questions about harm, fairness, historical practice and how a ruling was really applied stay open, and Muslim jurists asked them. Authenticity, meaning and conditions can each be tested before authority is ever reached. But where the difference really is about authority, going round on the single ruling will not settle it.",
+      "evidence": ["047-e7", "047-e8", "047-e5"]
+    },
+    {
+      "id": "047-o2",
+      "objection": "If Muslim scholars themselves disagree, either the revelation is unclear or the law is just human opinion.",
+      "answer": "Scholars who share the same texts and the same authority can still differ over whether a report is established, what a text means, or what conditions apply to a case. The Companions read one instruction two ways without being blamed, and a qualified judge who errs after real effort is still rewarded. This shows that some disagreement is expected, not that every opinion is as good as another: there is a shared reference to argue from.",
+      "evidence": ["047-e9", "047-e10", "047-e11", "047-e7"]
+    },
+    {
+      "id": "047-o3",
+      "objection": "If rulings change with time and place, then Islamic law has nothing fixed and can be made to say whatever suits the age.",
+      "answer": "Ibn al-Qayyim's point is narrower: fixed rulings remain fixed, and what changes is how they apply to the facts, along with opinions that rested on circumstance or custom. Creed and basic moral truths do not shift with fashion. Where the line falls in a given case can itself be disputed.",
+      "evidence": ["047-e6", "047-e12"]
+    },
+    {
+      "id": "047-o4",
+      "objection": "Individual choice without harm to others is the neutral standard; a law that ranks worship above it starts from a bias.",
+      "answer": "Putting individual choice at the centre is also a ranking of values, and it needs its own reasons. The disagreement is then about which ranking is true, which turns on whether God exists and has spoken. Identifying this does not prove either side; it shows where the argument has to be had.",
+      "evidence": ["047-e1", "047-e8"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "047-q1", "text": "Identifying the level of a dispute does not end the discussion. Questions of harm, fairness, historical practice and how a ruling was really applied remain legitimate, and Muslim jurists asked them too.", "must_keep": true},
+    {"id": "047-q2", "text": "Fixed rulings remain fixed; what varies is their application, which depends on facts.", "must_keep": true},
+    {"id": "047-q3", "text": "Many people, Muslims included, hold a mixture of both outlooks without noticing, so this is not a clean line between believers and others.", "must_keep": true},
+    {"id": "047-q4", "text": "The appeal to general principles does not by itself explain or justify any detailed legal ruling.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 101, "why": "how hadith are judged"},
+    {"article": 107, "why": "apostasy and 'no compulsion', an example of conditions and application"},
+    {"article": 16, "why": "whether the Qur'an is from God"}
+  ],
+  "further_reading": [
+    {"en": "Ibrahim al-Sakran, *Ma'alat al-Khitab al-Madani*", "ar": "إبراهيم السكران، *مآلات الخطاب المدني*", "url": ""}
+  ]
+}

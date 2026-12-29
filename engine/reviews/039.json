@@ -1,0 +1,10 @@
+{
+  "id": 39,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, first paragraph", "problem": "'That feeling is not offered as evidence that a claim is true' goes a little further than 039-o3, which says the experience does not by itself show a claim is true.", "fix": "Write 'but that feeling does not by itself show that a claim is true'.", "small": true},
+    {"part": "inoculation, third paragraph", "problem": "The point about unwanted thoughts does not bear on the objection about prayer and reads as a new subject with no bridge.", "fix": "Open by marking it as a separate case, for example 'One case is different from either. Some recurring thoughts are not positions anyone holds.'", "small": true},
+    {"part": "pillar 3, Ibn Taymiyya", "problem": "The text points the reader to 7:270, but the note on 039-e9 says that page itself was not checked.", "fix": "Cite 'Majmu' al-Fatawa, vol. 7' without the page.", "small": true}
+  ]
+}

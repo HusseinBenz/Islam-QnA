@@ -1,0 +1,170 @@
+{
+  "id": 49,
+  "question": "How can I check a claim about an Islamic text?",
+  "question_ar": "كيف أتحقّق من ادعاء عن نص إسلامي؟",
+  "opposing_view": {
+    "claim": "The texts speak for themselves: if a report sits in an early Muslim book or a verse says something on its face, it can be quoted as proof, and talk of chains, context and commentators is a way of escaping what is inconvenient.",
+    "fair_concern": "Believers can be tempted to dismiss whatever embarrasses them as weak or taken out of context, so any method of checking must apply the same standard to reports they like and reports they dislike."
+  },
+  "items": [
+    {
+      "id": "049-e1",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Appearing in an early book does not make a report authentic: early compilers recorded strong and weak reports, and al-Tabari says in the preface to his History that he passes on what he received and that responsibility lies with its transmitters.",
+      "cite": [{"en": "al-Tabari, Tarikh al-Rusul wa-l-Muluk, preface", "ar": "الطبري، تاريخ الرسل والملوك، المقدمة", "source": "tabari-tarikh"}],
+      "note": "This first step is about the chain of a report; it does not by itself show that any particular report is false."
+    },
+    {
+      "id": "049-e2",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "A chain with a gap does not establish a report: the report that Umar ordered written hadith burned comes from al-Qasim ibn Muhammad, born years after Umar's death, who names no source between them.",
+      "cite": [{"en": "Ibn Sa'd, al-Tabaqat al-Kubra, 5:188, no. 6170", "ar": "ابن سعد، الطبقات الكبرى 5/188، رقم 6170", "source": "ibn-sad-tabaqat"}],
+      "note": "Hadith critics call such a report munqati' (broken). Say it is not established, not that it has been proved false."
+    },
+    {
+      "id": "049-e3",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Some reports of this kind are sound and need the second step instead: a report graded sound says Umar accused Abu Hurayra of betraying public wealth, Abu Hurayra denied it and explained where the money came from, Umar fined him, and later asked him to serve again, which he declined.",
+      "cite": [
+        {"en": "al-Hakim, al-Mustadrak, report of Ibn Sirin from Abu Hurayra", "ar": "الحاكم، المستدرك، رواية ابن سيرين عن أبي هريرة", "url": "https://en.tohed.com/hadith/mustadrak-hakim/3367/"},
+        {"en": "Musannaf 'Abd al-Razzaq, 11:323, no. 20659", "ar": "مصنف عبد الرزاق 11/323، رقم 20659", "source": "abd-al-razzaq-musannaf"}
+      ],
+      "note": "Al-Hakim grades it sound on the conditions of al-Bukhari and Muslim, al-Dhahabi agrees, and the edition's editors call the chain sound. This contradicts the original answer, which lists the accusation among reports that prove weak or unconnected: do not repeat that. The report shows that Umar suspected and fined him, as he was strict with governors; the later offer of office tells against reading it as a finding of theft, which is an inference. The page read was al-Hakim's version; the Musannaf text was not rechecked.",
+      "checked": "https://en.tohed.com/hadith/mustadrak-hakim/3367/"
+    },
+    {
+      "id": "049-e4",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "The reports alleging that the Prophet cursed Mu'awiya, and the story about Abu Hurayra attached to 'Visit seldom and love will grow', prove weak or unconnected when their chains are examined.",
+      "cite": [
+        {"en": "Musnad al-Bazzar, 9:286, no. 3839", "ar": "مسند البزار 9/286، رقم 3839", "url": "https://en.tohed.com/hadith/majma-al-zawaid/437/", "source": "bazzar-musnad"},
+        {"en": "Musnad al-Tayalisi, 4:286, no. 2685", "ar": "مسند الطيالسي 4/286، رقم 2685", "source": "tayalisi-musnad"}
+      ],
+      "note": "Weak as stated: the original gives no chain analysis for either. For Bazzar's report from Safina (a curse on a leader, a driver and a rider) al-Haythami says its narrators are trustworthy, while others judge the chain weak. The Tayalisi report was not checked.",
+      "checked": "https://en.tohed.com/hadith/majma-al-zawaid/437/"
+    },
+    {
+      "id": "049-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Context changes how a sound report reads: Muslim records the Prophet's words about Mu'awiya, 'May God not fill his stomach', right after his prayer that a harsh word spoken to someone who did not deserve it become purification and mercy for that person.",
+      "quote": "May God not fill his stomach.",
+      "quote_ar": "لا أشبع الله بطنه",
+      "cite": [
+        {"en": "Sahih Muslim 2604", "ar": "صحيح مسلم 2604", "url": "https://sunnah.com/muslim:2604", "source": "muslim-sahih"},
+        {"en": "Sahih Muslim 2601 and 2603", "ar": "صحيح مسلم 2601 و2603", "url": "https://sunnah.com/muslim:2603", "source": "muslim-sahih"}
+      ],
+      "note": "Do not call Mu'awiya 'young' as the original does: in the report the child is Ibn Abbas, who was sent to fetch him while he was eating. That the placement shows Muslim read the words as no real curse is an inference from his arrangement, not his own statement. The narrations of the prayer vary in wording: 'purification and mercy' (زكاة ورحمة) is in 2601, and 2603 speaks of purification and nearness to God for one who did not deserve it.",
+      "checked": "lookup.py, muslim:2604, muslim:2601 and muslim:2603"
+    },
+    {
+      "id": "049-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Read whole, 6:38 speaks of creatures and God's knowledge of them, and many commentators took 'the Book' there to be God's record of all things, the Preserved Tablet.",
+      "quote": "There is no creature on earth, nor bird that flies with its wings, but they are communities like you. We have not neglected anything in the Book; then to their Lord they will be gathered.",
+      "quote_ar": "وَمَا مِن دَابَّةٍ فِي الْأَرْضِ وَلَا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ إِلَّا أُمَمٌ أَمْثَالُكُم ۚ مَّا فَرَّطْنَا فِي الْكِتَابِ مِن شَيْءٍ ۚ ثُمَّ إِلَىٰ رَبِّهِمْ يُحْشَرُونَ",
+      "cite": [
+        {"en": "Quran 6:38", "ar": "الأنعام: 38"},
+        {"en": "al-Tabari, Jami' al-Bayan, on 6:38", "ar": "الطبري، جامع البيان، تفسير الأنعام: 38", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/6:38", "source": "tabari-tafsir"},
+        {"en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, on 6:38", "ar": "ابن كثير، تفسير القرآن العظيم، تفسير الأنعام: 38", "source": "ibn-kathir-tafsir"},
+        {"en": "al-Qurtubi, al-Jami' li-Ahkam al-Qur'an, on 6:38", "ar": "القرطبي، الجامع لأحكام القرآن، تفسير الأنعام: 38", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/6:38", "source": "qurtubi-tafsir"}
+      ],
+      "note": "Al-Qurtubi also reports the view that 'the Book' is the Qur'an: it leaves out nothing of religion, stating it either in detail or in outline that the Messenger explains. On neither reading does the verse make the Sunnah unnecessary.",
+      "checked": "lookup.py, quran 6:38; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/6:38; https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/6:38"
+    },
+    {
+      "id": "049-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse that calls the revealed Book a clarification of all things is a different one, 16:89, explained by scholars as clarifying all matters of guidance, partly by directing people to the Prophet's teaching.",
+      "quote": "a clarification of all things",
+      "quote_ar": "تِبْيَانًا لِّكُلِّ شَيْءٍ",
+      "cite": [{"en": "Quran 16:89", "ar": "النحل: 89"}],
+      "note": "Answer 94 treats why Muslims read the Sunnah."
+    },
+    {
+      "id": "049-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The report that forbids writing from the Prophet commands, in the same breath, narrating from him, so it cannot be used to show that his words carry no authority.",
+      "quote": "Do not write anything from me except the Qur'an; whoever has written anything other than the Qur'an should erase it. **And narrate from me, there is no harm in that.** Whoever lies about me deliberately, let him take his seat in the Fire.",
+      "quote_ar": "لا تكتبوا عني، ومن كتب عني غير القرآن فليمحه، **وحدّثوا عني ولا حرج**، ومن كذب عليّ متعمدًا فليتبوأ مقعده من النار",
+      "cite": [{"en": "Sahih Muslim 3004", "ar": "صحيح مسلم 3004", "url": "https://sunnah.com/muslim:3004", "source": "muslim-sahih"}],
+      "note": "The prohibition on writing in this report is plain; say so."
+    },
+    {
+      "id": "049-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Other sound reports show writing was permitted: the Prophet ordered a sermon written out for Abu Shah, and Abu Hurayra says Abdullah ibn Amr used to write hadith.",
+      "quote": "Write it for Abu Shah.",
+      "quote_ar": "اكتبوا لأبي شاه",
+      "cite": [
+        {"en": "Sahih al-Bukhari 2434", "ar": "صحيح البخاري 2434", "url": "https://sunnah.com/bukhari:2434", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 113", "ar": "صحيح البخاري 113", "url": "https://sunnah.com/bukhari:113", "source": "bukhari-sahih"}
+      ],
+      "note": "An example of the third step of reading: one sound report must be set beside the others on the subject. Answer 99 treats how scholars reconciled them.",
+      "checked": "lookup.py, bukhari:2434 and bukhari:113"
+    },
+    {
+      "id": "049-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Ask what the person citing a text accepts as evidence: someone who rejects a source may still use it to test its believers' consistency, but then must take it on their terms, with its chain rules, context and companion texts, and cannot treat one convenient line as proof for himself.",
+      "cite": [],
+      "note": "The original says that one who cites a text while denying its authority is not arguing from his own premises. Internal criticism is nevertheless a legitimate form of argument."
+    },
+    {
+      "id": "049-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A claim can fail at three separate points (the report is not established, the text is misread, or the conclusion goes beyond it), so check in order: find the text with its number, see how scholars graded it and why, read around it, see how commentators understood it, and ask whether the conclusion follows.",
+      "cite": [],
+      "note": "Apply the same checks to reports that favour one's own side."
+    }
+  ],
+  "objections": [
+    {
+      "id": "049-o1",
+      "objection": "Calling a report weak is how Muslims get rid of whatever embarrasses them about the Companions.",
+      "answer": "The test is a public one that can go either way: a gap such as al-Qasim's from Umar is a matter of dates, and the report of Umar rebuking Abu Hurayra over money is graded sound and has to be faced on its meaning. Where graders differ, as on one of the cursing reports, say that they differ.",
+      "evidence": ["049-e2", "049-e3", "049-e1"]
+    },
+    {
+      "id": "049-o2",
+      "objection": "I do not need to believe in your texts to quote them against you.",
+      "answer": "Correct: showing that believers' own sources conflict with what they say is a fair argument. It works only if the text is taken as its users take it, with its grading, its surroundings and the other texts on the subject.",
+      "evidence": ["049-e10", "049-e11"]
+    },
+    {
+      "id": "049-o3",
+      "objection": "The Qur'an says nothing is neglected in the Book and that it clarifies all things, so the Sunnah is unnecessary.",
+      "answer": "6:38 is about creatures and is widely read as God's record. 16:89 is about the revealed Book, and scholars read its clarification as covering guidance, including by sending people to the Prophet.",
+      "evidence": ["049-e6", "049-e7"]
+    },
+    {
+      "id": "049-o4",
+      "objection": "The Prophet himself forbade writing hadith, so hadith have no authority.",
+      "answer": "The same report commands narrating from him, and other sound reports record permission to write. A reader who relies on the prohibition is relying on a hadith.",
+      "evidence": ["049-e8", "049-e9"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "049-q1", "text": "Not every report used against the Companions is weak. The report that Umar accused Abu Hurayra over public money is graded sound, and must be answered by its meaning, not by its chain.", "must_keep": true},
+    {"id": "049-q2", "text": "Scholars do not always agree on a grading: al-Haythami says the narrators of al-Bazzar's cursing report are trustworthy, while others judge it weak.", "must_keep": true},
+    {"id": "049-q3", "text": "Not all commentators read 'the Book' in 6:38 as the Preserved Tablet; some took it to be the Qur'an, which states matters in detail or in outline.", "must_keep": true},
+    {"id": "049-q4", "text": "Muslim 3004 does forbid writing hadith as it stands; the case for later writing rests on other reports.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 94, "why": "why Muslims read the Sunnah"},
+    {"article": 99, "why": "whether the Prophet forbade writing down hadith"}
+  ],
+  "further_reading": [
+    {"en": "Sa'd ibn Daydan al-Subay'i, *Sall al-Sinan fi al-Dhabb 'an Mu'awiya ibn Abi Sufyan*", "ar": "سعد بن ضيدان السبيعي، *سل السنان في الذب عن معاوية بن أبي سفيان*"}
+  ]
+}

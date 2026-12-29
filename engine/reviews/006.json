@@ -1,0 +1,10 @@
+{
+  "id": 6,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3, seven ways of reciting", "problem": "The hadith is set beside today's readings without saying that scholars disagree about what the seven ways were (note on 006-e7). A reader may take them to be the same as the recognised readings.", "fix": "Add one sentence: scholars disagree about what these seven ways were, and they should not be equated with the later seven readings.", "small": true},
+    {"part": "pillar 2, reciters", "problem": "'Many Companions were known as reciters' can be read as many knowing the whole text, which the notes on 006-e5 and 006-e9 warn against.", "fix": "Write 'Many Companions memorised it, in whole or in part'.", "small": true},
+    {"part": "mirror", "problem": "The bundle's opposing view calls the Quran a human book. The mirror only calls it a book from seventh-century Arabia, which is a little softer than the critic would put it.", "fix": "Write 'a human book from seventh-century Arabia'.", "small": true}
+  ]
+}

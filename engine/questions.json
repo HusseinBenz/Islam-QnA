@@ -1,0 +1,524 @@
+[
+ {
+  "id": 127,
+  "question": "Did Muhammad ﷺ recite the \"Satanic verses\"?",
+  "question_ar": "هل نطق النبي محمد ﷺ بما يسمى «الآيات الشيطانية»؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "prophet",
+   "quran",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 128,
+  "question": "Did revelations come to suit Muhammad's personal wishes?",
+  "question_ar": "هل كان الوحي ينزل على هوى النبي محمد ﷺ؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "prophet",
+   "quran",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 129,
+  "question": "Why did Muhammad ﷺ marry Zaynab, who had been Zayd's wife?",
+  "question_ar": "لماذا تزوج النبي محمد ﷺ زينب بعد أن كانت زوجة زيد؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "prophet",
+   "women",
+   "history"
+  ]
+ },
+ {
+  "id": 130,
+  "question": "Did Muhammad ﷺ think he was possessed when revelation first came?",
+  "question_ar": "هل ظن النبي محمد ﷺ أن به مسًّا عند بدء الوحي؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "prophet",
+   "history"
+  ]
+ },
+ {
+  "id": 131,
+  "question": "Did Muhammad ﷺ have poets and critics killed?",
+  "question_ar": "هل أمر النبي محمد ﷺ بقتل الشعراء ومن انتقدوه؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "prophet",
+   "history",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 132,
+  "question": "What happened at Khaybar, and was Kinana tortured?",
+  "question_ar": "ماذا جرى في خيبر، وهل عُذّب كنانة؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "prophet",
+   "history",
+   "other-faiths"
+  ]
+ },
+ {
+  "id": 133,
+  "question": "Why were the Banu Qaynuqa and Banu al-Nadir expelled from Medina?",
+  "question_ar": "لماذا أُخرج بنو قينقاع وبنو النضير من المدينة؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "prophet",
+   "history",
+   "other-faiths"
+  ]
+ },
+ {
+  "id": 134,
+  "question": "Why did the early Muslims raid Meccan caravans?",
+  "question_ar": "لماذا اعترض المسلمون الأوائل قوافل مكة؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "prophet",
+   "history",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 135,
+  "question": "Does Islam allow Muslims to lie to non-Muslims?",
+  "question_ar": "هل يبيح الإسلام للمسلمين الكذب على غيرهم؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "misconceptions",
+   "other-faiths"
+  ]
+ },
+ {
+  "id": 136,
+  "question": "Does Islam command war until the whole world submits?",
+  "question_ar": "هل يأمر الإسلام بالقتال حتى يخضع العالم كله؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "misconceptions",
+   "quran",
+   "peace"
+  ]
+ },
+ {
+  "id": 137,
+  "question": "What did jizya and dhimmi status mean for non-Muslims?",
+  "question_ar": "ماذا كانت تعني الجزية وعقد الذمة لغير المسلمين؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "other-faiths",
+   "history",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 138,
+  "question": "Did Muhammad ﷺ break the Treaty of Hudaybiyya?",
+  "question_ar": "هل نقض النبي محمد ﷺ صلح الحديبية؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "prophet",
+   "history"
+  ]
+ },
+ {
+  "id": 139,
+  "question": "Does the Qur'an allow a man to hit his wife?",
+  "question_ar": "هل يبيح القرآن للرجل أن يضرب زوجته؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "women",
+   "quran",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 140,
+  "question": "Why does the Qur'an ask for two women witnesses in place of one man?",
+  "question_ar": "لماذا يجعل القرآن شهادة امرأتين مقابل شهادة رجل؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "women",
+   "quran",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 141,
+  "question": "Does Islamic law make rape impossible to prove?",
+  "question_ar": "هل يجعل الفقه الإسلامي إثبات الاغتصاب مستحيلًا؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "women",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 142,
+  "question": "What does Islam say about female captives and concubines?",
+  "question_ar": "ماذا يقول الإسلام في السبايا وملك اليمين؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "women",
+   "history",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 143,
+  "question": "Does Qur'an 65:4 permit child marriage?",
+  "question_ar": "هل تبيح الآية 4 من سورة الطلاق زواج الصغيرات؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "women",
+   "quran",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 144,
+  "question": "Does Islam teach hatred of Jews?",
+  "question_ar": "هل يعلّم الإسلام كراهية اليهود؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "other-faiths",
+   "misconceptions",
+   "quran"
+  ]
+ },
+ {
+  "id": 145,
+  "question": "Are the rites of Hajj left over from paganism?",
+  "question_ar": "هل مناسك الحج من بقايا الوثنية؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "worship",
+   "history",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 146,
+  "question": "Was Allah originally a pagan god?",
+  "question_ar": "هل كان «الله» في الأصل إلهًا وثنيًّا؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "god",
+   "history",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 147,
+  "question": "Can historians know anything about Muhammad ﷺ?",
+  "question_ar": "هل يستطيع المؤرخون أن يعرفوا شيئًا عن النبي محمد ﷺ؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "prophet",
+   "history"
+  ]
+ },
+ {
+  "id": 148,
+  "question": "Why does the Qur'an call Mary \"sister of Aaron\"?",
+  "question_ar": "لماذا يسمي القرآن مريم «أخت هارون»؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "quran",
+   "other-faiths"
+  ]
+ },
+ {
+  "id": 149,
+  "question": "Is religion just an opium for the suffering?",
+  "question_ar": "هل الدين مجرد أفيون للشعوب؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "god",
+   "heart"
+  ]
+ },
+ {
+  "id": 150,
+  "question": "Is there any reason to believe we have a soul?",
+  "question_ar": "هل من سبب يدعونا إلى الإيمان بوجود الروح؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "god",
+   "science",
+   "afterlife"
+  ]
+ },
+ {
+  "id": 151,
+  "question": "What do the disconnected letters in the Qur'an mean?",
+  "question_ar": "ما معنى الحروف المقطعة في القرآن؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "quran"
+  ]
+ },
+ {
+  "id": 152,
+  "question": "Does Islam require female genital cutting?",
+  "question_ar": "هل يوجب الإسلام ختان الإناث؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "women",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 153,
+  "question": "Is halal slaughter cruel to animals?",
+  "question_ar": "هل الذبح الحلال قسوة على الحيوان؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "misconceptions",
+   "science",
+   "worship"
+  ]
+ },
+ {
+  "id": 154,
+  "question": "Does Islam have one morality for Muslims and another for everyone else?",
+  "question_ar": "هل للإسلام أخلاق للمسلمين وأخرى لغيرهم؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "other-faiths",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 155,
+  "question": "Did later verses of war cancel the verses of peace?",
+  "question_ar": "هل نسخت آيات القتال المتأخرة آيات السلم؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "quran",
+   "misconceptions",
+   "peace"
+  ]
+ },
+ {
+  "id": 156,
+  "question": "Is most of the Qur'an about unbelievers and jihad?",
+  "question_ar": "هل معظم القرآن عن الكفار والجهاد؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "quran",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 157,
+  "question": "Does Islam promise martyrs 72 virgins?",
+  "question_ar": "هل يَعِد الإسلام الشهيد باثنتين وسبعين حورية؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "afterlife",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 158,
+  "question": "Does the Qur'an misunderstand the Trinity?",
+  "question_ar": "هل أخطأ القرآن في فهم التثليث؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "quran",
+   "other-faiths"
+  ]
+ },
+ {
+  "id": 159,
+  "question": "Why does the Qur'an say Jesus was not crucified?",
+  "question_ar": "لماذا ينفي القرآن صلب المسيح؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "quran",
+   "other-faiths",
+   "history"
+  ]
+ },
+ {
+  "id": 160,
+  "question": "Did other people's words end up in the Qur'an?",
+  "question_ar": "هل دخل كلام البشر في القرآن؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "quran",
+   "prophet"
+  ]
+ },
+ {
+  "id": 161,
+  "question": "Was there a mosque in Jerusalem at the time of the Night Journey?",
+  "question_ar": "هل كان في القدس مسجد حين أُسري بالنبي ﷺ؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "quran",
+   "history",
+   "prophet"
+  ]
+ },
+ {
+  "id": 162,
+  "question": "Why did the direction of prayer change from Jerusalem to Mecca?",
+  "question_ar": "لماذا تحولت القبلة من بيت المقدس إلى مكة؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "worship",
+   "quran",
+   "history"
+  ]
+ },
+ {
+  "id": 163,
+  "question": "Why were non-Muslims told to leave Arabia?",
+  "question_ar": "لماذا أُمر بإخراج غير المسلمين من جزيرة العرب؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "other-faiths",
+   "history"
+  ]
+ },
+ {
+  "id": 164,
+  "question": "Did Muhammad ﷺ say he was \"made victorious through terror\"?",
+  "question_ar": "ما معنى قول النبي ﷺ «نُصرت بالرعب»؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "prophet",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 165,
+  "question": "Does Islam tell Muslims to migrate in order to take over?",
+  "question_ar": "هل يأمر الإسلام المسلمين بالهجرة للسيطرة على البلاد؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "misconceptions",
+   "other-faiths"
+  ]
+ },
+ {
+  "id": 166,
+  "question": "Must a Muslim in a non-Muslim country obey its laws?",
+  "question_ar": "هل يلزم المسلم في بلد غير مسلم أن يطيع قوانينه؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "other-faiths",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 167,
+  "question": "Did jihad kill 270 million people?",
+  "question_ar": "هل قتل الجهاد 270 مليون إنسان؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "history",
+   "misconceptions"
+  ]
+ },
+ {
+  "id": 168,
+  "question": "Does medical science contradict Qur'an 31:34 about the womb?",
+  "question_ar": "هل يناقض الطب ما في الآية 34 من سورة لقمان عن الأرحام؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "quran",
+   "science"
+  ]
+ },
+ {
+  "id": 169,
+  "question": "Does the Qur'an contradict itself about questioning on Judgment Day?",
+  "question_ar": "هل يتناقض القرآن في السؤال يوم القيامة؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "quran",
+   "afterlife"
+  ]
+ },
+ {
+  "id": 170,
+  "question": "What does Islam say about homosexuality?",
+  "question_ar": "ماذا يقول الإسلام في المثلية الجنسية؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "misconceptions",
+   "heart"
+  ]
+ },
+ {
+  "id": 171,
+  "question": "Are the pleasures of Paradise in the Qur'an too physical?",
+  "question_ar": "هل نعيم الجنة في القرآن حسيٌّ أكثر مما ينبغي؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "afterlife",
+   "quran"
+  ]
+ },
+ {
+  "id": 172,
+  "question": "Did belief in one God evolve from belief in many?",
+  "question_ar": "هل تطور الإيمان بإله واحد من عبادة آلهة كثيرة؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "god",
+   "history"
+  ]
+ },
+ {
+  "id": 173,
+  "question": "Can I believe in God without following a religion?",
+  "question_ar": "هل يمكنني أن أؤمن بالله دون أن أتبع دينًا؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "god",
+   "guidance"
+  ]
+ },
+ {
+  "id": 174,
+  "question": "If God exists, why can we not see Him?",
+  "question_ar": "إذا كان الله موجودًا فلماذا لا نراه؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "god",
+   "heart"
+  ]
+ },
+ {
+  "id": 175,
+  "question": "Can there be morality without God?",
+  "question_ar": "هل تقوم الأخلاق دون الإيمان بالله؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "god",
+   "heart"
+  ]
+ },
+ {
+  "id": 176,
+  "question": "Is Islam the reason some Muslim countries are poor or behind?",
+  "question_ar": "هل الإسلام سبب فقر بعض البلاد الإسلامية وتأخرها؟",
+  "created_at": "2026-12-29",
+  "tags": [
+   "history",
+   "misconceptions",
+   "science"
+  ]
+ }
+]

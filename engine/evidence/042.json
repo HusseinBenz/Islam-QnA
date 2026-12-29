@@ -1,0 +1,167 @@
+{
+  "id": 42,
+  "question": "How can Muslims develop a more informed faith?",
+  "question_ar": "كيف يبني المسلم إيمانًا قائمًا على الفهم؟",
+  "opposing_view": {
+    "claim": "Faith and understanding pull apart: a programme of devotion, Muslim books and moving testimonies makes a believer feel surer without ever testing whether what he believes is true.",
+    "fair_concern": "A person wants conviction that rests on honest examination, not on habit, mood or hearing only one side."
+  },
+  "items": [
+    {
+      "id": "042-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an praises those who join remembrance of God with reflection on creation, so thinking about evidence and living with God belong together.",
+      "quote": "Indeed, in the creation of the heavens and the earth and the alternation of night and day are signs for those of understanding, who remember God standing, sitting and lying on their sides, and reflect on the creation of the heavens and the earth: 'Our Lord, You did not create this in vain.'",
+      "quote_ar": "إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ ۝ الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا",
+      "cite": [{"en": "Quran 3:190–191", "ar": "آل عمران: 190–191"}]
+    },
+    {
+      "id": "042-e2",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "Knowledge without worship tends to become dry, and worship without knowledge tends to be fragile when a hard question arrives.",
+      "quote": "Knowledge without worship tends to become dry, and worship without knowledge tends to be fragile when a hard question arrives.",
+      "quote_ar": "فالعلم بلا عبادة يجفّ، والعبادة بلا علم تهتز عند السؤال الصعب",
+      "cite": [],
+      "note": "An observation from experience, not a proven rule. Keep 'tends to'."
+    },
+    {
+      "id": "042-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "First habit: the Qur'an directs attention to the sky, the earth, the mountains, the camel and the human self as signs; learning how something works, such as an embryo or a cell, can make a familiar thing a sign again.",
+      "cite": [
+        {"en": "Quran 21:32", "ar": "الأنبياء: 32"},
+        {"en": "Quran 51:20–21", "ar": "الذاريات: 20–21"},
+        {"en": "Quran 88:17–20", "ar": "الغاشية: 17–20"}
+      ],
+      "note": "The original also lists rain, but none of these verses mentions it; do not attribute rain to these references. Science here aids reflection; do not suggest the verses teach the science. A documentary or short course is a practical way in.",
+      "checked": "lookup.py, quran 21:32, 51:20-21, 88:17-20"
+    },
+    {
+      "id": "042-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an promises that signs in the horizons and in people themselves will make its truth clear.",
+      "quote": "We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth",
+      "quote_ar": "سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ",
+      "cite": [
+        {"en": "Quran 41:53", "ar": "فصلت: 53"},
+        {"en": "Ibn Kathir, Tafsir, on 41:53", "ar": "ابن كثير، التفسير، عند فصلت: 53", "url": "https://quran.com/41:53/tafsirs/en-tafisr-ibn-kathir", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "The promise is addressed to deniers. Ibn Kathir reports the early reading of these signs as the Muslim victories, such as Badr and the conquest of Mecca, and allows that they may also mean the human constitution. Do not present the verse as a prediction of scientific discoveries.",
+      "checked": "lookup.py, quran 41:53; https://quran.com/41:53/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "id": "042-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Second habit: the Qur'an asks to be reflected upon, so a passage can be read with one question, what reason does it give.",
+      "quote": "Do they not reflect upon the Qur'an?",
+      "quote_ar": "أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ",
+      "cite": [{"en": "Quran 47:24", "ar": "محمد: 24"}],
+      "note": "Trace how a passage links the purpose of life, resurrection or God's attributes to its evidence; use a reliable commentary for context. The verse is a rebuke, and continues: or are there locks upon their hearts.",
+      "checked": "lookup.py, quran 47:24"
+    },
+    {
+      "id": "042-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Muhammad Abdullah Draz's al-Naba' al-'Azim is a guide to the Qur'an's structure and its case for its own origin.",
+      "cite": [{"en": "Muhammad Abdullah Draz, The Qur'an: An Eternal Challenge", "ar": "محمد عبد الله دراز، النبأ العظيم", "source": "draz-naba"}]
+    },
+    {
+      "id": "042-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Third habit: read at least one serious work each on the case for God, the origin of the Qur'an and Muhammad's prophethood; Muslims have written on these for a thousand years, for example al-Bayhaqi on the signs of prophethood.",
+      "cite": [{"en": "al-Bayhaqi, Dala'il al-Nubuwwa", "ar": "البيهقي، دلائل النبوة", "source": "bayhaqi-dalail"}],
+      "note": "On the Qur'an's literary inimitability: al-Khattabi, al-Rummani, al-Baqillani, 'Abd al-Qahir al-Jurjani. On signs of prophethood: Abu Nu'aym al-Isfahani, Qadi 'Abd al-Jabbar, al-Bayhaqi. A reading group that summarises and compares arguments helps."
+    },
+    {
+      "id": "042-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Fourth habit: learn who God is as the Qur'an describes Him; the first revelation begins with the Lord who created, and passages such as the Throne Verse and the end of Surat al-Hashr set out His names.",
+      "quote": "Read in the name of your Lord who created, created man from a clinging substance",
+      "quote_ar": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝ خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ",
+      "cite": [
+        {"en": "Quran 96:1–2", "ar": "العلق: 1–2"},
+        {"en": "Quran 2:255", "ar": "البقرة: 255"},
+        {"en": "Quran 59:22–24", "ar": "الحشر: 22–24"}
+      ],
+      "note": "The point: Muslims know that they must worship God alone but often know less about who He is (creator, sustainer, all-knowing, merciful, just). Study deepens understanding and love."
+    },
+    {
+      "id": "042-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Fifth habit: practise the acts of the heart, namely trust, humility, gratitude, love, fear and hope, which Ibn al-Qayyim maps in detail; they are forms of knowledge gained by living with God, not only feelings.",
+      "cite": [{"en": "Ibn al-Qayyim, Madarij al-Salikin", "ar": "ابن القيم، مدارج السالكين", "source": "ibn-qayyim-madarij"}]
+    },
+    {
+      "id": "042-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Abraham's answer to his people shows conviction that rests on knowing God: he asks which side has more right to feel secure, and the passage says security belongs to believers who do not mix faith with wrong.",
+      "quote": "Which of the two parties has more right to security, if you know? Those who believe and do not mix their belief with injustice, they will have security",
+      "quote_ar": "فَأَيُّ الْفَرِيقَيْنِ أَحَقُّ بِالْأَمْنِ ۖ إِن كُنتُمْ تَعْلَمُونَ ۝ الَّذِينَ آمَنُوا وَلَمْ يَلْبِسُوا إِيمَانَهُم بِظُلْمٍ أُولَٰئِكَ لَهُمُ الْأَمْنُ",
+      "cite": [{"en": "Quran 6:81–82", "ar": "الأنعام: 81–82"}],
+      "note": "Saheeh International closes Abraham's words at the end of verse 81; verse 82 gives the answer. Do not present both verses as plainly his speech.",
+      "checked": "lookup.py, quran 6:80-82"
+    },
+    {
+      "id": "042-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Heraclius questioned Abu Sufyan, then an opponent of the Prophet, about his character and followers, and reasoned from the answers to high respect for him.",
+      "cite": [{"en": "Sahih al-Bukhari 7", "ar": "صحيح البخاري 7", "url": "https://sunnah.com/bukhari:7", "source": "bukhari-sahih"}],
+      "note": "In the same report Heraclius's nobles reject his call to follow the Prophet and he withdraws it, saying he was testing them. He did not come to Islam there, so do not list him among converts.",
+      "checked": "lookup.py, bukhari:7"
+    },
+    {
+      "id": "042-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Sixth habit: listen to people who came to Islam later, who often notice what lifelong Muslims take for granted; Muhammad Asad and Malcolm X describe very different journeys.",
+      "cite": [
+        {"en": "Muhammad Asad, The Road to Mecca", "ar": "محمد أسد، الطريق إلى مكة", "source": "asad-road"},
+        {"en": "Malcolm X with Alex Haley, The Autobiography of Malcolm X", "ar": "مالكوم إكس وأليكس هيلي، سيرة مالكوم إكس", "source": "malcolm-autobiography"}
+      ],
+      "note": "Personal testimony does not prove a claim, but it can bring a familiar teaching back into focus."
+    }
+  ],
+  "objections": [
+    {
+      "id": "042-o1",
+      "objection": "Reading Muslim authors and practising devotion will only strengthen what you already believe. That is reinforcement, not informed faith.",
+      "answer": "The risk is real: worship and friendly books are not by themselves a test. But the programme asks for reasons: read the Qur'an asking what argument it gives, study the case for God, for the Qur'an's origin and for the prophethood, and compare the arguments with others. The Qur'an itself calls for reflection. To test a belief, a reader should also meet the strongest objections fairly stated.",
+      "evidence": ["042-e1", "042-e5", "042-e7"]
+    },
+    {
+      "id": "042-o2",
+      "objection": "Conversion stories prove nothing: every religion has converts, and people also leave Islam.",
+      "answer": "Agreed that testimony does not prove a claim. It is offered to help a believer see familiar teaching with fresh attention, and the case for truth has to rest on the arguments studied under the other habits.",
+      "evidence": ["042-e12", "042-e7"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "042-q1", "text": "Personal testimony does not prove a claim; it can only bring a teaching back into focus.", "must_keep": true},
+    {"id": "042-q2", "text": "Devotion and reflection support conviction but do not replace examining evidence and serious objections.", "must_keep": false},
+    {"id": "042-q3", "text": "Classical collections on the signs of prophethood, including al-Bayhaqi's, gather reports of differing strength; each report has to be weighed.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 41, "why": "how Islamic teaching uses reason"},
+    {"article": 43, "why": "weighing claims and evidence"},
+    {"article": 46, "why": "choosing what to read about criticisms"},
+    {"article": 58, "why": "creation as evidence for God"},
+    {"article": 75, "why": "the Qur'an's literary challenge"}
+  ],
+  "further_reading": [
+    {"en": "Muhammad Abdullah Draz, Madkhal ila al-Qur'an al-Karim", "ar": "محمد عبد الله دراز، مدخل إلى القرآن الكريم"},
+    {"en": "'Abd al-Rahman Habannaka al-Maydani, Barahin wa-Adilla Imaniyya", "ar": "عبد الرحمن حبنكة الميداني، براهين وأدلة إيمانية"},
+    {"en": "Fadil al-Samarra'i, Nubuwwat Muhammad min al-Shakk ila al-Yaqin", "ar": "فاضل السامرائي، نبوة محمد من الشك إلى اليقين"},
+    {"en": "Sa'ud al-'Arifi, Al-Adilla al-'Aqliyya al-Naqliyya 'ala Usul al-I'tiqad", "ar": "سعود العريفي، الأدلة العقلية النقلية على أصول الاعتقاد"}
+  ]
+}

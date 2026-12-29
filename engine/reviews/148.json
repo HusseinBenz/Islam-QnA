@@ -1,0 +1,10 @@
+{
+  "id": 148,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "warrant", "problem": "'This one can [be checked]' is broader than what follows. The two checks named, the order of messengers and the wider use of 'sister', do not test the hadith's own point about naming after earlier righteous people, and the qualifier then says no outside source identifies such an Aaron.", "fix": "Say that the namesake himself cannot be checked, but that two things the reply relies on can: the Qur'an's order of messengers and its wider use of 'sister'.", "small": true},
+    {"part": "pillar 2, first paragraph", "problem": "It reports that the people speak the words and appeal to her father and mother, but never says what this shows. A hostile reader could take the mention of real parents as pointing to a real brother.", "fix": "Add one sentence: these are her people's words of reproach, invoking family honour, which is a setting where a forebear or a respected namesake can be invoked.", "small": true},
+    {"part": "more, 148-o5", "problem": "In the claim 'the two' has nothing to refer to, and the reply says 'A'isha 'falls silent at his reply' without saying what Ka'b replied.", "fix": "In the claim, say six hundred years separated Mary from Aaron the brother of Moses. In the reply, say Ka'b answered that if the Prophet had said otherwise he knew best, but failing that he counted six hundred years between them, and she said nothing more.", "small": true}
+  ]
+}

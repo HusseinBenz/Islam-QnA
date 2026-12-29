@@ -1,0 +1,181 @@
+{
+  "id": 40,
+  "question": "How can religious teachers welcome hard questions?",
+  "question_ar": "كيف يستقبل المعلّم الديني الأسئلة الصعبة؟",
+  "opposing_view": {
+    "claim": "Religion asks for acceptance, so a hard question is treated as a fault; a teacher may say questions are welcome, but the doubter is in the end told to stop asking.",
+    "fair_concern": "Someone with an honest doubt should not be shamed, brushed aside or handed a rehearsed answer to a question he did not ask.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "040-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an commands inviting with wisdom and good instruction and arguing in the best way.",
+      "quote": "Invite to the way of your Lord with wisdom and good instruction, and argue with them in the way that is best.",
+      "quote_ar": "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ ۖ وَجَادِلْهُم بِالَّتِي هِيَ أَحْسَنُ",
+      "cite": [{"en": "Quran 16:125", "ar": "النحل: 125"}],
+      "checked": "lookup.py, quran 16:125"
+    },
+    {
+      "id": "040-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God tells the Prophet that his gentleness is what kept people around him, and that harshness would have scattered them.",
+      "quote": "It was by mercy from God that you were gentle with them. Had you been harsh and hard-hearted, they would have scattered from around you.",
+      "quote_ar": "فَبِمَا رَحْمَةٍ مِّنَ اللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ الْقَلْبِ لَانفَضُّوا مِنْ حَوْلِكَ",
+      "cite": [{"en": "Quran 3:159", "ar": "آل عمران: 159"}],
+      "note": "The verse is addressed to the Prophet himself. The original argues: if gentleness was required of him, it is required of every teacher. The verse goes on to tell him to pardon them and consult them.",
+      "checked": "lookup.py, quran 3:159"
+    },
+    {
+      "id": "040-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet put questions to his Companions and let them answer before teaching them.",
+      "quote": "Do you know who the bankrupt one is?",
+      "quote_ar": "أتدرون ما المفلس؟",
+      "cite": [
+        {"en": "Sahih Muslim 2581", "ar": "صحيح مسلم 2581", "url": "https://sunnah.com/muslim:2581", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 61", "ar": "صحيح البخاري 61", "url": "https://sunnah.com/bukhari:61", "source": "bukhari-sahih"}
+      ],
+      "note": "They answered that it is one with no money or goods; he said it is one whose good deeds are used up repaying those he wronged. In Bukhari 61 he asked which tree is like a Muslim; they thought over the desert trees, and he told them it is the date palm.",
+      "checked": "lookup.py, muslim:2581 and bukhari:61"
+    },
+    {
+      "id": "040-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught with a diagram: a square for a person's lifespan, a line running out beyond it for his hopes, and small lines for the events that befall him.",
+      "cite": [{"en": "Sahih al-Bukhari 6417", "ar": "صحيح البخاري 6417", "url": "https://sunnah.com/bukhari:6417", "source": "bukhari-sahih"}],
+      "note": "The original says 'in the sand'. This wording of the report does not mention sand, so leave that out. The middle line is the person.",
+      "checked": "lookup.py, bukhari:6417"
+    },
+    {
+      "id": "040-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When a young man asked permission to commit fornication and people scolded him, the Prophet drew him close, reasoned with him from his own feelings for his family, then touched him and prayed for him.",
+      "quote": "Would you like it for your mother? Your daughter? Your sister?",
+      "quote_ar": "أتحبه لأمك؟ لابنتك؟ لأختك؟",
+      "cite": [{"en": "Musnad Ahmad 22211", "ar": "مسند أحمد 22211", "url": "https://www.abuaminaelias.com/dailyhadithonline/2014/05/09/zina-adulter-like-sister/", "source": "ahmad-musnad"}],
+      "note": "Each time he said no, and the Prophet replied that other people do not like it for theirs either («ولا الناس يحبونه»). He also asked about his aunts. Graded sahih by Shu'ayb al-Arna'ut.",
+      "checked": "https://www.abuaminaelias.com/dailyhadithonline/2014/05/09/zina-adulter-like-sister/"
+    },
+    {
+      "id": "040-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A newcomer who spoke during prayer without knowing better was glared at by others, and the Prophet corrected him calmly afterwards.",
+      "quote": "I have never seen a teacher before or after him who taught better. By God, he did not scold me, strike me or revile me",
+      "quote_ar": "ما رأيت معلمًا قبله ولا بعده أحسن تعليمًا منه، فوالله ما كهرني ولا ضربني ولا شتمني",
+      "cite": [{"en": "Sahih Muslim 537", "ar": "صحيح مسلم 537", "url": "https://sunnah.com/muslim:537", "source": "muslim-sahih"}],
+      "note": "The man is Mu'awiya ibn al-Hakam. In the same report he goes on to ask about soothsayers and omens, and about a slave girl he had struck.",
+      "checked": "lookup.py, muslim:537"
+    },
+    {
+      "id": "040-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ali advised speaking to people in terms they can understand, so that they are not led to deny God and His Messenger.",
+      "quote": "Speak to people according to what they understand. Do you want God and His Messenger to be denied?",
+      "quote_ar": "حدّثوا الناس بما يعرفون، أتحبون أن يكذَّب الله ورسوله؟",
+      "cite": [{"en": "Sahih al-Bukhari 127", "ar": "صحيح البخاري 127", "url": "https://sunnah.com/bukhari:127", "source": "bukhari-sahih"}],
+      "note": "This is a saying of the Companion Ali, not of the Prophet. Its concern is that people not be told things in a way they cannot yet grasp, and so reject them; it can mean holding some matters back, not only simplifying.",
+      "checked": "web search: https://dorar.net/hadith/sharh/7214"
+    },
+    {
+      "id": "040-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Asking is honoured: Abraham asked to be shown how God gives life so that his heart might rest, and Companions who voiced troubling thoughts were reassured, not condemned.",
+      "quote": "Yes, but [I ask] only that my heart may be satisfied.",
+      "quote_ar": "قَالَ بَلَىٰ وَلَٰكِن لِّيَطْمَئِنَّ قَلْبِي",
+      "cite": [
+        {"en": "Quran 2:260", "ar": "البقرة: 260"},
+        {"en": "Quran 16:43", "ar": "النحل: 43"},
+        {"en": "Sahih Muslim 132", "ar": "صحيح مسلم 132", "url": "https://sunnah.com/muslim:132", "source": "muslim-sahih"}
+      ],
+      "note": "God asked Abraham 'Have you not believed?' and then showed him. 16:43 says 'ask ... if you do not know' (its immediate subject is asking the people of earlier scripture about earlier messengers). Muslim 132: Companions said they found in themselves thoughts too grave to utter, and the Prophet answered, 'That is the faith manifest'. The report does not say what the thoughts were.",
+      "checked": "lookup.py, quran 2:260, 16:43 and muslim:132"
+    },
+    {
+      "id": "040-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Some texts do discourage certain questions: asking about things that would distress if revealed, questions that bring a new prohibition, and following the chain of whispered questions up to 'who created God?'.",
+      "quote": "do not ask about things which, if they are shown to you, will distress you",
+      "quote_ar": "لَا تَسْأَلُوا عَنْ أَشْيَاءَ إِن تُبْدَ لَكُمْ تَسُؤْكُمْ",
+      "cite": [
+        {"en": "Quran 5:101", "ar": "المائدة: 101"},
+        {"en": "Sahih al-Bukhari 7289", "ar": "صحيح البخاري 7289", "url": "https://sunnah.com/bukhari:7289", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 92", "ar": "صحيح البخاري 92", "url": "https://sunnah.com/bukhari:92", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 134", "ar": "صحيح مسلم 134", "url": "https://sunnah.com/muslim:134", "source": "muslim-sahih"}
+      ],
+      "note": "5:101 and Bukhari 7289 concern the time of revelation, when a question could bring a new ruling. Bukhari 92: the Prophet grew angry when pressed with questions he disliked. Muslim 134: one who finds himself faced with 'who created God?' should affirm faith, seek refuge in God and stop.",
+      "checked": "lookup.py, quran 5:101, bukhari:7289, bukhari:92 and muslim:134"
+    },
+    {
+      "id": "040-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Good teaching follows from the aim of helping the person: explain the reasoning, find out what is really being asked, fit examples and depth to the listener, represent other views fairly, and care about the asker more than winning.",
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 142–143, 145–146", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 142–143, 145–146 من ملف PDF", "url": "", "source": "surur-atheism"}],
+      "note": "The original's five marks, with its advice to restate the question and ask 'Have I understood you?', and its point that a twelve-year-old and a philosophy student need different answers. From Surur: build the basics, take up the specific doubt, and clear away the misunderstanding that blocks someone before presenting what is true; doubts should be settled, not left to pile up. An unasked question does not go away: it moves to where someone else will answer it.",
+      "checked": "engine/evidence.py brief 040, leads"
+    },
+    {
+      "id": "040-e11",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "A teacher should be ready to say 'I don't know, let me find out', which the early scholars counted as a mark of knowledge, not of weakness.",
+      "quote": "I don't know, let me find out.",
+      "quote_ar": "لا أدري، دعني أبحث",
+      "cite": [],
+      "note": "The original gives no source here; it links to the answer on the early scholars."
+    },
+    {
+      "id": "040-e12",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Open question sessions, small study circles, anonymous question boxes and one-to-one talks reach people a lecture does not.",
+      "cite": [],
+      "note": "Sensible advice, but the original's 'have proven effective' has no study behind it, and the preachers it names (Ahmed Deedat, Zakir Naik) are contested figures known for public debate; naming them would invite a side dispute. Keep the formats, drop the names. Many young people's silence (no approachable teacher, every subject a lecture, fear of a telling-off) is likewise stated without figures."
+    }
+  ],
+  "objections": [
+    {
+      "id": "040-o1",
+      "objection": "Your own texts tell people not to ask: a verse forbids questions, a hadith calls a questioner the worst of offenders, the Prophet grew angry at questions, and doubters about God are told to stop.",
+      "answer": "These texts are real. The first two belong to the time when a question could bring a new ruling or expose something painful, and Bukhari 92 is about being pressed with questions he disliked. Muslim 134 does tell a person caught in a loop of whispered questions to stop. That is not a ban on seeking answers: the Qur'an records Abraham's request and says to ask when one does not know.",
+      "evidence": ["040-e9", "040-e8"],
+      "cite": [
+        {"en": "Quran 5:101", "ar": "المائدة: 101"},
+        {"en": "Sahih Muslim 134", "ar": "صحيح مسلم 134", "url": "https://sunnah.com/muslim:134", "source": "muslim-sahih"}
+      ]
+    },
+    {
+      "id": "040-o2",
+      "objection": "The young man wanted permission for a sin, not an argument for God. Appealing to his feelings does not show how to meet a serious intellectual doubt.",
+      "answer": "Fair: it is not a proof about God. What it shows is a method: do not scold, come close, start from something the asker already accepts, let him reason to the conclusion himself, and care for him. A doctrinal or philosophical doubt then needs its own evidence, given at the listener's level and with the other view stated fairly.",
+      "evidence": ["040-e5", "040-e10", "040-e7"]
+    },
+    {
+      "id": "040-o3",
+      "objection": "'Speak to people according to what they understand' is a licence to hide the hard parts and give the doubter a softened version.",
+      "answer": "The saying does allow for holding back what someone cannot yet grasp. Its aim is that he not be pushed into rejecting what is true. It gives no leave to say what is false: an honest teacher says what he does not know, explains his reasons, and states the opposing view accurately.",
+      "evidence": ["040-e7", "040-e10", "040-e11"]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "040-q1", "text": "Islam's texts do not welcome every question in every spirit: some questioning is discouraged, and a person caught in whispered doubts is told to stop and seek refuge in God. Teachers should not use these to silence a sincere asker.", "must_keep": true},
+    {"id": "040-q2", "text": "A teacher will not always have the answer, and should say so and go to find out.", "must_keep": true},
+    {"id": "040-q3", "text": "These reports show how the Prophet taught; they do not show that religious teachers today generally teach this way. Many people have met scolding instead.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 50, "why": "the early scholars and saying 'I don't know'"}
+  ],
+  "further_reading": []
+}

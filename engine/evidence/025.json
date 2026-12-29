@@ -1,0 +1,702 @@
+{
+  "id": 25,
+  "question": "Was Islam spread by the sword?",
+  "question_ar": "هل انتشر الإسلام بالسيف؟",
+  "opposing_view": {
+    "claim": "Islam grew through conquest: the Qur'an and hadith command fighting until people submit or convert, apostates were to be killed, and non-Muslims were kept in a lower status until they gave in.",
+    "fair_concern": "No one should have to choose a faith under threat, and the victims of religious coercion should not be explained away.",
+    "cite": [
+      {
+        "en": "Quran 9:5",
+        "ar": "التوبة: 5"
+      },
+      {
+        "en": "Quran 9:29",
+        "ar": "التوبة: 29"
+      },
+      {
+        "en": "Sahih al-Bukhari 25",
+        "ar": "صحيح البخاري 25",
+        "url": "https://sunnah.com/bukhari:25",
+        "source": "bukhari-sahih"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "025-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an rules out compulsion in religion; Ibn Abbas reports the verse was revealed when Ansar wanted to stop their children, raised as Jews, from leaving with a Jewish tribe.",
+      "quote": "There is no compulsion in religion. The right path has become distinct from the wrong.",
+      "quote_ar": "لا إكراه في الدين قد تبين الرشد من الغي",
+      "cite": [
+        {
+          "en": "Quran 2:256",
+          "ar": "البقرة: 256"
+        },
+        {
+          "en": "Sunan Abi Dawud 2682",
+          "ar": "سنن أبي داود 2682",
+          "url": "https://sunnah.com/abudawud:2682",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "The report is graded sahih by al-Albani.",
+      "checked": "lookup.py, quran 2:256 and abudawud:2682"
+    },
+    {
+      "id": "025-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Belief and disbelief are left to the hearer's choice.",
+      "quote": "Say: The truth is from your Lord. So whoever wills, let him believe, and whoever wills, let him disbelieve.",
+      "quote_ar": "وقل الحق من ربكم فمن شاء فليؤمن ومن شاء فليكفر",
+      "cite": [
+        {
+          "en": "Quran 18:29",
+          "ar": "الكهف: 29"
+        }
+      ],
+      "note": "The verse goes on to warn wrongdoers of the Fire: the choice is free from human force, not free of consequence before God.",
+      "checked": "lookup.py, quran 18:29"
+    },
+    {
+      "id": "025-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Faith sits in the heart: one forced to renounce it while his heart stays secure is excused, so words taken under threat do not settle what a person believes.",
+      "cite": [
+        {
+          "en": "Quran 16:106",
+          "ar": "النحل: 106"
+        }
+      ],
+      "note": "The original says a declaration made under threat is worth nothing before God. The verse is about Muslims forced to deny faith; applying it to forced conversion is an inference.",
+      "checked": "lookup.py, quran 16:106"
+    },
+    {
+      "id": "025-e4",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In the Malay world (Indonesia, Malaysia), and much of East and West Africa and the Central Asian steppe, Islam spread largely through traders and teachers, not a foreign Muslim army.",
+      "cite": [
+        {
+          "en": "Thomas Arnold, The Preaching of Islam",
+          "ar": "توماس أرنولد، الدعوة إلى الإسلام",
+          "url": "https://gutenberg.org/ebooks/66960",
+          "source": "arnold-preaching"
+        }
+      ],
+      "note": "Indonesia has the largest Muslim population. Do not say no Muslim ever fought there: the local sultanate of Demak warred on Hindu-Buddhist Javanese rulers until 1527. For Central Asia keep to the steppe peoples: Arnold records force used in Bukhara under the early conquests.",
+      "checked": "https://gutenberg.org/cache/epub/66960/pg66960-images.html (introduction); https://en.wikipedia.org/wiki/Demak%E2%80%93Majapahit_conflicts"
+    },
+    {
+      "id": "025-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "India was long ruled by Muslim dynasties yet stayed mostly Hindu; Arnold holds that most converts there came freely, while stating that some rulers did force conversions.",
+      "quote": "by far the majority of them entered the pale of Islam of their own free will",
+      "cite": [
+        {
+          "en": "Thomas Arnold, The Preaching of Islam, ch. 9",
+          "ar": "توماس أرنولد، الدعوة إلى الإسلام، الفصل التاسع",
+          "url": "https://gutenberg.org/ebooks/66960",
+          "source": "arnold-preaching"
+        }
+      ],
+      "note": "Arnold adds that Islam's greatest and most lasting missionary gains came where its political power was weakest, as in Southern India and Eastern Bengal.",
+      "checked": "https://gutenberg.org/cache/epub/66960/pg66960-images.html (chapter 9)"
+    },
+    {
+      "id": "025-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In the conquered Middle East, non-Muslims remained the overwhelming majority for centuries, and conversion was gradual; ancient Christian communities survive in Egypt, Syria, Iraq and Lebanon.",
+      "cite": [
+        {
+          "en": "Christian Sahner, Christian Martyrs under Islam, introduction",
+          "ar": "كريستيان ساهنر، Christian Martyrs under Islam، المقدمة",
+          "url": "https://assets.press.princeton.edu/chapters/i13281.pdf"
+        }
+      ],
+      "note": "Slow conversion shows there was no general forced conversion. It does not show there was no social or fiscal pressure.",
+      "checked": "https://assets.press.princeton.edu/chapters/i13281.pdf"
+    },
+    {
+      "id": "025-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Mongols who destroyed Baghdad in 1258 and killed the caliph later adopted Islam, a conquering people taking the religion of the conquered; Ghazan, ruler of Persia, converted in 1295.",
+      "cite": [
+        {
+          "en": "Thomas Arnold, The Preaching of Islam, ch. 8",
+          "ar": "توماس أرنولد، الدعوة إلى الإسلام، الفصل الثامن",
+          "url": "https://gutenberg.org/ebooks/66960",
+          "source": "arnold-preaching"
+        }
+      ],
+      "note": "Central Asia took longer than 'a few decades'. After Ghazan's conversion his general's followers persecuted Buddhists and attacked churches, so do not present the sequel as peaceful.",
+      "checked": "https://en.wikipedia.org/wiki/Ghazan; https://gutenberg.org/cache/epub/66960/pg66960-images.html (chapter 8)"
+    },
+    {
+      "id": "025-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The orientalist De Lacy O'Leary called the sword legend a myth.",
+      "quote": "History makes it clear, however, that the legend of fanatical Muslims sweeping through the world and forcing Islam at the point of the sword upon conquered races is one of the most fantastically absurd myths that historians have ever repeated.",
+      "quote_ar": "التاريخ يبيّن بوضوح أن أسطورة المسلمين المتعصبين الذين اجتاحوا العالَم وفرضوا الإسلام بحدّ السيف على الشعوب المغلوبة هي من أسخف الخرافات التي ردّدها المؤرخون.",
+      "cite": [
+        {
+          "en": "De Lacy O'Leary, Islam at the Cross Roads (1923)",
+          "ar": "دي لاسي أوليري، الإسلام في مفترق الطرق (1923)",
+          "source": "oleary-crossroads"
+        }
+      ],
+      "note": "A 1923 judgement in sweeping language; it supports the case but should not carry it."
+    },
+    {
+      "id": "025-e9",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Gandhi, after reading about the Prophet's life, concluded that character, not the sword, won Islam its place.",
+      "quote": "I became more than ever convinced that it was not the sword that won a place for Islam in those days in the scheme of life. It was the rigid simplicity, the utter self-effacement of the Prophet, the scrupulous regard for his pledges.",
+      "quote_ar": "ازددت يقينًا بأن السيف لم يكن هو الذي كسب للإسلام مكانته في تلك الأيام. كانت البساطة الصارمة، وإنكار النبي لذاته إنكارًا تامًّا، ووفاؤه الدقيق بعهوده.",
+      "cite": [
+        {
+          "en": "Gandhi, Young India (1924)",
+          "ar": "غاندي، مجلة «يونغ إنديا» (1924)",
+          "url": "https://en.wikiquote.org/wiki/Mahatma_Gandhi",
+          "source": "gandhi-young-india"
+        }
+      ],
+      "note": "An admirer's impression, not historical research. The original sentence continues beyond the last words quoted.",
+      "checked": "https://en.wikiquote.org/wiki/Mahatma_Gandhi (Young India, 23 September 1924)"
+    },
+    {
+      "id": "025-e10",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Under Muslim rule Jews and Christians as a rule kept their religions, houses of worship and own courts, in return for the jizya and a subordinate status.",
+      "cite": [
+        {
+          "en": "Quran 9:29",
+          "ar": "التوبة: 29"
+        }
+      ],
+      "note": "The original gives no source for the historical practice.",
+      "checked": "lookup.py, quran 9:29"
+    },
+    {
+      "id": "025-e11",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Islam continues to grow in Europe and the Americas, where Muslims hold no power.",
+      "cite": [
+        {
+          "en": "Pew Research Center, Europe's Growing Muslim Population (2017)",
+          "ar": "مركز بيو للأبحاث، نمو المسلمين في أوروبا (2017)",
+          "url": "https://www.pewresearch.org/religion/2017/11/29/europes-growing-muslim-population/"
+        }
+      ],
+      "note": "Weak as proof of persuasion: Pew found European growth in 2010–2016 came from migration and births, with slightly more people leaving Islam than joining it. Leave it out.",
+      "checked": "https://www.pewresearch.org/religion/2017/11/29/europes-growing-muslim-population/"
+    },
+    {
+      "id": "025-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In Arabia Islam also spread without fighting: it took root in Medina through teaching before the Prophet arrived, and al-Zuhri held that the two years of the Hudaybiyya truce brought in as many people as all the years before, or more.",
+      "quote_ar": "ولقد دخل في تينك السنتين مثل من كان في الإسلام قبل ذلك أو أكثر",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3925",
+          "ar": "صحيح البخاري 3925",
+          "url": "https://sunnah.com/bukhari:3925",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, vol. 1, p. 441, and vol. 2, p. 322",
+          "ar": "ابن هشام، السيرة النبوية، ج1 ص441، وج2 ص322",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "Bukhari 3925: Mus'ab ibn 'Umayr and Ibn Umm Maktum were the first to reach Medina and were teaching the Qur'an to people. Ibn Ishaq counts 73 men and two women from Medina at the second pledge of Aqaba, before the migration. English sense of the Arabic: in those two years as many entered Islam as were in it before, or more. Al-Zuhri was a scholar of the generation after the Companions, not an eyewitness. Ibn Hisham supports him with the army's size: 1,400 at Hudaybiyya and 10,000 at the conquest of Mecca two years later (an army is not a census of converts).",
+      "checked": "lookup.py, bukhari:3925; https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.Shamela0023833-ara1.completed"
+    },
+    {
+      "id": "025-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Victory and war did count in Arabia: many tribes held back until Mecca fell and then hurried to accept Islam, and after the Prophet's death Abu Bakr fought Arabs who had broken away or withheld the zakah.",
+      "quote": "the 'Arabs (other than Quraish) delayed their conversion to Islam till the Conquest (of Mecca).",
+      "quote_ar": "وَكَانَتِ الْعَرَبُ تَلَوَّمُ بِإِسْلاَمِهِمِ الْفَتْحَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4302",
+          "ar": "صحيح البخاري 4302",
+          "url": "https://sunnah.com/bukhari:4302",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1399",
+          "ar": "صحيح البخاري 1399",
+          "url": "https://sunnah.com/bukhari:1399",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "In 4302 the tribes are reported as saying that if he overcame his own people he was a true prophet: success persuaded them, which is more than argument alone and is not the same as being forced.",
+      "checked": "lookup.py, bukhari:4302 and bukhari:1399"
+    },
+    {
+      "id": "025-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Ibn Ishaq records that Khalid was sent to the Banu al-Harith of Najran to invite them to Islam for three days and fight them if they refused; they accepted without fighting, and the Prophet later told their delegation that had they not, he would have thrown their heads beneath their feet.",
+      "quote_ar": "لو أن خالدا لم يكتب إلي أنكم أسلمتم ولم تقاتلوا، لألقيت رءوسكم تحت أقدامكم",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, vol. 2, pp. 592–594",
+          "ar": "ابن هشام، السيرة النبوية، ج2 ص592-594",
+          "source": "ibn-hisham-sira"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 158–159",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 158–159",
+          "source": "spencer-truth"
+        }
+      ],
+      "note": "The critic has the report right. Ibn Ishaq dates the mission to the tenth year after the migration and gives no chain for it. The account offers these people no jizya option. In the same scene their spokesman answers that they thank neither him nor Khalid but God, and the Prophet says they have spoken truly.",
+      "checked": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.Shamela0023833-ara1.completed"
+    },
+    {
+      "id": "025-e15",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The same biography's letters to Yemen say a Jew or Christian who keeps his religion is not to be turned from it and owes jizya, and sound reports show jizya offered to polytheists and taken from the Magians.",
+      "quote_ar": "ومن كان على يهوديته أو نصرانيته فإنه لا يرد عنها، وعليه الجزية",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, vol. 2, pp. 588–589 and 596",
+          "ar": "ابن هشام، السيرة النبوية، ج2 ص588-589 و596",
+          "source": "ibn-hisham-sira"
+        },
+        {
+          "en": "Sunan Abi Dawud 2612 (also in Sahih Muslim 1731)",
+          "ar": "سنن أبي داود 2612 (وهو في صحيح مسلم 1731)",
+          "url": "https://sunnah.com/abudawud:2612",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 3156–3157",
+          "ar": "صحيح البخاري 3156-3157",
+          "url": "https://sunnah.com/bukhari:3156",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The first letter is the one to the kings of Himyar, which the critic also draws on. The second, on p. 596, is in the instructions sent with 'Amr ibn Hazm to the Banu al-Harith after their delegation left. English sense of the Arabic: whoever remains on his Judaism or Christianity is not to be turned from it, and owes the jizya. The letters also praise fighting the polytheists and treat refusal to pay as enmity. The standing order puts Islam first, then jizya, and fighting if both are refused. Jurists differed over which groups could pay jizya.",
+      "checked": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.Shamela0023833-ara1.completed; lookup.py, abudawud:2612, bukhari:3156, bukhari:3157"
+    },
+    {
+      "id": "025-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Muslim sources do record the Prophet, while the trench was being dug, seeing the cities of Persia and Byzantium and praying at his Companions' request that they be opened to them, and in the same report telling them to leave the Abyssinians and Turks alone while these left them alone.",
+      "quote": "Leave the Ethiopians alone so long as they leave you alone, and leave the Turks alone so long as they leave you alone.",
+      "quote_ar": "دَعُوا الْحَبَشَةَ مَا وَدَعُوكُمْ وَاتْرُكُوا التُّرْكَ مَا تَرَكُوكُمْ",
+      "cite": [
+        {
+          "en": "Sunan al-Nasa'i 3176",
+          "ar": "سنن النسائي 3176",
+          "url": "https://sunnah.com/nasai:3176"
+        },
+        {
+          "en": "Sahih al-Bukhari 3595",
+          "ar": "صحيح البخاري 3595",
+          "url": "https://sunnah.com/bukhari:3595",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Nasa'i 3176 is graded hasan by al-Albani. In it the Companions ask for victory, spoils and the ruin of those lands, and he prays for that. Bukhari 3595 foretells to 'Adi ibn Hatim that the treasures of Khosrow would be opened. Ibn Ishaq's telling of the rock (vol. 2, p. 219) begins 'I was told from Salman', so its chain is broken; do not rest anything on its wording.",
+      "checked": "lookup.py, nasai:3176 and bukhari:3595"
+    },
+    {
+      "id": "025-e17",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Ibn Ishaq tells how young Muslims in Medina, among them the owner's own son, took an elder's wooden idol out by night and threw it into a cesspit until he gave it up and became Muslim, before the Prophet had moved there.",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, vol. 1, pp. 452–453",
+          "ar": "ابن هشام، السيرة النبوية، ج1 ص452-453",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "The elder was 'Amr ibn al-Jamuh of the Banu Salima, and the idol stood in his house. Ibn Ishaq gives no chain and tells the story with approval. It reports no violence against the man and no order from the Prophet; it was still damage to another's object of worship without his consent.",
+      "checked": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.Shamela0023833-ara1.completed"
+    },
+    {
+      "id": "025-e18",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In Iran and North Africa the older faiths faded over centuries rather than at the conquest, though not everywhere without force: Arnold judged that force counted for more than persuasion with the Berbers.",
+      "quote": "the survival of the native Christian Church for more than eight centuries after the Arab conquest is a testimony to the toleration that alone could have rendered such a survival possible",
+      "cite": [
+        {
+          "en": "Thomas Arnold, *The Preaching of Islam*, on North Africa",
+          "ar": "توماس أرنولد، *الدعوة إلى الإسلام*، كلامه عن شمال أفريقيا",
+          "url": "https://gutenberg.org/ebooks/66960",
+          "source": "arnold-preaching"
+        },
+        {
+          "en": "Wikipedia, 'Islamization of Iran' (citing Richard Bulliet)",
+          "ar": "ويكيبيديا الإنجليزية، مادة Islamization of Iran (نقلًا عن ريتشارد بولييت)",
+          "url": "https://en.wikipedia.org/wiki/Islamization_of_Iran"
+        }
+      ],
+      "note": "Iran: Muslims probably became a majority only around the 10th century; Bulliet's curve puts them near 40% in the mid-9th century and near 80% by the end of the 11th; al-Masudi (c. 956) found fire temples in almost all the provinces. Taxes and lower standing also pressed toward conversion, and the Zoroastrian establishment was soon marginal. North Africa: Arnold's words on the Berbers are 'force seems to have had more influence than persuasion in their conversion'; the native church did eventually disappear, and the Almohads forced conversions. Arnold wrote long ago and is generous in his judgement of toleration.",
+      "checked": "https://gutenberg.org/cache/epub/66960/pg66960-images.html (on North Africa and Africa); https://en.wikipedia.org/wiki/Islamization_of_Iran"
+    },
+    {
+      "id": "025-e19",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Buddhism was already declining in India before the Muslim conquests and lived on for generations under Muslim rule in parts of Afghanistan, yet Muslim forces did destroy great monasteries in India.",
+      "cite": [
+        {
+          "en": "Wikipedia, 'Decline of Buddhism in the Indian subcontinent'",
+          "ar": "ويكيبيديا الإنجليزية، مادة Decline of Buddhism in the Indian subcontinent",
+          "url": "https://en.wikipedia.org/wiki/Decline_of_Buddhism_in_the_Indian_subcontinent"
+        },
+        {
+          "en": "Wikipedia, 'Buddhism in Afghanistan' (citing Johan Elverskog)",
+          "ar": "ويكيبيديا الإنجليزية، مادة Buddhism in Afghanistan (نقلًا عن يوهان إلفرسكوغ)",
+          "url": "https://en.wikipedia.org/wiki/Buddhism_in_Afghanistan"
+        }
+      ],
+      "note": "Bakhtiyar Khalji destroyed the Nalanda and Vikramashila monasteries; one scholar, Giovanni Verardi, disputes how much was Muslim destruction. In Afghanistan the Nava Vihara monastery came under Muslim rule in 663 and worked for at least another century, Buddhists having protected (dhimmi) status; most of the population was Muslim by the early 11th century. In the conquest of Sind there was killing and destruction, and Hindus and Buddhists were afterwards treated as protected people (answer 167).",
+      "checked": "https://en.wikipedia.org/wiki/Decline_of_Buddhism_in_the_Indian_subcontinent; https://en.wikipedia.org/wiki/Buddhism_in_Afghanistan"
+    },
+    {
+      "id": "025-e20",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The sword verse leaves the polytheists it concerns a different way out from 9:29: they are let go if they repent, establish prayer and give zakah, and jizya is not named.",
+      "quote": "But if they should repent, establish prayer, and give zakāh, let them [go] on their way.",
+      "quote_ar": "فإن تابوا وأقاموا الصلاة وآتوا الزكاة فخلوا سبيلهم",
+      "cite": [
+        {
+          "en": "Quran 9:5",
+          "ar": "التوبة: 5"
+        }
+      ],
+      "note": "In plain words this exit is becoming Muslim. The same passage excepts those who kept their treaties (9:4) and grants asylum to one who asks (9:6).",
+      "checked": "lookup.py, quran 9:5"
+    }
+  ],
+  "objections": [
+    {
+      "id": "025-o1",
+      "objection": "The 'sword verse' and the jizya verse cancelled 'no compulsion'.",
+      "answer": "9:5 sits in a passage about polytheists who broke treaties: it excepts those who kept them (9:4), grants asylum (9:6) and cites who attacked first (9:13). 9:29 ends in jizya, not conversion. 9:5 ends differently: the polytheists it concerns are let go if they repent, pray and give zakah, so for them jizya is not the way out. Al-Tabari rejects the claim that 2:256 is abrogated, but reads it as covering those from whom jizya may be taken. 60:8 allows kindness and justice to those who do not fight Muslims over religion.",
+      "evidence": [
+        "025-e1",
+        "025-e10",
+        "025-e20"
+      ],
+      "cite": [
+        {
+          "en": "Quran 9:4, 9:6 and 9:13",
+          "ar": "التوبة: 4 و6 و13"
+        },
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 2:256",
+          "ar": "الطبري، جامع البيان، تفسير البقرة: 256",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:256",
+          "source": "tabari-tafsir"
+        }
+      ]
+    },
+    {
+      "id": "025-o2",
+      "objection": "The Prophet said he was ordered to fight people until they testify that there is no god but God.",
+      "answer": "The report is authentic but cannot mean all people without exception: 9:29 and the Prophet's standing instruction to commanders allow enemies to refuse Islam, pay jizya and be left alone. Jurists differed over which groups could do so.",
+      "evidence": [
+        "025-e10"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 25",
+          "ar": "صحيح البخاري 25",
+          "url": "https://sunnah.com/bukhari:25",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2612",
+          "ar": "سنن أبي داود 2612",
+          "url": "https://sunnah.com/abudawud:2612",
+          "source": "abu-dawud-sunan"
+        }
+      ]
+    },
+    {
+      "id": "025-o3",
+      "objection": "If faith is free, why did classical law punish apostasy with death?",
+      "answer": "It did, on the strength of hadith, and this must be said plainly. Some modern scholars, such as Mohammad Hashim Kamali and Taha Jabir al-Alwani, argue that change of belief alone carries no worldly penalty; others keep the classical rule. This concerns leaving Islam, not forcing outsiders into it, but it does limit religious freedom.",
+      "evidence": [
+        "025-e1"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3017",
+          "ar": "صحيح البخاري 3017",
+          "url": "https://sunnah.com/bukhari:3017",
+          "source": "bukhari-sahih"
+        }
+      ]
+    },
+    {
+      "id": "025-o4",
+      "objection": "Thirteen years of preaching in Mecca won only a small band. Success came when Muhammad had fighters in Medina; then all Arabia submitted, some under direct threat, such as the tribe told their heads would have been thrown beneath their feet.",
+      "answer": "Part of this is right. The Meccan community was small, and power mattered: many tribes waited to see who would prevail, Khalid went to the Banu al-Harith with an invitation backed by war, the Prophet's words about their heads are in Ibn Ishaq, and after his death tribes that broke away were fought. It does not follow that persuasion had failed until force arrived. Medina's Muslims came by teaching before any battle, and al-Zuhri held that the years of truce brought in more than all the years before. A count of expeditions is not a count of forced converts: Ibn Ishaq lists 27 campaigns led by the Prophet, with fighting in nine, and 38 other expeditions, and no list shows how each new Muslim was won. The figure of about 150 in Mecca comes with no source. The 'victorious through terror' report is taken up in answer 164.",
+      "evidence": [
+        "025-e12",
+        "025-e13",
+        "025-e14",
+        "025-e15"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Violent Jihad”",
+          "ar": "موقع cspii.org، صفحة “Violent Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/violent-jihad/",
+          "source": "cspii"
+        },
+        {
+          "en": "cspii.org, “Mohammed”",
+          "ar": "موقع cspii.org، صفحة “Mohammed”",
+          "url": "https://www.cspii.org/learn-political-islam/articles/mohammed/",
+          "source": "cspii"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 158–159",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 158–159",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, vol. 2, pp. 608–609",
+          "ar": "ابن هشام، السيرة النبوية، ج2 ص608-609",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "allegations": [
+        "025-a1",
+        "025-a2"
+      ]
+    },
+    {
+      "id": "025-o5",
+      "objection": "Only Jews and Christians could survive under Muslim rule, as inferiors. Everyone else had to convert or die, and that is how Buddhism was wiped out from Central Asia to India.",
+      "answer": "The rule was not 'Jews and Christians or death'. The Prophet's standing order offered polytheist enemies jizya, he took it from the Magians of Hajar, and in Sind Hindus and Buddhists became protected people. What is right: protection meant a lower status, and some jurists, al-Tabari among them, held that pagan Arabs could be compelled. Buddhism's end has more than one cause: it was declining in India already and lived on for generations under Muslim rule in parts of Afghanistan, but Muslim forces did destroy great monasteries. The critic's figure of about 10 million Buddhists was not checked here, so it should be neither repeated nor denied.",
+      "evidence": [
+        "025-e15",
+        "025-e19"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Tears of Jihad”",
+          "ar": "موقع cspii.org، صفحة “Tears of Jihad”",
+          "url": "https://www.cspii.org/methodology/statistical-analysis-extra-information/tears-of-jihad/",
+          "source": "cspii"
+        },
+        {
+          "en": "Wikipedia, 'Muhammad ibn al-Qasim' (on Sind)",
+          "ar": "ويكيبيديا الإنجليزية، مادة Muhammad ibn al-Qasim (عن السند)",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_al-Qasim"
+        }
+      ],
+      "allegations": [
+        "025-a3"
+      ]
+    },
+    {
+      "id": "025-o6",
+      "objection": "Empire was the aim from the start: while still besieged in Medina, Muhammad was promising his followers Yemen, Syria, Iraq, Persia and Byzantium.",
+      "answer": "The sources do record such promises, and not only in the broken-chained story of Ibn Ishaq: a report graded hasan has the Prophet shown the cities of Persia and Byzantium and praying, when asked, that they be opened, with their spoils. So the early community did expect to rule those lands, and that should be admitted. A foretelling of dominion is still not an order to make anyone convert, and the same report tells the Muslims to leave the Abyssinians and Turks alone while these leave them alone. Whether each later campaign was defence or expansion is a question about states and wars.",
+      "evidence": [
+        "025-e16",
+        "025-e15"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 124–126",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 124–126",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Quran 24:55",
+          "ar": "النور: 55"
+        }
+      ],
+      "allegations": [
+        "025-a4"
+      ]
+    },
+    {
+      "id": "025-o7",
+      "objection": "Once they had the upper hand in Medina, Muhammad's followers showed no tolerance for other people's worship: they defiled idols and broke in to take ritual objects and throw them into latrines.",
+      "answer": "The story is in Ibn Ishaq and is told with approval. It concerns one elder's idol in his own house, taken by young converts that included his son, before the Prophet arrived; the man was not attacked, and he became Muslim after finding his idol tied to a dead dog in a pit. It is still an act against another's worship without consent, and sits uneasily with the Qur'an's order not to insult what others call upon. Nor should tolerance of idols in Arabia be claimed: when Mecca was taken the Prophet struck down the idols around the Kaaba. The assurances to Jews and Christians are a different matter.",
+      "evidence": [
+        "025-e17",
+        "025-e15"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Hijra—Islamic Political Migration”",
+          "ar": "موقع cspii.org، صفحة “Hijra—Islamic Political Migration”",
+          "url": "https://www.cspii.org/methodology/research-reports/hijra-islamic-political-migration/",
+          "source": "cspii"
+        },
+        {
+          "en": "Quran 6:108",
+          "ar": "الأنعام: 108"
+        },
+        {
+          "en": "Sahih al-Bukhari 4287",
+          "ar": "صحيح البخاري 4287",
+          "url": "https://sunnah.com/bukhari:4287",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "025-a5"
+      ]
+    },
+    {
+      "id": "025-o8",
+      "objection": "Whatever the verses say, Sharia and jihad together, and long domination, wiped out what was there before: Christianity in North Africa, Buddhism in Afghanistan, Hinduism in Pakistan, Zoroastrianism in Iran.",
+      "answer": "These faiths did shrink, some to nothing, and Muslim rule was part of the reason: jizya, lower standing and the advantages of belonging to the rulers' religion pushed one way for centuries, and in places force did too. But a slow drift over centuries differs from conversion at sword point, and each case has its own course. Iran probably had no Muslim majority for some three centuries; North Africa's native church outlasted the conquest by centuries. In what is now Pakistan, Hindus were already a minority before the sharp fall in their share, from 14.6% of West Pakistan in 1941 to 1.58% in 1951, which came with the flight and killing of Partition.",
+      "evidence": [
+        "025-e18",
+        "025-e19",
+        "025-e10"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “How the Media Defends Sharia: From Doctrine to Personal Stories”",
+          "ar": "موقع cspii.org، صفحة “How the Media Defends Sharia: From Doctrine to Personal Stories”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/how-the-media-defends-sharia-from-doctrine-to-personal-stories/",
+          "source": "cspii"
+        },
+        {
+          "en": "cspii.org, “Female Genital Mutilation in Islamic Doctrine”",
+          "ar": "موقع cspii.org، صفحة “Female Genital Mutilation in Islamic Doctrine”",
+          "url": "https://www.cspii.org/methodology/fgm-female-genital-mutilation/female-genital-mutilation-in-islamic-doctrine/",
+          "source": "cspii"
+        },
+        {
+          "en": "Wikipedia, 'Hinduism in Pakistan' (1941 and 1951 censuses)",
+          "ar": "ويكيبيديا الإنجليزية، مادة Hinduism in Pakistan (تعدادا 1941 و1951)",
+          "url": "https://en.wikipedia.org/wiki/Hinduism_in_Pakistan"
+        }
+      ],
+      "allegations": [
+        "025-a6",
+        "025-a7"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "025-q1",
+      "text": "Muslim states did fight wars and expand, as empires of that age did, and Muslim rulers were not always just. A border moving is not the same as a heart converting.",
+      "must_keep": true
+    },
+    {
+      "id": "025-q2",
+      "text": "Forced conversions did happen, for example of Jews and Christians under the early Almohads and of Christian boys taken in the Ottoman devshirme; Arnold records that some Indian rulers forced conversions too. The claim is that this was not how Islam mainly spread.",
+      "must_keep": true
+    },
+    {
+      "id": "025-q3",
+      "text": "Protected non-Muslims were not equals: they paid the jizya and held a subordinate status.",
+      "must_keep": true
+    },
+    {
+      "id": "025-q4",
+      "text": "Classical law prescribed death for apostasy; modern scholars disagree about it.",
+      "must_keep": true
+    },
+    {
+      "id": "025-q5",
+      "text": "Not every classical commentator read 'no compulsion' universally: al-Tabari held that pagan Arabs and apostates could be compelled.",
+      "must_keep": true
+    },
+    {
+      "id": "025-q6",
+      "text": "In Arabia power did play a part: many tribes accepted Islam once the Prophet had prevailed, the earliest biography records an invitation backed by a threat of war, and after his death tribes that broke away were fought.",
+      "must_keep": true
+    },
+    {
+      "id": "025-q7",
+      "text": "Idol worship in Arabia was not left alone: the idols around the Kaaba were destroyed when Mecca was taken, and Ibn Ishaq tells with approval of young converts defiling an elder's idol in Medina.",
+      "must_keep": true
+    },
+    {
+      "id": "025-q8",
+      "text": "The sources record the Prophet foretelling that Persian and Byzantine lands would come to his community.",
+      "must_keep": true
+    },
+    {
+      "id": "025-q9",
+      "text": "Beyond Arabia force also touched other faiths: Arnold judged that it counted for more than persuasion with the Berbers, and Muslim forces destroyed great Buddhist monasteries in India.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 26,
+      "why": "jihad and the sword verse"
+    },
+    {
+      "article": 107,
+      "why": "apostasy and 'no compulsion'"
+    },
+    {
+      "article": 136,
+      "why": "the report about fighting until people testify"
+    },
+    {
+      "article": 137,
+      "why": "what jizya and dhimmi status meant"
+    },
+    {
+      "article": 164,
+      "why": "the 'victorious through terror' report"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Thomas Arnold, *The Preaching of Islam*",
+      "ar": "توماس أرنولد، *الدعوة إلى الإسلام*",
+      "url": "https://gutenberg.org/ebooks/66960",
+      "source": "arnold-preaching"
+    },
+    {
+      "en": "De Lacy O'Leary, Islam at the Cross Roads (1923)",
+      "ar": "دي لاسي أوليري، الإسلام في مفترق الطرق (1923)",
+      "source": "oleary-crossroads"
+    },
+    {
+      "en": "Gandhi, Young India (1924)",
+      "ar": "غاندي، مجلة «يونغ إنديا» (1924)",
+      "url": "https://en.wikiquote.org/wiki/Mahatma_Gandhi",
+      "source": "gandhi-young-india"
+    }
+  ]
+}

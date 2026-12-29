@@ -1,0 +1,9 @@
+{
+  "id": 68,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "core: pillar 3, second paragraph", "problem": "'It also says that Pharaoh's people' follows a sentence in which 'it' means the verse 6:28, so for a moment the Pharaoh quotation seems to come from the same verse.", "fix": "Write 'The Qur'an also says that Pharaoh's people'.", "small": true},
+    {"part": "more: 068-o4", "problem": "The last sentence states flatly that 2:62 and 3:113 do not cancel the rule, although this is the mainstream reading (the evidence records that limiting 2:62 to those before the Prophet is an interpretation). The reply also drops the bundle's closing point that God alone knows what reached any particular Jew or Christian.", "fix": "Change the ending to 'do not, on that view, cancel the rule', and if the word limit allows add 'God alone knows what reached any particular person.'", "small": true}
+  ]
+}

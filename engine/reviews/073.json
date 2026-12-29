@@ -1,0 +1,9 @@
+{
+  "id": 73,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 4", "problem": "The heading 'How early readers joined them' also covers al-Shinqiti, whom the evidence presents as the author of a book on verses that seem to conflict, not as an early reader.", "fix": "Retitle it 'How commentators have joined them'.", "small": true},
+    {"part": "inoculation", "problem": "Under a heading about a child who did nothing, 'Even the prick of a thorn wipes away a Muslim's sins' opens a paragraph with no link to what came before, and a critic may answer that a child has no sins to wipe. The closing admission limits the damage.", "fix": "Introduce it as a further point about sufferers in general, for example 'For a Muslim who has sins, hardship can also clear them: any harm, even a thorn, expiates them (Sahih al-Bukhari 5648).'", "small": true}
+  ]
+}

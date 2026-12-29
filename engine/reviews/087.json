@@ -1,0 +1,9 @@
+{
+  "id": 87,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "mirror, third paragraph", "problem": "The page says in its own voice that 'Nobody should be refused a drink while dying, or punished for what he believes', and later reports that water was refused and that leaving Islam played a part. A hostile reader can say the page has granted the charge without saying so.", "fix": "Keep the sentences as the decent instinct behind the charge, not as the page's ruling, for example: 'Behind the charge is a decent conviction: guilt does not remove a person's claim not to be tortured, and nobody should be refused a drink while dying or punished for what he believes.'", "small": true},
+    {"part": "pillar 2, second paragraph", "problem": "087-e4 records Ibn Kathir's 'very strange' without naming the work; the page places it in the *Tafsir* on 5:33. 'Establishes only the eyes' also does not say whose eyes.", "fix": "Cite the whole report to Ibn Hajar, *Fath al-Bari*, on hadith 233, unless the location of Ibn Kathir's remark is confirmed, and write 'establishes only the putting out of the herdsmen's eyes'.", "small": true}
+  ]
+}

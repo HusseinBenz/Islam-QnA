@@ -1,0 +1,239 @@
+{
+  "id": 62,
+  "question": "Does evolution rule out a creator?",
+  "question_ar": "هل تنفي نظرية التطور وجود خالق؟",
+  "opposing_view": {
+    "claim": "Living things developed from one another by natural processes, so no creator is needed to explain their variety or complexity; humans arose the same way, which leaves no place for a specially created Adam.",
+    "fair_concern": "Claims about the natural world should answer to evidence, and faith should not be used to wave away well-supported science.",
+    "cite": [
+      {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 56, 60", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 56, 60 من ملف PDF", "url": "", "source": "surur-atheism"}
+    ],
+    "allegations": ["062-a5"]
+  },
+  "items": [
+    {
+      "id": "062-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Showing how a process works is a different thing from showing that nothing stands behind it, so a biological mechanism does not by itself exclude God.",
+      "quote": "Describing how a process works does not show that nothing stands behind it.",
+      "quote_ar": "وصف كيف تعمل العملية لا يثبت أنه لا شيء وراءها.",
+      "cite": [],
+      "note": "Three questions must be kept apart: the scientific (what happened), the philosophical (does a process exclude God) and the theological (what the Qur'an says about Adam). Same point as answer 61 on laws of nature."
+    },
+    {
+      "id": "062-e2",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Variation and selection take for granted conditions that they do not themselves explain, including the first self-replicating systems.",
+      "quote": "A process of variation and selection presupposes a great deal it does not explain: a universe with stable laws, chemistry capable of life, the first self-replicating systems, and genetic codes that carry information.",
+      "quote_ar": "فعملية التنوع والانتقاء تفترض أمورًا كثيرة لا تفسرها: كونًا ذا قوانين ثابتة، وكيمياء صالحة للحياة، وأول أنظمة ناسخة لنفسها، وشفرات وراثية تحمل معلومات.",
+      "cite": [],
+      "note": "This says what selection does not explain. It does not say science never will explain the origin of life."
+    },
+    {
+      "id": "062-e3",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Biologists support evolution and common ancestry from fossils, comparative anatomy, genetics and observed change in populations; natural selection is systematic even though mutations arise without regard to what an organism needs.",
+      "quote": "Selection is systematic, even though the genetic mutations it acts on arise without regard to what an organism needs.",
+      "quote_ar": "والانتقاء منتظم، وإن كانت الطفرات الوراثية التي يعمل عليها تنشأ دون اعتبار لحاجة الكائن.",
+      "cite": [{"en": "National Academy of Sciences and Institute of Medicine, *Science, Evolution, and Creationism* (2008)", "ar": "الأكاديمية الوطنية للعلوم ومعهد الطب، *العلم والتطور ونظرية الخلق* (2008، بالإنجليزية)", "url": "https://www.nationalacademies.org/read/11876/chapter/1", "source": ""}],
+      "note": "So life's variety is not put down to 'pure chance'. Scientists still debate many details, such as how particular structures evolved and how fast change occurs."
+    },
+    {
+      "id": "062-e4",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Darwin named a test for his theory (a complex organ that could not have formed by many small steps); intelligent-design writers say some systems meet it, most biologists disagree, and complexity alone does not settle the matter.",
+      "quote": "Pointing to complexity alone does not show that a system could not have arisen gradually, so this debate has to be settled by evidence about specific systems.",
+      "quote_ar": "فالإشارة إلى التعقيد وحدها لا تثبت أن النظام لم ينشأ تدريجيًا، ولذا يُحسم هذا الجدل بأدلة عن أنظمة محددة.",
+      "cite": [
+        {"en": "Charles Darwin, *On the Origin of Species* (1859), p. 189", "ar": "تشارلز داروين، *أصل الأنواع* (1859)، ص 189", "url": "https://darwin-online.org.uk/Variorum/1859/1859-189-c-1869.html", "source": ""},
+        {"en": "National Academy of Sciences and Institute of Medicine, *Science, Evolution, and Creationism* (2008)", "ar": "الأكاديمية الوطنية للعلوم ومعهد الطب، *العلم والتطور ونظرية الخلق* (2008، بالإنجليزية)", "url": "https://www.nationalacademies.org/read/11876/chapter/1", "source": ""},
+        {"en": "Michael Behe, *Darwin's Black Box*", "ar": "مايكل بيهي، *صندوق داروين الأسود*", "url": "", "source": ""},
+        {"en": "Jonathan Wells, *Icons of Evolution*", "ar": "جوناثان ويلز، *أيقونات التطور*", "url": "", "source": ""}
+      ]
+    },
+    {
+      "id": "062-e5",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Antony Flew, long a leading atheist who later accepted a Creator, discussed how evolution had been used in arguments for atheism and noted that the history of conflict between churches and scientists had coloured the debate.",
+      "cite": [{"en": "Antony Flew, as discussed in 'Amr Sharif, *Rihlat 'Aql*, 4th ed. (2011), p. 66", "ar": "أنتوني فلو، كما في عمرو شريف، *رحلة عقل*، ط4 (2011)، ص 66", "url": "", "source": ""}],
+      "note": "Second-hand, through Sharif. Flew's change of view is not an argument about biology and should not be used as a pillar."
+    },
+    {
+      "id": "062-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an speaks of God creating in stages and by His decree, so it does not present God as competing with natural processes.",
+      "quote": "in stages",
+      "quote_ar": "أَطْوَارًا … إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ",
+      "cite": [
+        {"en": "Quran 71:14", "ar": "نوح: 14", "url": "", "source": ""},
+        {"en": "Quran 54:49", "ar": "القمر: 49", "url": "", "source": ""}
+      ],
+      "note": "Do not present 71:14 as teaching evolution. The Qur'an elsewhere describes stages in the development of the individual (23:12-14), and these verses are not a statement about descent between species.",
+      "checked": "lookup.py, quran 71:14 54:49 23:12-14"
+    },
+    {
+      "id": "062-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an compares Jesus with Adam; al-Tabari and Ibn Kathir explain that Jesus had a mother and no father while Adam had neither, and most Muslim scholars read the Adam passages as direct creation without biological parents.",
+      "quote": "Indeed, the example of Jesus with God is like that of Adam. He created him from dust; then He said to him, 'Be,' and he was.",
+      "quote_ar": "إِنَّ مَثَلَ عِيسَىٰ عِندَ اللَّهِ كَمَثَلِ آدَمَ ۖ خَلَقَهُ مِن تُرَابٍ ثُمَّ قَالَ لَهُ كُن فَيَكُونُ",
+      "cite": [
+        {"en": "Quran 3:59", "ar": "آل عمران: 59", "url": "", "source": ""},
+        {"en": "Al-Tabari, *Jami' al-Bayan*, commentary on 3:59", "ar": "الطبري، *جامع البيان*، تفسير آل عمران 59", "url": "", "source": "tabari-tafsir"},
+        {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 3:59", "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير آل عمران 59", "url": "", "source": "ibn-kathir-tafsir"}
+      ]
+    },
+    {
+      "id": "062-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an describes God forming the first human from clay, proportioning him and breathing into him of His spirit, and calls him the one He created with His hands.",
+      "quote": "the one I created with My hands",
+      "quote_ar": "لِمَا خَلَقْتُ بِيَدَيَّ",
+      "cite": [
+        {"en": "Quran 15:26–29", "ar": "الحجر: 26–29", "url": "", "source": ""},
+        {"en": "Quran 38:71–75", "ar": "ص: 71–75", "url": "", "source": ""}
+      ]
+    },
+    {
+      "id": "062-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says humankind was created from one soul and its mate, and that many men and women spread from the two of them.",
+      "quote": "created you from one soul and created from it its mate and dispersed from both of them many men and women",
+      "quote_ar": "خَلَقَكُم مِّن نَّفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَاءً",
+      "cite": [{"en": "Quran 4:1", "ar": "النساء: 1", "url": "", "source": ""}],
+      "note": "This is why descent from Adam and Eve matters to Muslims. It is a statement of revelation, not a genetic finding.",
+      "checked": "lookup.py, quran 4:1"
+    },
+    {
+      "id": "062-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In the hadith of intercession, people address Adam as the father of humankind, whom God created with His hand and into whom He breathed of His spirit.",
+      "quote": "You are the father of all mankind, and Allah created you with His Own Hands",
+      "quote_ar": "أَنْتَ أَبُو الْبَشَرِ، خَلَقَكَ اللَّهُ بِيَدِهِ وَنَفَخَ فِيكَ مِنْ رُوحِهِ",
+      "cite": [{"en": "Sahih al-Bukhari 3340", "ar": "صحيح البخاري 3340", "url": "", "source": ""}],
+      "checked": "lookup.py, bukhari:3340"
+    },
+    {
+      "id": "062-e11",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Muslims differ: most read the texts as Adam's direct creation; some modern writers accept evolution for other living things while holding to Adam's special creation, and others go further.",
+      "quote": "Some modern Muslim writers accept evolution for other living things while holding to Adam's special creation. Others go further.",
+      "quote_ar": "ويقبل بعض الكتّاب المسلمين المعاصرين التطور في سائر الأحياء مع القول بخلق آدم الخاص، وبعضهم يذهب أبعد من ذلك.",
+      "cite": [],
+      "note": "These are readings of scripture and should be discussed as such; common ancestry is judged by empirical evidence."
+    },
+    {
+      "id": "062-e12",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "The genetic 'Adam' and 'Eve' are the most recent common ancestors in the unbroken male and female lines; they were not the only man and woman alive, were not a couple, and a 2013 study put their dates in overlapping ranges (120,000–156,000 and 99,000–148,000 years ago).",
+      "cite": [{"en": "Stanford Medicine, 'Common genetic ancestors lived during roughly same time period, scientists find' (August 2013)", "ar": "كلية الطب بجامعة ستانفورد، «الأسلاف الوراثيون المشتركون عاشوا في حقبة زمنية متقاربة» (أغسطس 2013، بالإنجليزية)", "url": "https://med.stanford.edu/news/all-news/2013/08/common-genetic-ancestors-lived-during-roughly-same-time-period-scientists-find.html", "source": ""}],
+      "note": "So these findings neither confirm nor identify the Adam and Eve of scripture. Date estimates differ between studies.",
+      "checked": "https://med.stanford.edu/news/all-news/2013/08/common-genetic-ancestors-lived-during-roughly-same-time-period-scientists-find.html"
+    },
+    {
+      "id": "062-e13",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Human and chimpanzee DNA is very similar: the 2005 comparison found the directly comparable stretches about 99 percent identical, with about 35 million single-letter differences and 5 million sites with larger changes.",
+      "cite": [{"en": "Washington University in St. Louis, 'Newly completed chimp genome helps scientists learn more about human DNA' (2005)", "ar": "جامعة واشنطن في سانت لويس، «إتمام جينوم الشمبانزي يساعد العلماء على فهم الحمض النووي البشري» (2005، بالإنجليزية)", "url": "https://source.washu.edu/2005/08/newly-completed-chimp-genome-helps-scientists-learn-more-about-human-dna/", "source": ""}],
+      "note": "Do not dispute the figure or treat the remaining difference as a proof of separate creation.",
+      "checked": "https://source.washu.edu/2005/08/newly-completed-chimp-genome-helps-scientists-learn-more-about-human-dna/"
+    },
+    {
+      "id": "062-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Qur'an human worth comes from God honouring the children of Adam and giving them hearing, sight and understanding, not from being made of different stuff than other creatures.",
+      "quote": "And We have certainly honored the children of Adam",
+      "quote_ar": "وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ",
+      "cite": [
+        {"en": "Quran 17:70", "ar": "الإسراء: 70", "url": "", "source": ""},
+        {"en": "Quran 32:7–9", "ar": "السجدة: 7–9", "url": "", "source": ""}
+      ],
+      "note": "32:7-9 says God began man's creation from clay, made his offspring from a fluid, proportioned him, breathed into him of His spirit and gave hearing, sight and hearts. 24:45 also says every creature was made from water, so sharing material with animals is no embarrassment to the Qur'an.",
+      "checked": "lookup.py, quran 17:70 32:7-9 24:45"
+    },
+    {
+      "id": "062-e15",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A fact about what humans resemble or where their bodies came from is not by itself a verdict on their worth or duties; denying special worth needs a further premise, such as that nature is all there is, which biology does not supply.",
+      "cite": [],
+      "note": "This does not say atheists cannot value human beings or act well."
+    }
+  ],
+  "objections": [
+    {
+      "id": "062-o1",
+      "objection": "Science shows humans descend from earlier animals and share ancestors with apes, so the story of Adam shaped from clay and given life is simply contradicted.",
+      "answer": "Do not hide the tension. Biologists do support common ancestry, including for humans, and the reading most Muslims hold, that Adam was created directly without parents, differs from that. But three things follow separately. The Adam question rests on revelation and is not settled either way by saying a creator exists. Disputing the biology would need biological evidence. And the Qur'an speaks of clay, proportioning and the breathing of spirit, without giving dates or a laboratory account. Some writers, such as Mostafa Mahmoud, read these as successive stages compatible with gradual development; the classical and majority reading is direct creation. Shared anatomy is compatible with one Maker, but similarity alone does not decide between common design and common descent.",
+      "evidence": ["062-e3", "062-e7", "062-e8", "062-e11", "062-e14"],
+      "cite": [{"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 137–139, 146–147", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 137–139, 146–147 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}],
+      "allegations": ["062-a1"]
+    },
+    {
+      "id": "062-o2",
+      "objection": "The genetic 'Adam' and 'Eve' are not your Adam and Eve: many others lived alongside them, and they are dated far apart.",
+      "answer": "This is right about what those names mean in genetics. They mark the most recent ancestors along the all-male and all-female lines, not the first or only humans, and not a couple. They should never be offered as scientific proof of the scriptural Adam and Eve. Their dates depend on the study, and one 2013 study found the ranges overlapping. Nor do they identify or date the Adam of revelation. Belief that humankind descends from Adam and Eve rests on the Qur'an and Sunna.",
+      "evidence": ["062-e12", "062-e9", "062-e10"],
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 302–304", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 302–304 من ملف PDF", "url": "", "source": "surur-atheism"}],
+      "allegations": ["062-a2"]
+    },
+    {
+      "id": "062-o3",
+      "objection": "Humans and chimpanzees share about 98.5 percent of their DNA, which shows common ancestry and leaves no room for a special human creation.",
+      "answer": "The similarity is real and very high, and biologists count the pattern of genetic similarity among living things as evidence for common ancestry. A percentage by itself does not say what a human being is or what is owed to him, and it does not show that no God stands behind the process. Whether Adam in particular was created directly is a claim from revelation, which a genome comparison cannot be presented as confirming.",
+      "evidence": ["062-e13", "062-e3", "062-e1", "062-e15"],
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 115–116", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 115–116 من ملف PDF", "url": "", "source": "surur-atheism"}],
+      "allegations": ["062-a6"]
+    },
+    {
+      "id": "062-o4",
+      "objection": "Humans are one developed animal among others, governed by natural laws and separated only by degree, so special dignity, equal rights and religious duty are leftover metaphysics.",
+      "answer": "That humans share a material nature with animals is not denied: the Qur'an itself speaks of clay and water. The step from there to 'no special worth' is not a finding of biology. It needs the added premise that nature is all there is. On that premise the objector's point has real force, since it is hard to see what would lift one part of nature above the rest; but that difficulty belongs to the premise, not to evolution. The Qur'an grounds human dignity in God's honouring of the children of Adam and in the understanding He gave them.",
+      "evidence": ["062-e14", "062-e15"],
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 346", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 346 من ملف PDF", "url": "", "source": "surur-atheism"},
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 11, 15, 24", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 11, 15, 24 من ملف PDF", "url": "", "source": "surur-atheism"},
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 13–14", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 13–14 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ],
+      "allegations": ["062-a3", "062-a4"]
+    },
+    {
+      "id": "062-o5",
+      "objection": "Life arose from non-living matter through ordinary chemistry, so even its beginning needs no creator.",
+      "answer": "Evolution by selection does not itself explain the first self-replicating systems; it starts from them. A chemical account of that start, if completed, would again describe how something happened, not show that nothing stands behind it. The case for God should therefore not be hung on the hope that the origin of life stays unexplained.",
+      "evidence": ["062-e2", "062-e1"],
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 61–62", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 61–62 من ملف PDF", "url": "", "source": "surur-atheism"}],
+      "allegations": ["062-a7"]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "062-q1", "text": "Biologists support evolution and common ancestry with real evidence, and most reject intelligent design as a scientific alternative. Questioning a scientific claim needs scientific evidence.", "must_keep": true},
+    {"id": "062-q2", "text": "Adam's direct creation is held on the basis of revelation; be honest that it is a matter of revelation, not of biology, and that it differs from the biological account of human ancestry.", "must_keep": true},
+    {"id": "062-q3", "text": "Showing that a natural process does not exclude God does not by itself prove that God exists.", "must_keep": true},
+    {"id": "062-q4", "text": "Muslims differ on how far evolution can be accepted; these are readings of scripture and should be discussed as such.", "must_keep": true},
+    {"id": "062-q5", "text": "The genetic 'Adam' and 'Eve' are not the scriptural couple, and genetic similarity between humans and chimpanzees is very high. Neither fact should be denied or bent.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 61, "why": "laws of nature: describing how does not remove the question of why"},
+    {"article": 122, "why": "claims that science and Islam conflict"}
+  ],
+  "further_reading": [
+    {"en": "Ann Gauger, Douglas Axe and Casey Luskin, *Science and Human Origins*", "ar": "آن غوغر ودوغلاس أكس وكيسي لاسكن، *العلم وأصل الإنسان*", "url": "", "source": ""},
+    {"en": "Hisham 'Azmi, *Al-Tatawwur al-Muwajjah*", "ar": "هشام عزمي، *التطور الموجه*", "url": "", "source": ""}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": 99,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation", "problem": "The objection opens with 'Your permissions look like exceptions', but the response turns straight to Umar and Abu Bakr and does not return to it.", "fix": "Add a sentence: the sermon order and the leave given to 'Abd Allah are permissions, not a general repeal, and how far they reach is where scholars' explanations differ; on each of them, writing with the Prophet's leave did happen. Or remove the opening sentence from the objection.", "small": true},
+    {"part": "inoculation", "problem": "The worry raised is loss as well as invention, but the reply speaks only to care in narration. Al-Zubayr narrating less does not answer the point about loss.", "fix": "Add that the same report commands narration and that al-Khatib's collection shows writing spreading among the Companions and their students (099-e8), and point to article 100, without claiming that nothing was lost.", "small": true},
+    {"part": "inoculation", "problem": "Al-Dhahabi's judgment on the Abu Bakr story is given with no work named.", "fix": "Cite al-Dhahabi, Tadhkirat al-Huffaz, on Abu Bakr, as objection 099-o2 does.", "small": true},
+    {"part": "close", "problem": "'All that he asked' lists passing on and not lying, and leaves out the limit on writing, which is the instruction in question.", "fix": "Write 'the rest of what he asked in the same breath' or similar.", "small": true}
+  ]
+}

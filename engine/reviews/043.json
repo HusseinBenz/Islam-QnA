@@ -1,0 +1,9 @@
+{
+  "id": 43,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier and pillar 3", "problem": "\"Comparing versions cannot verify every report\" refers to a method the page never mentioned. The page also does not say that modern historians still debate how far chains take us back, which is the sharper half of the objection about chains.", "fix": "In pillar 3 add that scholars also compared different versions of the same report (161 characters or fewer is enough), and in the qualifier add that how far chains take us back is still debated among modern historians.", "small": true},
+    {"part": "inoculation response, last sentence", "problem": "\"What can fairly be examined is whether the reasons for taking that first step hold up\" can be read as saying nothing else may be examined.", "fix": "Write \"The honest test is whether the reasons for that first step stand up when examined.\"", "small": true}
+  ]
+}

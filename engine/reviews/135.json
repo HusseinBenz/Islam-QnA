@@ -1,0 +1,11 @@
+{
+  "id": 135,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 135-o5 reply", "problem": "After 'A hadith does say this of a personal resolve' the colon clause reads as if the hadith (135-o5, Bukhari 7146) only covers someone who swore off a good deed. The evidence gives that only as an instance; the hadith speaks of seeing something better.", "fix": "Write 'for example, someone who swore off a good deed should do it anyway'.", "small": true},
+    {"part": "core, pillar 2", "problem": "Abu Sufyan's reservation in 135-e12 is that they did not know what the Prophet would do in the truce. 'What would happen in the truce' blurs that the doubt was about his conduct.", "fix": "Write 'he did not know what the Prophet would do in the truce then running'.", "small": true},
+    {"part": "close", "problem": "Asking that a Muslim's word weigh the same with her 'as with his own family' sits awkwardly beside the husband-and-wife exception the page itself reports.", "fix": "Write 'as with a fellow Muslim'.", "small": true},
+    {"part": "more, 135-o2 reply", "problem": "The charge is about lying, and the reply speaks only of 'ruses'. The core qualifier does admit that al-Nawawi allows outright lying in war, so nothing is hidden.", "fix": "Optionally add that al-Nawawi holds even an outright lie is allowed in war, while al-Tabari did not.", "small": true}
+  ]
+}

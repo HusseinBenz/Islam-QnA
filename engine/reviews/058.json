@@ -1,0 +1,9 @@
+{
+  "id": 58,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 058-o1 reply", "problem": "'Law joined with chance, as in natural selection, has its own answer' can be read as saying that this explanation has already been answered, and it does not say that it is another page or that the question of why the laws hold remains.", "fix": "Write: 'Law joined with chance, as in natural selection, is a separate question, treated [in its own answer](article.html?id=62); why the laws hold remains open to ask.'", "small": true},
+    {"part": "warrant, last paragraph", "problem": "'As for the Creator, see who created God' does not say what objection the link deals with.", "fix": "Write: 'On why the same is not asked of the Creator, see [who created God](article.html?id=60).'", "small": true}
+  ]
+}

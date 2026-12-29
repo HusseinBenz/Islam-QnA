@@ -1,0 +1,11 @@
+{
+  "id": 134,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "warrant, third sentence", "problem": "'Quraysh count as already fighting for what they had done' can be read as Quraysh fighting on behalf of their own deeds, at the point where the argument turns.", "fix": "For example: 'So Quraysh are counted as already at war because of what they had done, not because of anything these caravan men were doing.'", "small": true},
+    {"part": "more, 134-o2 reply", "problem": "The reply answers the charge about gods and ancestors with Quran 6:108 and does not mention that in the report it cites (Musnad Ahmad 7036) Quraysh complain that he reviled their gods and insulted their forefathers (134-e4 and 134-e5 notes).", "fix": "Add that this was Quraysh's own complaint in the same report, and that rejecting and arguing against idols is not the same as insulting them.", "small": true},
+    {"part": "more, 134-o2 reply", "problem": "The circumstances of Sa'd's blow are stated as fact, but 134-e6 is background: the report has no full chain.", "fix": "Write 'In the same passage, idolaters had come upon Muslims at prayer and fought them'.", "small": true},
+    {"part": "inoculation, second response paragraph", "problem": "'Did not know which month the day fell in' does not show why it matters, and it sits under 'That account has limits' although it is not a limit of the account.", "fix": "Say the party did not know whether the day fell in the sacred month of Rajab or in Jumada, and give it as a further report.", "small": true}
+  ]
+}

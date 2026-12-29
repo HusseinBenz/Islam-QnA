@@ -1,0 +1,568 @@
+{
+  "id": 132,
+  "question": "What happened at Khaybar, and was Kinana tortured?",
+  "question_ar": "ماذا جرى في خيبر، وهل عُذّب كنانة؟",
+  "opposing_view": {
+    "claim": "Khaybar was an unprovoked dawn raid on a Jewish farming settlement, mounted for booty: its men were killed, women and children enslaved, its leader Kinana tortured with fire to give up treasure and then beheaded, and the survivors left as tenants until they were expelled.",
+    "fair_concern": "No ruler should torture a prisoner for money or make war for profit, and a defeated people deserve their lives, their families and the terms they were given.",
+    "cite": [
+      {
+        "en": "Robert Spencer, The Truth about Muhammad, pp. 139–142",
+        "ar": "روبرت سبنسر، الحقيقة حول محمد، ص 139–142",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "132-e1",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Ibn Ishaq reports, from a collective chain of early informants, that leaders of the exiled Banu al-Nadir, among them Sallam ibn Abi al-Huqayq, Huyayy ibn Akhtab and Kinana ibn Abi al-Huqayq, went to Mecca, raised the coalition that besieged Medina in the battle of the Trench, and promised to fight beside Quraysh until the Prophet was wiped out.",
+      "quote_ar": "إنا سنكون معكم عليه، حتى نستأصله",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya 2:214",
+          "ar": "ابن هشام، السيرة النبوية 2/214",
+          "url": "",
+          "source": "ibn-hisham-sira"
+        },
+        {
+          "en": "Sahih al-Bukhari 4039",
+          "ar": "صحيح البخاري 4039",
+          "url": "https://sunnah.com/bukhari:4039",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "This is the same biography the critic relies on. Bukhari 4039 adds that Abu Rafi' (Sallam ibn Abi al-Huqayq), in his fortress, used to harm the Prophet and help others against him. The sira writes Kinana here as 'Kinana ibn Abi al-Huqayq'; he is taken to be the Kinana of Khaybar, a member of the same family. Abu Rafi' was dead before the conquest: Bukhari 4039 reports that the Prophet sent men of the Ansar who killed him, and Ibn Ishaq places this after the Trench and Banu Qurayza. Huyayy was also dead before Khaybar (see 132-e7).",
+      "checked": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.Shamela0023833-ara1.completed (vol. 2, p. 214); lookup.py, bukhari:4039"
+    },
+    {
+      "id": "132-e2",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The early biography also reports that a later Khaybar leader, al-Yusayr ibn Rizam, was gathering the Ghatafan tribes to attack the Prophet, and that when the Muslims reached Khaybar, Ghatafan set out to help its Jews and then turned back.",
+      "quote_ar": "وكان من حديث اليسير بن رزام أنه كان بخيبر يجمع غطفان لغزو رسول الله",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya 2:618 and 2:330",
+          "ar": "ابن هشام، السيرة النبوية 2/618 و2/330",
+          "url": "",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "The sira gives no chain for either notice. A Muslim party sent to bring al-Yusayr to Medina ended in a fight on the road in which he was killed with men of his party, which the writer should not present as a peace effort without saying so. Historians differ on the main motive: W. M. Watt (Muhammad at Medina) is summarised as holding that the Nadir leaders' intrigues left the Prophet no choice; L. Veccia Vaglieri is often cited for the view that he also wanted booty to satisfy followers disappointed by the truce of Hudaybiya. Both are known here only through secondary summaries, not from their books.",
+      "checked": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.Shamela0023833-ara1.completed (vol. 2, pp. 329-330 and 618); https://en.wikipedia.org/wiki/Battle_of_Khaybar"
+    },
+    {
+      "id": "132-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Anas reports that the army reached Khaybar at night, the Prophet waited until morning as was his rule, attacked when he heard no call to prayer, and the inhabitants came out with their spades and baskets and recognised him and his army.",
+      "quote": "He used not to attack if he reached the people at night, till the day broke. So, when the day dawned, the Jews came out with their bags and spades.",
+      "quote_ar": "وكان إذا جاء قوما بليل لا يغير عليهم حتى يصبح",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2945",
+          "ar": "صحيح البخاري 2945",
+          "url": "https://sunnah.com/bukhari:2945",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 610",
+          "ar": "صحيح البخاري 610",
+          "url": "https://sunnah.com/bukhari:610",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The attack caught the people going out to work: it was a surprise. The adhan rule in 610 is a restraint (a place where the call to prayer was heard was left alone); it was applied to campaigns already decided on, but the report does not spell out why each target was chosen.",
+      "checked": "lookup.py, bukhari:2945 and bukhari:610"
+    },
+    {
+      "id": "132-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When the Prophet handed Ali the banner at Khaybar, he told him to advance without haste, and on reaching their ground to invite them to Islam first, saying that guiding one man was better than the finest camels.",
+      "quote": "Proceed and do not hurry. When you enter their territory, call them to embrace Islam and inform them of Allah's Rights which they should observe",
+      "quote_ar": "انفذ على رسلك حتى تنزل بساحتهم، ثم ادعهم إلى الإسلام",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4210",
+          "ar": "صحيح البخاري 4210",
+          "url": "https://sunnah.com/bukhari:4210",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "This was said during the siege, after the first morning's attack, so it is not a warning given before the campaign began.",
+      "checked": "lookup.py, bukhari:4210"
+    },
+    {
+      "id": "132-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Bukhari records that the Prophet had Khaybar's fighting men killed and its women and children taken captive, Safiyya among them.",
+      "quote": "The Prophet (ﷺ) had their warriors killed, their offspring and women taken as captives.",
+      "quote_ar": "فقتل النبي صلى الله عليه وسلم المقاتلة، وسبى الذرية",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4200",
+          "ar": "صحيح البخاري 4200",
+          "url": "https://sunnah.com/bukhari:4200",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "An admission that must stand. It is a summary report: other reports show that most of the population stayed on the land as farmers. The captives were held as slaves: Bukhari 371 has Dihya asking for a slave girl from the captives of Khaybar, the war practice of the age.",
+      "checked": "lookup.py, bukhari:4200 and bukhari:371"
+    },
+    {
+      "id": "132-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an, speaking to those who pledged at Hudaybiya, promises them much booty, and an early commentator, Mujahid, took the 'hastened' gain to be the conquest of Khaybar.",
+      "quote": "Allāh has promised you much booty that you will take [in the future] and has hastened for you this [victory] and withheld the hands of people from you",
+      "quote_ar": "وعدكم الله مغانم كثيرة تأخذونها فعجل لكم هذه وكف أيدي الناس عنكم",
+      "cite": [
+        {
+          "en": "Quran 48:19-20",
+          "ar": "الفتح: 19-20"
+        },
+        {
+          "en": "Tafsir Ibn Kathir on 48:20",
+          "ar": "تفسير ابن كثير، الفتح: 20",
+          "url": "https://quran.com/48:20",
+          "source": "ibn-kathir-tafsir"
+        },
+        {
+          "en": "Sahih al-Bukhari 4242",
+          "ar": "صحيح البخاري 4242",
+          "url": "https://sunnah.com/bukhari:4242",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Ibn Abbas is also reported to have read the 'hastened' gain as the truce of Hudaybiya itself. Aisha remembered the conquest in terms of food: now we will eat our fill of dates (Bukhari 4242). Booty was part of the outcome and was promised; the text should not deny this.",
+      "checked": "lookup.py, quran 48:18-21 and bukhari:4242; https://api.quran.com/api/v4/tafsirs/169/by_ayah/48:20"
+    },
+    {
+      "id": "132-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ibn Umar reports that the besieged surrendered on terms: gold, silver and weapons to the Prophet, whatever their camels could carry to them, and nothing to be hidden on pain of losing protection; a bag of Huyayy's jewellery was hidden and then found, and the Prophet killed a son of Abu al-Huqayq and took their women and children captive.",
+      "quote": "on condition that they would not hide and carry away anything. If they did (so), there would be no protection for them and no treaty (with Muslims).",
+      "quote_ar": "على أن لا يكتموا ولا يغيبوا شيئا فإن فعلوا فلا ذمة لهم ولا عهد",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 3006",
+          "ar": "سنن أبي داود 3006",
+          "url": "https://sunnah.com/abudawud:3006",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded hasan in its chain by al-Albani and by Muhammad Muhyi al-Din Abd al-Hamid; Zubair Ali Zai graded it weak. The narrator Hammad ibn Salama voices some doubt about the link to Nafi'. This shorter wording mentions no coercion; the longer one (132-e8) does. The same report says Huyayy had been killed before Khaybar.",
+      "checked": "lookup.py, abudawud:3006"
+    },
+    {
+      "id": "132-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A longer version of the same report says that when Huyayy's uncle claimed the treasure had been spent, the Prophet handed him to al-Zubayr, who 'touched him with punishment', after which the bag was found in a ruin, and that the Prophet had two sons of Abu al-Huqayq put to death, one of them Safiyya's husband.",
+      "quote": "The Prophet handed him to al-Zubayr, who touched him with punishment.",
+      "quote_ar": "فدفعه رسول الله صلى الله عليه وسلم إلى الزبير فمسه بعذاب",
+      "cite": [
+        {
+          "en": "Sahih Ibn Hibban 5199",
+          "ar": "صحيح ابن حبان 5199",
+          "url": "https://dorar.net/h/NIsbWA9e?osoul=1",
+          "source": ""
+        },
+        {
+          "en": "al-Bayhaqi's report, quoted in Ibn Kathir, al-Bidaya wa-l-Nihaya (Khaybar)",
+          "ar": "رواية البيهقي، نقلها ابن كثير في البداية والنهاية (غزوة خيبر)",
+          "url": "https://ar.wikisource.org/wiki/البداية_والنهاية/الجزء_الرابع/فصل_فتح_حصونها_وقسيمة_أرضها",
+          "source": "ibn-kathir-bidaya"
+        },
+        {
+          "en": "Ibn al-Qayyim, al-Turuq al-Hukmiyya (opening section, on Khaybar)",
+          "ar": "ابن القيم، الطرق الحكمية (أوائل الكتاب، قصة خيبر)",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The English quote is our translation. Ibn Hajar (Fath al-Bari 7:548, as recorded by Dorar) says the chain's narrators are trustworthy. Ibn al-Qayyim calls this an authentic precedent and draws from it that a suspect may be punished to make him produce property when the evidence against him is strong. So it cannot be dismissed as a sira legend. It names Huyayy's uncle, not Kinana, mentions no fire and does not say how severe the punishment was.",
+      "checked": "https://dorar.net/h/NIsbWA9e?osoul=1; https://ar.wikisource.org/wiki/البداية_والنهاية/الجزء_الرابع/فصل_فتح_حصونها_وقسيمة_أرضها; https://raw.githubusercontent.com/OpenITI/0775AH/master/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.TuruqHukmiyya/0751IbnQayyimJawziyya.TuruqHukmiyya.Sham19Y0018159-ara1"
+    },
+    {
+      "id": "132-e9",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Ibn Ishaq's story that al-Zubayr struck fire on Kinana's chest until he was nearly dead, and that Muhammad ibn Maslama then beheaded him for his brother Mahmud, is given without any chain.",
+      "quote_ar": "فكان الزبير يقدح بزند في صدره، حتى أشرف على نفسه، ثم دفعه رسول الله صلى الله عليه وسلم إلى محمد بن مسلمة، فضرب عنقه بأخيه محمود بن مسلمة",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya 2:336-337",
+          "ar": "ابن هشام، السيرة النبوية 2/336-337",
+          "url": "",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "Weak as proof of what happened: the passage opens with no informant, unlike reports for which Ibn Ishaq names his sources. It is still the earliest full account, and it says plainly that the Prophet ordered 'torture him until you get what he has'. Do not say Muslim scholars unanimously reject it, or that nothing supports coercion (see 132-e8).",
+      "checked": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.Shamela0023833-ara1.completed (vol. 2, pp. 336-337); https://seekersguidance.org/answers/history-answers/is-the-story-of-kinana-ibn-al-rabi-authentic/"
+    },
+    {
+      "id": "132-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet withdrew an order to burn two men and ruled that only God punishes with fire.",
+      "quote": "it is none but Allah Who punishes with fire",
+      "quote_ar": "وإن النار لا يعذب بها إلا الله",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3016",
+          "ar": "صحيح البخاري 3016",
+          "url": "https://sunnah.com/bukhari:3016",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2675",
+          "ar": "سنن أبي داود 2675",
+          "url": "https://sunnah.com/abudawud:2675",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "This counts against the fire detail in particular. It does not by itself rule out other forms of pressure on a suspect, which jurists dispute.",
+      "checked": "lookup.py, bukhari:3016 and abudawud:2675"
+    },
+    {
+      "id": "132-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "After the conquest the Prophet intended to remove the Jews, but they asked to stay and farm the land for half the produce, and he agreed for as long as the Muslims wished.",
+      "quote": "We shall keep you on these terms as long as we wish.",
+      "quote_ar": "نقركم على ذلك ما شئنا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3152",
+          "ar": "صحيح البخاري 3152",
+          "url": "https://sunnah.com/bukhari:3152",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1551",
+          "ar": "صحيح مسلم 1551",
+          "url": "https://sunnah.com/muslim:1551",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "They remained Jews on their land. The tenure was openly revocable, not permanent.",
+      "checked": "lookup.py, bukhari:3152 and muslim:1551"
+    },
+    {
+      "id": "132-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet's assessor of the Khaybar harvest, Abdullah ibn Rawaha, offered to take on his own estimate and give them half of it, and the people of Khaybar answered that this was the justice by which heaven and earth stand.",
+      "quote": "This is true, and on this (equity) stand the heavens and the earth.",
+      "quote_ar": "هذا الحق وبه تقوم السماء والأرض",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 3410",
+          "ar": "سنن أبي داود 3410",
+          "url": "https://sunnah.com/abudawud:3410",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded hasan sahih by al-Albani and sahih by Shu'ayb al-Arnaut.",
+      "checked": "lookup.py, abudawud:3410"
+    },
+    {
+      "id": "132-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When a Muslim was found murdered in Khaybar during the peace, the Prophet would not convict its Jews without proof, offered them clearance by oath, and paid the blood money himself.",
+      "quote": "So, the Prophet (ﷺ) himself paid the blood money (of `Abdullah).",
+      "quote_ar": "فعقله النبي صلى الله عليه وسلم من عنده",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3173",
+          "ar": "صحيح البخاري 3173",
+          "url": "https://sunnah.com/bukhari:3173",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Shows that defeat did not strip them of legal protection.",
+      "checked": "lookup.py, bukhari:3173"
+    },
+    {
+      "id": "132-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Umar expelled the Jews of Khaybar years later, after his son Abdullah was attacked there at night and his hands and feet dislocated, and he paid them the value of their share in money, camels and goods.",
+      "quote": "`Umar then drove them out and paid them the price of their properties in the form of fruits, money, camel saddles and ropes",
+      "quote_ar": "فأجلاهم عمر وأعطاهم قيمة ما كان لهم من الثمر مالا وإبلا وعروضا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2730",
+          "ar": "صحيح البخاري 2730",
+          "url": "https://sunnah.com/bukhari:2730",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2338",
+          "ar": "صحيح البخاري 2338",
+          "url": "https://sunnah.com/bukhari:2338",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Umar says they were suspected because there was no other enemy there; the report gives no trial. Bukhari 2338 also links the removal to clearing Jews and Christians from the Hijaz.",
+      "checked": "lookup.py, bukhari:2730 and bukhari:2338"
+    },
+    {
+      "id": "132-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "After the conquest a Jewish woman served the Prophet a poisoned sheep; those questioned said they wanted to learn whether he was a liar to be rid of or a prophet whom poison would not harm; he ate of it, was affected, and at first did not have her killed.",
+      "quote": "We wanted to know if you were a liar in which case we would get rid of you, and if you are a prophet then the poison would not harm you",
+      "quote_ar": "أردنا إن كنت كاذبا نستريح، وإن كنت نبيا لم يضرك",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3169",
+          "ar": "صحيح البخاري 3169",
+          "url": "https://sunnah.com/bukhari:3169",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2617",
+          "ar": "صحيح البخاري 2617",
+          "url": "https://sunnah.com/bukhari:2617",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2190",
+          "ar": "صحيح مسلم 2190",
+          "url": "https://sunnah.com/muslim:2190",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "In Muslim 2190 she says she meant to kill him and he answers that God would not give her power to do it; he did not die of it then.",
+      "checked": "lookup.py, bukhari:3169, bukhari:2617 and muslim:2190"
+    },
+    {
+      "id": "132-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In his last illness, years later, the Prophet said he still felt the pain of what he ate at Khaybar, and a Companion, Ibn Mas'ud, held that he therefore died a martyr.",
+      "quote": "O `Aisha! I still feel the pain caused by the food I ate at Khaibar, and at this time, I feel as if my aorta is being cut from that poison",
+      "quote_ar": "ما أزال أجد ألم الطعام الذي أكلت بخيبر، فهذا أوان وجدت انقطاع أبهري من ذلك السم",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4428",
+          "ar": "صحيح البخاري 4428",
+          "url": "https://sunnah.com/bukhari:4428",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Musnad Ahmad 3617",
+          "ar": "مسند أحمد 3617",
+          "url": "",
+          "source": "ahmad-musnad"
+        },
+        {
+          "en": "Sunan Abi Dawud 4512",
+          "ar": "سنن أبي داود 4512",
+          "url": "https://sunnah.com/abudawud:4512",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Bukhari gives 4428 without a full chain (mu'allaq). Musnad Ahmad 3617 (Ibn Mas'ud: God made him a prophet and took him as a martyr) is graded sahih in its chain by Shu'ayb al-Arnaut. Abu Dawud 4512 (hasan sahih per al-Albani) says the woman was executed after the Companion Bishr ibn al-Bara' died of the same meal, which fits the report that she was first spared.",
+      "checked": "lookup.py, bukhari:4428, abudawud:4511 and abudawud:4512; https://dorar.net/dorar_api.json (search for Ibn Mas'ud's words, Musnad Ahmad 3617)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "132-o1",
+      "objection": "Muhammad had Kinana tortured, with fire on his chest, until he was nearly dead, to make him reveal hidden treasure, and then had him beheaded.",
+      "answer": "Part of this has better support than Muslims sometimes admit, and part has very little. The fire on the chest and the name Kinana as the man tortured come from Ibn Ishaq with no chain, and burning was forbidden. The killing itself is reported in Abu Dawud: a son of Abu al-Huqayq was put to death after treasure that the surrender terms forbade hiding was found. But a report with trustworthy narrators says al-Zubayr 'touched' Huyayy's uncle 'with punishment' to make him tell, and Ibn al-Qayyim accepted it and built a ruling on it. The honest statement is that coercion of a man who had broken the terms is reported on reasonable authority; the fire story is not established. Ibn Ishaq also gives a second ground for the execution: retaliation for Mahmud ibn Maslama.",
+      "evidence": [
+        "132-e7",
+        "132-e8",
+        "132-e9",
+        "132-e10"
+      ],
+      "cite": [],
+      "allegations": [
+        "132-a5"
+      ]
+    },
+    {
+      "id": "132-o2",
+      "objection": "Khaybar was unprovoked aggression against a settlement that had done nothing, launched to provide the booty promised to disappointed followers.",
+      "answer": "The early sources show Khaybar as the base of men who had organised the siege of Medina the year before the truce and were still linked with the Ghatafan tribes, which moved to help it when the army arrived. So there was an open state of war and a standing threat. It is also true that the Muslims struck first this time, that the Qur'an had promised spoils and that the spoils were large. Self-protection and gain are not exclusive, and historians weigh them differently.",
+      "evidence": [
+        "132-e1",
+        "132-e2",
+        "132-e6"
+      ],
+      "cite": [],
+      "allegations": [
+        "132-a3"
+      ]
+    },
+    {
+      "id": "132-o3",
+      "objection": "The Prophet attacked people without warning at dawn, striking any town where the call to prayer was not heard, so merely not being Muslim made a place a target.",
+      "answer": "The attack on Khaybar was a surprise: the inhabitants were going out to their fields. The adhan rule limited attack, sparing places where the call was heard; it was not the ground of war, and the Qur'an orders just and kind dealing with non-Muslims who have not fought or expelled Muslims. Khaybar was a party to the war, not merely non-Muslim. Ali was told to invite them before fighting on. Classical jurists did allow raids without fresh notice on enemies already reached by the message: Ibn Umar reports one on Banu al-Mustaliq (Sahih Muslim 1730).",
+      "evidence": [
+        "132-e1",
+        "132-e3",
+        "132-e4"
+      ],
+      "cite": [
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        },
+        {
+          "en": "Sahih Muslim 1730",
+          "ar": "صحيح مسلم 1730",
+          "url": "https://sunnah.com/muslim:1730",
+          "source": "muslim-sahih"
+        }
+      ],
+      "allegations": [
+        "132-a4"
+      ]
+    },
+    {
+      "id": "132-o4",
+      "objection": "The defeated Jews lost all secure rights: they gave up their gold and silver, stayed only at Muslim pleasure for half their harvest, saw their women enslaved, and were later expelled.",
+      "answer": "All four facts are reported. Fighting men were killed and women and children taken captive, as was the war practice of the age; the tenure was revocable; Umar removed them. The reports also show what the summary leaves out: the removal first intended was replaced, at their request, by a half-share tenancy; they kept their religion; their crop was assessed in a way they themselves called just; a murder among them was not pinned on them without proof; and Umar gave a stated cause and paid them for their share.",
+      "evidence": [
+        "132-e5",
+        "132-e7",
+        "132-e11",
+        "132-e12",
+        "132-e13",
+        "132-e14"
+      ],
+      "cite": [],
+      "allegations": [
+        "132-a2"
+      ]
+    },
+    {
+      "id": "132-o5",
+      "objection": "Muhammad was poisoned by a woman of Khaybar and felt it until he died; why would God not protect His prophet?",
+      "answer": "The poisoning and its lasting effect are authentically reported, and a Companion counted the death as martyrdom. The Muslim reading is that God's protection (Qur'an 5:67) secured the delivery of the message, not freedom from pain or death: the Qur'an already says Muhammad may die or be killed like messengers before him. He survived the meal by years, and died after his mission was complete. The reports of sparing and of executing the woman can be joined: spared for her act against him, executed when Bishr ibn al-Bara' died of it.",
+      "evidence": [
+        "132-e15",
+        "132-e16"
+      ],
+      "cite": [
+        {
+          "en": "Quran 5:67",
+          "ar": "المائدة: 67"
+        },
+        {
+          "en": "Quran 3:144",
+          "ar": "آل عمران: 144"
+        }
+      ],
+      "allegations": [
+        "132-a1"
+      ]
+    },
+    {
+      "id": "132-o6",
+      "objection": "The Prophet told Ali to fight the people of Khaybar until they declared the Muslim creed, so this was a war to force conversion.",
+      "answer": "A report in Sahih Muslim does give those words. What followed was not forced conversion: the war ended in surrender terms, and the people stayed on their land as Jews, paying half the produce. In the parallel report in Bukhari the instruction is to invite them, with no haste.",
+      "evidence": [
+        "132-e4",
+        "132-e11"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 2405",
+          "ar": "صحيح مسلم 2405",
+          "url": "https://sunnah.com/muslim:2405",
+          "source": "muslim-sahih"
+        }
+      ],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "132-q1",
+      "text": "The Muslims took the military initiative: they marched on Khaybar and attacked at daybreak people who were going out to work.",
+      "must_keep": true
+    },
+    {
+      "id": "132-q2",
+      "text": "Fighting men were killed and women and children were taken captive.",
+      "must_keep": true
+    },
+    {
+      "id": "132-q3",
+      "text": "It cannot be said that no one was coerced: a report whose narrators Ibn Hajar calls trustworthy says al-Zubayr punished a man to make him reveal the treasure, and Ibn al-Qayyim treated it as a valid precedent. The fire-on-the-chest story about Kinana, however, has no chain.",
+      "must_keep": true
+    },
+    {
+      "id": "132-q4",
+      "text": "The conquest brought large spoils, which the Qur'an had spoken of; material gain was part of the event.",
+      "must_keep": true
+    },
+    {
+      "id": "132-q5",
+      "text": "The surviving community's tenure was revocable at Muslim discretion, and it was later expelled by Umar.",
+      "must_keep": true
+    },
+    {
+      "id": "132-q6",
+      "text": "The Prophet himself linked the pain of his last illness to the poison, and some early Muslims held he died of it; to say simply that he died a natural death leaves this out.",
+      "must_keep": true
+    },
+    {
+      "id": "132-q7",
+      "text": "The sources differ on who was executed and why: a son of Abu al-Huqayq for breaking the terms, two sons in the longer version, or Kinana in retaliation for Mahmud ibn Maslama in Ibn Ishaq.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 133,
+      "why": "why the Banu al-Nadir, whose leaders were at Khaybar, had been expelled from Medina"
+    },
+    {
+      "article": 85,
+      "why": "Safiyya, taken captive at Khaybar, and her marriage to the Prophet"
+    },
+    {
+      "article": 84,
+      "why": "what followed the siege of the Trench for the Banu Qurayza"
+    },
+    {
+      "article": 76,
+      "why": "the Prophet's death"
+    },
+    {
+      "article": 92,
+      "why": "the limits Islamic law places on fighting"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Hisham, al-Sira al-Nabawiyya, the Khaybar chapters",
+      "ar": "ابن هشام، السيرة النبوية، أخبار خيبر",
+      "url": "",
+      "source": "ibn-hisham-sira"
+    },
+    {
+      "en": "W. Montgomery Watt, Muhammad at Medina (1956)",
+      "ar": "مونتغمري وات، محمد في المدينة (1956)",
+      "url": "",
+      "source": ""
+    }
+  ]
+}

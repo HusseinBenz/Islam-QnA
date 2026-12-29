@@ -1,0 +1,9 @@
+{
+  "id": 129,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, first paragraph", "problem": "The only sighting account quoted from the commentaries is al-Tabari's, with its 'as has been mentioned'. The Jalalayn, named further up as reading love, also say that his eye fell on her and love entered his heart, with no such hedge in the evidence (129-e9). A reader who opens them may feel the hedge was chosen and the flat statement left out.", "fix": "Add one sentence: the Jalalayn state the glimpse outright, that some time after the wedding his eye fell on her and love for her entered his heart.", "small": true},
+    {"part": "qualifier, last sentence", "problem": "'Since the rule served the Prophet's own household' is unclear. The evidence says the marriage followed from the rule and served his household (129-o4).", "fix": "Write 'since the marriage that followed the rule served the Prophet's own household'.", "small": true}
+  ]
+}

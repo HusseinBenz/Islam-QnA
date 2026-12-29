@@ -1,0 +1,11 @@
+{
+  "id": 76,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation response, first paragraph", "problem": "'The evidence here places it only in Mecca' can be read as ruling out any other date, yet the next paragraphs report a narration that places the verses at Badr. 'The evidence here' is also working language the reader cannot follow.", "fix": "Write: 'The chapter is counted as Meccan, before 622, but the year is not fixed.'", "small": true},
+    {"part": "inoculation response, last paragraph", "problem": "'Opponents would have seen it fail' drops the condition and can be read as saying that it did fail.", "fix": "Write: 'had it failed, opponents would have seen it'.", "small": true},
+    {"part": "qualifier, Quran 5:67 bullet", "problem": "'He did complete his message' is left unconnected. The reader is not told why that answers the Khaybar point.", "fix": "Write: 'Muslims read the promise as protection from being stopped before he had delivered his message, which he did.'", "small": true},
+    {"part": "pillar 1, last sentence", "problem": "It speaks of the believers' 'promised rejoicing', but the quotation stops before the promise, so the reader has not seen it.", "fix": "Add after the quotation that the passage says the believers will rejoice on that day.", "small": true}
+  ]
+}

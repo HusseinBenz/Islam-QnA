@@ -1,0 +1,10 @@
+{
+  "id": 137,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, first response paragraph, 'The wording concerns enemy polytheists'", "problem": "The sentence stands unexplained, next to a paragraph saying some jurists limited jizya to Jews, Christians and Magians. A reader may take it to mean that the three choices did not apply to Jews and Christians, although the page's own verse, Quran 9:29, applies the fighting to People of the Book.", "fix": "Cut the sentence, or say what follows from it: the hadith speaks of polytheists, and jurists disagreed over whether they could pay.", "small": true},
+    {"part": "inoculation, heading 'Protection from whom?' and its response", "problem": "The response never says from whom, although the evidence does: Umar charged his successor to fight for the protected peoples (137-e6), and the Syrian refund was made as the army faced Heraclius's counter-offensive (137-e11).", "fix": "Add to the refund sentence that the money was returned when Abu Ubayda could not defend the cities against Heraclius's counter-offensive.", "small": true},
+    {"part": "more, 137-o4 reply, 'never meant to overburden'", "problem": "'Never meant' is a claim about everyone's intention. The evidence records that the texts forbade overburdening, and the page itself says practice could fall short.", "fix": "Write 'Umar charged that payers not be burdened beyond their capacity'.", "small": true}
+  ]
+}

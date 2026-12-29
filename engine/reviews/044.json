@@ -1,0 +1,9 @@
+{
+  "id": 44,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "core, pillar 2", "problem": "The third of the four kinds of commentary reads 'what scholars know'; the evidence says 'what only scholars know'. Without 'only' it no longer differs clearly from the other kinds, and the part of the report that answers 'anyone can judge' is weakened.", "fix": "Write 'what only scholars know'.", "small": true},
+    {"part": "core, warrant", "problem": "'Each field checks one of these' follows three questions, but six fields have been listed, so not each of them checks one of the three.", "fix": "Write 'Different fields check each of these'.", "small": true}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "summary", "problem": "'No private person may kill non-Muslims' drops the limit the core claim keeps ('for not being Muslim'). The sentence on peace also states a requirement and then withdraws part of it, which reads awkwardly.", "fix": "Write 'no private person may kill people for not being Muslim'. If there is room, say which rule requires peace (Quran 4:90 and 8:61) before giving what 9:29 and classical law added.", "small": true},
+    {"part": "pillar 1, al-Tabari on 2:256", "problem": "A lay reader may not see that 'covering those from whom the jizya tax may be taken' is a limit on the verse.", "fix": "Write 'reads this as covering only those from whom the jizya tax may be taken'.", "small": true},
+    {"part": "pillar 3 (Open Letter)", "problem": "'Used those sources' points back to the report about the reciters; the evidence says only that the letter answered from Islam's own sources.", "fix": "Write 'used Islam's own sources'.", "small": true},
+    {"part": "inoculation, last sentence", "problem": "'That older doctrine' follows two opposing views on the ground for fighting, so the reader cannot tell which one the 2014 letter differs from. The evidence means the offensive duty Ibn Qudama records.", "fix": "Name it: 'differs from the older duty of offensive campaigns that Ibn Qudama records'.", "small": true}
+  ]
+}

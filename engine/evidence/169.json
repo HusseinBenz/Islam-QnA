@@ -1,0 +1,393 @@
+{
+  "id": 169,
+  "question": "Does the Qur'an contradict itself about questioning on Judgment Day?",
+  "question_ar": "هل يتناقض القرآن في السؤال يوم القيامة؟",
+  "opposing_view": {
+    "claim": "The Qur'an says in some places that everyone will be questioned about what they did, and in others that no human or jinn will be asked about his sin; both cannot be true, and a related muddle affects what it says about who binds the guilty.",
+    "fair_concern": "A book that claims to come from God should not say yes and no to the same question, and a reader is right to expect a real explanation rather than being told not to ask.",
+    "cite": [
+      {
+        "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 125",
+        "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 125 (الترجمة الإنجليزية)",
+        "url": "",
+        "source": "mahmoud-dialogue"
+      }
+    ],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "169-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verses the objection relies on do say that on that Day, or of the criminals, there is no asking about sins: the criminals are known by their marks and seized.",
+      "quote": "Then on that Day none will be asked about his sin among men or jinn. … The criminals will be known by their marks, and they will be seized by the forelocks and the feet.",
+      "quote_ar": "فَيَوْمَئِذٍ لَّا يُسْأَلُ عَن ذَنبِهِ إِنسٌ وَلَا جَانٌّ … يُعْرَفُ الْمُجْرِمُونَ بِسِيمَاهُمْ فَيُؤْخَذُ بِالنَّوَاصِي وَالْأَقْدَامِ",
+      "cite": [
+        {
+          "en": "Quran 55:39",
+          "ar": "الرحمن: 39",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 55:41",
+          "ar": "الرحمن: 41",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 28:78",
+          "ar": "القصص: 78",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "28:78 closes the story of Qarun (Korah): 'But the criminals, about their sins, will not be asked.' The cut in the quote is verse 55:40, the refrain.",
+      "checked": "lookup.py, quran 55:39-41 28:78"
+    },
+    {
+      "id": "169-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Other verses say just as plainly that people will be questioned, including about what they did.",
+      "quote": "So by your Lord, We will surely question them all About what they used to do.",
+      "quote_ar": "فَوَرَبِّكَ لَنَسْأَلَنَّهُمْ أَجْمَعِينَ عَمَّا كَانُوا يَعْمَلُونَ",
+      "cite": [
+        {
+          "en": "Quran 15:92-93",
+          "ar": "الحجر: 92-93",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 7:6",
+          "ar": "الأعراف: 6",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 37:24-25",
+          "ar": "الصافات: 24-25",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "7:6 adds that the messengers too will be questioned. In 37:24-25 the question put to those stopped is a rebuke: \"What is [wrong] with you? Why do you not help each other?\" The two sets of verses cannot be kept apart by saying they concern different people: 15:92 says 'all'.",
+      "checked": "lookup.py, quran 15:92-93 7:6 37:24 37:25"
+    },
+    {
+      "id": "169-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Shinqiti answers that what is denied is narrower than what is affirmed: the denying verses speak of asking about sins in order to find something out, which God does not need, while the affirmed questioning includes rebuke, which is itself part of the punishment.",
+      "quote_ar": "والسُّؤالُ عَنِ الذُّنُوبِ المَنفِيُّ في الآياتِ: المُرادُ بِهِ سُؤالُ الِاسْتِخْبارِ والِاسْتِعْلامِ؛ لِأنَّهُ جَلَّ وعَلا مُحِيطٌ عِلْمُهُ بِكُلِّ شَيْءٍ، ولا يُنافِي نَفْيُ هَذا النَّوْعِ مِنَ السُّؤالِ ثُبُوتَ نَوْعٍ آخَرَ مِنهُ هو سُؤالُ التَّوْبِيخِ والتَّقْرِيعِ",
+      "cite": [
+        {
+          "en": "al-Shinqiti, *Adwa' al-Bayan*, on Quran 7:6",
+          "ar": "الشنقيطي، *أضواء البيان*، عند تفسير الأعراف: 6",
+          "url": "https://tafsir.app/adwaa-albayan/7/6",
+          "source": "shinqiti-adwa"
+        },
+        {
+          "en": "al-Shinqiti, *Daf' Iham al-Idtirab*, Surat al-A'raf",
+          "ar": "الشنقيطي، *دفع إيهام الاضطراب*، سورة الأعراف",
+          "url": "https://tafsir.app/adwaa-albayan/7/6",
+          "source": "shinqiti-daf"
+        }
+      ],
+      "note": "He marks the rebuking question by 'why' and the information-seeking one by 'did you'. He also notes that 28:78 and 55:39 deny asking about sins only, so questioning the messengers is untouched. His other answers: the Day has several stations; and (from al-Halimi) the affirmed questions concern God's oneness and the messengers, the denied ones the details of the law.",
+      "checked": "https://tafsir.app/adwaa-albayan/7/6 (fetched text of Adwa' al-Bayan with Daf' Iham appended)"
+    },
+    {
+      "id": "169-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A report from Ibn Abbas draws the same line: God does not ask them whether they did something, since He knows, but why they did it.",
+      "quote_ar": "لا يسألهم : هل عملتم كذا وكذا ؟ لأنه أعلم بذلك منهم ،  ولكن يقول :  لم عملتم كذا وكذا ؟",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on Quran 55:39",
+          "ar": "تفسير ابن كثير، عند الرحمن: 39",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir gives it through Ali ibn Abi Talha from Ibn Abbas. The chain was not assessed here. It is an early explanation, not a saying of the Prophet.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/55:39; also reported in al-Qurtubi on 55:39"
+    },
+    {
+      "id": "169-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Early commentators also said the Day is long and has several stages: there is questioning at one stage and none at another. Qatada said there was questioning, then their mouths were sealed and their limbs spoke.",
+      "quote_ar": "قد كانت مسألة ثم ختم على ألسنة القوم، فتتكلم أيديهم وأرجلهم بما كانوا يعملون",
+      "cite": [
+        {
+          "en": "al-Qurtubi, *al-Jami' li-Ahkam al-Qur'an*, on Quran 55:39",
+          "ar": "تفسير القرطبي، عند الرحمن: 39",
+          "url": "",
+          "source": "qurtubi-tafsir"
+        },
+        {
+          "en": "al-Tabari, *Jami' al-Bayan*, on Quran 55:39",
+          "ar": "تفسير الطبري، عند الرحمن: 39",
+          "url": "",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Quran 36:65",
+          "ar": "يس: 65",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Al-Qurtubi gives the 'several stations' answer as the view of Ikrima; he also reports that no questions are asked once people are settled in the Fire. 36:65: \"That Day, We will seal over their mouths, and their hands will speak to Us, and their feet will testify about what they used to earn.\" The Qur'an likewise has a moment when they do not speak (77:35) and another when they dispute before their Lord (39:31).",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/55:39 and ar-tafsir-al-tabari/by_ayah/55:39; lookup.py, quran 36:65"
+    },
+    {
+      "id": "169-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A sound hadith describes that sequence: God questions a person, the person makes his claim, then his mouth is sealed and his body testifies.",
+      "quote": "his mouth would be sealed and it would be said to his thighs, to his flesh and to his bones to speak",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2968",
+          "ar": "صحيح مسلم 2968",
+          "url": "https://sunnah.com/muslim:2968",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The one treated this way in the hadith is a hypocrite who claims faith and good works. It shows how questioning and then silence can follow each other; it does not comment on 55:39.",
+      "checked": "lookup.py, muslim:2968"
+    },
+    {
+      "id": "169-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Another early reading is about who does the asking: the angels do not need to ask about the criminals, because they recognise them by their marks. Al-Tabari records further readings of 28:78, including that the guilty are sent to the Fire without a reckoning.",
+      "quote_ar": "لا يسأل الملائكة عن المجرم يعرفون بسيماهم",
+      "cite": [
+        {
+          "en": "al-Tabari, *Jami' al-Bayan*, on Quran 28:78",
+          "ar": "تفسير الطبري، عند القصص: 78",
+          "url": "",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "al-Tabari, *Jami' al-Bayan*, on Quran 55:39",
+          "ar": "تفسير الطبري، عند الرحمن: 39",
+          "url": "",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "The wording is Mujahid's. On 28:78 al-Tabari lists: they enter the Fire without reckoning (Qatada); the angels do not ask about them (Mujahid); the criminals will not be asked about the sins of the nations destroyed before (Muhammad ibn Ka'b), which al-Tabari judges the weaker reading.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/28:78 and ar-tafsir-al-tabari/by_ayah/55:39"
+    },
+    {
+      "id": "169-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Aisha raised a verse about an easy reckoning against his words that whoever is examined in the reckoning is punished, the Prophet distinguished two kinds: a mere presentation of one's deeds and a close examination.",
+      "quote": "This means only the presentation of the account.",
+      "quote_ar": "ذَلِكِ الْعَرْضُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6536",
+          "ar": "صحيح البخاري 6536",
+          "url": "https://sunnah.com/bukhari:6536",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The verse is 84:8. It does not treat 55:39; it shows that 'being called to account' covers more than one thing.",
+      "checked": "lookup.py, bukhari:6536"
+    },
+    {
+      "id": "169-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Apparent clashes between verses about the Day were put to the Companion Ibn Abbas, who answered by placing the statements at different moments: at one blast of the Trumpet people do not ask one another, after another they do.",
+      "quote_ar": "إِنِّي أَجِدُ فِي الْقُرْآنِ أَشْيَاءَ تَخْتَلِفُ عَلَيَّ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari, Book of Tafsir, chapter on Surat Ha Mim al-Sajda (before no. 4816)",
+          "ar": "صحيح البخاري، كتاب التفسير، سورة حم السجدة (قبل الحديث 4816)",
+          "url": "https://sounah.com/hadith/7826/",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The verses put to him were 23:101 against 37:27, and others, not 55:39. Al-Bukhari quotes it from al-Minhal from Sa'id ibn Jubayr, opening without his own chain.",
+      "checked": "https://sounah.com/hadith/7826/ (text of Sahih al-Bukhari, Surat Ha Mim al-Sajda)"
+    },
+    {
+      "id": "169-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse about being one's own accountant concerns reading one's record, not punishing oneself.",
+      "quote": "Read your record. Sufficient is yourself against you this Day as accountant.",
+      "quote_ar": "اقْرَأْ كِتَابَكَ كَفَىٰ بِنَفْسِكَ الْيَوْمَ عَلَيْكَ حَسِيبًا",
+      "cite": [
+        {
+          "en": "Quran 17:13-14",
+          "ar": "الإسراء: 13-14",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, quran 17:13-14"
+    },
+    {
+      "id": "169-e11",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "89:25-26 does not say that no one will bind the guilty. On the usual reading it says no one punishes or binds as God does, a statement of severity; another canonical reading says no one else will be punished or bound like that.",
+      "quote": "So on that Day, none will punish [as severely] as His punishment, And none will bind [as severely] as His binding [of the evildoers].",
+      "quote_ar": "فَيَوْمَئِذٍ لَّا يُعَذِّبُ عَذَابَهُ أَحَدٌ وَلَا يُوثِقُ وَثَاقَهُ أَحَدٌ",
+      "cite": [
+        {
+          "en": "Quran 89:25-26",
+          "ar": "الفجر: 25-26",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "al-Tabari, *Jami' al-Bayan*, on Quran 89:25-26",
+          "ar": "تفسير الطبري، عند الفجر: 25-26",
+          "url": "",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "The words 'as severely' are the translator's bracketed gloss. Al-Tabari prefers the majority reading and explains it as: no one in this world punished or bound like that. The passive reading is al-Kisa'i's.",
+      "checked": "lookup.py, quran 89:25-26; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/89:25"
+    },
+    {
+      "id": "169-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The chain of 69:32 is applied on God's command, and the Qur'an says the angels over the Fire do what they are commanded, so binding by them is God's binding.",
+      "quote": "Seize him and shackle him.",
+      "quote_ar": "خُذُوهُ فَغُلُّوهُ",
+      "cite": [
+        {
+          "en": "Quran 69:30-32",
+          "ar": "الحاقة: 30-32",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 66:6",
+          "ar": "التحريم: 6",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "66:6 describes the angels: \"they do not disobey Allāh in what He commands them but do what they are commanded.\"",
+      "checked": "lookup.py, quran 69:30-33 66:6"
+    }
+  ],
+  "objections": [
+    {
+      "id": "169-o1",
+      "objection": "Some verses promise that people will be questioned, yet others say wrongdoers will not be asked about their sins and are simply recognised by their marks and seized. That is a flat contradiction.",
+      "answer": "The verses on both sides are quoted correctly, and 55:39 is worded generally. But they need not deny and affirm the same thing. Muslim commentators, from the early generations on, explain it in several ways: God does not ask in order to learn what was done, but does ask why, as a rebuke; the Day has stages, with questioning at one and sealed mouths at another; or the angels need not ask because they know the guilty by sight. Questions that rebuke are visible in the text itself (37:24-25).",
+      "evidence": [
+        "169-e1",
+        "169-e2",
+        "169-e3",
+        "169-e4",
+        "169-e5",
+        "169-e7"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 125",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 125 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "169-a1"
+      ]
+    },
+    {
+      "id": "169-o2",
+      "objection": "One verse says nobody will bind the guilty, so each must be punishing himself, yet another orders the sinner to be bound in a long chain.",
+      "answer": "89:25-26 does not say that no binding happens. It says none binds as God binds (or, in the other reading, that none else is bound like that), so it presupposes a binding. The order in 69:30-32 is God's own, carried out at His command. 17:14 is about reading one's own record and being accountant against oneself; it says nothing about punishing oneself.",
+      "evidence": [
+        "169-e11",
+        "169-e12",
+        "169-e10"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 126",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 126 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "169-a2"
+      ]
+    },
+    {
+      "id": "169-o3",
+      "objection": "These distinctions are invented afterwards to rescue the text. 55:39 says nothing about 'finding out' as against 'rebuking', and the commentators do not even agree on which explanation is right.",
+      "answer": "It is fair that the verse does not spell the distinction out and that commentators give more than one answer. The method is older than the modern objection, though: a Companion was already answering questions of this kind by distinguishing moments, and the Prophet answered Aisha by distinguishing kinds of reckoning. The same Qur'an that says in 55:39 that none is asked also says all are questioned, so reading a speaker's statements together before charging him with contradiction is ordinary fairness. Several possible reconciliations show the statements are not logically incompatible; they do not prove which one is meant.",
+      "evidence": [
+        "169-e8",
+        "169-e9",
+        "169-e3",
+        "169-e5"
+      ],
+      "cite": []
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "169-q1",
+      "text": "Read on its own, 55:39 sounds like a denial of all questioning about sins. The answer depends on reading it together with the verses that affirm questioning, and the distinction between kinds or stages of questioning is an explanation of the text, not words found in that verse.",
+      "must_keep": true
+    },
+    {
+      "id": "169-q2",
+      "text": "Commentators do not agree on a single explanation (kinds of question, stages of the Day, who is asking, or subject matter), so none should be presented as the only one.",
+      "must_keep": true
+    },
+    {
+      "id": "169-q3",
+      "text": "The details of the Judgment belong to the unseen; what is shown here is that the statements can all be true, not exactly how the Day unfolds.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 102,
+      "why": "how Muslim scholars deal with texts that seem to conflict"
+    },
+    {
+      "article": 73,
+      "why": "another pair of verses said to contradict each other (4:78-79)"
+    },
+    {
+      "article": 8,
+      "why": "What happens after death in Islam?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "al-Shinqiti, *Daf' Iham al-Idtirab*, Surat al-A'raf",
+      "ar": "الشنقيطي، *دفع إيهام الاضطراب*، سورة الأعراف",
+      "url": "https://tafsir.app/adwaa-albayan/7/6",
+      "source": "shinqiti-daf"
+    },
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 127–128",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 127–128 (الترجمة الإنجليزية)",
+      "url": "",
+      "source": "mahmoud-dialogue"
+    }
+  ]
+}

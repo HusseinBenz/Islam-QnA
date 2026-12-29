@@ -1,0 +1,177 @@
+{
+  "id": 70,
+  "question": "Why does the Qur'an use two forms of the word Sabians?",
+  "question_ar": "لماذا يقول القرآن «الصابئون» في آية و«الصابئين» في أخرى؟",
+  "opposing_view": {
+    "claim": "The same list appears with al-sabi'in in two verses and al-sabi'un in a third, where the rule after inna calls for the accusative, so the Qur'an contains a grammatical mistake that was never put right.",
+    "fair_concern": "A book presented as clear Arabic should be open to being read closely, and an apparent break in the rules deserves a real answer rather than a brush-off."
+  },
+  "items": [
+    {
+      "id": "070-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The word is accusative (al-sabi'in) in 2:62 and 22:17 and nominative (al-sabi'un) in 5:69, all three after inna.",
+      "quote_ar": "إِنَّ الَّذِينَ آمَنُوا وَالَّذِينَ هَادُوا وَالصَّابِئُونَ وَالنَّصَارَىٰ",
+      "cite": [
+        {"en": "Quran 2:62", "ar": "البقرة: 62"},
+        {"en": "Quran 5:69", "ar": "المائدة: 69"},
+        {"en": "Quran 22:17", "ar": "الحج: 17"}
+      ],
+      "note": "2:62 and 5:69 promise that whoever among them believes in God and the Last Day and does good has nothing to fear; 22:17 adds the Magians and the polytheists and says God will judge between them all. 5:69 and 22:17 put the Sabians before the Christians; 2:62 puts them after.",
+      "checked": "lookup.py, quran 2:62, 5:69, 22:17"
+    },
+    {
+      "id": "070-e2",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "The difficulty is real: on the surface al-sabi'un is joined to the noun of inna, which takes the accusative, yet it is nominative.",
+      "cite": [{"en": "Ibn 'Ashur, Al-Tahrir wa-l-Tanwir, on 5:69, 6:268", "ar": "ابن عاشور، التحرير والتنوير، تفسير المائدة 69، 6/268", "url": "https://tafsir.app/ibn-aashoor/5/69", "source": "ibn-ashur-tahrir"}],
+      "note": "In Arabic the ending shows a word's job. After inna a noun and what is simply listed with it end in -in; hence the question about -un.",
+      "checked": "https://tafsir.app/ibn-aashoor/5/69"
+    },
+    {
+      "id": "070-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Khalil and Sibawayh, early founders of Arabic grammar, explained the nominative as a matter of word order: the Sabians belong to a later clause that has been brought forward.",
+      "quote_ar": "الرفع محمول على التقديم والتأخير",
+      "cite": [{"en": "al-Qurtubi, Al-Jami' li-Ahkam al-Qur'an, on 5:69", "ar": "القرطبي، الجامع لأحكام القرآن، تفسير المائدة 69", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/5:69", "source": "qurtubi-tafsir"}],
+      "note": "Ibn 'Ashur says most commentators took al-sabi'un as the start of a clause moved forward, with its predicate left out because it is understood.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/5:69; https://tafsir.app/ibn-aashoor/5/69"
+    },
+    {
+      "id": "070-e4",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "On this reading the sentence means that the others who believe and do good have nothing to fear, and the Sabians likewise.",
+      "quote": "Those who believe, and those who are Jews, and the Christians, whoever believes in God and the Last Day... and the Sabians likewise.",
+      "quote_ar": "إن الذين آمنوا والذين هادوا والنصارى من آمن بالله واليوم الآخر... والصابئون كذلك",
+      "cite": [{"en": "Ibn 'Ashur, Al-Tahrir wa-l-Tanwir, on 5:69, 6:270–271", "ar": "ابن عاشور، التحرير والتنوير 6/270–271", "url": "https://tafsir.app/ibn-aashoor/5/69", "source": "ibn-ashur-tahrir"}],
+      "note": "This is the form Ibn 'Ashur reports from the majority. Al-Qurtubi's wording of al-Khalil and Sibawayh moves the Christians into the later clause as well ('and the Sabians and the Christians likewise'); the word for Christians does not show its case, so both work.",
+      "checked": "https://tafsir.app/ibn-aashoor/5/69; https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/5:69"
+    },
+    {
+      "id": "070-e5",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "Commentators compare a line by the poet Dabi' ibn al-Harith, who uses the nominative qayyarun after inni where qayyaran might be expected.",
+      "quote": "Whoever has made his home in the city, I and Qayyar (my camel) are surely strangers there.",
+      "quote_ar": "فمن يكُ أمسى بالمدينة رحلُهُ ... فإني وقيّارٌ بها لغريبُ",
+      "cite": [
+        {"en": "al-Qurtubi, Al-Jami' li-Ahkam al-Qur'an, on 5:69", "ar": "القرطبي، الجامع لأحكام القرآن، تفسير المائدة 69", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/5:69", "source": "qurtubi-tafsir"},
+        {"en": "Ibn 'Ashur, Al-Tahrir wa-l-Tanwir, on 5:69, 6:269–270", "ar": "ابن عاشور، التحرير والتنوير 6/269–270", "url": "https://tafsir.app/ibn-aashoor/5/69", "source": "ibn-ashur-tahrir"}
+      ],
+      "note": "Correction to the original: Ibn 'Ashur reports that the majority used this line, but for his own preferred analysis he says it is not a parallel, because the particle on 'strangers' shows that word to be the predicate of inni. Cite al-Qurtubi for the line, not Ibn 'Ashur's endorsement.",
+      "checked": "https://tafsir.app/ibn-aashoor/5/69; https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/5:69"
+    },
+    {
+      "id": "070-e6",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "Sibawayh recites another old line with the same shape: a nominative 'you' stands after anna before the predicate arrives.",
+      "quote_ar": "وإلا فاعلموا أنا وأنتم بغاة ما بقينا في شقاق",
+      "cite": [{"en": "al-Qurtubi, Al-Jami' li-Ahkam al-Qur'an, on 5:69", "ar": "القرطبي، الجامع لأحكام القرآن، تفسير المائدة 69", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/5:69", "source": "qurtubi-tafsir"}],
+      "note": "Sense: 'Otherwise know that we, and you, are wrongdoers as long as we stay in conflict.' Al-Qurtubi does not name the poet there.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/5:69"
+    },
+    {
+      "id": "070-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an elsewhere sets a nominative after the accusative of anna to open a new, shortened clause: God is free of the polytheists, and so is His Messenger.",
+      "quote": "Allāh is disassociated from the disbelievers, and [so is] His Messenger.",
+      "quote_ar": "أَنَّ اللَّهَ بَرِيءٌ مِّنَ الْمُشْرِكِينَ ۙ وَرَسُولُهُ",
+      "cite": [{"en": "Quran 9:3", "ar": "التوبة: 3"}],
+      "note": "Ibn 'Ashur gives this as an example. Here the extra noun comes after the predicate, which is the common order; in 5:69 it comes before it, which is rarer.",
+      "checked": "lookup.py, quran 9:3; https://tafsir.app/ibn-aashoor/5/69"
+    },
+    {
+      "id": "070-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn 'Ashur explains the point of the nominative: the Sabians, star-worshippers, were thought furthest from guidance, so they are singled out to show that God's pardon reaches even them if they believe and do good.",
+      "quote_ar": "فَنَبَّهَ الكُلَّ عَلى أنَّ عَفْوَ اللَّهِ عَظِيمٌ لا يَضِيقُ عَنْ شُمُولِهِمْ",
+      "cite": [{"en": "Ibn 'Ashur, Al-Tahrir wa-l-Tanwir, on 5:69, 6:270–271", "ar": "ابن عاشور، التحرير والتنوير 6/270–271", "url": "https://tafsir.app/ibn-aashoor/5/69", "source": "ibn-ashur-tahrir"}],
+      "note": "The original says he follows earlier scholars such as al-Zamakhshari; Ibn 'Ashur does not name him in this passage.",
+      "checked": "https://tafsir.app/ibn-aashoor/5/69"
+    },
+    {
+      "id": "070-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Other analyses exist: al-Kisa'i and al-Akhfash joined the word to the hidden 'they' in hadu (al-Zajjaj rejects this), al-Farra' said inna acts weakly where the word before shows no case, and Ibn 'Ashur preferred to take the omitted predicate as belonging to inna and to start a new clause at 'those who are Jews'.",
+      "cite": [
+        {"en": "al-Qurtubi, Al-Jami' li-Ahkam al-Qur'an, on 5:69", "ar": "القرطبي، الجامع لأحكام القرآن، تفسير المائدة 69", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/5:69", "source": "qurtubi-tafsir"},
+        {"en": "Ibn 'Ashur, Al-Tahrir wa-l-Tanwir, on 5:69, 6:269", "ar": "ابن عاشور، التحرير والتنوير 6/269", "url": "https://tafsir.app/ibn-aashoor/5/69", "source": "ibn-ashur-tahrir"}
+      ],
+      "note": "Al-Qurtubi also records a view that inna here means 'yes'. The writer need not list all of these.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/5:69; https://tafsir.app/ibn-aashoor/5/69"
+    },
+    {
+      "id": "070-e10",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "The odd-looking form was kept beside the regular ones, so whoever passed the text on did not smooth it to make the three verses match.",
+      "cite": [],
+      "note": "Shows that this difference was preserved as recited; by itself it does not prove the form correct or settle anything about the rest of the text."
+    },
+    {
+      "id": "070-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari records a report that 'A'isha called this and two other forms a scribe's mistake, and he rejects the idea of scribal error for such a form: the Companions taught the Qur'an by recitation and would have corrected it aloud.",
+      "quote_ar": "لم يكن الذين أخذ عنهم القرآن من أصحاب رسول الله صلى الله عليه وسلم يُعلِّمون من علَّموا ذلك من المسلمين على وجه اللحن",
+      "cite": [{"en": "al-Tabari, Jami' al-Bayan, on 4:162", "ar": "الطبري، جامع البيان، تفسير النساء 162", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/4:162", "source": "tabari-tafsir"}],
+      "note": "His reply is written about al-muqimin in 4:162, where he also appeals to the copy of Ubayy ibn Ka'b agreeing; the argument from recitation applies more widely. The report names al-sabi'un in 5:69.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/4:162"
+    },
+    {
+      "id": "070-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn 'Ashur holds that the word was revealed, recited and written this way among native Arabs, so it is itself evidence of an Arab usage: uncommon, but eloquent.",
+      "quote_ar": "وإنْ كانَ اسْتِعْمالًا غَيْرَ شائِعٍ لَكِنَّهُ مِنَ الفَصاحَةِ والإيجازِ بِمَكانٍ",
+      "cite": [{"en": "Ibn 'Ashur, Al-Tahrir wa-l-Tanwir, on 5:69, 6:270", "ar": "ابن عاشور، التحرير والتنوير 6/270", "url": "https://tafsir.app/ibn-aashoor/5/69", "source": "ibn-ashur-tahrir"}],
+      "checked": "https://tafsir.app/ibn-aashoor/5/69"
+    }
+  ],
+  "objections": [
+    {
+      "id": "070-o1",
+      "objection": "It is plainly a grammatical mistake, and the explanations were invented afterwards to cover it.",
+      "answer": "The problem is real enough that commentators discuss it openly. But the construction, a nominative standing apart after inna or anna, has parallels in old poetry and in 9:3, and the earliest great grammarians accounted for it. It is uncommon, and the Qur'an is itself a witness to the Arabic of its time.",
+      "evidence": ["070-e2", "070-e3", "070-e5", "070-e6", "070-e7", "070-e12"]
+    },
+    {
+      "id": "070-o2",
+      "objection": "'A'isha herself said the scribes got it wrong.",
+      "answer": "Such a report exists, through Hisham ibn 'Urwa from his father, and al-Tabari records it. Scholars disagree about it: al-Suyuti judged its chain to meet the standard of al-Bukhari and Muslim, Abu Hayyan held that it is not established, and others read her words as being about which form was preferable. Al-Tabari answers the idea of scribal error from the recitation: the text was taught aloud, not copied from one scribe. The parallels for the construction stand whatever one makes of the report.",
+      "evidence": ["070-e11", "070-e5", "070-e6", "070-e7"],
+      "cite": [
+        {"en": "On the report from 'A'isha, its grading and the replies", "ar": "في الرواية عن عائشة ودرجتها والرد عليها", "url": "https://islamqa.info/ar/135752"}
+      ]
+    },
+    {
+      "id": "070-o3",
+      "objection": "The grammarians cannot even agree how to parse it.",
+      "answer": "True: they give several analyses, and Ibn 'Ashur did not adopt the majority one. What they share is that the form can be read as sound Arabic. Which analysis is right is an open question of grammar, and the reason given for the emphasis is the commentators' interpretation.",
+      "evidence": ["070-e9", "070-e8", "070-e3"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "070-q1", "text": "The construction is correct on these accounts but not the usual one; Ibn 'Ashur calls it an uncommon usage.", "must_keep": true},
+    {"id": "070-q2", "text": "Grammarians differ on how to parse the verse. The explanation given here is the majority one, not the only one, and Ibn 'Ashur preferred another, so do not say he used Dabi' ibn al-Harith's line to support his own view.", "must_keep": true},
+    {"id": "070-q3", "text": "There is an early report from 'A'isha calling the form a scribe's error; scholars disagree about its soundness and meaning.", "must_keep": true},
+    {"id": "070-q4", "text": "At 5:69 al-Tabari only refers back to what he said earlier about the grammar; do not say he records Sibawayh's analysis there. Al-Qurtubi does.", "must_keep": true},
+    {"id": "070-q5", "text": "The purpose of the emphasis is an interpretation by commentators, not something the verse states.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 69, "why": "hadhan in 20:63, a similar grammatical question"},
+    {"article": 24, "why": "what these verses mean for people of other faiths"}
+  ],
+  "further_reading": [
+    {"en": "Ibn 'Ashur, *Al-Tahrir wa-l-Tanwir*, on 5:69", "ar": "ابن عاشور، *التحرير والتنوير*، تفسير المائدة 69", "url": "https://tafsir.app/ibn-aashoor/5/69", "source": "ibn-ashur-tahrir"},
+    {"en": "al-Qurtubi, *Al-Jami' li-Ahkam al-Qur'an*, on 5:69", "ar": "القرطبي، *الجامع لأحكام القرآن*، تفسير المائدة 69", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/5:69", "source": "qurtubi-tafsir"}
+  ]
+}

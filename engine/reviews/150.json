@@ -1,0 +1,10 @@
+{
+  "id": 150,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, third paragraph", "problem": "'The puzzle of experience counts in favour of that view' (Ibn Sina's immaterial soul) leans a little past the note on 150-e2, which says the best-known consciousness argument reaches only non-physical mental properties, not a separate substance. The qualifier and pillar 1 already limit this.", "fix": "If wanted, write that the puzzle of experience is friendlier to that view, though it does not by itself establish it.", "small": true},
+    {"part": "pillar 2, last sentence", "problem": "'Asked about the ruh, the Qur'an says' reads as if the Qur'an were the one asked. In 17:85 the Prophet is asked.", "fix": "Write: 'When people ask about the ruh, the Qur'an answers that it is God's affair and that people have been given little knowledge (Quran 17:85).'", "small": true},
+    {"part": "more, 150-o6", "problem": "'Trickery must be ruled out first' does not say before what.", "fix": "Write that trickery must be ruled out before anything else is supposed, and that séances should not be used as evidence for the soul.", "small": true}
+  ]
+}

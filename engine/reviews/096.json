@@ -1,0 +1,10 @@
+{
+  "id": 96,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3, second paragraph", "problem": "'Reports supply such detail' follows a sentence about prayer and alms, but the example that comes next is the threshold for theft.", "fix": "Widen the lead-in, for instance: 'Reports supply detail of this kind for other commands too.'", "small": true},
+    {"part": "inoculation, first paragraph", "problem": "The objector asks why doubtful evidence should bind. 'Does not make a report useless' answers a little less than that, and the support then given is the agreement of jurists and hadith scholars. The stronger reason is in the warrant and is not recalled here.", "fix": "Add one sentence tying back to the warrant: a duty laid on every age has to be carried out on the reports that age can check, not only on those as widely passed on as the Qur'an.", "small": true},
+    {"part": "pillar 1, last paragraph", "problem": "'His opponent' has not been introduced, and the reason from 33:34 leaves out the point that makes it work, that the verses and the wisdom are named as two things.", "fix": "Say that 33:34 names God's verses and the wisdom as two things recited in the Prophet's houses, and write 'A man he was debating said...'.", "small": true}
+  ]
+}

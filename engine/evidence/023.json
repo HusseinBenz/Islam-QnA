@@ -1,0 +1,264 @@
+{
+  "id": 23,
+  "question": "What happens to people who never heard of Islam?",
+  "question_ar": "ما مصير من لم يسمع بالإسلام؟",
+  "opposing_view": {
+    "claim": "Billions were born where the Qur'an never reached them, or reached them only as a caricature, and isolated peoples never heard of any prophet. If God condemns them for an accident of birth, He is not just.",
+    "fair_concern": "Nobody should be punished for what they could not have known, and a decent person's life should not count for nothing because of where or when they were born.",
+    "cite": [
+      {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 29", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 29 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+    ],
+    "allegations": ["023-a2"]
+  },
+  "items": [
+    {
+      "id": "023-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an states that God does not punish until He has sent a messenger, and that messengers were sent so that people would have no argument against Him.",
+      "quote": "We never punish until We have sent a messenger.",
+      "quote_ar": "وما كنا معذبين حتى نبعث رسولا",
+      "cite": [
+        {"en": "Quran 17:15", "ar": "الإسراء: 15"},
+        {"en": "Quran 4:165", "ar": "النساء: 165"},
+        {"en": "Ibn Kathir, *Tafsir*, on 17:15", "ar": "ابن كثير، *تفسير القرآن العظيم*، عند الإسراء: 15", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/17:15", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "The original quotes 4:165 as \"so that people would have no argument against Allah\" (Arabic: لئلا يكون للناس على الله حجة بعد الرسل) and concludes that a person whom no message reached still has that argument. Ibn Kathir reads 17:15 as God's justice: He punishes no one until the proof has been set before them by sending a messenger. The Qur'an also says a warner passed through every nation (35:24, 16:36) and that many messengers are not named (40:78). So 'never heard of Muhammad' is not the same as 'never heard from any messenger'.",
+      "checked": "lookup.py, quran 17:15, 4:165, 35:24, 16:36 and 40:78; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/17:15"
+    },
+    {
+      "id": "023-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God does no one the slightest injustice, multiplies good deeds, and asks of no soul more than it can bear.",
+      "quote": "Indeed, Allah does not wrong anyone, even by the weight of an atom.",
+      "quote_ar": "إن الله لا يظلم مثقال ذرة",
+      "cite": [
+        {"en": "Quran 4:40", "ar": "النساء: 40"},
+        {"en": "Quran 2:286", "ar": "البقرة: 286"}
+      ],
+      "note": "The original also quotes 2:286: \"Allah does not burden a soul beyond what it can bear.\" (لا يكلف الله نفسا إلا وسعها).",
+      "checked": "lookup.py, quran 4:40 and 2:286"
+    },
+    {
+      "id": "023-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an ties its warning to those whom it reaches, and speaks of the punishment of one who opposes the Messenger after guidance has become clear to him.",
+      "quote": "And this Qur’ān was revealed to me that I may warn you thereby and whomever it reaches.",
+      "quote_ar": "وأوحي إلي هذا القرآن لأنذركم به ومن بلغ",
+      "cite": [
+        {"en": "Quran 6:19", "ar": "الأنعام: 19"},
+        {"en": "Quran 4:115", "ar": "النساء: 115"}
+      ],
+      "note": "4:115 reads: \"after guidance has become clear to him\". The point is that accountability follows the message actually arriving and being understood, not a name merely being heard. That reading is argued from the verses together.",
+      "checked": "lookup.py, quran 6:19 and 4:115"
+    },
+    {
+      "id": "023-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali held that those who never heard Muhammad's name are excused, that those who heard only that he was a lying impostor are like them, that those who knew the truth of his message with its evidence and rejected it are accountable, and that a person who goes on searching sincerely and dies before reaching the truth is pardoned.",
+      "cite": [
+        {"en": "al-Ghazali, *Faysal al-Tafriqa*", "ar": "الغزالي، *فيصل التفرقة*", "url": "https://dhspriory.org/kenny/views/views32.htm", "source": "ghazali-faysal"}
+      ],
+      "note": "He was writing about Byzantine Christians and Turks of his own time, hoped that God's mercy included most of those far from Muslim lands, and named two faults that are unbelief: feeling no urge to look into the claim out of attachment to this world, and giving up the inquiry once the urge is there. The English is a translation (R. Caspar, adapted by J. Kenny), so do not put quotation marks on it as al-Ghazali's own words.",
+      "checked": "https://dhspriory.org/kenny/views/views32.htm"
+    },
+    {
+      "id": "023-e5",
+      "kind": "hadith",
+      "strength": "background",
+      "claim": "A report in Ahmad's Musnad and elsewhere says that the deaf, the mentally incapable, the very old whose mind had gone, and those who died between prophets will plead their case on the Day of Judgment and be given a test of obedience there.",
+      "cite": [
+        {"en": "Ahmad, *Musnad*, from al-Aswad ibn Sari', as quoted by Ibn Kathir on 17:15", "ar": "مسند أحمد عن الأسود بن سريع، نقلًا عن ابن كثير عند الإسراء: 15", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/17:15", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "Marked background because the grading is disputed. Al-Bayhaqi called the chain sound, and Ibn Kathir accepts the body of these reports as supporting one another; he says this view was reported by al-Ash'ari from Ahl al-Sunna. Ibn 'Abd al-Barr said the reports are not strong, that scholars reject them, and that the Hereafter is a place of recompense, not of testing. Ibn Kathir answers him. Say both.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/17:15"
+    },
+    {
+      "id": "023-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Those unable to understand are not held to account: a child before maturity and a person without reason are not charged, and the Qur'an expects pardon for the helpless who had no way open to them.",
+      "quote_ar": "رفع القلم عن ثلاثة عن النائم حتى يستيقظ وعن الصبي حتى يحتلم وعن المجنون حتى يعقل",
+      "cite": [
+        {"en": "Sunan Abi Dawud 4403", "ar": "سنن أبي داود 4403", "url": "https://sunnah.com/abudawud:4403", "source": ""},
+        {"en": "Quran 4:98-99", "ar": "النساء: 98-99"},
+        {"en": "Sahih al-Bukhari 1384", "ar": "صحيح البخاري 1384", "url": "https://sunnah.com/bukhari:1384", "source": "bukhari-sahih"}
+      ],
+      "note": "Abu Dawud 4403 is graded sound by al-Albani (Zubair Ali Zai graded that chain weak). The hadith is about responsibility for deeds. 4:98-99 is about weak believers unable to emigrate, so it is an analogy, not a ruling on unbelievers. Asked about the children of polytheists, the Prophet said God knows best what they would have done (Bukhari 1384); scholars differ about them.",
+      "checked": "lookup.py, abudawud:4403, quran 4:98-99 and bukhari:1384"
+    },
+    {
+      "id": "023-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A sound hadith says that a Jew or Christian who hears of the Prophet and dies without believing in what he was sent with is among the people of the Fire.",
+      "quote_ar": "لا يسمع بي أحد من هذه الأمة يهودي ولا نصراني ثم يموت ولم يؤمن بالذي أرسلت به إلا كان من أصحاب النار",
+      "cite": [
+        {"en": "Sahih Muslim 153", "ar": "صحيح مسلم 153", "url": "https://sunnah.com/muslim:153", "source": "muslim-sahih"}
+      ],
+      "note": "This is the text a critic will quote, and it should not be hidden. It turns on what 'hears of me' means. Al-Ghazali's reading (023-e4) is that hearing only a distorted account does not count; the hadith itself does not spell that out.",
+      "checked": "lookup.py, muslim:153"
+    },
+    {
+      "id": "023-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "For the one who knowingly turns away, the Qur'an is severe: it calls associating partners with God a great injustice that is not forgiven, and says no religion other than Islam will be accepted.",
+      "quote": "And whoever desires other than Islām as religion - never will it be accepted from him, and he, in the Hereafter, will be among the losers.",
+      "quote_ar": "ومن يبتغ غير الإسلام دينا فلن يقبل منه وهو في الآخرة من الخاسرين",
+      "cite": [
+        {"en": "Quran 3:85", "ar": "آل عمران: 85"},
+        {"en": "Quran 4:48", "ar": "النساء: 48"},
+        {"en": "Quran 31:13", "ar": "لقمان: 13"},
+        {"en": "Quran 5:72", "ar": "المائدة: 72"}
+      ],
+      "note": "4:48 is about one who dies without repenting of it. The original explains that kufr, 'disbelief', literally means to cover, and describes someone who recognises the truth and covers it out of pride, habit or fear of what people will say. That is the original's gloss, given without a source; not every theologian limits kufr to knowing rejection.",
+      "checked": "lookup.py, quran 3:85, 4:48, 31:13 and 5:72"
+    },
+    {
+      "id": "023-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Sound hadiths say that good done without faith is recompensed in this life and does not by itself save in the Hereafter, while good done before accepting Islam is kept for the one who accepts it.",
+      "quote_ar": "لا ينفعه إنه لم يقل يوما رب اغفر لي خطيئتي يوم الدين",
+      "cite": [
+        {"en": "Sahih Muslim 214", "ar": "صحيح مسلم 214", "url": "https://sunnah.com/muslim:214", "source": "muslim-sahih"},
+        {"en": "Sahih Muslim 2808", "ar": "صحيح مسلم 2808", "url": "https://sunnah.com/muslim:2808", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 1436", "ar": "صحيح البخاري 1436", "url": "https://sunnah.com/bukhari:1436", "source": "bukhari-sahih"}
+      ],
+      "note": "The Arabic quote is from Muslim 214: A'isha asked whether Ibn Jud'an, who kept family ties and fed the poor before Islam, would benefit from it, and was told no, for he never once asked God to forgive him on the Day of Judgment. Muslim 2808: God wrongs no believer of a good deed; the unbeliever is given his reward for good deeds in this world. Bukhari 1436: Hakim ibn Hizam was told that he accepted Islam together with the good he had done before. These are uncomfortable for the claim that conduct alone is enough and must be admitted.",
+      "checked": "lookup.py, muslim:214, muslim:2808 and bukhari:1436"
+    },
+    {
+      "id": "023-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "No good is overlooked, and the Qur'an promises reward to those among earlier communities who believed in God and the Last Day and did righteous work.",
+      "quote": "Whoever does an atom's weight of good will see it.",
+      "quote_ar": "فمن يعمل مثقال ذرة خيرا يره",
+      "cite": [
+        {"en": "Quran 99:7", "ar": "الزلزلة: 7"},
+        {"en": "Quran 2:62", "ar": "البقرة: 62"}
+      ],
+      "note": "2:62 names believers, Jews, Christians and Sabeans who believed in God and the Last Day and did righteousness. The Saheeh International translation adds '[before Prophet Muhammad]'; some early commentators held the verse superseded by 3:85, and others, especially modern writers, read it more widely. Do not present 2:62 as settling the fate of a non-Muslim today. On 99:7, Muslim 2808 (023-e9) says the unbeliever sees the return of his good in this world.",
+      "checked": "lookup.py, quran 99:7 and 2:62; https://dhspriory.org/kenny/views/views32.htm"
+    },
+    {
+      "id": "023-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that outward religion does not save by itself: a person with prayer, fasting and alms who wronged others loses his good deeds to them, and a martyr, scholar or donor who acted for reputation is condemned.",
+      "quote_ar": "إن المفلس من أمتي يأتي يوم القيامة بصلاة وصيام وزكاة ويأتي قد شتم هذا وقذف هذا وأكل مال هذا",
+      "cite": [
+        {"en": "Sahih Muslim 2581", "ar": "صحيح مسلم 2581", "url": "https://sunnah.com/muslim:2581", "source": "muslim-sahih"},
+        {"en": "Sahih Muslim 1905", "ar": "صحيح مسلم 1905", "url": "https://sunnah.com/muslim:1905", "source": "muslim-sahih"}
+      ],
+      "note": "These agree with the critic that conduct and sincerity matter more than a religious appearance. They do not say that conduct can replace faith.",
+      "checked": "lookup.py, muslim:2581 and muslim:1905"
+    },
+    {
+      "id": "023-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Muslims do not pronounce the fate of individuals: God forgave a prostitute for giving water to a dying dog, and the Prophet stopped a woman from declaring that God had honoured a devout Companion.",
+      "quote": "How do you know that Allah has honored him?",
+      "quote_ar": "وما يدريك أن الله قد أكرمه",
+      "cite": [
+        {"en": "Sahih al-Bukhari 3467", "ar": "صحيح البخاري 3467", "url": "https://sunnah.com/bukhari:3467", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 1243", "ar": "صحيح البخاري 1243", "url": "https://sunnah.com/bukhari:1243", "source": "bukhari-sahih"}
+      ],
+      "note": "Bukhari 3467 says she was a prostitute of the Children of Israel. It does not say she was an unbeliever, so it shows the reach of God's mercy to a sinner, not that non-Muslims are saved. In Bukhari 1243 the Prophet said he hoped good for 'Uthman ibn Maz'un but did not know what would be done. The rule has its exceptions: those whom revelation itself names.",
+      "checked": "lookup.py, bukhari:3467 and bukhari:1243"
+    },
+    {
+      "id": "023-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Seeing a miracle is not simply a privilege, since it brought a heavier warning on those who then disbelieved, while later believers who never saw the Prophet are praised and have a revelation they can still examine.",
+      "quote": "whoever disbelieves afterwards from among you - then indeed will I punish him with a punishment by which I have not punished anyone among the worlds.",
+      "quote_ar": "فمن يكفر بعد منكم فإني أعذبه عذابا لا أعذبه أحدا من العالمين",
+      "cite": [
+        {"en": "Quran 5:115", "ar": "المائدة: 115"},
+        {"en": "Quran 17:59", "ar": "الإسراء: 59"},
+        {"en": "Sahih Muslim 2832", "ar": "صحيح مسلم 2832", "url": "https://sunnah.com/muslim:2832", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 4981", "ar": "صحيح البخاري 4981", "url": "https://sunnah.com/bukhari:4981", "source": "bukhari-sahih"}
+      ],
+      "note": "5:115 is God's reply when Jesus' disciples asked for a table from heaven. 17:59: signs were withheld because earlier peoples denied them. Muslim 2832: among those who love the Prophet most are people after him who would give family and wealth to have seen him. Bukhari 4981: what the Prophet was mainly given is revelation.",
+      "checked": "lookup.py, quran 5:115 and 17:59, muslim:2832 and bukhari:4981"
+    }
+  ],
+  "objections": [
+    {
+      "id": "023-o1",
+      "objection": "A person who harms no one, is honest and works for others is more truly religious than many who pray and fast, and should enter Paradise first. The essence of religion is conduct.",
+      "answer": "Part of this is right. Conduct is not optional in Islam: prayer and fasting do not rescue someone who wrongs people, and religion put on for show is condemned. God overlooks no good and wrongs no one. But Islam does not hold that conduct is the whole of religion. It counts knowingly refusing God, the source of one's life and goodness, as itself a great wrong, and sound hadiths say good done without faith is repaid in this life. That applies to someone the message truly reached; for the rest, God knows what reached them and judges accordingly. This is a real disagreement with the critic, not a misunderstanding.",
+      "evidence": ["023-e11", "023-e2", "023-e8", "023-e9", "023-e4"],
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 169", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 169 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "allegations": ["023-a1"]
+    },
+    {
+      "id": "023-o2",
+      "objection": "God's mercy is unequal. Some saw prophets work miracles with their own eyes; others only hear reports, which is not the same as seeing.",
+      "answer": "The difference in what people are given is real. God judges each by what he was given and could bear, so less evidence means less to answer for. Seeing did not guarantee faith, and those who saw and rejected are warned of a heavier punishment. Later people are not left with reports alone: the Qur'an is there to be examined, and believing without having seen is honoured. This explains why the inequality need not be an injustice. It does not explain why God distributes evidence as He does.",
+      "evidence": ["023-e13", "023-e2", "023-e3"],
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 32", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 32 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "allegations": ["023-a3"]
+    },
+    {
+      "id": "023-o3",
+      "objection": "Your own hadith says that any Jew or Christian who hears of Muhammad and does not believe goes to the Fire. Today almost everyone has heard of him, so the excuse for the unreached covers hardly anyone.",
+      "answer": "The hadith is sound. What it leaves to be asked is what counts as hearing. A name on the news, or a description of a violent impostor, is not the message with its evidence; al-Ghazali treated such people like those who never heard, and pardoned the sincere searcher who dies still searching. The Qur'an's own wording speaks of guidance becoming clear. Where the message has truly arrived and is refused, the hadith stands. Who is in which case only God knows.",
+      "evidence": ["023-e7", "023-e4", "023-e3", "023-e12"],
+      "cite": [{"en": "Sahih Muslim 153", "ar": "صحيح مسلم 153", "url": "https://sunnah.com/muslim:153", "source": "muslim-sahih"}],
+      "allegations": []
+    },
+    {
+      "id": "023-o4",
+      "objection": "The Prophet told a man, 'My father and your father are in the Fire.' Those men died before Islam, so people are condemned without a messenger after all.",
+      "answer": "The report is in Sahih Muslim and should not be denied. Scholars reconcile it with 17:15 in different ways. Al-Nawawi held that those who died on the Arabs' idol worship are in the Fire, and that this is not punishment before the call arrived, because the call of Abraham and other prophets had reached them. Others, including Ibn Kathir, accept reports that people of the gap between prophets are tested in the Hereafter. It does not show that people whom no prophet's call reached are condemned, but it does show that 'born before Muhammad' is not by itself an excuse on every Muslim view.",
+      "evidence": ["023-e1", "023-e5"],
+      "cite": [
+        {"en": "Sahih Muslim 203", "ar": "صحيح مسلم 203", "url": "https://sunnah.com/muslim:203", "source": "muslim-sahih"},
+        {"en": "al-Nawawi, *Sharh Sahih Muslim*, 3/79", "ar": "النووي، *شرح صحيح مسلم*، 3/79", "url": "https://islamqa.info/ar/answers/287009", "source": ""}
+      ],
+      "allegations": []
+    },
+    {
+      "id": "023-o5",
+      "objection": "The Qur'an says all of Adam's children testified that God is their Lord, precisely so that no one can say on Judgment Day that he was unaware. So there is no excuse of ignorance.",
+      "answer": "The verse (7:172) does speak of an inborn recognition of God, as does the hadith that every child is born on that natural disposition. Muslim theologians differ on how much this alone makes a person answerable. The Qur'an elsewhere ties punishment to the sending of messengers and says they were sent so that people would have no argument against God, and many scholars read the two together that way.",
+      "evidence": ["023-e1"],
+      "cite": [
+        {"en": "Quran 7:172", "ar": "الأعراف: 172"},
+        {"en": "Sahih al-Bukhari 1385", "ar": "صحيح البخاري 1385", "url": "https://sunnah.com/bukhari:1385", "source": "bukhari-sahih"}
+      ],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "023-q1", "text": "Islam does not teach that every decent person is saved. For someone the message truly reached and who rejects it, the texts are severe, and good deeds alone do not save.", "must_keep": true},
+    {"id": "023-q2", "text": "The reports of a test on the Day of Judgment are disputed: al-Bayhaqi and Ibn Kathir accept them, Ibn 'Abd al-Barr did not.", "must_keep": true},
+    {"id": "023-q3", "text": "Scholars differ about people who died between prophets, including pre-Islamic Arabs; some, such as al-Nawawi, held that idolaters among them are in the Fire because Abraham's call had reached them.", "must_keep": true},
+    {"id": "023-q4", "text": "Theologians also differ on whether someone no revelation reached must still recognise God by reason.", "must_keep": false},
+    {"id": "023-q5", "text": "Al-Ghazali's hope that God's mercy embraces most of the distant peoples of his day is a scholar's judgement and hope, not a text of revelation.", "must_keep": true},
+    {"id": "023-q6", "text": "Only God knows what reached a person, what they understood and what lay in their heart; Muslims do not assign individuals to Paradise or Hell beyond what revelation names.", "must_keep": true},
+    {"id": "023-q7", "text": "Why God gives some people clearer evidence than others is not fully explained; the reply rests on His judging each by what was given, and on His justice.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 174, "why": "why God does not make His existence impossible to doubt"},
+    {"article": 59, "why": "trusting God's wisdom when the reason is not visible"}
+  ],
+  "further_reading": [
+    {"en": "al-Ghazali, *Faysal al-Tafriqa*", "ar": "الغزالي، *فيصل التفرقة*", "url": "https://dhspriory.org/kenny/views/views32.htm", "source": "ghazali-faysal"},
+    {"en": "Ibn Kathir, *Tafsir*, on 17:15", "ar": "ابن كثير، *تفسير القرآن العظيم*، عند الإسراء: 15", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/17:15", "source": "ibn-kathir-tafsir"},
+    {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 29–35", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 29–35 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+  ]
+}

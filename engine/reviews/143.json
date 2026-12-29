@@ -1,0 +1,10 @@
+{
+  "id": 143,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "mirror, first paragraph", "problem": "'Classical commentators say the phrase includes girls' drops the words that carry the charge: girls too young to menstruate.", "fix": "Write: 'Classical commentators say the phrase includes girls too young to menstruate.'", "small": true},
+    {"part": "mirror, first paragraph", "problem": "'A wife whose husband never touched her waits for nothing' can be read as 'waits in vain'.", "fix": "Write: 'A wife whose husband never touched her has no waiting period at all (Quran 33:49).'", "small": true},
+    {"part": "more 143-o4, reply", "problem": "'The law forbids causing harm' follows a discussion of classical jurists and precedes civil codes, so a reader cannot tell which law is meant. 143-e14 records a general principle of Islamic law.", "fix": "Write: 'a general principle of Islamic law forbids causing harm (Sunan Ibn Majah 2341)'.", "small": true}
+  ]
+}

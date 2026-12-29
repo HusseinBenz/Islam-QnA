@@ -1,0 +1,8 @@
+{
+  "id": 94,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more 094-o2, reply", "problem": "Quran 3:7 is given only for the precise verses being the foundation of the Book. That the same verse says other verses are not of that kind is implied by 'its precise verses' but not said, and evidence 094-e12 records both halves. A reader answering the charge of unintelligibility would expect the second half to be stated.", "fix": "Write 'The Quran calls its precise verses the Book's foundation, and says others are not of that kind (Quran 3:7); not every legal detail follows from the text alone.' This stays within the length limit.", "small": true}
+  ]
+}

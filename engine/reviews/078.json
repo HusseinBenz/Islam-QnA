@@ -1,0 +1,11 @@
+{
+  "id": 78,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "warrant", "problem": "'has to explain how its depth and coherence held' takes it as settled that they held through war, treaties and judging. The pillars show agreement only among passages on God, and the inoculation says the hard material still has to be examined one at a time.", "fix": "Make it conditional, for example: 'If the teaching holds together across all of this, an account of who Muhammad was has to explain how.'", "small": true},
+    {"part": "inoculation response", "problem": "'What can be asked is that the whole be read' is followed by a collection on manners, which invites the same charge of choosing the gentle texts. Punishments are named in the objection, but only the violence and women's answers are pointed to.", "fix": "Say that the whole includes the passages on war, women and punishments, and offer Al-Adab al-Mufrad and Draz only as places to study the moral teaching.", "small": true},
+    {"part": "pillar 1", "problem": "'A single wonder might be staged' can be read as saying a prophet's miracles could be faked. The evidence speaks of tricks performed by a false prophet.", "fix": "Write 'A false prophet might manage a trick.'", "small": true},
+    {"part": "qualifier", "problem": "In 'This tests the claim only in part', the word 'This' has no clear referent after the sentence about a wise human being.", "fix": "Write 'The content of a message tests the claim only in part.'", "small": true}
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": 64,
+  "question": "Why would a self-sufficient God ask for worship?",
+  "question_ar": "لماذا يطلب الله العبادة وهو غنيّ عنها؟",
+  "opposing_view": {
+    "claim": "If God lacks nothing, asking to be worshipped makes no sense, or else it shows that He needs it; it is enough to acknowledge the Creator, who neither needs nor requires worship or obedience.",
+    "fair_concern": "A God worth believing in should not be vain or needy, and what He asks of people should be for some good reason.",
+    "cite": [
+      {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 237, 239, 242", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 237, 239, 242 من ملف PDF", "url": "", "source": "surur-atheism"}
+    ],
+    "allegations": ["064-a1"]
+  },
+  "items": [
+    {
+      "id": "064-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says that people are the ones in need of God and that God is free of need.",
+      "quote": "O people, you are the ones in need of God, while God is the Free of need, the Praiseworthy.",
+      "quote_ar": "يَا أَيُّهَا النَّاسُ أَنتُمُ الْفُقَرَاءُ إِلَى اللَّهِ ۖ وَاللَّهُ هُوَ الْغَنِيُّ الْحَمِيدُ",
+      "cite": [{"en": "Quran 35:15", "ar": "فاطر: 15", "url": "", "source": ""}]
+    },
+    {
+      "id": "064-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "One verse holds both that God is independent of people and that He cares how they respond, for their sake.",
+      "quote": "If you disbelieve, God is free of need of you, yet He does not approve disbelief for His servants. And if you are grateful, He approves it for you.",
+      "quote_ar": "إِن تَكْفُرُوا فَإِنَّ اللَّهَ غَنِيٌّ عَنكُمْ ۖ وَلَا يَرْضَىٰ لِعِبَادِهِ الْكُفْرَ ۖ وَإِن تَشْكُرُوا يَرْضَهُ لَكُمْ",
+      "cite": [{"en": "Quran 39:7", "ar": "الزمر: 7", "url": "", "source": ""}]
+    },
+    {
+      "id": "064-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In a report of God's own words, people can neither harm nor benefit Him: their piety adds nothing to His dominion, their wickedness takes nothing from it, and their deeds are recorded to repay them.",
+      "quote": "O My servants, you will never be able to harm Me, nor benefit Me. O My servants, if the first and last of you, humans and jinn, were as pious as the most pious heart among you, that would not add anything to My dominion. And if they were as wicked as the most wicked heart among you, that would not reduce anything from My dominion... O My servants, it is only your deeds that I record for you and then repay you for.",
+      "quote_ar": "يا عبادي، إنكم لن تبلغوا ضرّي فتضروني، ولن تبلغوا نفعي فتنفعوني. يا عبادي، لو أن أولكم وآخركم وإنسكم وجنكم كانوا على أتقى قلب رجل واحد منكم ما زاد ذلك في ملكي شيئًا، يا عبادي، لو أن أولكم وآخركم وإنسكم وجنكم كانوا على أفجر قلب رجل واحد ما نقص ذلك من ملكي شيئًا... يا عبادي، إنما هي أعمالكم أحصيها لكم ثم أوفيكم إياها",
+      "cite": [{"en": "Sahih Muslim 2577", "ar": "صحيح مسلم 2577", "url": "https://sunnah.com/muslim:2577", "source": "muslim-sahih"}]
+    },
+    {
+      "id": "064-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse that names worship as the purpose of creating jinn and people at once denies that God wants any provision from them; Ibn Kathir explains that He created them to command them to worship, not because He needed them.",
+      "quote": "I did not create jinn and humankind except to worship Me. I do not want from them any provision, nor do I want them to feed Me. Indeed, God is the Provider, the Possessor of strength, the Firm.",
+      "quote_ar": "وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ ۝ مَا أُرِيدُ مِنْهُم مِّن رِّزْقٍ وَمَا أُرِيدُ أَن يُطْعِمُونِ ۝ إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ",
+      "cite": [
+        {"en": "Quran 51:56–58", "ar": "الذاريات: 56–58", "url": "", "source": ""},
+        {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on Quran 51:56–58", "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير الذاريات 56–58", "url": "https://quran.com/51:56/tafsirs/ar-tafsir-ibn-kathir", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "Ibn Kathir's words: 'إنما خلقتهم لآمرهم بعبادتي، لا لاحتياجي إليهم' (I created them only to command them to worship Me, not out of need for them), and that God is not in need of them while they are in need of Him in every state. He also says that the one who obeys is rewarded in full and the one who disobeys is punished.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/51:56 and https://api.quran.com/api/v4/tafsirs/14/by_ayah/51:57"
+    },
+    {
+      "id": "064-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an insists that creation was not idle play, and places human beings in a world where they will be questioned.",
+      "quote": "Did you think We created you without purpose?",
+      "quote_ar": "أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَاكُمْ عَبَثًا",
+      "cite": [
+        {"en": "Quran 23:115", "ar": "المؤمنون: 115", "url": "", "source": ""},
+        {"en": "Quran 21:16–23", "ar": "الأنبياء: 16–23", "url": "", "source": ""}
+      ],
+      "note": "21:16 reads in the original answer: 'We did not create the heavens and the earth and what is between them in play'. 'Why create at all?' and 'why ask for worship?' are two different questions. Part of the purpose is that God makes Himself known through reflection on the world, experience, conscience and revelation; that the order of the world makes purpose the more fitting reading is argued at article 58, not proved here."
+    },
+    {
+      "id": "064-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Worship in Islam is much broader than ritual: Ibn Taymiyya defines it as everything God loves and is pleased with, inward and outward, which takes in prayer and fasting and also honesty, kindness to parents, keeping promises, mercy to animals, and love and trust directed to God.",
+      "quote_ar": "اسم جامع لكل ما يحبه الله ويرضاه من الأقوال والأعمال الباطنة والظاهرة",
+      "cite": [{"en": "Ibn Taymiyya, *Al-'Ubudiyya*", "ar": "ابن تيمية، *العبودية*", "url": "", "source": "ibn-taymiyya-ubudiyya"}]
+    },
+    {
+      "id": "064-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya argues that the human heart is made for God and cannot rest for long in anything else, so whoever does not worship God gives his devotion to money, status, desire or people, all of which can be lost; worship of God frees him from servitude to them.",
+      "quote": "Have you seen the one who takes his desire as his god?",
+      "quote_ar": "أَفَرَأَيْتَ مَنِ اتَّخَذَ إِلَٰهَهُ هَوَاهُ",
+      "cite": [
+        {"en": "Ibn Taymiyya, *Al-'Ubudiyya*", "ar": "ابن تيمية، *العبودية*", "url": "", "source": "ibn-taymiyya-ubudiyya"},
+        {"en": "Quran 45:23", "ar": "الجاثية: 23", "url": "", "source": ""},
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 133", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 133 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "note": "That everyone is devoted to something is an observation about people; an unbeliever may dispute it, so offer it as part of the Islamic account, not as proof.",
+      "checked": "brief, lead from Mahmoud p. 133"
+    },
+    {
+      "id": "064-e8",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Gratitude is not something a benefactor needs in order for it to be owed: it is what honesty looks like on the part of the one who received, as a parent may welcome a child's thanks without needing them.",
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 143", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 143 من ملف PDF", "url": "", "source": "surur-atheism"}],
+      "note": "The parent analogy is limited: a human parent does gain something emotionally from thanks. Use it to separate welcoming from needing, not to equate God with a parent.",
+      "checked": "brief, lead from Surur PDF p. 143"
+    },
+    {
+      "id": "064-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says directly that whoever strives or gives thanks does so for his own benefit, while God is free of need, and asks what God would gain by punishing people who are grateful and believe.",
+      "quote": "And whoever strives only strives for [the benefit of] himself. Indeed, Allāh is Free from need of the worlds.",
+      "quote_ar": "وَمَن جَاهَدَ فَإِنَّمَا يُجَاهِدُ لِنَفْسِهِ ۚ إِنَّ اللَّهَ لَغَنِيٌّ عَنِ الْعَالَمِينَ",
+      "cite": [
+        {"en": "Quran 29:6", "ar": "العنكبوت: 6", "url": "", "source": ""},
+        {"en": "Quran 31:12", "ar": "لقمان: 12", "url": "", "source": ""},
+        {"en": "Quran 4:147", "ar": "النساء: 147", "url": "", "source": ""}
+      ],
+      "checked": "lookup.py, quran 29:6 31:12 4:147"
+    },
+    {
+      "id": "064-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says that the idolaters it addressed would readily agree that God created the heavens and the earth, and it treats that acknowledgement, without worship of Him alone, as falling short.",
+      "quote": "If you asked them, \"Who created the heavens and earth and subjected the sun and the moon?\" they would surely say, \"Allāh.\" Then how are they deluded?",
+      "quote_ar": "وَلَئِن سَأَلْتَهُم مَّنْ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَسَخَّرَ الشَّمْسَ وَالْقَمَرَ لَيَقُولُنَّ اللَّهُ ۖ فَأَنَّىٰ يُؤْفَكُونَ",
+      "cite": [
+        {"en": "Quran 29:61", "ar": "العنكبوت: 61", "url": "", "source": ""},
+        {"en": "Quran 7:12", "ar": "الأعراف: 12", "url": "", "source": ""}
+      ],
+      "note": "At 7:12 Satan says 'You created me' while refusing God's command: knowing who made him did not make him obedient. This shows Islam's position; it does not prove it to a deist.",
+      "checked": "lookup.py, quran 29:61 7:12"
+    },
+    {
+      "id": "064-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Love and generosity are not left inside a person; they show in bodily acts, and sincere reverence likewise overflows into bowing and prostration.",
+      "cite": [{"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 172", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 172 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}],
+      "note": "This answers why inward acknowledgement is not enough. The same author says at pp. 131–133 that knowing God's beauty and majesty draws out adoration as a joy, and at p. 134 that prayer lets anyone come before God at any time and ask what they like.",
+      "checked": "brief, lead from Mahmoud p. 172"
+    },
+    {
+      "id": "064-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "An authentic hadith says that no one loves praise more than God, and that this is why He praised Himself.",
+      "quote_ar": "لَيْسَ أَحَدٌ أَحَبَّ إِلَيْهِ الْمَدْحُ مِنَ اللَّهِ مِنْ أَجْلِ ذَلِكَ مَدَحَ نَفْسَهُ",
+      "cite": [{"en": "Sahih Muslim 2760", "ar": "صحيح مسلم 2760", "url": "https://sunnah.com/muslim:2760", "source": "muslim-sahih"}],
+      "note": "A critic may quote this as proof of need or vanity. The hadith speaks of love, not need, and must be read beside 064-e3, but it must not be hidden. The same report goes on to say that God forbade indecencies, and in one narration that none loves to accept excuses more than He does, so sent the Book and the messengers.",
+      "checked": "lookup.py, muslim:2760"
+    }
+  ],
+  "objections": [
+    {
+      "id": "064-o1",
+      "objection": "It is enough to acknowledge that there is a Creator who made us and provides for us. Nothing more follows from that.",
+      "answer": "Acknowledging the Creator is the start in Islam, but not the whole. If He gave everything we have, then gratitude and obedience are what that acknowledgement looks like when it is honest, and reverence that is real shows in acts. The Qur'an says its first hearers already agreed that God made the world, and did not accept this as enough; Satan too knew who created him and still refused. These verses state Islam's position; the reason offered to a deist is the one about gratitude.",
+      "evidence": ["064-e8", "064-e10", "064-e11", "064-e6"],
+      "allegations": ["064-a1"]
+    },
+    {
+      "id": "064-o2",
+      "objection": "A God who needs nothing would not require anything. Once He demands worship and obedience, He is acting as though He lacks something.",
+      "answer": "Needing and requiring are different things: one may require something for the other person's sake. The sources say plainly that God gains nothing and that the good of worship comes back to the worshipper, and that He does not approve disbelief for His servants. That He does require it is what revelation says; it cannot be settled either way from His self-sufficiency alone.",
+      "evidence": ["064-e1", "064-e2", "064-e3", "064-e4", "064-e9"],
+      "allegations": ["064-a1"]
+    },
+    {
+      "id": "064-o3",
+      "objection": "Your own sources say nobody loves praise more than God. That is exactly the vanity of a ruler who wants to be flattered.",
+      "answer": "The hadith is authentic and says this. The same collection reports God saying that people can neither benefit Him nor add to His dominion, so the love spoken of is not a lack that praise fills. A vain ruler wants praise because it supports him, and takes it whether deserved or not; in the Islamic account praise of God is true speech about one who deserves it, and He is no richer for it. This rests on holding that God can love without needing, which the critic may still question.",
+      "evidence": ["064-e12", "064-e3", "064-e1", "064-e2"]
+    },
+    {
+      "id": "064-o4",
+      "objection": "If only the worshipper gains or loses, why should God punish someone who declines? Let him simply miss the benefit.",
+      "answer": "The benefit to the worshipper explains why the command is not for God's sake; it does not by itself explain punishment. The further ground in the sources is accountability: people are answerable for how they freely respond to what they were given, and a gift met with contempt differs from one received with thanks. The Qur'an also says God would gain nothing by punishing the grateful believer.",
+      "evidence": ["064-e5", "064-e8", "064-e9", "064-e4"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "064-q1", "text": "That God does not need worship does not mean it is optional in Islam: He commands it and holds people accountable for their response.", "must_keep": true},
+    {"id": "064-q2", "text": "That God needs nothing does not mean He is indifferent: the sources say He approves gratitude, does not approve disbelief, and loves to be praised.", "must_keep": true},
+    {"id": "064-q3", "text": "This answers the charge that commanding worship shows need; it does not by itself prove that God exists or that the revelation commanding worship is true.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 58, "why": "why a purposeful creation is a more fitting reading than a pointless one"},
+    {"article": 13, "why": "the purpose of life"},
+    {"article": 14, "why": "the earlier answer on why God asks us to worship Him"}
+  ],
+  "further_reading": [
+    {"en": "Sami 'Amiri, *Why Does God Ask Human Beings to Worship Him?* (Takween)", "ar": "سامي عامري، كتابه في سؤال «لماذا يطلب الله من البشر عبادته؟» (تكوين)", "url": "", "source": ""}
+  ]
+}

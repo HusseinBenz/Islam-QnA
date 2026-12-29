@@ -1,0 +1,495 @@
+{
+  "id": 2,
+  "question": "What are the Five Pillars of Islam?",
+  "question_ar": "ما هي أركان الإسلام الخمسة؟",
+  "opposing_view": {
+    "claim": "The pillars are not only private worship: part of the obligatory zakat goes to volunteer fighters, even wealthy ones, and the Qur'an keeps demanding that believers strive with their wealth, so every Muslim is in effect required to finance holy war.",
+    "fair_concern": "Nobody should have charity given as a religious duty turned into money for violence without knowing it.",
+    "cite": [
+      {
+        "en": "cspii.org, “Jihad”",
+        "ar": "موقع cspii.org، صفحة “Jihad”",
+        "url": "https://www.cspii.org/methodology/research-reports/jihad/",
+        "source": "cspii"
+      },
+      {
+        "en": "cspii.org, “What the books leave out australian university academics”",
+        "ar": "موقع cspii.org، صفحة “What the books leave out australian university academics”",
+        "url": "https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "002-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "002-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet said Islam is built on five: testifying that there is no god but God and that Muhammad is His Messenger, establishing prayer, giving zakat, the pilgrimage and fasting Ramadan.",
+      "quote": "Islam is based on (the following) five (principles)",
+      "quote_ar": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 8",
+          "ar": "صحيح البخاري 8",
+          "url": "https://sunnah.com/bukhari:8",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 16",
+          "ar": "صحيح مسلم 16",
+          "url": "https://sunnah.com/muslim:16",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Versions differ on whether fasting or pilgrimage is named fourth; in Muslim 16 Ibn 'Umar says fasting comes first.",
+      "checked": "lookup.py, bukhari:8 and muslim:16"
+    },
+    {
+      "id": "002-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In the hadith of Gabriel the five are given as the meaning of Islam, with pilgrimage for those able to make the journey, and are followed by faith (belief) and ihsan (worshipping God as though you see Him), so the pillars are the frame and not the whole religion.",
+      "quote": "That you worship Allah as if you are seeing Him",
+      "quote_ar": "أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 8",
+          "ar": "صحيح مسلم 8",
+          "url": "https://sunnah.com/muslim:8",
+          "source": "muslim-sahih"
+        }
+      ],
+      "checked": "lookup.py, muslim:8"
+    },
+    {
+      "id": "002-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The declaration of faith is meant to be said with knowledge and from the heart: it denies ultimate devotion to wealth, desire, self or rulers and affirms it for God alone, so the words are not a charm.",
+      "quote": "the one who said sincerely from the bottom of his heart \"None has the right to be worshipped but Allah",
+      "quote_ar": "مَنْ قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ، خَالِصًا مِنْ قَلْبِهِ أَوْ نَفْسِهِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 99",
+          "ar": "صحيح البخاري 99",
+          "url": "https://sunnah.com/bukhari:99",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 47:19",
+          "ar": "محمد: 19",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 45:23",
+          "ar": "الجاثية: 23",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 149–151",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 149–151 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "47:19 says to know that there is no god but God; 45:23 speaks of one who takes his own desire as his god. The point about wealth, desire and rulers is Mostafa Mahmoud's explanation.",
+      "checked": "lookup.py, bukhari:99, quran 47:19, 45:23"
+    },
+    {
+      "id": "002-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Prayer is a duty at set times, five in each day and night, and its stated effect is to restrain from immorality and wrongdoing.",
+      "quote": "Indeed, prayer has been decreed upon the believers a decree of specified times.",
+      "quote_ar": "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا",
+      "cite": [
+        {
+          "en": "Quran 4:103",
+          "ar": "النساء: 103",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 29:45",
+          "ar": "العنكبوت: 45",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih Muslim 162",
+          "ar": "صحيح مسلم 162",
+          "url": "https://sunnah.com/muslim:162",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim 162: fifty were reduced to five, each counted as ten. Whoever cannot stand may pray sitting or lying down (Bukhari 1117).",
+      "checked": "lookup.py, quran 4:103, 29:45, muslim:162, bukhari:1117"
+    },
+    {
+      "id": "002-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Zakat is an obligation on property, taken from the rich and given back to the poor, and the Qur'an describes it as purifying the giver.",
+      "quote": "it is to be taken from the wealthy among them and given to the poor",
+      "quote_ar": "تُؤْخَذُ مِنْ أَغْنِيَائِهِمْ وَتُرَدُّ عَلَى فُقَرَائِهِمْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1395",
+          "ar": "صحيح البخاري 1395",
+          "url": "https://sunnah.com/bukhari:1395",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 9:103",
+          "ar": "التوبة: 103",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 47, 53–54",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 47, 53–54 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "Beyond zakat the Qur'an encourages voluntary giving of what exceeds one's needs (2:219).",
+      "checked": "lookup.py, bukhari:1395, quran 9:103, 2:219"
+    },
+    {
+      "id": "002-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The 2.5% rate applies to silver and money above a minimum that has been held for a year; produce and livestock have their own rates and minimums, and below the minimum nothing is due.",
+      "quote": "For silver the Zakat is one-fortieth of the lot (i.e. 2.5%), and if its value is less than two-hundred Dirhams, Zakat is not required",
+      "quote_ar": "وَفِي الرِّقَةِ رُبْعُ الْعُشْرِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1454",
+          "ar": "صحيح البخاري 1454",
+          "url": "https://sunnah.com/bukhari:1454",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 1573",
+          "ar": "سنن أبي داود 1573",
+          "url": "https://sunnah.com/abudawud:1573",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 1483",
+          "ar": "صحيح البخاري 1483",
+          "url": "https://sunnah.com/bukhari:1483",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 979",
+          "ar": "صحيح مسلم 979",
+          "url": "https://sunnah.com/muslim:979",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Crops watered by rain owe a tenth, irrigated ones a twentieth (Bukhari 1483). The one-year condition is in Abu Dawud 1573, graded sahih by al-Albani and weak in its chain by Zubair Ali Zai; jurists apply it. The answer's '2.5% of one's savings' is shorthand.",
+      "checked": "lookup.py, bukhari:1454, abudawud:1573, bukhari:1483, muslim:979"
+    },
+    {
+      "id": "002-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Fasting is prescribed to build God-consciousness, runs from dawn to nightfall in Ramadan, and may be made up by the sick and the traveller, because God intends ease.",
+      "quote": "O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous",
+      "quote_ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+      "cite": [
+        {
+          "en": "Quran 2:183–185",
+          "ar": "البقرة: 183–185",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 2:187",
+          "ar": "البقرة: 187",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, quran 2:183-185, 2:187"
+    },
+    {
+      "id": "002-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The pilgrimage is due from whoever is able to make the way, once in a lifetime; its rites include remembering God and feeding the poor.",
+      "quote": "And [due] to Allāh from the people is a pilgrimage to the House - for whoever is able to find thereto a way.",
+      "quote_ar": "وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا",
+      "cite": [
+        {
+          "en": "Quran 3:97",
+          "ar": "آل عمران: 97",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih Muslim 1337",
+          "ar": "صحيح مسلم 1337",
+          "url": "https://sunnah.com/muslim:1337",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 22:27–28",
+          "ar": "الحج: 27–28",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 89–90",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 89–90 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "Muslim 1337: the Prophet declined to make it a yearly duty. The unsewn pilgrim dress is commonly explained as humility and the equality of rich and poor (Mahmoud).",
+      "checked": "lookup.py, quran 3:97, 22:27-28, muslim:1337"
+    },
+    {
+      "id": "002-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Zakat has eight Qur'anic recipients, one of them 'in the way of God', which most classical scholars understood as volunteer fighters and frontier guards without a state stipend, who may receive it even if they are rich.",
+      "quote_ar": "فإنه يعطى ذلك غنيًّا كان أو فقيرًا، للغزو، لا لسدّ خلته",
+      "cite": [
+        {
+          "en": "Quran 9:60",
+          "ar": "التوبة: 60",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "al-Tabari, *Jami' al-Bayan*, on 9:60",
+          "ar": "الطبري، *جامع البيان*، تفسير التوبة: 60",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/9:60",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "al-Qurtubi, *al-Jami' li-Ahkam al-Qur'an*, on 9:60",
+          "ar": "القرطبي، *الجامع لأحكام القرآن*، تفسير التوبة: 60",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/9:60",
+          "source": "qurtubi-tafsir"
+        },
+        {
+          "en": "Sunan Abi Dawud 1635",
+          "ar": "سنن أبي داود 1635",
+          "url": "https://sunnah.com/abudawud:1635",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Al-Tabari: he is given it rich or poor, for the campaign, not to meet his own want. Abu Dawud 1635 (graded sahih) lists the fighter among five rich people to whom charity is lawful. The critic is right about this.",
+      "checked": "lookup.py, quran 9:60 and abudawud:1635; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/9:60 ; https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/9:60"
+    },
+    {
+      "id": "002-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "According to Malik, Abu Hanifa and a number of the earliest Muslims, a giver need not divide zakat among all eight and may give all of it to one category, such as the poor; al-Shafi'i held it must be spread across them.",
+      "quote_ar": "لا يجب استيعابها ، بل يجوز الدفع إلى واحد منها",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on 9:60",
+          "ar": "ابن كثير، *التفسير*، تفسير التوبة: 60",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/9:60",
+          "source": "ibn-kathir-tafsir"
+        },
+        {
+          "en": "al-Tabari, *Jami' al-Bayan*, on 9:60",
+          "ar": "الطبري، *جامع البيان*، تفسير التوبة: 60",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/9:60",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "al-Qurtubi, *al-Jami' li-Ahkam al-Qur'an*, on 9:60",
+          "ar": "القرطبي، *الجامع لأحكام القرآن*، تفسير التوبة: 60",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/9:60",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "Al-Tabari calls it the view of the generality of scholars and reports it from 'Umar, Hudhayfa and Ibn 'Abbas; Ibn Kathir names Malik; al-Qurtubi names Malik and Abu Hanifa. Where zakat is collected by a ruler, the ruler decides the division.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/9:60 ; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/9:60 ; https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/9:60"
+    },
+    {
+      "id": "002-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Some authorities read 'in the way of God' to include other causes: pilgrimage for those who cannot afford it (Ibn 'Umar, and reported from Ahmad and Ishaq), and, according to many jurists cited by al-Sa'di, students devoted to religious learning.",
+      "cite": [
+        {
+          "en": "al-Qurtubi, *al-Jami' li-Ahkam al-Qur'an*, on 9:60",
+          "ar": "القرطبي، *الجامع لأحكام القرآن*، تفسير التوبة: 60",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/9:60",
+          "source": "qurtubi-tafsir"
+        },
+        {
+          "en": "al-Sa'di, *Tafsir*, on 9:60",
+          "ar": "السعدي، *تيسير الكريم الرحمن*، تفسير التوبة: 60",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-saddi/by_ayah/9:60",
+          "source": "sadi-tafsir"
+        }
+      ],
+      "note": "These widen the category; they do not remove fighters from it.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/9:60 ; https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-saddi/by_ayah/9:60"
+    },
+    {
+      "id": "002-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an praises those who strive with wealth and life above those who stay behind, yet promises good to both, and says the believers should not all go out to fight at once.",
+      "quote": "And to all [i.e., both] Allāh has promised the best [reward].",
+      "quote_ar": "وَكُلًّا وَعَدَ اللَّهُ الْحُسْنَىٰ",
+      "cite": [
+        {
+          "en": "Quran 4:95",
+          "ar": "النساء: 95",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 9:122",
+          "ar": "التوبة: 122",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 9:41",
+          "ar": "التوبة: 41",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "9:41 does command going out and striving with wealth and lives; it was addressed to believers called to a campaign. These verses are about war efforts, not about zakat.",
+      "checked": "lookup.py, quran 4:95, 9:122, 9:41, 9:20"
+    },
+    {
+      "id": "002-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When a man asked Ibn 'Umar why he did not go out on campaign, he answered by listing the five pillars, among which fighting is not one.",
+      "quote": "Why don't you carry out a military expedition?",
+      "quote_ar": "إِنَّ الإِسْلاَمَ بُنِيَ عَلَى خَمْسٍ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 16",
+          "ar": "صحيح مسلم 16",
+          "url": "https://sunnah.com/muslim:16",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "This shows jihad is not a pillar. It does not show that jihad is no duty: classical law treats it as a duty on the community under conditions.",
+      "checked": "lookup.py, muslim:16"
+    }
+  ],
+  "objections": [
+    {
+      "id": "002-o1",
+      "objection": "Zakat is one of your pillars, and part of it goes to fighters, even rich ones; with all the verses on striving with wealth, every Muslim is made to finance holy war.",
+      "answer": "The critic is right that 9:60 has a category 'in the way of God' and that classical scholars mostly read it as unsalaried volunteer fighters. But it is one of eight, and on the view of most early authorities and several schools a giver may put all his zakat on the poor. Al-Shafi'i required division, and some widen the category to pilgrimage or study. The striving verses concern campaigns, not zakat, and jihad is not among the pillars. So the general charge that every Muslim must finance war goes too far.",
+      "evidence": [
+        "002-e9",
+        "002-e10",
+        "002-e11",
+        "002-e12",
+        "002-e13",
+        "002-e5"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Jihad”",
+          "ar": "موقع cspii.org، صفحة “Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/jihad/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "002-a1"
+      ]
+    },
+    {
+      "id": "002-o2",
+      "objection": "Five rituals are empty forms: say a sentence, repeat movements, go hungry and circle a building, and you count as good.",
+      "answer": "The sources tie each to an inner aim: sincerity for the testimony, restraint from wrong for prayer, care for the poor in zakat, God-consciousness in fasting, and remembrance and feeding the poor at the pilgrimage. The same hadith that names the five goes on to faith and to worshipping God as though seeing Him.",
+      "evidence": [
+        "002-e2",
+        "002-e3",
+        "002-e4",
+        "002-e5",
+        "002-e7",
+        "002-e8"
+      ]
+    },
+    {
+      "id": "002-o3",
+      "objection": "If these are the foundation, then the poor, the sick and the weak are lesser Muslims for failing to do them all.",
+      "answer": "The duties are tied to ability: zakat is due only above a minimum, pilgrimage only from one who can make the way, fasting may be made up when sick or travelling, and prayer is performed as one is able.",
+      "evidence": [
+        "002-e4",
+        "002-e6",
+        "002-e7",
+        "002-e8"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "002-q1",
+      "text": "Classical law does allow zakat to go to volunteer fighters, including wealthy ones, under the category 'in the way of God'; this cannot be denied.",
+      "must_keep": true
+    },
+    {
+      "id": "002-q2",
+      "text": "In al-Shafi'i's school zakat must be divided among the categories that exist, so the freedom to give it all to the poor is not agreed by everyone.",
+      "must_keep": true
+    },
+    {
+      "id": "002-q3",
+      "text": "The pillars are obligatory for every Muslim who is able; each has conditions and concessions.",
+      "must_keep": true
+    },
+    {
+      "id": "002-q4",
+      "text": "'2.5% of savings' is shorthand: it applies to money and similar wealth above a minimum held for a year, while other property has other rates.",
+      "must_keep": true
+    },
+    {
+      "id": "002-q5",
+      "text": "The five pillars are the frame of Islam, not the whole of its beliefs and morals.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 9,
+      "why": "why the daily prayers are five"
+    },
+    {
+      "article": 26,
+      "why": "what jihad means"
+    },
+    {
+      "article": 92,
+      "why": "the limits Islamic law places on fighting"
+    },
+    {
+      "article": 145,
+      "why": "Are the rites of Hajj left over from paganism?"
+    },
+    {
+      "article": 153,
+      "why": "Is halal slaughter cruel to animals?"
+    }
+  ],
+  "further_reading": []
+}

@@ -1,0 +1,8 @@
+{
+  "id": 69,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation: first paragraph", "problem": "'The oddness of 'A'isha never having heard these verses recited so' is hard to follow: the reader cannot easily tell what 'so' refers to or why it counts against the report.", "fix": "Write 'and the oddness of supposing that 'A'isha had never heard these verses recited as we have them'.", "small": true}
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "id": 93,
+  "question": "How do Sunni scholars tell settled teachings from open questions?",
+  "question_ar": "كيف يميّز علماء أهل السنة بين الثوابت ومسائل الاجتهاد؟",
+  "opposing_view": {
+    "claim": "Muslim scholars disagree about a great deal, so what is presented as a settled teaching of Islam is only one party's opinion, chosen to end a discussion.",
+    "fair_concern": "People want to know what they are really being asked to accept, without an opinion being passed off as God's command or a hard question being waved away as mere opinion.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "093-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Three questions must be kept apart for any text: whether its kind of source carries authority, whether this particular report is authentic, and what it means and how it applies.",
+      "quote": "Is it authoritative, is it authentic, and what does it mean?",
+      "quote_ar": "هل هو حجة؟ وهل هو ثابت؟ وما معناه؟",
+      "cite": [],
+      "note": "Two people can ask about the same hadith and have different questions: whether the words go back to the Prophet, what they mean, or whether hadith counts at all. The same distinction applies to disputes about miracles, the afterlife or legal rules."
+    },
+    {
+      "id": "093-e2",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A teaching is settled when its source is certain and its meaning clear, or when a verified consensus confirms it; where transmission or meaning is only probable, scholars may legitimately differ.",
+      "quote": "when its source is certain and its meaning clear, or when a verified **consensus** (*ijma'*) confirms it",
+      "quote_ar": "إذا كان مصدره قطعيًا ومعناه واضحًا، أو أكده **إجماع** متحقق",
+      "cite": [
+        {
+          "en": "al-Ghazali, *al-Mustasfa*",
+          "ar": "الغزالي، *المستصفى*",
+          "url": "",
+          "source": "ghazali-mustasfa"
+        }
+      ],
+      "note": "Terms: qat'i al-thubut (certain transmission), qat'i al-dalala (certain meaning). The Quran and mass-transmitted reports are certain in transmission; most individual hadith are probable to varying degrees. Settled examples: the oneness of God, the prophethood of Muhammad, the five daily prayers, the fast of Ramadan, the prohibition of wine, theft and murder. Open examples: details of how to pray, many questions of trade, the precise conditions of a ruling. The paired Arabic terms are the general vocabulary of legal theory; do not present them as al-Ghazali's own coinage."
+    },
+    {
+      "id": "093-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali defines the field of ijtihad as every legal ruling that has no decisive evidence, and excludes rational and theological questions from it.",
+      "quote": "The field of ijtihad is every legal ruling for which there is no decisive evidence.",
+      "quote_ar": "والمجتهد فيه كل حكم شرعي ليس فيه دليل قطعي",
+      "cite": [
+        {
+          "en": "al-Ghazali, *al-Mustasfa*",
+          "ar": "الغزالي، *المستصفى*",
+          "url": "",
+          "source": "ghazali-mustasfa"
+        }
+      ],
+      "note": "The English is a translation made for this file. He adds: by 'legal' we exclude rational matters and theological questions (واحترزنا بالشرعي عن العقليات ومسائل الكلام).",
+      "checked": "https://www.islamicbook.ws/asol/almstsfa-004.html"
+    },
+    {
+      "id": "093-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Shafi'i separated two kinds of disagreement: forbidden where God has established the matter by an explicit, clear text, and not forbidden where the text bears interpretation or the matter is reached by analogy.",
+      "quote": "Disagreement is of two kinds: one of them is forbidden, and I do not say that of the other.",
+      "quote_ar": "الاختلاف من وجهين: أحدهما: محرم، ولا أقول ذلك في الآخر",
+      "cite": [
+        {
+          "en": "al-Shafi'i, *al-Risala*, chapter on disagreement",
+          "ar": "الشافعي، *الرسالة*، باب الاختلاف",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The English is a translation made for this file. He defines the forbidden kind as differing over what God established in His Book or through His Prophet as an explicit, clear text, by one who knows it (كل ما أقام الله به الحجة في كتابه أو على لسان نبيه منصوصا بينا). His example of the other kind: the Companions differed over the meaning of quru' in Quran 2:228.",
+      "checked": "https://ar.wikisource.org/wiki/كتاب_الرسالة/(باب_الاختلاف)"
+    },
+    {
+      "id": "093-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran itself says that some of its verses are precise and form its foundation while others are not so specified.",
+      "quote": "in it are verses [that are] precise - they are the foundation of the Book - and others unspecific.",
+      "quote_ar": "مِنْهُ آيَاتٌ مُّحْكَمَاتٌ هُنَّ أُمُّ الْكِتَابِ وَأُخَرُ مُتَشَابِهَاتٌ",
+      "cite": [
+        {
+          "en": "Quran 3:7",
+          "ar": "آل عمران: 7",
+          "url": "https://quran.com/3/7",
+          "source": ""
+        }
+      ],
+      "note": "Commentators differ on what the unspecific verses are and on where to pause in the verse. It shows that not every text is equally plain; it is not by itself the jurists' test of certain and probable.",
+      "checked": "lookup.py, quran 3:7"
+    },
+    {
+      "id": "093-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When the Companions read one instruction of the Prophet in two ways and acted differently, he blamed neither group.",
+      "quote": "And when that was told to the Prophet (ﷺ) he did not blame anyone of them",
+      "quote_ar": "فَلَمْ يُعَنِّفْ وَاحِدًا مِنْهُمْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 946",
+          "ar": "صحيح البخاري 946",
+          "url": "https://sunnah.com/bukhari:946",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The instruction was not to pray the afternoon prayer except at Banu Qurayza. Some prayed on the way, holding that this was not what he meant; others waited. Muslim's narration (1770) names the noon prayer instead. The setting is the campaign against Banu Qurayza, which is a separate and hard question.",
+      "checked": "lookup.py, bukhari:946, muslim:1770"
+    },
+    {
+      "id": "093-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Honest effort by a judge is rewarded even when it reaches the wrong answer.",
+      "quote": "When a judge strives to reach a judgment and is right, he has two rewards. When he strives and errs, he has one reward",
+      "quote_ar": "إذا حكم الحاكم فاجتهد ثم أصاب فله أجران، وإذا حكم فاجتهد ثم أخطأ فله أجر",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7352",
+          "ar": "صحيح البخاري 7352",
+          "url": "https://sunnah.com/bukhari:7352",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The hadith speaks of a judge exercising ijtihad. It also says there is such a thing as being wrong.",
+      "checked": "lookup.py, bukhari:7352"
+    },
+    {
+      "id": "093-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Shatibi argued that the law's universal principles are certain because many texts together establish them, so a single probable text cannot overturn them.",
+      "quote": "A single probable text cannot overturn a principle that many texts together establish.",
+      "quote_ar": "فالنص الظني الواحد لا يُبطل أصلًا قطعيًا أثبتته نصوص كثيرة مجتمعة",
+      "cite": [
+        {
+          "en": "al-Shatibi, *al-Muwafaqat*",
+          "ar": "الشاطبي، *الموافقات*",
+          "url": "",
+          "source": "shatibi-muwafaqat"
+        }
+      ],
+      "note": "The principles include protecting religion, life, intellect, lineage and property, removing hardship, and justice. The quoted sentence is the original answer's summary, not al-Shatibi's own words."
+    },
+    {
+      "id": "093-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya explained that great scholars differed from a hadith for reasons that can be examined.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Raf' al-Malam 'an al-A'imma al-A'lam*, in *Majmu' al-Fatawa*, vol. 20",
+          "ar": "ابن تيمية، *رفع الملام عن الأئمة الأعلام*، ضمن *مجموع الفتاوى*، المجلد العشرون",
+          "url": "",
+          "source": "ibn-taymiyya-majmu"
+        }
+      ],
+      "note": "A scholar might not have received the report, might have judged its chain weak, might have understood it differently, or might have considered it superseded. The treatise defends the great imams against the charge of ignoring hadith."
+    },
+    {
+      "id": "093-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Believers are told to refer their disputes to God and the Messenger, and to take uncertain matters back to those able to draw sound conclusions from them.",
+      "quote": "if you disagree over anything, refer it to Allāh and the Messenger",
+      "cite": [
+        {
+          "en": "Quran 4:59",
+          "ar": "النساء: 59",
+          "url": "https://quran.com/4/59",
+          "source": ""
+        },
+        {
+          "en": "Quran 4:83",
+          "ar": "النساء: 83",
+          "url": "https://quran.com/4/83",
+          "source": ""
+        }
+      ],
+      "note": "Quran 4:83 is about news touching public security or fear; its use for scholarly reasoning is an extension.",
+      "checked": "lookup.py, quran 4:59 4:83"
+    },
+    {
+      "id": "093-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A modern writer, Mostafa Mahmoud, puts it that creed, the core of the law and basic moral truths are fixed, since murder and lying do not become good, while the rest stays open to thought and development.",
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 58",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 58 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "A modern author's summary, not a classical authority. No quotation is taken from it.",
+      "checked": "brief 093, lead from Mahmoud, p. 58"
+    }
+  ],
+  "objections": [
+    {
+      "id": "093-o1",
+      "objection": "Scholars disagree about what counts as settled, including whether a consensus ever happened, so the line between fixed and open is drawn by whoever wants a question closed.",
+      "answer": "The line has a stated test that others can check: is the transmission certain, is the meaning clear, is there a consensus that can be verified. The test can itself be disputed in a given case, and claims of consensus especially so. That is a reason to show the evidence for calling something settled, not to take the label on trust. It does not follow that nothing is settled: the core examples are not in dispute among Sunni scholars.",
+      "evidence": [
+        "093-e2",
+        "093-e3",
+        "093-e1"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "093-o2",
+      "objection": "If the guidance were clear there would not be so many schools and opinions; the disagreement shows the texts are confused.",
+      "answer": "Sunni theory expects some texts to bear more than one reading, and the Quran says not all its verses are equally specified. The Companions could differ over one sentence and not be blamed. Al-Shafi'i kept that apart from disputing what is explicit. This explains why there is disagreement; it does not show that every disagreement is healthy, and believers are also warned against splitting after clear proofs.",
+      "evidence": [
+        "093-e5",
+        "093-e6",
+        "093-e4",
+        "093-e9"
+      ],
+      "cite": [
+        {
+          "en": "Quran 3:105",
+          "ar": "آل عمران: 105",
+          "url": "https://quran.com/3/105",
+          "source": ""
+        }
+      ],
+      "allegations": []
+    },
+    {
+      "id": "093-o3",
+      "objection": "If a scholar is rewarded even when wrong, then any reading is as good as any other and nobody can be held to anything.",
+      "answer": "The reward is for effort by someone judging a case, and the same sentence calls one outcome right and the other error. The effort belongs where there is no decisive evidence, not where there is, and uncertain matters are to go back to those able to reason from them.",
+      "evidence": [
+        "093-e7",
+        "093-e3",
+        "093-e10"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "093-o4",
+      "objection": "Calling a ruling 'open' is a way to escape what is embarrassing, and calling it 'settled' is a way to protect it from any evidence.",
+      "answer": "Both abuses are possible, and both misrepresent the tradition. A ruling is open only where its transmission or meaning is probable, not because it is uncomfortable; it is settled only if the test is met, not because someone holds it firmly. A settled ruling is still open to examination: the discussion then is about the evidence for the foundation itself.",
+      "evidence": [
+        "093-e2",
+        "093-e1",
+        "093-e8"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "093-o5",
+      "objection": "Letting 'universal principles' outweigh a single report means scholars can discard any text they dislike.",
+      "answer": "Al-Shatibi's point is about weight: what many texts establish together is stronger than one text of probable transmission or meaning. It applies only when the principle really is certain and the conflict real, which has to be shown; a general word like justice cannot be filled with whatever a reader prefers.",
+      "evidence": [
+        "093-e8",
+        "093-e2"
+      ],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "093-q1",
+      "text": "Much of Islamic teaching is open: most individual hadith are only probable to varying degrees, and many details of worship, trade and legal conditions are disputed. Saying so is part of an honest explanation.",
+      "must_keep": true
+    },
+    {
+      "id": "093-q2",
+      "text": "Whether scholars really agreed on a given point can itself be in dispute.",
+      "must_keep": true
+    },
+    {
+      "id": "093-q3",
+      "text": "The test sorts questions; it does not by itself prove that any settled teaching is true, which depends on the evidence for the foundation.",
+      "must_keep": true
+    },
+    {
+      "id": "093-q4",
+      "text": "The reward for honest error is spoken of a judge who exercises ijtihad; it is not a licence for uninformed opinion.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 96,
+      "why": "whether the Sunnah is a source of guidance"
+    },
+    {
+      "article": 101,
+      "why": "how a report is judged authentic"
+    },
+    {
+      "article": 105,
+      "why": "what a text means and whether readers can make it mean anything"
+    },
+    {
+      "article": 103,
+      "why": "the weight of scholarly consensus"
+    },
+    {
+      "article": 152,
+      "why": "Does Islam require female genital cutting?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "al-Ghazali, *al-Mustasfa*",
+      "ar": "الغزالي، *المستصفى*",
+      "url": "",
+      "source": "ghazali-mustasfa"
+    },
+    {
+      "en": "al-Shatibi, *al-Muwafaqat*",
+      "ar": "الشاطبي، *الموافقات*",
+      "url": "",
+      "source": "shatibi-muwafaqat"
+    },
+    {
+      "en": "Ibn Taymiyya, *Raf' al-Malam 'an al-A'imma al-A'lam*, in *Majmu' al-Fatawa*, vol. 20",
+      "ar": "ابن تيمية، *رفع الملام عن الأئمة الأعلام*، ضمن *مجموع الفتاوى*، المجلد العشرون",
+      "url": "",
+      "source": "ibn-taymiyya-majmu"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": 77,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more 077-o6, claim and reply", "problem": "The allegation names 'the term for paradise' beside houri and jinn. The claim drops it, and the reply discusses only hur. The general line about borrowed words covers the others, but the critic's list is shortened.", "fix": "Add 'and the word for paradise' to the claim, and let the last sentence say it applies to these words too.", "small": true},
+    {"part": "inoculation, response", "problem": "The objection asks what could ever count against the Muslim reading. The response concedes the common source is no proof and says the borrowing case can be tested, but never says plainly what would settle a parallel in the critic's favour.", "fix": "Add one sentence: an older telling together with evidence of the route by which it reached him would make the case.", "small": true},
+    {"part": "core, pillar 1", "problem": "Quran 41:43 is used as saying that the revealed message is the same. The wording allows it, but classical exegesis is understood to read it also, or chiefly, as about what deniers said to earlier messengers. This is outside the bundle and should be checked.", "fix": "Rest the sentence on 3:3 with 87:18–19 from 077-e1, or check the tafsir on 41:43 before keeping it.", "small": true},
+    {"part": "more 077-o2, claim", "problem": "The allegation is about the Qur'an's stories of biblical figures; 'Stories such as Abraham thrown into the fire' is a little narrower.", "fix": "Begin: 'The Qur'an's stories of biblical figures are later Jewish legend that Muhammad picked up from Arabian Jews, such as Abraham thrown into the fire.'", "small": true}
+  ]
+}

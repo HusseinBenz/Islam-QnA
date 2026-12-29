@@ -1,0 +1,9 @@
+{
+  "id": 56,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2 and pillar 3, links to 155 and 156", "problem": "Still open from round 1. Answers 155 and 156 are not in content/articles and their reviews stand at fail after round 3. If they are not published, 'Abrogation, war and peace' and 'How much is about unbelievers?' lead nowhere, and the line that a listed title shows the site addresses the question would be untrue for those two.", "fix": "Before publishing, check that 155 and 156 are on the site. If either is not, hold this page or drop that title until it is.", "small": true},
+    {"part": "pillar 3 link title for 132", "problem": "'Khaybar and Kinana' leaves out the torture charge that the answer addresses, so a reader looking for that allegation may not recognise it.", "fix": "Consider '[Khaybar: was Kinana tortured?](article.html?id=132)'.", "small": true}
+  ]
+}

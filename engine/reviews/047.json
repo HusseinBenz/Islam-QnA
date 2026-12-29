@@ -1,0 +1,10 @@
+{
+  "id": 47,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1 and inoculation, al-Shatibi", "problem": "A limit is left out: 047-e5 records that on this view the law serves devotion and welfare and ranks them in its own order. The page drops the last clause, so the reply 'a believer has good reason to keep asking what a ruling does to people' can read as if the reader's own estimate of harm could outweigh the ruling. A critic who notices that 'religion' heads the five essentials would press this.", "fix": "Add to pillar 1 that al-Shatibi's law ranks these goods in its own order.", "small": true},
+    {"part": "qualifier", "problem": "Says fixed rulings stay fixed but not that which rulings are fixed in a given case can be disputed, which 047-o3 admits.", "fix": "Add: 'Where that line falls in a given case can itself be disputed.'", "small": true},
+    {"part": "summary and pillar 2", "problem": "'Preferences' can sound as if a moral objection about harm were only a matter of taste.", "fix": "Consider 'our own judgement of what is good'.", "small": true}
+  ]
+}

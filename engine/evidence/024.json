@@ -1,0 +1,666 @@
+{
+  "id": 24,
+  "question": "How does Islam view people of other faiths?",
+  "question_ar": "كيف ينظر الإسلام إلى أتباع الأديان الأخرى؟",
+  "opposing_view": {
+    "claim": "The tolerant verses are a thin layer: Islam holds that it alone is true, speaks of most Jews and Christians as transgressors and cursed, forbids befriending them, and expects to rule over every other faith.",
+    "fair_concern": "People want to know whether a neighbour, spouse or colleague who is not Muslim is regarded as a person owed honesty and goodwill, or only tolerated until Muslims are strong enough to do otherwise.",
+    "cite": [
+      {
+        "en": "Quran 3:85",
+        "ar": "آل عمران: 85"
+      },
+      {
+        "en": "Quran 3:110",
+        "ar": "آل عمران: 110"
+      },
+      {
+        "en": "Quran 5:51",
+        "ar": "المائدة: 51"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "024-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God's honouring is stated of the children of Adam, that is, of human beings as such and not only of Muslims.",
+      "quote": "We have certainly honoured the children of Adam.",
+      "quote_ar": "ولقد كرمنا بني آدم",
+      "cite": [
+        {
+          "en": "Quran 17:70",
+          "ar": "الإسراء: 70"
+        }
+      ],
+      "note": "This is the original's opening point. It speaks of dignity, not of salvation or of equal legal status in classical law."
+    },
+    {
+      "id": "024-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an presents religious difference as something God has allowed in this life and tells the Prophet not to force belief.",
+      "quote": "Had your Lord willed, everyone on earth would have believed, all of them together. Would you then compel people until they become believers?",
+      "quote_ar": "ولو شاء ربك لآمن من في الأرض كلهم جميعا أفأنت تكره الناس حتى يكونوا مؤمنين",
+      "cite": [
+        {
+          "en": "Quran 10:99",
+          "ar": "يونس: 99"
+        },
+        {
+          "en": "Quran 5:48",
+          "ar": "المائدة: 48"
+        },
+        {
+          "en": "Quran 109:6",
+          "ar": "الكافرون: 6"
+        }
+      ],
+      "note": "5:48: 'Had Allāh willed, He would have made you one nation [united in religion], but [He intended] to test you in what He has given you; so race to [all that is] good.' The original ends with 109:6: \"To you your religion, and to me mine.\" / لكم دينكم ولي دين. God's allowing difference does not mean the Qur'an holds all religions equally true.",
+      "checked": "lookup.py, quran 10:99, 5:48 and 109:6"
+    },
+    {
+      "id": "024-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Kindness (birr) and justice are open toward everyone who does not fight Muslims over religion or drive them out; al-Tabari holds that this covers people of every religion and creed and rejects the claim that the verse was abrogated.",
+      "quote": "Allah does not forbid you from being kind and just toward those who have not fought you because of religion nor driven you from your homes. Indeed, Allah loves those who are just.",
+      "quote_ar": "لا ينهاكم الله عن الذين لم يقاتلوكم في الدين ولم يخرجوكم من دياركم أن تبروهم وتقسطوا إليهم إن الله يحب المقسطين",
+      "cite": [
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        },
+        {
+          "en": "Quran 19:32",
+          "ar": "مريم: 32"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 60:8",
+          "ar": "الطبري، جامع البيان، تفسير الممتحنة: 8",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/60:8",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Sahih al-Bukhari 5978",
+          "ar": "صحيح البخاري 5978",
+          "url": "https://sunnah.com/bukhari:5978",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The word for kindness, birr (البرّ), shares its root with the word used in 19:32 for being dutiful to one's mother (وَبَرًّا بِوَالِدَتِي) and is the usual word for devotion to parents. al-Tabari's words: من جميع أصناف الملل والأديان أن تبرُّوهم وتصلوهم، وتقسطوا إليهم. He also records that Qatada and Ibn Zayd held the verse was abrogated by the order to fight, and rejects that. Bukhari 5978 reports the verse in connection with Asma's pagan mother. 60:9 forbids alliance with those who fight and expel.",
+      "checked": "lookup.py, quran 19:32, bukhari:5978; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/60:8"
+    },
+    {
+      "id": "024-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Muslims may eat the food of Jews and Christians, a Muslim man may marry a Jewish or Christian woman without her changing religion, and argument with them is to be in the best manner.",
+      "quote": "Do not argue with the People of the Scripture except in the best manner",
+      "quote_ar": "ولا تجادلوا أهل الكتاب إلا بالتي هي أحسن",
+      "cite": [
+        {
+          "en": "Quran 5:5",
+          "ar": "المائدة: 5"
+        },
+        {
+          "en": "Quran 30:21",
+          "ar": "الروم: 21"
+        },
+        {
+          "en": "Quran 29:46",
+          "ar": "العنكبوت: 46"
+        }
+      ],
+      "note": "Marriage in 30:21 rests on 'affection and mercy' (المودة والرحمة), so permitting this marriage permits affection across the line of faith. 29:46 goes on: 'except for those who commit injustice among them', and continues 'our God and your God is one'. The permission to marry runs one way: it is for Muslim men.",
+      "checked": "lookup.py, quran 5:5, 30:21 and 29:46"
+    },
+    {
+      "id": "024-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In Medina the Prophet's charter with Jewish clans counted them as one community alongside the believers, each keeping its own religion.",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, the Medina document",
+          "ar": "ابن هشام، السيرة النبوية، صحيفة المدينة",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "The text comes through Ibn Ishaq without a full chain of transmission, though historians widely treat it as early. The same document says a believer is not to aid an unbeliever against a believer. Relations with some Medinan Jewish tribes later turned to war (answers on Qaynuqa, al-Nadir and Qurayza)."
+    },
+    {
+      "id": "024-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet warned that he would himself take the side of a non-Muslim under covenant who was wronged, and that whoever kills one will not smell Paradise.",
+      "quote": "Whoever wrongs a person under covenant, or diminishes his right, or burdens him beyond his capacity, or takes anything from him without his consent, I will be his opponent on the Day of Resurrection",
+      "quote_ar": "ألا من ظلم معاهدًا أو انتقصه أو كلّفه فوق طاقته أو أخذ منه شيئًا بغير طيب نفس فأنا حجيجه يوم القيامة",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 3052",
+          "ar": "سنن أبي داود 3052",
+          "url": "https://sunnah.com/abudawud:3052",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 3166",
+          "ar": "صحيح البخاري 3166",
+          "url": "https://sunnah.com/bukhari:3166",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 3166: «من قتل معاهدًا لم يرح رائحة الجنة», 'will not smell the fragrance of Paradise'. Abu Dawud 3052 is graded sahih by al-Albani and weak by Zubair Ali Zai. Both concern those with a covenant; for the rest see 60:8.",
+      "checked": "lookup.py, abudawud:3052 and bukhari:3166"
+    },
+    {
+      "id": "024-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet lived in ordinary dealings with non-Muslims: he trusted a pagan guide on the Hijra, visited a sick Jewish boy, stood for a Jew's funeral and died with his armour pledged to a Jew for barley.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2916",
+          "ar": "صحيح البخاري 2916",
+          "url": "https://sunnah.com/bukhari:2916",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1312",
+          "ar": "صحيح البخاري 1312",
+          "url": "https://sunnah.com/bukhari:1312",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1356",
+          "ar": "صحيح البخاري 1356",
+          "url": "https://sunnah.com/bukhari:1356",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2263",
+          "ar": "صحيح البخاري 2263",
+          "url": "https://sunnah.com/bukhari:2263",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "1312: when told the funeral was a Jew's he asked, 'Is it not a living being (soul)?' (أليست نفسًا). 1356: he also invited the boy to Islam and the boy accepted. 2263: the guide was on the religion of the pagans of Quraysh, and the Prophet and Abu Bakr trusted him with their mounts and their route. The original's wording for 2916 is that he traded with Jewish neighbours until the end of his life.",
+      "checked": "lookup.py, bukhari:2916, bukhari:1312, bukhari:1356 and bukhari:2263"
+    },
+    {
+      "id": "024-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does not treat Jews and Christians as one block: it praises upright and trustworthy people among them, and where it speaks of a curse for breaking the covenant it excepts some and orders pardon.",
+      "quote": "They are not [all] the same; among the People of the Scripture is a community standing [in obedience], reciting the verses of Allāh during periods of the night and prostrating [in prayer].",
+      "quote_ar": "لَيْسُوا سَوَاءً مِنْ أَهْلِ الْكِتَابِ أُمَّةٌ قَائِمَةٌ يَتْلُونَ آيَاتِ اللَّهِ آنَاءَ اللَّيْلِ وَهُمْ يَسْجُدُونَ",
+      "cite": [
+        {
+          "en": "Quran 3:113-115",
+          "ar": "آل عمران: 113-115"
+        },
+        {
+          "en": "Quran 3:75",
+          "ar": "آل عمران: 75"
+        },
+        {
+          "en": "Quran 5:13",
+          "ar": "المائدة: 13"
+        },
+        {
+          "en": "Quran 2:109",
+          "ar": "البقرة: 109"
+        },
+        {
+          "en": "Quran 5:82",
+          "ar": "المائدة: 82"
+        }
+      ],
+      "note": "5:13 ends: 'But pardon them and overlook [their misdeeds]. Indeed, Allāh loves the doers of good.' 2:109 says many wish to turn believers back out of envy, then: 'So pardon and overlook until Allāh delivers His command' (so it is pardon for the time being). 5:82 calls the Christians nearest in affection to the believers, and calls the Jews and the polytheists the most intense in enmity; quote both halves or neither. Commentators differ on whether 3:113 describes those who had become Muslim; the Saheeh wording does not settle it, so do not claim it praises them as non-Muslims without that caveat.",
+      "checked": "lookup.py, quran 3:113-115, 3:75, 5:13, 2:109 and 5:82"
+    },
+    {
+      "id": "024-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Islam does claim to be the true and final religion, and teaches that a Jew or Christian who hears of Muhammad and dies without believing in him is among the people of the Fire.",
+      "quote": "And whoever desires other than Islām as religion - never will it be accepted from him, and he, in the Hereafter, will be among the losers.",
+      "quote_ar": "وَمَن يَبْتَغِ غَيْرَ الْإِسْلَامِ دِينًا فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِي الْآخِرَةِ مِنَ الْخَاسِرِينَ",
+      "cite": [
+        {
+          "en": "Quran 3:85",
+          "ar": "آل عمران: 85"
+        },
+        {
+          "en": "Quran 3:19",
+          "ar": "آل عمران: 19"
+        },
+        {
+          "en": "Sahih Muslim 153",
+          "ar": "صحيح مسلم 153",
+          "url": "https://sunnah.com/muslim:153",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 2:62",
+          "ar": "الطبري، جامع البيان، تفسير البقرة: 62",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:62",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "This is the critic's evidence and must not be softened. 2:62 should not be offered as saying all religions save: al-Tabari reports from Ibn Abbas that it was superseded by 3:85; he himself rejects abrogation, but explains that for Jews, Christians and Sabians the faith meant here is belief in Muhammad and what he brought (فالتصديق بمحمد صلى الله عليه وسلم وبما جاء به). A report he gives from the Salman story separates those who died before hearing of the Prophet from those who heard and did not believe (that report's chain is broken). What happens to those never reached is answer 23.",
+      "checked": "lookup.py, quran 3:19, 3:85, muslim:153; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:62"
+    },
+    {
+      "id": "024-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "On 5:51 al-Tabari holds that the verse forbids every believer to take Jews or Christians as supporters and allies against the believers, and that 'one of them' means one who sides with them against the believers.",
+      "quote": "do not take the Jews and the Christians as allies",
+      "quote_ar": "لَا تَتَّخِذُوا الْيَهُودَ وَالنَّصَارَىٰ أَوْلِيَاءَ",
+      "cite": [
+        {
+          "en": "Quran 5:51-52",
+          "ar": "المائدة: 51-52"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 5:51",
+          "ar": "الطبري، جامع البيان، تفسير المائدة: 51",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/5:51",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "His words: أنصارًا وحلفاءَ على أهل الإيمان بالله ورسوله (helpers and allies against the people of faith), and فإن من تولاهم ونصرَهم على المؤمنين. He lists three occasions (Ubada ibn al-Samit and Ibn Ubayy over the Qaynuqa alliance, Abu Lubaba, two men after Uhud), says none is established by a report that would count as proof, and so reads the wording generally. He adds that the next verse shows it concerned a hypocrite courting them out of fear of a turn of fortune. His framing is one of hostility: be at war with them as they are at war with you (ولليهوديّ والنصراني حربًا كما هم لكم حرب).",
+      "checked": "lookup.py, quran 5:51-52; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/5:51"
+    },
+    {
+      "id": "024-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim holds that a Muslim husband may not stop his Christian or Jewish wife from the fasting she believes obligatory or from praying in his house; the same discussion, citing Ahmad, lets him stop her going out to church or festivals.",
+      "cite": [
+        {
+          "en": "Ibn al-Qayyim, Ahkam Ahl al-Dhimma 2/819-823, as quoted in islamqa.info fatwa 70177",
+          "ar": "ابن القيم، أحكام أهل الذمة 2/819-823، كما نقله موقع الإسلام سؤال وجواب، الفتوى 70177",
+          "url": "https://islamqa.info/ar/answers/70177",
+          "source": "ibn-qayyim-ahkam-dhimma"
+        }
+      ],
+      "note": "Exact words as quoted there: وليس له منعها من صيامها الذي تعتقد وجوبه ... ولا من صلاتها في بيته إلى الشرق. The page also says the husband may not force her to convert. It equally says he may stop her going to church and doing at home what Islam forbids, such as wine and pork. Do not present her freedom as equal to his.",
+      "checked": "https://islamqa.info/ar/answers/70177"
+    },
+    {
+      "id": "024-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When a man became Muslim and his wife did not, the Prophet seated their small daughter between them to be called by both; after he prayed for her guidance she went to her father.",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2244",
+          "ar": "سنن أبي داود 2244",
+          "url": "https://sunnah.com/abudawud:2244",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded sahih by al-Albani and al-Arnaut, hasan by Zubair Ali Zai. The mother was heard and the child was let choose, but the Prophet openly wished and prayed for the Muslim outcome. It is not a general rule that non-Muslim mothers keep custody.",
+      "checked": "lookup.py, abudawud:2244"
+    },
+    {
+      "id": "024-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an names monasteries, churches and synagogues beside mosques among the places of worship that would be pulled down if God did not hold some people back by others.",
+      "quote": "there would have been demolished monasteries, churches, synagogues, and mosques in which the name of Allāh is much mentioned",
+      "quote_ar": "لَّهُدِّمَتْ صَوَامِعُ وَبِيَعٌ وَصَلَوَاتٌ وَمَسَاجِدُ يُذْكَرُ فِيهَا اسْمُ اللَّهِ كَثِيرًا",
+      "cite": [
+        {
+          "en": "Quran 22:40",
+          "ar": "الحج: 40"
+        }
+      ],
+      "note": "The passage concerns permission to fight given to people expelled for their faith (22:39-40).",
+      "checked": "lookup.py, quran 22:40"
+    },
+    {
+      "id": "024-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "When Jerusalem surrendered to Umar in about 637, the terms Muslim historians record guaranteed its Christians their lives, churches and crosses, in return for tribute.",
+      "cite": [
+        {
+          "en": "Thomas Arnold, *The Preaching of Islam*, ch. 3",
+          "ar": "توماس أرنولد، *الدعوة إلى الإسلام*، الفصل الثالث",
+          "url": "https://gutenberg.org/ebooks/66960",
+          "source": "arnold-preaching"
+        }
+      ],
+      "note": "In Arabic the original dates it to 16 AH (637). Arnold says the exact details of such early agreements cannot easily be separated from later additions.",
+      "checked": "https://gutenberg.org/cache/epub/66960/pg66960-images.html (chapter 3), as checked for answer 137"
+    },
+    {
+      "id": "024-e15",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Jews, Christians and Muslims contributed together to the culture of Muslim Spain, the Ottoman sultan received Jews expelled from Spain in 1492, and old churches and synagogues still stand in the Middle East.",
+      "cite": [
+        {
+          "en": "María Rosa Menocal, *The Ornament of the World*",
+          "ar": "ماريا روزا مينوكال، «زينة الدنيا»",
+          "source": "menocal-ornament"
+        }
+      ],
+      "note": "Menocal's book is the original's source for Spain; the Ottoman refuge and the surviving buildings are given without a source. Do not paint a golden age: there were persecutions under some Muslim rulers, such as the Almohads."
+    },
+    {
+      "id": "024-e16",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "The early biographies report that a Christian delegation from Najran prayed in the Prophet's mosque.",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, the Najran delegation",
+          "ar": "ابن هشام، السيرة النبوية، وفد نجران",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "Weak as proof: the editor of Ibn al-Qayyim's Zad al-Ma'ad, as cited on islamqa.info 70177, says the chain of this report is broken (munqati'). If mentioned at all, say 'the biographies relate' and do not build on it.",
+      "checked": "https://islamqa.info/ar/answers/70177"
+    },
+    {
+      "id": "024-e17",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an also limits affection: 58:22 denies that believers have affection for those who oppose God and His Messenger, even their own kin, and 60:1 forbids taking as allies, with affection, enemies who had driven the believers out.",
+      "quote": "You will not find a people who believe in Allāh and the Last Day having affection for those who oppose Allāh and His Messenger, even if they were their fathers or their sons or their brothers or their kindred.",
+      "quote_ar": "لا تجد قوما يؤمنون بالله واليوم الآخر يوادون من حاد الله ورسوله ولو كانوا آباءهم أو أبناءهم أو إخوانهم أو عشيرتهم",
+      "cite": [
+        {
+          "en": "Quran 58:22",
+          "ar": "المجادلة: 22"
+        },
+        {
+          "en": "Quran 60:1",
+          "ar": "الممتحنة: 1"
+        }
+      ],
+      "note": "This must be set beside 60:8 and beside marriage with Jewish and Christian women. The verse speaks of those who oppose God and His Messenger, not of every non-Muslim by name; do not claim more than its words about who is meant.",
+      "checked": "lookup.py, quran 58:22 60:1"
+    }
+  ],
+  "objections": [
+    {
+      "id": "024-o1",
+      "objection": "The verses quoted for tolerance, such as 2:62, are misleading: Islam says it is the only accepted religion, so everyone else is rejected and condemned.",
+      "answer": "The claim to truth is real and should be said openly: 3:19, 3:85 and Sahih Muslim 153. 2:62 should not be used to deny it: al-Tabari reads the faith it asks of Jews and Christians as including belief in Muhammad, and reports from Ibn Abbas that 3:85 superseded it. But a judgement about the Hereafter, which belongs to God (22:17), is a different thing from how a living person is to be treated: the same Qur'an commands justice and permits kindness to those who do not fight, and those never reached are a separate case.",
+      "evidence": [
+        "024-e9",
+        "024-e3",
+        "024-e1"
+      ],
+      "cite": [
+        {
+          "en": "Quran 22:17",
+          "ar": "الحج: 17"
+        },
+        {
+          "en": "Quran 5:8",
+          "ar": "المائدة: 8"
+        }
+      ]
+    },
+    {
+      "id": "024-o2",
+      "objection": "The Qur'an calls most People of the Book transgressors who rejected Muhammad out of malice, and speaks of them as cursed and estranged: that is contempt, not respect.",
+      "answer": "The harsh words are there: 'most of them are defiantly disobedient' (3:110), envy (2:109), a curse for breaking the covenant and enmity among Christians (5:13-14), and 'the Jews and the Christians will not approve of you' (2:120). They are religious rebukes, mostly from a time of dispute and conflict, aimed at conduct and often at 'many' or 'a party'. In the same passages some are excepted and pardon is ordered; 3:113 says they are not all the same; 5:8 forbids letting hatred bend justice.",
+      "evidence": [
+        "024-e8",
+        "024-e3",
+        "024-e4"
+      ],
+      "cite": [
+        {
+          "en": "Quran 3:110",
+          "ar": "آل عمران: 110"
+        },
+        {
+          "en": "Quran 5:13-14",
+          "ar": "المائدة: 13-14"
+        },
+        {
+          "en": "Quran 5:8",
+          "ar": "المائدة: 8"
+        }
+      ],
+      "allegations": [
+        "024-a1"
+      ]
+    },
+    {
+      "id": "024-o3",
+      "objection": "The Prophet told Muslims not to greet Jews and Christians first and to force them to the narrowest part of the road. That is humiliation by command.",
+      "answer": "The report is in Sahih Muslim and should not be denied; taken as it stands it is hard to square with what a modern reader means by respect. It does not permit harm: wronging a protected person is forbidden in the strongest terms. It stands beside the Qur'an's order to return a greeting with one as good or better (4:86), its permission of birr, and the Prophet's standing for a Jew's funeral. No explanation of its occasion was verified here.",
+      "evidence": [
+        "024-e6",
+        "024-e7",
+        "024-e3"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 2167",
+          "ar": "صحيح مسلم 2167",
+          "url": "https://sunnah.com/muslim:2167",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 4:86",
+          "ar": "النساء: 86"
+        }
+      ]
+    },
+    {
+      "id": "024-o4",
+      "objection": "5:51 forbids taking Jews and Christians as friends or protectors, even those who submit and pay the jizya, and says whoever does is one of them.",
+      "answer": "Awliya' here is support and alliance; al-Tabari explains it as helping them against the believers, and 'one of them' as siding with them so. 5:57 names those who mock the religion, and 60:8-9 draws the line between those who fight and those who do not, which includes protected people. In fairness: al-Tabari does not tie the verse to one war, and Sunni teaching also forbids approving of another religion's beliefs or loyalty that betrays the Muslim community (58:22, 60:1). That is narrower than a ban on friendliness, honesty or affection for a relative or wife.",
+      "evidence": [
+        "024-e10",
+        "024-e3",
+        "024-e4"
+      ],
+      "cite": [
+        {
+          "en": "Quran 5:57",
+          "ar": "المائدة: 57"
+        },
+        {
+          "en": "Quran 58:22",
+          "ar": "المجادلة: 22"
+        },
+        {
+          "en": "Quran 60:9",
+          "ar": "الممتحنة: 9"
+        }
+      ],
+      "allegations": [
+        "024-a5"
+      ]
+    },
+    {
+      "id": "024-o5",
+      "objection": "Since befriending non-Muslims is forbidden (5:51, 4:89, 8:72), Muslims who migrate can never belong to their new society, and no lasting peace is possible.",
+      "answer": "4:89 speaks of a particular group that had turned hostile, and 4:90 at once excepts those joined to people under treaty and those who do not fight and offer peace. 8:72 is about mutual protection among believers of that time, and even there a treaty with others stands above a plea for help. The same scripture permits a Christian or Jewish wife, commands kind company with idolatrous parents (31:15), and the Prophet trusted, traded with and contracted with non-Muslims.",
+      "evidence": [
+        "024-e4",
+        "024-e5",
+        "024-e7",
+        "024-e3"
+      ],
+      "cite": [
+        {
+          "en": "Quran 4:89-90",
+          "ar": "النساء: 89-90"
+        },
+        {
+          "en": "Quran 8:72",
+          "ar": "الأنفال: 72"
+        },
+        {
+          "en": "Quran 31:15",
+          "ar": "لقمان: 15"
+        }
+      ],
+      "allegations": [
+        "024-a4"
+      ]
+    },
+    {
+      "id": "024-o6",
+      "objection": "Islam is a religious and political system that claims the whole world for God and His Messenger: mosques should cover the earth and other institutions be controlled or banned.",
+      "answer": "The message is for all people (7:158), and the Prophet did tell a Jewish group that the land belongs to God and His Messenger when announcing their removal (Bukhari 3167; see the answer on Arabia). The report that the earth is a mosque (Muslim 521) means a Muslim may pray wherever prayer time finds him, and 3:83 speaks of all creation submitting to God. Classical law did expect Muslim rule over others, with jizya and limits on new churches, but it let them keep their worship and courts, and 22:40 counts their houses of worship.",
+      "evidence": [
+        "024-e13",
+        "024-e14",
+        "024-e2"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 521",
+          "ar": "صحيح مسلم 521",
+          "url": "https://sunnah.com/muslim:521",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3167",
+          "ar": "صحيح البخاري 3167",
+          "url": "https://sunnah.com/bukhari:3167",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 7:158 and 3:83",
+          "ar": "الأعراف: 158 وآل عمران: 83"
+        }
+      ],
+      "allegations": [
+        "024-a2"
+      ]
+    },
+    {
+      "id": "024-o7",
+      "objection": "A Jewish or Christian wife comes under Islamic rules: she must obey, may be beaten and may be pushed to be circumcised.",
+      "answer": "Marriage rules do apply to her, and 4:34 does permit striking in a case of serious marital breach, with limits discussed in the answer on that verse. Her religion stays hers: she may not be forced to convert, and Ibn al-Qayyim forbids stopping her fasting or praying at home, though he lets the husband stop her going to church. Female cutting is nowhere commanded in the Qur'an; the schools differ and Egypt's fatwa authority forbids it (see that answer). The Sri Lanka study the critic cites was not checked; what happens to some women in one country would not by itself show what a wife owes.",
+      "evidence": [
+        "024-e11",
+        "024-e4"
+      ],
+      "cite": [
+        {
+          "en": "Quran 4:34",
+          "ar": "النساء: 34"
+        }
+      ],
+      "allegations": [
+        "024-a3"
+      ]
+    },
+    {
+      "id": "024-o8",
+      "objection": "Her children, daughters included, must be raised as Muslims whatever she believes: every child is said to be born Muslim and only parents turn it away.",
+      "answer": "Classical law does count the children of a Muslim father as Muslim, and a non-Muslim woman marrying him should know this beforehand. Bukhari 1385 speaks of the nature a child is born with and the influence of parents; it gives no order about custody or about cutting. In the one case cited here the Prophet let a small girl be called by both her parents, while praying openly that she be guided.",
+      "evidence": [
+        "024-e12",
+        "024-e11"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1385",
+          "ar": "صحيح البخاري 1385",
+          "url": "https://sunnah.com/bukhari:1385",
+          "source": "bukhari-sahih"
+        }
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "024-q1",
+      "text": "Muslims believe Islam is the truth, and the sources teach that one who hears of Muhammad and dies rejecting him is among the people of the Fire. Good treatment here is not a claim that all religions are equally true or equally saving.",
+      "must_keep": true
+    },
+    {
+      "id": "024-q2",
+      "text": "The Qur'an speaks severely of many Jews and Christians, and an authentic report (Sahih Muslim 2167) restricts greeting them first; these should not be hidden.",
+      "must_keep": true
+    },
+    {
+      "id": "024-q3",
+      "text": "The ban on alliance is worded generally, not tied to a single war: al-Tabari finds none of the reported occasions proven. It concerns support and alliance against believers, and Muslim teaching also rules out approving of unbelief.",
+      "must_keep": true
+    },
+    {
+      "id": "024-q4",
+      "text": "Under classical Muslim rule non-Muslims were protected but not equal: they paid the jizya and faced limits, and treatment varied with the ruler.",
+      "must_keep": true
+    },
+    {
+      "id": "024-q5",
+      "text": "In a mixed marriage the rules are not symmetrical: only the Muslim man may marry across the line, the children are counted as Muslim, and a Muslim and a non-Muslim do not inherit from one another (Sahih al-Bukhari 6764).",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 23,
+      "why": "those whom the message never reached"
+    },
+    {
+      "article": 137,
+      "why": "jizya and the status of non-Muslims under Muslim rule"
+    },
+    {
+      "article": 144,
+      "why": "the harsh passages about Jews"
+    },
+    {
+      "article": 154,
+      "why": "whether Muslims owe outsiders the same morality"
+    },
+    {
+      "article": 139,
+      "why": "Qur'an 4:34"
+    },
+    {
+      "article": 152,
+      "why": "female genital cutting"
+    },
+    {
+      "article": 165,
+      "why": "migration and settling among non-Muslims"
+    },
+    {
+      "article": 133,
+      "why": "Why were the Banu Qaynuqa and Banu al-Nadir expelled from Medina?"
+    },
+    {
+      "article": 135,
+      "why": "Does Islam allow Muslims to lie to non-Muslims?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Thomas Arnold, *The Preaching of Islam*",
+      "ar": "توماس أرنولد، *الدعوة إلى الإسلام*",
+      "url": "https://gutenberg.org/ebooks/66960",
+      "source": "arnold-preaching"
+    },
+    {
+      "en": "María Rosa Menocal, *The Ornament of the World*",
+      "ar": "ماريا روزا مينوكال، «زينة الدنيا»",
+      "source": "menocal-ornament"
+    },
+    {
+      "en": "Ibn Hisham, *al-Sira al-Nabawiyya*",
+      "ar": "ابن هشام، *السيرة النبوية*",
+      "source": "ibn-hisham-sira"
+    }
+  ]
+}

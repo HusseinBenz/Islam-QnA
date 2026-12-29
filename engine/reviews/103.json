@@ -1,0 +1,9 @@
+{
+  "id": 103,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2", "problem": "'He counts this sound report:' follows the Hatim comparison, so the reader cannot tell what he counts it among.", "fix": "Write 'Among the reports he counts is this sound one:'.", "small": true},
+    {"part": "warrant", "problem": "The core claim calls a true consensus binding, but the third paragraph speaks only of a 'very heavy burden' on a reading that needs all of them to have misread a clear text. A reader could wonder whether an established consensus can still be overturned.", "fix": "Open the third paragraph by restating what 103-e1 records, for example: 'Once established, a consensus binds; that still leaves room for new points.' Then keep the sentences about new contributions and the heavy burden.", "small": true}
+  ]
+}

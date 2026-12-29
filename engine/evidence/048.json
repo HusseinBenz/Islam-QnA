@@ -1,0 +1,163 @@
+{
+  "id": 48,
+  "question": "What can community and prayer offer when faith feels fragile?",
+  "question_ar": "كيف تعين الصحبة والدعاء حين يضعف الاطمئنان إلى الإيمان؟",
+  "opposing_view": {
+    "claim": "Company and prayer do not answer a doubt; a believing circle keeps a person in place by belonging and pressure, and praying for firmness asks the very God whose existence or message is in question.",
+    "fair_concern": "A person with honest questions should be able to think them through without being managed, shamed or cut off from friends, and comfort should not be passed off as evidence.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "048-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that close friends shape a person's religion, so they should be chosen with care.",
+      "quote": "A person is upon the religion of his close friend, so let each of you look at whom he befriends",
+      "quote_ar": "المرء على دين خليله، فلينظر أحدكم من يخالل",
+      "cite": [
+        {"en": "Sunan Abi Dawud 4833", "ar": "سنن أبي داود 4833", "url": "https://sunnah.com/abudawud:4833", "source": "abu-dawud-sunan"},
+        {"en": "Jami' al-Tirmidhi 2378", "ar": "جامع الترمذي 2378", "url": "https://sunnah.com/tirmidhi:2378", "source": "tirmidhi-jami"}
+      ],
+      "note": "Graded hasan. It describes how friends influence a person; it does not say that what one's friends believe is true.",
+      "checked": "lookup.py, abudawud:4833 and tirmidhi:2378"
+    },
+    {
+      "id": "048-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an tells the Prophet himself to stay close to people who sincerely call upon God.",
+      "quote": "Keep yourself patient with those who call upon their Lord morning and evening, seeking His face, and do not let your eyes pass beyond them.",
+      "quote_ar": "وَاصْبِرْ نَفْسَكَ مَعَ الَّذِينَ يَدْعُونَ رَبَّهُم بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ ۖ وَلَا تَعْدُ عَيْنَاكَ عَنْهُمْ",
+      "cite": [{"en": "Quran 18:28", "ar": "الكهف: 28"}],
+      "note": "The verse goes on to tell him not to obey the heedless who follow their desires. Its subject is loyalty to sincere worshippers; it is not about doubt as such.",
+      "checked": "lookup.py, quran 18:28"
+    },
+    {
+      "id": "048-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet likened a good companion to a carrier of musk and a bad one to a blacksmith working the bellows: one leaves a person with something good, the other with harm.",
+      "cite": [{"en": "Sahih al-Bukhari 5534", "ar": "صحيح البخاري 5534", "url": "https://sunnah.com/bukhari:5534", "source": "bukhari-sahih"}],
+      "note": "In the hadith the musk seller may give some, sell some, or at least share the scent; the bellows may burn one's clothes or leave a foul smell.",
+      "checked": "lookup.py, bukhari:5534"
+    },
+    {
+      "id": "048-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Loving a person only for God's sake is tied to tasting the sweetness of faith, and two who do so are among the seven God will shade on the Day of Judgment.",
+      "quote": "two people who love each other for God's sake, meeting for that and parting for that",
+      "quote_ar": "رجلان تحابّا في الله، اجتمعا عليه وتفرقا عليه",
+      "cite": [
+        {"en": "Sahih al-Bukhari 16", "ar": "صحيح البخاري 16", "url": "https://sunnah.com/bukhari:16", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 660", "ar": "صحيح البخاري 660", "url": "https://sunnah.com/bukhari:660", "source": "bukhari-sahih"}
+      ],
+      "note": "Bukhari 16 lists three qualities: God and His Messenger dearer than all else, loving a person only for God, and hating to return to disbelief. The original quotes the second as 'to love a person only for the sake of God' (Arabic: وأن يحب المرء لا يحبه إلا لله).",
+      "checked": "lookup.py, bukhari:16 and bukhari:660"
+    },
+    {
+      "id": "048-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Muslims ask God for guidance in every unit of prayer, at least seventeen times a day, so asking to be guided is a standing part of belief and not a sign of failure.",
+      "quote": "Guide us to the straight path",
+      "quote_ar": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+      "cite": [{"en": "Quran 1:6", "ar": "الفاتحة: 6"}],
+      "note": "Seventeen is the number of units in the five obligatory daily prayers.",
+      "checked": "lookup.py, quran 1:6"
+    },
+    {
+      "id": "048-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Abraham, a model of conviction, still asked God to keep him and his sons away from idol worship.",
+      "quote": "My Lord, make this city secure, and keep me and my sons away from worshipping idols",
+      "quote_ar": "رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا وَاجْنُبْنِي وَبَنِيَّ أَن نَّعْبُدَ الْأَصْنَامَ",
+      "cite": [{"en": "Quran 14:35", "ar": "إبراهيم: 35"}],
+      "note": "The prayer is about falling into idolatry. The verse does not say how often he made it.",
+      "checked": "lookup.py, quran 14:35-36"
+    },
+    {
+      "id": "048-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet used to seek refuge in God from being led astray.",
+      "quote": "O God, to You I have submitted, in You I believe, on You I rely, to You I turn, and for You I dispute. O God, I seek refuge in Your might, there is no god but You, from Your leading me astray",
+      "quote_ar": "اللهم لك أسلمت، وبك آمنت، وعليك توكلت، وإليك أنبت، وبك خاصمت، اللهم إني أعوذ بعزتك، لا إله إلا أنت، أن تضلني",
+      "cite": [{"en": "Sahih Muslim 2717", "ar": "صحيح مسلم 2717", "url": "https://sunnah.com/muslim:2717", "source": "muslim-sahih"}],
+      "checked": "lookup.py, muslim:2717"
+    },
+    {
+      "id": "048-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet often asked God to keep his heart firm upon His religion.",
+      "quote": "O Turner of hearts, make my heart firm upon Your religion",
+      "quote_ar": "يا مقلب القلوب ثبت قلبي على دينك",
+      "cite": [{"en": "Jami' al-Tirmidhi 2140", "ar": "جامع الترمذي 2140", "url": "https://sunnah.com/tirmidhi:2140", "source": "tirmidhi-jami"}],
+      "note": "Tirmidhi grades it hasan and al-Albani sahih; Zubair Ali Zai graded its chain weak. In the same report Anas asks whether he fears for them, and he says yes, since hearts are in God's control. 'Often' is supported; the report does not say daily.",
+      "checked": "lookup.py, tirmidhi:2140"
+    },
+    {
+      "id": "048-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an promises guidance to those who strive for God, which joins the hope of prayer to effort on the person's own side.",
+      "quote": "As for those who strive for Us, We will surely guide them to Our ways",
+      "quote_ar": "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا",
+      "cite": [{"en": "Quran 29:69", "ar": "العنكبوت: 69"}],
+      "note": "This is a promise made by the scripture itself; it reassures someone who still trusts it and is not an argument to one who does not.",
+      "checked": "lookup.py, quran 29:69"
+    },
+    {
+      "id": "048-e10",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "A healthy circle makes questions easier: one short reading and one good question per meeting, time for everyone to speak including the undecided, safety to say 'I'm not sure', and something shared such as a meal, a walk or a project; people who fear judgment stay silent and take their questions elsewhere.",
+      "quote": "Make it safe to say \"I'm not sure.\"",
+      "quote_ar": "اجعل قول «لست متأكدًا» آمنًا.",
+      "cite": [],
+      "note": "Practical advice from the original, with no source. A family reading group, a student society or a few friends are its examples."
+    },
+    {
+      "id": "048-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Asking for guidance does not require having settled the question first: a person who is unsure can honestly ask, 'If You are there, guide me to what is true', while continuing to examine the evidence.",
+      "cite": [],
+      "note": "This reasoning is not in the original, which addresses a believer whose assurance has weakened. It shows prayer can be honest under doubt, not that it will be answered or that anyone hears it."
+    }
+  ],
+  "objections": [
+    {
+      "id": "048-o1",
+      "objection": "If friends shape a person's religion, then staying among believers only keeps you believing by habit and pressure, whether or not it is true.",
+      "answer": "Company does influence belief, and that cuts in every direction, including toward doubt. So it cannot count as evidence that a belief is true. What a good circle can offer is room to ask and be heard: it should include the undecided, make 'I'm not sure' safe to say, and sit beside study, not replace it. A circle that silences questions fails this test.",
+      "evidence": ["048-e1", "048-e10"]
+    },
+    {
+      "id": "048-o2",
+      "objection": "Praying for faith assumes what is in doubt; it is talking yourself into belief.",
+      "answer": "Someone who still believes but feels unsteady is doing what the prophets did: asking for help to remain firm. Someone who is unsure whether God exists can ask conditionally while still studying. Neither prayer is offered as proof, and neither removes the need to think the question through.",
+      "evidence": ["048-e6", "048-e7", "048-e8", "048-e11"]
+    },
+    {
+      "id": "048-o3",
+      "objection": "If prophets had to keep asking to be kept firm, their certainty cannot have been real.",
+      "answer": "The reports show prayer for protection and firmness, which expresses dependence on God for keeping what one values; a request to stay firm is not a report that one currently doubts. The Prophet's own explanation was that hearts are in God's control.",
+      "evidence": ["048-e6", "048-e8"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "048-q1", "text": "Study matters: company and prayer are alongside learning, and these prayers do not replace thinking.", "must_keep": true},
+    {"id": "048-q2", "text": "Good company and the comfort of prayer help a person keep going; they are not by themselves evidence that a belief is true.", "must_keep": true},
+    {"id": "048-q3", "text": "A fragile moment is not a failure.", "must_keep": true},
+    {"id": "048-q4", "text": "The reports show the Prophet praying often for firmness; they do not show that every prophet asked for it daily.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 33, "why": "whether doubts and questions are allowed"},
+    {"article": 66, "why": "when a prayer seems to go unanswered"}
+  ],
+  "further_reading": []
+}

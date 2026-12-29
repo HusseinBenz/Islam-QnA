@@ -1,0 +1,430 @@
+{
+  "id": 140,
+  "question": "Why does the Qur'an ask for two women witnesses in place of one man?",
+  "question_ar": "لماذا يجعل القرآن شهادة امرأتين مقابل شهادة رجل؟",
+  "opposing_view": {
+    "claim": "The Qur'an counts two women as one man, the Prophet gave this as proof that women are deficient in intelligence, and jurists then shut women's testimony out of most cases, so in Islam a woman's mind and word are worth less than a man's.",
+    "fair_concern": "A person's word should be weighed on her honesty and knowledge, and a rule that discounts it can cost a woman her rights, her safety and her dignity.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 67–68",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 67–68",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "140-a2"
+    ]
+  },
+  "items": [
+    {
+      "id": "140-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The two-for-one wording comes in the verse on recording a deferred debt, and the reason it states is that if one of the two women errs the other can remind her.",
+      "quote": "And bring to witness two witnesses from among your men. And if there are not two men [available], then a man and two women from those whom you accept as witnesses - so that if one of them [i.e., the women] errs, then the other can remind her.",
+      "quote_ar": "واستشهدوا شهيدين من رجالكم فإن لم يكونا رجلين فرجل وامرأتان ممن ترضون من الشهداء أن تضل إحداهما فتذكر إحداهما الأخرى",
+      "cite": [
+        {
+          "en": "Quran 2:282",
+          "ar": "البقرة: 282",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The verse addresses the parties at the time of a contract: write the debt down and call witnesses. The verse speaks of a lapse and a reminder; it does not mention honesty, worth or intelligence. The verse also says this is 'stronger as evidence and more likely to prevent doubt between you'.",
+      "checked": "lookup.py, quran 2:282"
+    },
+    {
+      "id": "140-e2",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim held that the verse names two men, or a man and two women, as ways for a person to safeguard his right, not as the limits of what a judge may rule by.",
+      "quote_ar": "القرآن لم يذكر الشاهدين والرجل والمرأتين في طرق الحكم التي يحكم بها الحاكم … وإنما ذكر النوعين من البينات في الطرق التي يحفظ بها الإنسان حقه",
+      "cite": [
+        {
+          "en": "Ibn al-Qayyim, *al-Turuq al-Hukmiyya*",
+          "ar": "ابن القيم، *الطرق الحكمية*",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B7%D8%B1%D9%82_%D8%A7%D9%84%D8%AD%D9%83%D9%85%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9",
+          "source": ""
+        }
+      ],
+      "note": "He adds that the means of judgment are wider than witnesses, and that judges also rule by means the Qur'an does not mention, such as refusal to swear. The point is about judicial procedure; it does not say a woman's testimony counts the same as a man's in a debt.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B7%D8%B1%D9%82_%D8%A7%D9%84%D8%AD%D9%83%D9%85%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9"
+    },
+    {
+      "id": "140-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya and Ibn al-Qayyim tied the second woman to the risk of a lapse: where habitual error is not feared, a woman is not counted as half a man, and in honesty, trust and piety she is his equal.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya and Ibn al-Qayyim, as summarised in Wikipedia, “Status of women's testimony in Islam”",
+          "ar": "ابن تيمية وابن القيم، كما لُخّص قولهما في ويكيبيديا الإنجليزية، مادة «Status of women's testimony in Islam»",
+          "url": "https://en.wikipedia.org/wiki/Status_of_women%27s_testimony_in_Islam",
+          "source": ""
+        }
+      ],
+      "note": "Read through an English summary, not the Arabic originals, so do not put it in quotation marks. They still held that in matters where a lapse is feared, such as the debt of 2:282, two women stand for one man.",
+      "checked": "https://en.wikipedia.org/wiki/Status_of_women%27s_testimony_in_Islam"
+    },
+    {
+      "id": "140-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "When a husband accuses his wife without witnesses, his oaths are answered by the same number of hers, and hers avert the punishment from her.",
+      "quote": "But it will prevent punishment from her if she gives four testimonies [swearing] by Allāh that indeed, he is of the liars.",
+      "quote_ar": "ويدرأ عنها العذاب أن تشهد أربع شهادات بالله إنه لمن الكاذبين",
+      "cite": [
+        {
+          "en": "Quran 24:6–9",
+          "ar": "النور: 6–9",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The Qur'an calls both spouses' sworn statements 'testimonies' (shahadat). These are oaths in a special procedure (li'an), not ordinary witness testimony, so it shows that her word is not always half, not that all testimony is equal.",
+      "checked": "lookup.py, quran 24:6-9"
+    },
+    {
+      "id": "140-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "On one woman's statement that she had nursed both husband and wife, the Prophet told the husband to part from his wife.",
+      "quote": "How can you (keep her as a wife) when it has been said (that you were foster brother and sister)? Leave (divorce) her",
+      "quote_ar": "وكيف وقد قيل دعها عنك",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2660",
+          "ar": "صحيح البخاري 2660",
+          "url": "https://sunnah.com/bukhari:2660",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Jurists differ over whether this was a binding ruling or counsel of caution, and over how many women are needed to prove nursing.",
+      "checked": "lookup.py, bukhari:88, bukhari:2660, bukhari:5104"
+    },
+    {
+      "id": "140-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The schools accepted women alone, without any man, in matters such as childbirth and women's bodily conditions, but the main Sunni schools known to Ibn Hazm shut them out of criminal punishments, and Malik also out of marriage and divorce.",
+      "cite": [
+        {
+          "en": "Ibn Hazm, *al-Muhalla*, Book of Testimonies (reporting Abu Hanifa, Malik and al-Shafi'i)",
+          "ar": "ابن حزم، *المحلى*، كتاب الشهادات (نقلًا عن أبي حنيفة ومالك والشافعي)",
+          "url": "https://ar.wikisource.org/wiki/%D9%85%D8%AD%D9%84%D9%89_%D8%A7%D8%A8%D9%86_%D8%AD%D8%B2%D9%85_-_%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%D8%A9_%D9%88%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D9%88%D9%86",
+          "source": ""
+        }
+      ],
+      "note": "As Ibn Hazm reports them: Abu Hanifa accepts two women with a man in most matters but not in retaliation or the fixed punishments; Malik rejects women in retaliation, fixed punishments, divorce and marriage; al-Shafi'i accepts two women with a man in property, manumission, unintentional killing and bequests. All accept women alone for some matters that women witness.",
+      "checked": "https://ar.wikisource.org/wiki/%D9%85%D8%AD%D9%84%D9%89_%D8%A7%D8%A8%D9%86_%D8%AD%D8%B2%D9%85_-_%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%D8%A9_%D9%88%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D9%88%D9%86"
+    },
+    {
+      "id": "140-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Hazm ruled that women's testimony counts in every kind of case, criminal ones included, with two women in the place of each man.",
+      "quote_ar": "ولا يجوز أن يقبل في الزنى أقل من أربعة رجال عدول مسلمين , أو مكان كل رجل امرأتان مسلمتان عدلتان",
+      "cite": [
+        {
+          "en": "Ibn Hazm, *al-Muhalla*, Book of Testimonies",
+          "ar": "ابن حزم، *المحلى*، كتاب الشهادات",
+          "url": "https://ar.wikisource.org/wiki/%D9%85%D8%AD%D9%84%D9%89_%D8%A7%D8%A8%D9%86_%D8%AD%D8%B2%D9%85_-_%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%D8%A9_%D9%88%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D9%88%D9%86",
+          "source": ""
+        }
+      ],
+      "note": "A minority view. It widens where women are heard but keeps the two-for-one count.",
+      "checked": "https://ar.wikisource.org/wiki/%D9%85%D8%AD%D9%84%D9%89_%D8%A7%D8%A8%D9%86_%D8%AD%D8%B2%D9%85_-_%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%D8%A9_%D9%88%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D9%88%D9%86"
+    },
+    {
+      "id": "140-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A single woman's report of the Prophet's words is preserved and relied on as religious evidence, as with Aisha's account of how revelation came to him in Sahih al-Bukhari.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2",
+          "ar": "صحيح البخاري 2",
+          "url": "https://sunnah.com/bukhari:2",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Narrating a report (riwaya) and testifying in a dispute (shahada) are treated as different things in Islamic law. The point is that the law does not treat a woman's word as unreliable in itself.",
+      "checked": "lookup.py, bukhari:2"
+    },
+    {
+      "id": "140-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Men and women who believe and do good are promised the same good life and reward.",
+      "quote": "Whoever does righteousness, whether male or female, while he is a believer - We will surely cause him to live a good life, and We will surely give them their reward [in the Hereafter] according to the best of what they used to do.",
+      "quote_ar": "من عمل صالحا من ذكر أو أنثى وهو مؤمن فلنحيينه حياة طيبة ولنجزينهم أجرهم بأحسن ما كانوا يعملون",
+      "cite": [
+        {
+          "en": "Quran 16:97",
+          "ar": "النحل: 97",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, quran 16:97"
+    },
+    {
+      "id": "140-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "At al-Hudaybiyya, when the Companions did not respond to his order, the Prophet told Umm Salama, followed her advice, and they then obeyed.",
+      "quote_ar": "يا نبي الله، أتحب ذلك اخرج ثم لا تكلم أحدا منهم كلمة حتى تنحر بدنك، وتدعو حالقك فيحلقك",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2731",
+          "ar": "صحيح البخاري 2731",
+          "url": "https://sunnah.com/bukhari:2731",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The end of a long report on the treaty.",
+      "checked": "lookup.py, bukhari:2731"
+    },
+    {
+      "id": "140-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In an authentic report the Prophet, urging women to give charity, said he had seen that they were most of the people of the Fire, named frequent cursing and ingratitude to husbands as the causes, called them deficient in intelligence and religion, and explained these by the two-for-one testimony and by not praying or fasting during menstruation.",
+      "quote": "Your lack of common sense (can be well judged from the fact) that the evidence of two women is equal to one man",
+      "quote_ar": "أما نقصان العقل فشهادة امرأتين تعدل شهادة رجل",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 304",
+          "ar": "صحيح البخاري 304",
+          "url": "https://sunnah.com/bukhari:304",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 79",
+          "ar": "صحيح مسلم 79",
+          "url": "https://sunnah.com/muslim:79",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The quote is from the Muslim narration. The same speech says women can overcome the judgment of a sensible man, and the exemption from prayer and fasting is one God himself prescribed, so neither 'deficiency' is named as a sin.",
+      "checked": "lookup.py, bukhari:304, bukhari:2658, muslim:79"
+    },
+    {
+      "id": "140-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir explained the two-for-one rule by a deficiency in women's intellect, citing the hadith, and explained the lapse in the verse as forgetting the testimony.",
+      "quote_ar": "وإنما أقيمت المرأتان مقام الرجل لنقصان عقل المرأة",
+      "cite": [
+        {
+          "en": "Tafsir Ibn Kathir, on 2:282",
+          "ar": "تفسير ابن كثير، البقرة: 282",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/2:282",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "This is the reading a critic relies on, and it is a mainstream classical one.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/2:282"
+    },
+    {
+      "id": "140-e13",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Modern writers following Muhammad Abduh read the rule as tied to the roles and experience of women at the time, especially their unfamiliarity with money dealings, and so not as a verdict on every woman in every age.",
+      "cite": [
+        {
+          "en": "Wikipedia, “Status of women's testimony in Islam” (on Muhammad Abduh and those who followed him)",
+          "ar": "ويكيبيديا الإنجليزية، مادة «Status of women's testimony in Islam» (عن محمد عبده ومن تبعه)",
+          "url": "https://en.wikipedia.org/wiki/Status_of_women%27s_testimony_in_Islam",
+          "source": ""
+        }
+      ],
+      "note": "Read through an encyclopedia summary only. A minority, modern reading; the verse itself does not mention experience with trade.",
+      "checked": "https://en.wikipedia.org/wiki/Status_of_women%27s_testimony_in_Islam"
+    },
+    {
+      "id": "140-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Anyone who accuses a chaste woman of unlawful sex must bring four witnesses or be flogged and lose the right to testify.",
+      "quote": "And those who accuse chaste women and then do not produce four witnesses - lash them with eighty lashes and do not accept from them testimony ever after.",
+      "quote_ar": "والذين يرمون المحصنات ثم لم يأتوا بأربعة شهداء فاجلدوهم ثمانين جلدة ولا تقبلوا لهم شهادة أبدا",
+      "cite": [
+        {
+          "en": "Quran 24:4",
+          "ar": "النور: 4",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The four-witness rule concerns accusations of consensual unlawful sex and shields the accused. How rape is proved is a different question, treated in answer 141.",
+      "checked": "lookup.py, quran 24:4"
+    }
+  ],
+  "objections": [
+    {
+      "id": "140-o1",
+      "objection": "The Prophet himself said women are deficient in intelligence and gave the testimony rule as the proof, so the rule is not about debts but about what women are, and it has kept them unequal ever since.",
+      "answer": "The report is authentic and says this. It explains the 'deficiency' by the testimony rule and the religious one by an exemption God prescribed, so neither is presented as a sin. Classical commentators such as Ibn Kathir took it as a natural shortcoming; Ibn Taymiyya and Ibn al-Qayyim tied the second woman to the risk of a lapse and held her equal in honesty and piety. The same Prophet followed Umm Salama's advice in a crisis, and women's reports from him are relied on. The difficulty of the wording should be admitted, not explained away.",
+      "evidence": [
+        "140-e11",
+        "140-e12",
+        "140-e3",
+        "140-e10",
+        "140-e8"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 173–174",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 173–174",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "cspii.org, “Political Islam in numbers”",
+          "ar": "موقع cspii.org، صفحة “Political Islam in numbers”",
+          "url": "https://www.cspii.org/learn-political-islam/articles/statistical-islam/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "140-a1",
+        "140-a3"
+      ]
+    },
+    {
+      "id": "140-o2",
+      "objection": "He also taught that women are most of the people of Hell and ungrateful to their husbands, which is contempt for women as such.",
+      "answer": "The words are in Bukhari and Muslim. In them the causes given are things done, frequent cursing and ingratitude, and the speech is an appeal to give charity and seek forgiveness, which assumes the outcome can be changed. The Qur'an promises the same reward to believing men and women who do good.",
+      "evidence": [
+        "140-e11",
+        "140-e9"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 173–174",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 173–174",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "140-a1"
+      ]
+    },
+    {
+      "id": "140-o3",
+      "objection": "A woman's word is simply worth half a man's: an expert woman counts for less than any man.",
+      "answer": "In the debt of 2:282 the count is two women for one man. It is not a general price on a woman's word: in li'an her oaths answer her husband's one for one and avert the punishment, her report of the Prophet's words stands on its own, and in some matters her testimony is taken without any man. Ibn Taymiyya and Ibn al-Qayyim did not count her as half where habitual error is not feared.",
+      "evidence": [
+        "140-e1",
+        "140-e4",
+        "140-e5",
+        "140-e8",
+        "140-e3"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 173",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 173",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "140-a2",
+        "140-a3"
+      ]
+    },
+    {
+      "id": "140-o4",
+      "objection": "Jurists bar women's testimony outside property cases, sexual crimes included, so when a woman is wronged her own word counts for little.",
+      "answer": "True of much classical law: the major schools kept women out of the fixed punishments, and some out of marriage and divorce. That is juristic reasoning beyond the words of 2:282, which speaks of a debt; Ibn al-Qayyim said the verse does not limit what a judge may rule by, and Ibn Hazm accepted women in every kind of case, at two for one. The four-witness rule for unlawful sex guards the accused; proof of rape is treated in answer 141.",
+      "evidence": [
+        "140-e6",
+        "140-e7",
+        "140-e2",
+        "140-e14"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 67–68",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 67–68",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "140-a2"
+      ]
+    },
+    {
+      "id": "140-o5",
+      "objection": "If the reason is a possible lapse, the rule is out of date: many women now work in finance and law and forget no more than men do.",
+      "answer": "Muslims disagree. Those who tie the rule to the risk of error, or to the experience of women at the time, have room to say it does not bind where that reason is absent; most classical jurists treated the count as fixed. The verse states a reason but does not say when it lapses, so this should be presented as an open disagreement and not settled by assertion.",
+      "evidence": [
+        "140-e1",
+        "140-e3",
+        "140-e13",
+        "140-e12"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "140-q1",
+      "text": "In the debt contract of 2:282 the verse does set two women where one man would stand; that count is in the Qur'an itself.",
+      "must_keep": true
+    },
+    {
+      "id": "140-q2",
+      "text": "The hadith that ties this rule to a 'deficiency in intelligence' is authentic (Bukhari and Muslim).",
+      "must_keep": true
+    },
+    {
+      "id": "140-q3",
+      "text": "Many classical commentators, Ibn Kathir among them, read the rule as reflecting a natural shortcoming in women; the narrower reading is one position among Muslims, not an agreed one.",
+      "must_keep": true
+    },
+    {
+      "id": "140-q4",
+      "text": "Most classical schools excluded women's testimony from the fixed criminal punishments and retaliation, and some from marriage and divorce; this goes beyond the words of 2:282 but was the majority rule.",
+      "must_keep": true
+    },
+    {
+      "id": "140-q5",
+      "text": "Whether the two-for-one rule depends on circumstances is disputed; the verse does not say that it lapses.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 141,
+      "why": "whether Islamic law makes rape impossible to prove"
+    },
+    {
+      "article": 4,
+      "why": "what Islam says about women's rights"
+    },
+    {
+      "article": 91,
+      "why": "another two-to-one rule, in inheritance"
+    },
+    {
+      "article": 90,
+      "why": "What does Islamic teaching say about women's rights and duties?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Mohammad Fadel, “Two Women, One Man: Knowledge, Power, and Gender in Medieval Sunni Legal Thought”, *International Journal of Middle East Studies* 29 (1997)",
+      "ar": "محمد فاضل، Two Women, One Man: Knowledge, Power, and Gender in Medieval Sunni Legal Thought، مجلة International Journal of Middle East Studies، العدد 29 (1997)",
+      "url": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/two-women-one-man-knowledge-power-and-gender-in-medieval-sunni-legal-thought/5664DA9378F88DD374E1BB056B47106B",
+      "source": ""
+    }
+  ]
+}

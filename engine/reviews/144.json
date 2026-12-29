@@ -1,0 +1,11 @@
+{
+  "id": 144,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more 144-o2, reply (and qualifier, first paragraph)", "problem": "The reply grants that some commentators read 5:82 as a general judgment but does not say that the verse gives no command; the 'no order to hate or harm' sentence attaches only to 98:6. 144-e7 records that 5:82 contains no command, and pillar 3 answers this only indirectly.", "fix": "After the 5:82 sentence add: 'Even so read, it says who is hostile and gives a Muslim no command to hate or harm.'", "small": true},
+    {"part": "core, pillar 3, last paragraph", "problem": "'He had returned their words' has no named antecedent in its paragraph, which opens with 'Some Jews' and Aisha.", "fix": "Write: 'The Prophet ﷺ had returned their words with ...'", "small": true},
+    {"part": "more 144-o8, claim", "problem": "'17% of the Medinan, exceeding Mein Kampf' reads as if the Medinan share alone were compared. 144-a10 says the texts contain more Jew-hatred than Mein Kampf.", "fix": "Write: '... to 17% of the Medinan, that the texts hold more Jew-hatred than Mein Kampf, and that today it speaks as anti-Zionism.'", "small": true},
+    {"part": "more 144-o7, reply", "problem": "'warning Muslims' is stated as part of the report; 144-e14 records that this is the narrators' explanation.", "fix": "Write: 'which the narrators explain as a warning to Muslims (Sahih al-Bukhari 435).'", "small": true}
+  ]
+}

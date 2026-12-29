@@ -1,0 +1,219 @@
+{
+  "id": 35,
+  "question": "How does someone become a Muslim?",
+  "question_ar": "كيف يدخل الإنسان في الإسلام؟",
+  "opposing_view": {
+    "claim": "If a single sentence makes someone a Muslim, wipes away the past and promises Paradise, then the testimony works like a charm: the words do the saving, whatever the person believes or does.",
+    "fair_concern": "A formula should not replace honesty, a changed life or justice to the people one has wronged.",
+    "cite": [
+      {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 149", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 149 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+    ],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "035-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A person enters Islam by saying the two testimonies with understanding and sincere belief, and the promise attached to them in the hadith is for one who says them truthfully from the heart.",
+      "quote": "I bear witness that there is no god but Allah, and I bear witness that Muhammad is the Messenger of Allah.",
+      "quote_ar": "أشهد أن لا إله إلا الله، وأشهد أن محمدا رسول الله",
+      "cite": [{"en": "Sahih al-Bukhari 128", "ar": "صحيح البخاري 128", "url": "https://sunnah.com/bukhari:128", "source": "bukhari-sahih"}],
+      "note": "Transliteration: Ash-hadu an la ilaha illa Allah, wa ash-hadu anna Muhammadan rasul Allah. The first half means nothing deserves worship but the one Creator; the second accepts Muhammad ﷺ as final messenger and follows his guidance. No baptism, committee or required ceremony; saying it before Muslims gives witnesses and a community, but belief and one's word before God are what count. Bukhari 128 has the words 'sincerely from his heart' (صدقا من قلبه).",
+      "checked": "lookup.py, bukhari:128"
+    },
+    {
+      "id": "035-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The testimony brings with it belief in God, His angels, books and all His messengers, the Day of Judgment and His decree, so a new Muslim keeps faith in Abraham, Moses and Jesus.",
+      "quote": "We make no distinction between any of them, and to Him we have submitted.",
+      "quote_ar": "لا نفرق بين أحد منهم ونحن له مسلمون",
+      "cite": [{"en": "Quran 2:136", "ar": "البقرة: 136", "url": "", "source": ""}],
+      "note": "The list of articles of faith is given by the original without its own citation; the verse covers the prophets and their revelations."
+    },
+    {
+      "id": "035-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Islam teaches that every child is born with a natural recognition of God, which is why many describe entering it as a return.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 1358", "ar": "صحيح البخاري 1358", "url": "https://sunnah.com/bukhari:1358", "source": "bukhari-sahih"},
+        {"en": "Quran 30:30", "ar": "الروم: 30", "url": "", "source": ""}
+      ],
+      "note": "Muhammad Asad, in The Road to Mecca, is said by the original to have described his conversion as coming home.",
+      "checked": "lookup.py, bukhari:1358 and quran 30:30"
+    },
+    {
+      "id": "035-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When 'Amr ibn al-'As hesitated over his past, the Prophet told him that entering Islam wipes away what came before it.",
+      "quote": "Do you not know that Islam wipes away what came before it?",
+      "quote_ar": "أما علمت أن الإسلام يهدم ما كان قبله؟",
+      "cite": [{"en": "Sahih Muslim 121", "ar": "صحيح مسلم 121", "url": "https://sunnah.com/muslim:121", "source": "muslim-sahih"}],
+      "note": "'Amr had been a fierce enemy of the Prophet. See 035-e13 on wrongs against people. A sound report adds that whoever does evil after becoming Muslim is held to account for the earlier and the later deeds (Bukhari 6921)."
+    },
+    {
+      "id": "035-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an promises those who turn from disbelief that what has passed will be forgiven.",
+      "quote": "Say to those who have disbelieved: if they cease, what has previously occurred will be forgiven for them.",
+      "quote_ar": "قل للذين كفروا إن ينتهوا يغفر لهم ما قد سلف",
+      "cite": [{"en": "Quran 8:38", "ar": "الأنفال: 38", "url": "", "source": ""}],
+      "note": "The verse goes on to warn those who return to hostility."
+    },
+    {
+      "id": "035-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Bathing on entering Islam is established practice: the Prophet told Qays ibn Asim to bathe when he came to embrace it.",
+      "cite": [{"en": "Sunan Abi Dawud 355", "ar": "سنن أبي داود 355", "url": "https://sunnah.com/abudawud:355", "source": "abu-dawud-sunan"}],
+      "note": "Graded sahih. The wash follows the decision; it is not what makes a person Muslim. After it: learn the five daily prayers at one's own pace, find knowledgeable, balanced and kind Muslims at a mosque, and read the Quran in a good translation and a biography of the Prophet.",
+      "checked": "lookup.py, abudawud:355"
+    },
+    {
+      "id": "035-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Aisha explained that the first revelations built faith in Paradise and the Fire, and detailed rules came once hearts had settled, so a newcomer may also go step by step.",
+      "quote": "do not drink wine",
+      "quote_ar": "لا تشربوا الخمر",
+      "cite": [{"en": "Sahih al-Bukhari 4993", "ar": "صحيح البخاري 4993", "url": "https://sunnah.com/bukhari:4993", "source": "bukhari-sahih"}],
+      "note": "She said that had the first command been this, people would have refused. The Qur'an itself came over twenty-three years. This is about learning and practice with patience; it does not say the rules no longer bind."
+    },
+    {
+      "id": "035-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A convert is still to treat parents with kindness even when they do not share the faith, and even when they press him to abandon monotheism, though he does not obey them in that.",
+      "quote": "accompany them in [this] world with appropriate kindness",
+      "quote_ar": "وصاحبهما في الدنيا معروفا",
+      "cite": [{"en": "Quran 31:15", "ar": "لقمان: 15", "url": "", "source": ""}],
+      "note": "On other common worries: a name need not be changed unless its meaning contradicts the faith, and mistakes will happen, as they do to every Muslim.",
+      "checked": "lookup.py, quran 31:15"
+    },
+    {
+      "id": "035-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an presents Islam as the religion God has completed and approved for people.",
+      "quote": "This day I have perfected for you your religion, completed My favour upon you, and have approved for you Islam as your religion.",
+      "quote_ar": "اليوم أكملت لكم دينكم وأتممت عليكم نعمتي ورضيت لكم الإسلام دينا",
+      "cite": [{"en": "Quran 5:3", "ar": "المائدة: 3", "url": "", "source": ""}]
+    },
+    {
+      "id": "035-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Saying the words without believing them is not faith: hypocrites who testify are called liars, and Bedouins who claimed belief were told that faith had not yet entered their hearts.",
+      "quote": "When the hypocrites come to you, [O Muḥammad], they say, \"We testify that you are the Messenger of Allāh.\" And Allāh knows that you are His Messenger, and Allāh testifies that the hypocrites are liars.",
+      "quote_ar": "إذا جاءك المنافقون قالوا نشهد إنك لرسول الله والله يعلم إنك لرسوله والله يشهد إن المنافقين لكاذبون",
+      "cite": [
+        {"en": "Quran 63:1", "ar": "المنافقون: 1", "url": "", "source": ""},
+        {"en": "Quran 49:14–15", "ar": "الحجرات: 14–15", "url": "", "source": ""},
+        {"en": "Sahih Muslim 96", "ar": "صحيح مسلم 96", "url": "https://sunnah.com/muslim:96", "source": "muslim-sahih"}
+      ],
+      "note": "People, though, must accept the outward words: when Usama killed a man who had just said them, claiming he spoke from fear, the Prophet rebuked him and asked whether he had split open the man's heart (Muslim 96). The words settle how others must treat a person; God judges the heart.",
+      "checked": "lookup.py, quran 63:1 49:14-15 and muslim:96"
+    },
+    {
+      "id": "035-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The testimony is a renunciation as much as an affirmation: it rejects everything worshipped besides God, and the texts warn that desire and money can become such masters.",
+      "cite": [
+        {"en": "Sahih Muslim 23", "ar": "صحيح مسلم 23", "url": "https://sunnah.com/muslim:23", "source": "muslim-sahih"},
+        {"en": "Quran 45:23", "ar": "الجاثية: 23", "url": "", "source": ""},
+        {"en": "Sahih al-Bukhari 6435", "ar": "صحيح البخاري 6435", "url": "https://sunnah.com/bukhari:6435", "source": "bukhari-sahih"}
+      ],
+      "note": "Muslim 23 joins the words 'there is no god but Allah' to disbelief in what is worshipped besides Him. 45:23 speaks of one who takes his desire as his god; Bukhari 6435 condemns the 'slave' of the dinar and dirham. Mostafa Mahmoud develops this point at length.",
+      "checked": "lookup.py, muslim:23 quran 45:23 bukhari:6435"
+    },
+    {
+      "id": "035-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Sound reports do make very large promises: one who dies knowing there is no god but God enters Paradise, even sinners who die without associating anything with Him are promised it, those with an atom's weight of good will leave the Fire, and repeating a longer form of the words a hundred times carries great reward.",
+      "cite": [
+        {"en": "Sahih Muslim 26", "ar": "صحيح مسلم 26", "url": "https://sunnah.com/muslim:26", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 1237", "ar": "صحيح البخاري 1237", "url": "https://sunnah.com/bukhari:1237", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 44", "ar": "صحيح البخاري 44", "url": "https://sunnah.com/bukhari:44", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 6403", "ar": "صحيح البخاري 6403", "url": "https://sunnah.com/bukhari:6403", "source": "bukhari-sahih"},
+        {"en": "Jami' al-Tirmidhi 2639", "ar": "جامع الترمذي 2639", "url": "https://sunnah.com/tirmidhi:2639", "source": "tirmidhi-jami"}
+      ],
+      "note": "This is the material behind the 'charm' charge, so do not hide it. Tirmidhi 2639 (hasan gharib by al-Tirmidhi, sahih by al-Albani) tells of a card bearing the testimony outweighing ninety-nine scrolls of sins. Bukhari 44 also implies that some who said the words are in the Fire before they are taken out. Bukhari 128 reports that the Prophet did not want people simply to rely on the promise.",
+      "checked": "lookup.py, muslim:26 bukhari:1237 bukhari:44 bukhari:6403 tirmidhi:2639 bukhari:128"
+    },
+    {
+      "id": "035-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Worship does not cancel wrongs against people: the truly bankrupt person comes with prayer, fasting and charity but has insulted, robbed and struck others, who are repaid out of his good deeds until he is thrown into the Fire; scholars likewise hold that conversion does not drop debts or injustices owed to others.",
+      "cite": [
+        {"en": "Sahih Muslim 2581", "ar": "صحيح مسلم 2581", "url": "https://sunnah.com/muslim:2581", "source": "muslim-sahih"},
+        {"en": "Shuaib Ally, SeekersGuidance, on whether conversion washes away wrongs against others", "ar": "شعيب علي، موقع SeekersGuidance، في حقوق العباد بعد الدخول في الإسلام", "url": "https://seekersguidance.org/answers/islamic-belief/does-conversion-wash-away-previous-sins-what-about-rights-of-others/", "source": ""}
+      ],
+      "note": "Muslim 2581 speaks of Muslims, not of acts before conversion. On pre-Islamic wrongs some scholars are reported to hold that conversion wipes away everything; say 'a convert should still repay and make amends', not that all agree.",
+      "checked": "lookup.py, muslim:2581 ; web page, https://seekersguidance.org/answers/islamic-belief/does-conversion-wash-away-previous-sins-what-about-rights-of-others/"
+    },
+    {
+      "id": "035-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The early scholar Wahb ibn Munabbih, asked whether 'there is no god but Allah' is not the key to Paradise, answered that it is, but that every key has teeth.",
+      "quote": "every key has ridges",
+      "quote_ar": "ليس مفتاح إلا له أسنان",
+      "cite": [{"en": "Sahih al-Bukhari, Book of Funerals, chapter heading before hadith 1237", "ar": "صحيح البخاري، كتاب الجنائز، ترجمة الباب قبل الحديث 1237", "url": "https://www.abuaminaelias.com/dailyhadithonline/2013/04/14/wahb-tawhid-jannah-key/", "source": "bukhari-sahih"}],
+      "note": "A saying of a Successor cited in a chapter heading, not a hadith of the Prophet.",
+      "checked": "web page, https://www.abuaminaelias.com/dailyhadithonline/2013/04/14/wahb-tawhid-jannah-key/"
+    }
+  ],
+  "objections": [
+    {
+      "id": "035-o1",
+      "objection": "Muslims treat 'there is no god but Allah' as a talisman: say it, or repeat it often enough, and you are saved from Hell and given Paradise whatever you are.",
+      "answer": "The promises are real and sound, and repeating the words is rewarded. But the same sources tie them to knowing and meaning what is said, and to rejecting every other object of worship. Hypocrites who said them are called liars, a person full of worship can be ruined by the wrongs he did to others, and even some who said the words are punished before being rescued. An early scholar put it as a key that needs teeth. The words are a commitment to a master and a way of life, not a spell that works by its sound.",
+      "evidence": ["035-e12", "035-e1", "035-e10", "035-e11", "035-e13", "035-e14"],
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 149–151", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 149–151 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "allegations": ["035-a1"]
+    },
+    {
+      "id": "035-o2",
+      "objection": "Then let an unbeliever recite it once and see whether he is now saved.",
+      "answer": "Words that affirm what a person denies and does not mean to act on say nothing before God. Others are bound to take a sincere-sounding profession at face value and may not probe hearts, but that is a rule about how people treat one another, not a guarantee of salvation.",
+      "evidence": ["035-e10", "035-e1"],
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 149, 152–153", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 149, 152–153 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "allegations": []
+    },
+    {
+      "id": "035-o3",
+      "objection": "A clean record for one sentence is unjust: what about the people the convert has cheated or hurt?",
+      "answer": "The forgiveness promised is God's pardon for what lay between the person and Him. Debts and property taken from others still have to be returned, as far as one can, and wrongs put right; the hadith of the bankrupt shows how seriously wrongs to people are taken. Scholars have not all drawn the line in the same place for acts before conversion.",
+      "evidence": ["035-e4", "035-e5", "035-e13"],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "035-q1", "text": "What makes a person Muslim before God is belief and a sincere word, said with understanding; the sentence without them is not faith.", "must_keep": true},
+    {"id": "035-q2", "text": "Sound reports do promise Paradise or rescue from the Fire to those who hold to the testimony, sinners included, but they do not promise that a sinner escapes all punishment.", "must_keep": true},
+    {"id": "035-q3", "text": "Conversion does not excuse a person from returning what is owed to others, though some scholars read the wiping away of the past more widely.", "must_keep": true},
+    {"id": "035-q4", "text": "Becoming a Muslim begins a commitment: prayer and the other duties follow, learned step by step, and doing wrong afterwards is answered for.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 34, "why": "whether God forgives any sin"},
+    {"article": 57, "why": "the natural recognition of God (fitrah)"},
+    {"article": 107, "why": "a likely follow-up about leaving Islam and the apostasy penalty"}
+  ],
+  "further_reading": [
+    {"en": "Abul A'la Mawdudi, *Towards Understanding Islam*", "ar": "أبو الأعلى المودودي، *مبادئ الإسلام*", "url": "", "source": "mawdudi-towards"},
+    {"en": "Muhammad Asad, *The Road to Mecca*", "ar": "محمد أسد، *الطريق إلى مكة*", "url": "", "source": "asad-road"}
+  ]
+}

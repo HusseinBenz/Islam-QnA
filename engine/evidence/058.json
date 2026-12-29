@@ -1,0 +1,458 @@
+{
+  "id": 58,
+  "question": "Why do Muslims see creation as evidence for God?",
+  "question_ar": "لماذا يرى المسلمون في الخلق دليلًا على وجود الله؟",
+  "opposing_view": {
+    "claim": "The world is evidence of nothing beyond itself: it may be eternal or the product of chance, science describes how it works, and even a power behind it need not be a God who knows, hears or speaks.",
+    "fair_concern": "One should not fill gaps in knowledge with God, or jump from an impressive universe to the particular God of one religion without showing each step.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "058-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an calls features of the natural world and of the human self 'signs' (ayat) that point beyond themselves.",
+      "quote": "We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth.",
+      "quote_ar": "سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ",
+      "cite": [
+        {
+          "en": "Quran 41:53",
+          "ar": "فصلت: 53"
+        },
+        {
+          "en": "Quran 51:20–21",
+          "ar": "الذاريات: 20–21"
+        }
+      ],
+      "note": "The same word, ayat, is used for the verses of the Qur'an. 51:20–21 in the original's wording: 'And on the earth are signs for those with certainty, and within yourselves. Do you not see?'"
+    },
+    {
+      "id": "058-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Argument from origin: the Qur'an asks whether people came from nothing, made themselves, or made the heavens and the earth.",
+      "quote": "Or were they created by nothing, or were they the creators of themselves? Or did they create the heavens and the earth? Rather, they are not certain.",
+      "quote_ar": "أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ ۝ أَمْ خَلَقُوا السَّمَاوَاتِ وَالْأَرْضَ ۚ بَل لَّا يُوقِنُونَ",
+      "cite": [
+        {
+          "en": "Quran 52:35–36",
+          "ar": "الطور: 35–36"
+        },
+        {
+          "en": "Quran 19:67",
+          "ar": "مريم: 67"
+        }
+      ],
+      "note": "19:67: 'Does man not remember that We created him before, when he was nothing?'"
+    },
+    {
+      "id": "058-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali's form of the argument: whatever begins has a cause, the world (everything other than God) began, so the world has a cause; a chain of caused causes cannot explain itself and must rest on a cause that did not begin.",
+      "quote": "Everything that begins has a cause. The world began. So the world has a cause.",
+      "quote_ar": "كل حادث فلحدوثه سبب، والعالم حادث",
+      "cite": [
+        {
+          "en": "al-Ghazali, *Al-Iqtisad fi al-I'tiqad*, the argument from origination",
+          "ar": "الغزالي، *الاقتصاد في الاعتقاد*، دليل الحدوث",
+          "source": "ghazali-iqtisad"
+        }
+      ],
+      "note": "The Arabic is al-Ghazali's own opening of the proof; he defines the world as every existing thing other than God. He goes on to argue for the second premise, that the world began, at length.",
+      "checked": "https://ar.wikisource.org/wiki/الاقتصاد_في_الاعتقاد (first claim of the first part, القطب الأول)"
+    },
+    {
+      "id": "058-e4",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Modern cosmology traces the expansion of the universe back to a hot, dense early state, replacing the older picture of a static universe.",
+      "quote_ar": "ويتتبع علم الكون الحديث تمدد الكون إلى حالة مبكرة كثيفة حارة",
+      "cite": [
+        {
+          "en": "NASA Science, Early Universe",
+          "ar": "ناسا، الكون المبكر (بالإنجليزية)",
+          "url": "https://science.nasa.gov/mission/webb/early-universe/"
+        }
+      ],
+      "note": "This is as far as it goes. A hot, dense early state is not a proven absolute beginning of all physical reality; say no more than this. The NASA page is the original's reference."
+    },
+    {
+      "id": "058-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Argument from order: the Qur'an invites the reader to look repeatedly for flaws in creation.",
+      "quote": "You do not see in the creation of the Most Merciful any inconsistency. So return your vision: do you see any breaks? Then return your vision twice again.",
+      "quote_ar": "مَّا تَرَىٰ فِي خَلْقِ الرَّحْمَٰنِ مِن تَفَاوُتٍ ۖ فَارْجِعِ الْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ ۝ ثُمَّ ارْجِعِ الْبَصَرَ كَرَّتَيْنِ",
+      "cite": [
+        {
+          "en": "Quran 67:3–4",
+          "ar": "الملك: 3–4"
+        }
+      ],
+      "note": "The verses are about the seven heavens. They do not claim that nothing in the world causes pain or decay; do not stretch them to that."
+    },
+    {
+      "id": "058-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Describing how processes work is the task of science; why there is a stable, intelligible order at all, and minds able to understand it, is a further question that the description presupposes rather than answers.",
+      "quote": "why is there a world of stable, intelligible order at all, and minds able to understand it?",
+      "quote_ar": "لماذا يوجد عالم ذو نظام ثابت قابل للفهم أصلًا، وعقول قادرة على فهمه؟",
+      "cite": [],
+      "note": "Analogy from the original: understanding how a printing press works does not explain who wrote the book. Do not turn this into a claim that science cannot explain particular features of order."
+    },
+    {
+      "id": "058-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Argument from providence: the Qur'an repeatedly asks people to notice how their food and surroundings serve life.",
+      "quote": "Let man look at his food: how We poured down water in abundance, then split the earth in clefts, and caused grain to grow in it, and grapes and herbs, and olives and palms...",
+      "quote_ar": "فَلْيَنظُرِ الْإِنسَانُ إِلَىٰ طَعَامِهِ ۝ أَنَّا صَبَبْنَا الْمَاءَ صَبًّا ۝ ثُمَّ شَقَقْنَا الْأَرْضَ شَقًّا ۝ فَأَنبَتْنَا فِيهَا حَبًّا ۝ وَعِنَبًا وَقَضْبًا ۝ وَزَيْتُونًا وَنَخْلًا",
+      "cite": [
+        {
+          "en": "Quran 80:24–32",
+          "ar": "عبس: 24–32"
+        },
+        {
+          "en": "Quran 16:14, 16:66, 28:71–73, 2:31, 96:4–5",
+          "ar": "النحل: 14، 66، القصص: 71–73، البقرة: 31، العلق: 4–5"
+        }
+      ],
+      "note": "Other passages: pure milk from cattle (16:66), the sea made navigable (16:14), night and day (28:71–73), the human ability to learn (2:31; 96:4–5). Quoted wording is 80:24–29."
+    },
+    {
+      "id": "058-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Rushd held that the Qur'an's own proofs of a Maker fall into two kinds: providence (the world fits human life, and such fitness is intended, not chance) and invention (bringing about life, sensation and mind).",
+      "quote_ar": "أحدهما طرق الوقوف على العناية بالإنسان وخلق جميع الموجودات من أجله وتسمى هذه دليل العناية",
+      "cite": [
+        {
+          "en": "Ibn Rushd, *Al-Kashf 'an Manahij al-Adilla*, on the arguments from providence and invention (quoted by Ibn Taymiyya in *Dar' Ta'arud al-'Aql wa-l-Naql*)",
+          "ar": "ابن رشد، *الكشف عن مناهج الأدلة*، دليلا العناية والاختراع (نقله ابن تيمية في *درء تعارض العقل والنقل*)"
+        }
+      ],
+      "note": "Dalil al-'inaya and dalil al-ikhtira'. The second corresponds roughly to the argument from origin. Ibn Taymiyya, quoting him, disputes that the Qur'an's methods are confined to these two.",
+      "checked": "https://ar.wikisource.org/wiki/درء_تعارض_العقل_والنقل/49"
+    },
+    {
+      "id": "058-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Rushd compares those who deny the Maker and put the craftsmanship in things down to chance to someone who sees manufactured things and does not recognise that they were made.",
+      "quote_ar": "فمثال من أحس مصنوعات فلم يعرف أنها مصنوعات بل ينسب ما رأى فيها من الصنعة إلى الاتفاق والأمر الذي يحدث من ذاته",
+      "cite": [
+        {
+          "en": "Ibn Rushd, *Al-Kashf 'an Manahij al-Adilla* (quoted by Ibn Taymiyya in *Dar' Ta'arud al-'Aql wa-l-Naql*)",
+          "ar": "ابن رشد، *الكشف عن مناهج الأدلة* (نقله ابن تيمية في *درء تعارض العقل والنقل*)"
+        }
+      ],
+      "note": "Said of the Dahriyya, the ancient materialists. It is an analogy that states the position, not a proof against law-governed explanations.",
+      "checked": "https://ar.wikisource.org/wiki/درء_تعارض_العقل_والنقل/49"
+    },
+    {
+      "id": "058-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya held that creation does point to the Creator, but that He is already known in the innate nature (fitra) before the inference; that nature can be altered, and reminder brings back what is in it.",
+      "quote_ar": "وأن المخلوق مع أنه دليل وأنه يدل على الخالق، لكن هو معروف في الفطرة قبل هذا الاستدلال",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Majmu' al-Fatawa*, vol. 16, commentary on Surat al-'Alaq",
+          "ar": "ابن تيمية، *مجموع الفتاوى*، المجلد 16، تفسير سورة العلق",
+          "source": "ibn-taymiyya-majmu"
+        }
+      ],
+      "note": "In the same passage: every child is born on the fitra, then something changes it, and a person who is reminded remembers what is in his fitra. The original cites Majmu' 5:215 for the point; that page was not verified, so cite vol. 16 instead.",
+      "checked": "https://ar.wikisource.org/wiki/مجموع_الفتاوى/المجلد_السادس_عشر/فصل_في_تفسير_أول_ما_أنزل_اقرأ_باسم_ربك_الذي_خلق"
+    },
+    {
+      "id": "058-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Chance is not a cause: calling something chance does not supply what produced it, and a promise that future science will dissolve the difficulty is not yet evidence.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 25",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 25 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "Sound only this far. Probabilities in physics are lawful and precise, and natural selection is not pure chance, so this does not dispose of those explanations.",
+      "checked": "engine brief for 58, lead with page citation"
+    },
+    {
+      "id": "058-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an moves from creation to purpose: a world made deliberately is not made to no end, and human beings are not left without guidance or a return to God.",
+      "quote": "Then did you think that We created you uselessly and that to Us you would not be returned?",
+      "quote_ar": "أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَاكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ",
+      "cite": [
+        {
+          "en": "Quran 23:115",
+          "ar": "المؤمنون: 115"
+        },
+        {
+          "en": "Quran 75:36",
+          "ar": "القيامة: 36"
+        }
+      ],
+      "note": "75:36: 'Does man think that he will be left neglected?' The inference needs the Creator's wisdom, which the order of creation is taken to show.",
+      "checked": "lookup.py, quran 23:115 75:36"
+    },
+    {
+      "id": "058-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an answers the idea of a great but silent God directly: to say God has revealed nothing to any human being is to fail to appraise Him truly.",
+      "quote": "And they did not appraise Allāh with true appraisal when they said, \"Allāh did not reveal to a human being anything.\"",
+      "quote_ar": "وَمَا قَدَرُوا اللَّهَ حَقَّ قَدْرِهِ إِذْ قَالُوا مَا أَنزَلَ اللَّهُ عَلَىٰ بَشَرٍ مِّن شَيْءٍ",
+      "cite": [
+        {
+          "en": "Quran 6:91",
+          "ar": "الأنعام: 91"
+        }
+      ],
+      "note": "The verse goes on to point to the scripture Moses brought. This states the Qur'an's position; it does not by itself prove that any particular messenger was sent.",
+      "checked": "lookup.py, quran 6:91"
+    },
+    {
+      "id": "058-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Islam affirms that God knows, hears and sees while being unlike anything created, and argues from creation to His knowledge.",
+      "quote": "There is nothing like unto Him, and He is the Hearing, the Seeing.",
+      "quote_ar": "لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ",
+      "cite": [
+        {
+          "en": "Quran 42:11",
+          "ar": "الشورى: 11"
+        },
+        {
+          "en": "Quran 67:14",
+          "ar": "الملك: 14"
+        },
+        {
+          "en": "Quran 2:186",
+          "ar": "البقرة: 186"
+        }
+      ],
+      "note": "67:14: 'Does He who created not know, while He is the Subtle, the Aware?' Ibn Rushd draws from this verse that ordered parts serving an end show a maker who knows it. 2:186 says God is near and answers the one who calls.",
+      "checked": "lookup.py, quran 42:11 67:14 2:186; https://ar.wikisource.org/wiki/درء_تعارض_العقل_والنقل/49"
+    },
+    {
+      "id": "058-e15",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The case does not stand or fall with a first moment: things that depend on others for their existence stay dependent however far back the series goes, and whatever finally explains them must exist by itself.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*, 3:314–315",
+          "ar": "ابن تيمية، *درء تعارض العقل والنقل*، 3/314–315",
+          "source": "ibn-taymiyya-dar"
+        }
+      ],
+      "note": "Ibn Taymiyya denies an endless regress of causes that give existence, while allowing successive events with no first. This differs from al-Ghazali, who held an endless past impossible.",
+      "checked": "engine/evidence/060.json, item 060-e6: https://ar.wikisource.org/wiki/درء_تعارض_العقل_والنقل/12"
+    },
+    {
+      "id": "058-e16",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Al-Ghazali argued on grounds of reason that the past cannot be endless, since that would mean an infinite series had been completed and finished.",
+      "quote_ar": "أن ما لا نهاية له قد انقضى وفرغ منه",
+      "cite": [
+        {
+          "en": "al-Ghazali, *Al-Iqtisad fi al-I'tiqad*",
+          "ar": "الغزالي، *الاقتصاد في الاعتقاد*",
+          "source": "ghazali-iqtisad"
+        }
+      ],
+      "note": "Contested: philosophers still dispute whether a completed infinite past is impossible, and Ibn Taymiyya did not accept this route. Use as one argument, not as settled.",
+      "checked": "https://ar.wikisource.org/wiki/الاقتصاد_في_الاعتقاد"
+    }
+  ],
+  "objections": [
+    {
+      "id": "058-o1",
+      "objection": "Chance can account for what exists. To call chance mere ignorance of causes is only a matter of words, and further science will remove the difficulty, so no God is needed.",
+      "answer": "Part of this is right: much that once looked mysterious has been explained, and probability is a respectable part of science. But 'chance' is not an agent that produces anything. Probabilities describe how things that already exist, under laws, are likely to behave; they do not say why there are such things or laws. Saying later science will supply the answer is a hope, not evidence. Where the explanation offered is law plus chance, as in natural selection or a multiverse, it needs its own answer (see answers 62 and 63), and the question of why the laws hold remains.",
+      "evidence": [
+        "058-e11",
+        "058-e9",
+        "058-e6"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 25",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 25 من ملف PDF",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 190",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 190 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "058-a1"
+      ]
+    },
+    {
+      "id": "058-o2",
+      "objection": "There may be a power behind the universe, but to say it sees, hears, sends prophets and answers prayers is naive and beneath something so great.",
+      "answer": "The worry about picturing God as a large human being is one Islam shares: nothing is like Him. But removing knowledge, hearing and will does not make a greater being; a power that neither knows nor intends is a blind force, poorer than the minds it produced. Ordered things serving ends are taken to show a maker who knows them. A wise Creator of responsible beings can then be expected to address them, and the Qur'an calls the denial of any revelation a failure to value God rightly. The creation arguments do not by themselves show that any particular prophet was sent; that needs its own evidence.",
+      "evidence": [
+        "058-e14",
+        "058-e12",
+        "058-e13"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 170",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 170 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "058-a2"
+      ]
+    },
+    {
+      "id": "058-o3",
+      "objection": "The universe is eternal and self-sufficient, so there is nothing for a creator to do.",
+      "answer": "The static, unchanging universe on which much of this rested has been given up: cosmology traces the expansion back to a hot, dense early state. It would be wrong to go further and say physics has proved an absolute beginning; that is open. But an endless past would not make the universe self-sufficient. If each thing in it depends on something else, a longer series is still dependent. Al-Ghazali also argued that an endless past is impossible, though that argument is disputed, including among Muslims.",
+      "evidence": [
+        "058-e4",
+        "058-e15",
+        "058-e16",
+        "058-e3"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 42",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 42 من ملف PDF",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 58–59",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 58–59 من ملف PDF",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Sean Carroll, APS News, 'The Back Page' (October 2016)",
+          "ar": "شون كارول، نشرة الجمعية الفيزيائية الأمريكية APS News (أكتوبر 2016)",
+          "url": "https://www.aps.org/apsnews/2016/10/the-back-page"
+        }
+      ],
+      "allegations": [
+        "058-a3"
+      ]
+    },
+    {
+      "id": "058-o4",
+      "objection": "Science now explains the order and the fit of living things by natural processes, so inferring a designer adds nothing.",
+      "answer": "The explanations of particular processes should be accepted on their evidence, and a believer need not set God against them. They work by laws they take as given. The argument here asks why there is a lawful, intelligible world at all, in which such processes can run and be understood. Arguments that point only to a gap in current knowledge are weaker and should not be leaned on.",
+      "evidence": [
+        "058-e6",
+        "058-e8"
+      ]
+    },
+    {
+      "id": "058-o5",
+      "objection": "We see causes only among things inside the universe, and only one event following another; nothing entitles us to say the whole universe needs a cause.",
+      "answer": "Causing is indeed not something the senses see; that every beginning has a cause is a principle reason brings to experience, and science relies on it. A critic may deny that it applies to the whole, and that is where the real disagreement lies. The reply is that a whole made of dependent things has nothing in it that could make it stand by itself.",
+      "evidence": [
+        "058-e2",
+        "058-e3",
+        "058-e15"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 177",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 177 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "058-q1",
+      "text": "None of these arguments is a laboratory experiment or offered as one; they are arguments to the best explanation, to be weighed against other explanations.",
+      "must_keep": true
+    },
+    {
+      "id": "058-q2",
+      "text": "Physics has not settled what, if anything, preceded the earliest period it can describe, or whether the universe had an absolute beginning. That debate is distinct from the question of why a dependent universe exists.",
+      "must_keep": true
+    },
+    {
+      "id": "058-q3",
+      "text": "The arguments from origin, order and providence support a wise Creator; they do not by themselves establish that a particular prophet or scripture is from Him.",
+      "must_keep": true
+    },
+    {
+      "id": "058-q4",
+      "text": "The order argument does not replace or defeat scientific accounts of how particular things came about.",
+      "must_keep": false
+    },
+    {
+      "id": "058-q5",
+      "text": "Many of the Qur'an's first hearers already accepted a creator (31:25), and it often uses creation to argue for worshipping Him alone, not only for His existence.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 60,
+      "why": "who created God?"
+    },
+    {
+      "article": 61,
+      "why": "do the laws of nature make a creator unnecessary?"
+    },
+    {
+      "article": 57,
+      "why": "the fitrah, the innate knowledge these arguments awaken"
+    },
+    {
+      "article": 62,
+      "why": "evolution and whether it rules out a creator"
+    },
+    {
+      "article": 63,
+      "why": "the multiverse and why the universe supports life"
+    },
+    {
+      "article": 126,
+      "why": "quantum chance and causation"
+    },
+    {
+      "article": 173,
+      "why": "believing in God without following a religion"
+    },
+    {
+      "article": 174,
+      "why": "If God exists, why can we not see Him?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "John Clover Monsma, ed., *The Evidence of God in an Expanding Universe*",
+      "ar": "جون كلوفر مونسما (محرر)، *الله يتجلى في عصر العلم*"
+    },
+    {
+      "en": "Abdullah al-'Ujayri, *Shumu' al-Nahar*",
+      "ar": "عبد الله العجيري، *شموع النهار*"
+    },
+    {
+      "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*",
+      "ar": "ابن كثير، *تفسير القرآن العظيم*",
+      "source": "ibn-kathir-tafsir"
+    }
+  ]
+}

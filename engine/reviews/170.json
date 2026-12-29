@@ -1,0 +1,12 @@
+{
+  "id": 170,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 4 (consent)", "problem": "The consent objection gets an assertion ('Nor does consent settle it alone') and then the Muslim premise. The bundle's reply in 170-o1, that 'only consent counts' is itself a moral claim needing defence and that force is still a grave wrong, is absent.", "fix": "Add one sentence: force is a grave wrong, but the claim that agreement alone makes an act right is itself a moral premise that has to be defended.", "small": true},
+    {"part": "pillar 4 (animals)", "problem": "'Animals do things nobody would defend in humans' answers a point the text never raises, so the reader does not see why animals come in.", "fix": "Lead in with it: 'That the behaviour is also seen in animals settles nothing either, since animals do things...'", "small": true},
+    {"part": "pillar 1 with the qualifier", "problem": "The qualifier says the quoted texts speak mainly of men, but nothing says how the general rule of chastity bears on two women, although the claim and summary cover both sexes.", "fix": "After the 23:5-7 sentence, add that this leaves no recognised union between two men or two women (as in 170-o3).", "small": true},
+    {"part": "pillar 2", "problem": "'Ordering that both partners be killed' does not say partners in what.", "fix": "'...that both partners in the act of Lot's people be killed'.", "small": true},
+    {"part": "warrant", "problem": "'Its authority, for a Muslim, comes from the source of moral law' is circular and says nothing.", "fix": "'Its authority, for a Muslim, comes from God as the source of moral law', keeping the link.", "small": true}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": 163,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation response, Khaybar paragraphs", "problem": "'Nor was the attack the whole reason' follows the sentence about payment, which denies nothing, so 'Nor' has nothing to continue from.", "fix": "Write 'The attack was not the whole reason either', or move the sentence to follow the account of the night attack.", "small": true},
+    {"part": "pillar 2 and qualifier", "problem": "That some scholars read the order more broadly (163-o5) is only implied by 'the majority view'.", "fix": "If the word limit allows, add to the sentence about the Hijaz limit being juristic interpretation that some scholars took the words more broadly.", "small": true},
+    {"part": "more, 163-o4", "problem": "The reply rests the bar on the Sacred Mosque on Quran 9:28 without saying that the verse speaks of polytheists (163-e4).", "fix": "If the word limit allows, say that the verse names polytheists.", "small": true}
+  ]
+}

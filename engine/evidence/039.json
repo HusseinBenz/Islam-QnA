@@ -1,0 +1,255 @@
+{
+  "id": 39,
+  "question": "Why can a religious question feel so personal?",
+  "question_ar": "لماذا يأخذ السؤال الديني طابعًا شخصيًا أحيانًا؟",
+  "opposing_view": {
+    "claim": "A doubt is an argument and should be answered as one; tracing it to grief, weak worship, ignorance or idle time is a way of diagnosing the doubter instead of facing what he asks.",
+    "fair_concern": "Someone who raises a serious question, or who is hurting, deserves to be taken at his word and not treated as a case to be managed or blamed."
+  },
+  "items": [
+    {
+      "id": "039-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The same words, 'How can God allow this?', can be a philosophical puzzle or grief for a lost person, and an answer suited to the first can wound the second.",
+      "cite": [],
+      "note": "Knowing which is at work guides how to respond. It does not decide whether the argument behind the words is sound."
+    },
+    {
+      "id": "039-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran describes a person who worships God on an edge: content while things go well, turning back when a trial strikes.",
+      "quote": "And among the people is he who worships God on an edge. If good touches him, he is content with it; and if a trial strikes him, he turns on his face. He loses this world and the Hereafter.",
+      "quote_ar": "وَمِنَ النَّاسِ مَن يَعْبُدُ اللَّهَ عَلَىٰ حَرْفٍ ۖ فَإِنْ أَصَابَهُ خَيْرٌ اطْمَأَنَّ بِهِ ۖ وَإِنْ أَصَابَتْهُ فِتْنَةٌ انقَلَبَ عَلَىٰ وَجْهِهِ خَسِرَ الدُّنْيَا وَالْآخِرَةَ",
+      "cite": [
+        {
+          "en": "Quran 22:11",
+          "ar": "الحج: 11"
+        }
+      ],
+      "note": "The verse goes on: 'That is what is the manifest loss.' The original reads the verse as a warning, not a mockery, about something that can happen to anyone whose trust is untested; that framing is the writer's.",
+      "checked": "lookup.py, quran 22:11"
+    },
+    {
+      "id": "039-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ibn Abbas explained the verse with men who came to Medina and judged the religion good if sons and foals were born to them and bad if not.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4742",
+          "ar": "صحيح البخاري 4742",
+          "url": "https://sunnah.com/bukhari:4742",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The original calls Ibn Abbas the Companion most known for explaining the Quran. The report is his explanation, not a saying of the Prophet.",
+      "checked": "lookup.py, bukhari:4742"
+    },
+    {
+      "id": "039-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Sa'di reads the verse as about weak faith that never entered the heart, taken up out of fear or custom, which rests on continued good fortune and not on faith itself, and so does not hold under trial.",
+      "cite": [
+        {
+          "en": "Abd al-Rahman al-Sa'di, Taysir al-Karim al-Rahman (al-Risala, 2000), pp. 534–535, on Quran 22:11",
+          "ar": "عبد الرحمن السعدي، تيسير الكريم الرحمن (مؤسسة الرسالة، 2000)، ص 534–535، تفسير الحج 11",
+          "url": "",
+          "source": "sadi-tafsir"
+        }
+      ],
+      "note": "Sa'di adds that God may spare such a person the trials that would turn him. The original's gloss that hardship then 'feels like an argument against God' is the writer's wording, not Sa'di's. Page numbers are the original's; the wording was checked in an online copy without page numbers.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/91/by_ayah/22:11"
+    },
+    {
+      "id": "039-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Islam treats trial as a normal part of life, not as a sign that the religion has failed: God says He will test people, and the Prophet said both ease and hardship can be good for a believer.",
+      "quote": "We will surely test you with something of fear and hunger and loss",
+      "quote_ar": "وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِّنَ الْأَمْوَالِ وَالْأَنفُسِ وَالثَّمَرَاتِ",
+      "cite": [
+        {
+          "en": "Quran 2:155",
+          "ar": "البقرة: 155"
+        },
+        {
+          "en": "Sahih Muslim 2999",
+          "ar": "صحيح مسلم 2999",
+          "url": "https://sunnah.com/muslim:2999",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim 2999: «عجبًا لأمر المؤمن، إن أمره كله خير», gratitude in ease and patience in hardship. The verse ends by giving good news to the patient. This answers 'why is there hardship at all' only in part; suffering has its own answer (link 65).",
+      "checked": "lookup.py, quran 2:155, muslim:2999"
+    },
+    {
+      "id": "039-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran speaks of hearts finding rest in remembering God; someone who rarely worships has little experience of that, so arguments must carry the whole weight.",
+      "quote": "Verily, in the remembrance of God do hearts find rest",
+      "quote_ar": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+      "cite": [
+        {
+          "en": "Quran 13:28",
+          "ar": "الرعد: 28"
+        }
+      ],
+      "note": "The verse is about believers. That thin worship makes doubts heavier is the writer's inference, and it must not be turned into 'your doubt is your own fault'.",
+      "checked": "lookup.py, quran 13:28"
+    },
+    {
+      "id": "039-e7",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "Several things can lie behind a question, often more than one: inherited but unexamined conviction, hardship, little experience of worship, weak research habits, gaps in basic knowledge, and empty or anxious time.",
+      "cite": [],
+      "note": "The original attributes the list to 'teachers who have worked with young Muslims' without naming any, so do not repeat that attribution. Offer it as things to consider, not a finding. Unexamined faith is remedied by understanding, not by suppressing questions; meaningful work and company often interrupt looping worries."
+    },
+    {
+      "id": "039-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran says faith can increase, for example when its verses are recited to believers.",
+      "cite": [
+        {
+          "en": "Quran 8:2",
+          "ar": "الأنفال: 2"
+        },
+        {
+          "en": "Quran 9:124",
+          "ar": "التوبة: 124"
+        }
+      ],
+      "note": "Ahl al-Hadith theology, followed by many Sunnis, states that faith increases with obedience and decreases with neglect. The Hanafi creed of al-Tahawi words it differently (see the qualifiers).",
+      "checked": "lookup.py, quran 8:2, 9:124"
+    },
+    {
+      "id": "039-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya argues at length that inner conviction and outward practice strengthen or weaken each other.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, Majmu' al-Fatawa, vol. 7 (Kitab al-Iman), including 7:270",
+          "ar": "ابن تيمية، مجموع الفتاوى، المجلد السابع (كتاب الإيمان)، ومنه 7/270",
+          "url": "",
+          "source": "ibn-taymiyya-majmu"
+        }
+      ],
+      "note": "Volume and page are the original's; page 270 itself was not checked. Online sections of volume 7 do discuss faith's increase and decrease and the link between the inward and the outward. The original adds that neglect of prayer and growing doubt often appear together, neither simply causing the other; that observation has no data, so say it only as something that can happen, never as the explanation of a particular person's doubt.",
+      "checked": "web search of ar.wikisource.org, مجموع الفتاوى المجلد السابع: https://ar.wikisource.org/wiki/%D9%82%D8%A7%D9%84%D8%A8:%D9%85%D8%AC%D9%85%D9%88%D8%B9_%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89/7"
+    },
+    {
+      "id": "039-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The creed of al-Tahawi, in the Hanafi tradition, says faith is one and its people are equal in its root, differing in God-fearing and piety, so Sunni theologians do not all word the matter alike.",
+      "quote_ar": "والإيمان واحد، وأهله في أصله سواء، والتفاضل بينهم بالخشية والتقى",
+      "cite": [
+        {
+          "en": "al-Tahawi, al-'Aqida al-Tahawiyya, on faith",
+          "ar": "الطحاوي، العقيدة الطحاوية، في الإيمان",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9_%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9"
+        }
+      ],
+      "note": "Not in the original. It limits the original's 'Sunni theology holds that faith increases and decreases'.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9_%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9"
+    },
+    {
+      "id": "039-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Companions brought the Prophet thoughts they found too grave to speak, and he did not rebuke them but said this was clear faith.",
+      "cite": [
+        {
+          "en": "Sahih Muslim 132",
+          "ar": "صحيح مسلم 132",
+          "url": "https://sunnah.com/muslim:132",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The thoughts were unwanted ones they recoiled from; the report is not praise of settled doubt or denial. Some recurring thoughts are intrusive thoughts rather than questions (link 53).",
+      "checked": "lookup.py, muslim:132"
+    },
+    {
+      "id": "039-e12",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "A good response listens first, gently asks whether it is mostly an unanswered argument or something that has happened, gives the evidence while making room for prayer, community and time, and does not shame the question.",
+      "cite": [],
+      "note": "Suggested wording of the question to ask: 'Is this mostly an argument you can't answer, or mostly something that has happened to you?' («هل الأمر في الأساس حجة لا تجد جوابها، أم شيء أصابك؟»)."
+    }
+  ],
+  "objections": [
+    {
+      "id": "039-o1",
+      "objection": "This explains doubts away: whatever a person asks, you can point to his grief, his prayers or his reading, and never have to answer the argument.",
+      "answer": "That would be a mistake. Why a question presses on someone says nothing about whether the argument in it is good. The aim is to answer both: give the evidence and also attend to the person. Some questions are simply puzzles, and they deserve a straight answer or an honest 'I do not know'.",
+      "evidence": [
+        "039-e1",
+        "039-e12"
+      ]
+    },
+    {
+      "id": "039-o2",
+      "objection": "Quran 22:11 brands anyone whose faith shakes under suffering as a loser, so the grieving are condemned for asking.",
+      "answer": "The verse describes someone who worships only on terms, and turns back when the good stops; Ibn Abbas's example is men judging the religion by births of sons and foals. Feeling pain, or asking why, is not the same as that. Companions who brought deeply troubling thoughts were reassured, though that report concerns unwanted thoughts and not grief.",
+      "evidence": [
+        "039-e2",
+        "039-e3",
+        "039-e4",
+        "039-e11"
+      ]
+    },
+    {
+      "id": "039-o3",
+      "objection": "Telling a doubter to pray more is asking him to train himself into belief rather than to find out whether it is true.",
+      "answer": "Worship gives experience of what the religion speaks of, such as rest of heart, and Muslim scholars hold that practice and conviction affect each other. That experience is no substitute for reasons, and it does not by itself show a claim is true. Evidence should be offered alongside it, not replaced by it.",
+      "evidence": [
+        "039-e6",
+        "039-e9",
+        "039-e12"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "039-q1",
+      "text": "The causes of a question explain why it feels pressing; they do not answer it or show it is unsound.",
+      "must_keep": true
+    },
+    {
+      "id": "039-q2",
+      "text": "Not all Sunni theologians say faith increases and decreases: the creed of al-Tahawi, in the Hanafi tradition, says faith is one and its people are equal in its root, while differing in God-fearing and piety. Do not write that 'Sunni theology' as a whole holds one view.",
+      "must_keep": true
+    },
+    {
+      "id": "039-q3",
+      "text": "Little worship, little knowledge or idle time may be present in some cases; many people who pray and study still struggle, especially after loss, and none of these should be assumed of a questioner.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 65,
+      "why": "suffering and a good God deserves its own answer"
+    },
+    {
+      "article": 43,
+      "why": "critical thinking, for checking claims"
+    },
+    {
+      "article": 44,
+      "why": "the basics of Islamic knowledge that fill gaps"
+    },
+    {
+      "article": 53,
+      "why": "telling intrusive thoughts from questions"
+    }
+  ],
+  "further_reading": []
+}

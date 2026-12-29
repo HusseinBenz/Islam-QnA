@@ -1,0 +1,9 @@
+{
+  "id": 15,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 015-o1", "problem": "The claim names old age and death, but the reply speaks only to disasters and disease. It also gives Ibn al-Qayyim's 'partial harm that their good outweighs' without the limit in the note on 015-e13, that this is not a claim that no suffering is really bad.", "fix": "Add, from the bundle's answer to 015-o1, that death and old age belong to the life God made, which is not the final home. Add that the good in such things does not make the harm any less real.", "small": true},
+    {"part": "mirror, first paragraph", "problem": "In 'God, you tell them, can end it' the reader has to guess who 'you' is, in a paragraph meant to speak for the objector.", "fix": "Write, for example, 'A believer tells them God can end it, and he does not.'", "small": true}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": 125,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1, last paragraph", "problem": "The advice to look under the same verse or subject is given in 125-e4 for classical books. The page applies it to differently numbered hadith too, where 'the commentary on the same verse' does not help.", "fix": "Write 'Other editions may number hadith differently. For classical books in another edition, look for the commentary on the same verse or the chapter on the same subject.'", "small": true}
+  ]
+}

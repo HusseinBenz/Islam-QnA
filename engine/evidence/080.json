@@ -1,0 +1,206 @@
+{
+  "id": 80,
+  "question": "Does the Advocate in John's Gospel refer to Muhammad?",
+  "question_ar": "هل يشير «المعزّي» في إنجيل يوحنا إلى محمد؟",
+  "opposing_view": {
+    "claim": "John says plainly that the Advocate is the Holy Spirit, given to Jesus' own disciples and received at Pentecost; finding Muhammad in the passage means lifting a few phrases out of their context.",
+    "fair_concern": "A text should be read whole and in its own words, not searched for the person the reader already hopes to find.",
+    "cite": [
+      {"en": "John 14:26", "ar": "يوحنا 14: 26", "url": "https://bible.usccb.org/bible/john/14"},
+      {"en": "Acts 2", "ar": "أعمال الرسل 2"}
+    ]
+  },
+  "items": [
+    {
+      "id": "080-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says Jesus gave good news of a messenger to come after him named Ahmad, and that the Prophet is found written in the Torah and the Gospel.",
+      "quote": "And when Jesus son of Mary said: O Children of Israel, I am the messenger of God to you, confirming what came before me of the Torah, and bringing good news of a messenger to come after me, whose name is Ahmad.",
+      "quote_ar": "وَإِذْ قَالَ عِيسَى ابْنُ مَرْيَمَ يَا بَنِي إِسْرَائِيلَ إِنِّي رَسُولُ اللَّهِ إِلَيْكُم مُّصَدِّقًا لِّمَا بَيْنَ يَدَيَّ مِنَ التَّوْرَاةِ وَمُبَشِّرًا بِرَسُولٍ يَأْتِي مِن بَعْدِي اسْمُهُ أَحْمَدُ",
+      "cite": [
+        {"en": "Quran 61:6", "ar": "الصف: 6"},
+        {"en": "Quran 7:157", "ar": "الأعراف: 157"}
+      ],
+      "note": "Neither verse names John's Gospel or the word Paraclete. That the Advocate is the passage meant is a reading of Muslim scholars, not a statement of the Qur'an. 7:157: 'Those who follow the Messenger, the unlettered prophet, whom they find written with them in the Torah and the Gospel.'"
+    },
+    {
+      "id": "080-e2",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The reading is very old: Ibn Ishaq (d. eighth century), preserved by Ibn Hisham, quotes a version of John 15 in which the coming one is called al-Munhamanna and glosses it as Muhammad, and in Greek al-baraqlitus.",
+      "quote_ar": "والمنحمنا بالسريانية محمد وهو بالرومية البرقليطس",
+      "cite": [{"en": "Ibn Hisham, al-Sira al-Nabawiyya, the description of the Messenger from the Gospel", "ar": "ابن هشام، السيرة النبوية، صفة رسول الله ﷺ من الإنجيل", "source": "ibn-hisham-sira"}],
+      "note": "Ibn Ishaq introduces the passage with 'in what has reached me' and gives no chain. It shows how early the argument is, not that it is correct.",
+      "checked": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.JK000797-ara1"
+    },
+    {
+      "id": "080-e3",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "The historian Sean Anthony shows that Ibn Ishaq's version comes from a Christian Palestinian Aramaic Gospel, where al-Munhamanna is the word for 'comforter', and that Ibn Ishaq's text adapts the passage in an Islamic direction.",
+      "quote": "“Muḥammad” does not mean “comforter” in Arabic, but rather “praised one”",
+      "cite": [{"en": "Sean W. Anthony, ‘Muhammad, Menahem, and the Paraclete’, Bulletin of SOAS (2016)", "ar": "شون أنتوني، «محمد ومناحيم والبارقليط»، مجلة مدرسة الدراسات الشرقية والإفريقية (2016)", "url": "https://www.cambridge.org/core/product/6B718C0D75F1D4054A928DDC3395C101"}],
+      "note": "So the word Munhamanna itself does not mean Muhammad; the identification is Ibn Ishaq's. Anthony notes that in Ibn Ishaq's version God, not Jesus, sends the Paraclete, and 'the Father' becomes 'the Lord'.",
+      "checked": "https://almuslih.org/wp-content/uploads/Library/Anthony,%20S%20-%20Mu%E1%B8%A5ammad,%20Mena%E1%B8%A5em.pdf (text of the article); https://www.cambridge.org/core/product/6B718C0D75F1D4054A928DDC3395C101/core-reader (abstract)"
+    },
+    {
+      "id": "080-e4",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Jesus promises 'another' Advocate, and 1 John calls Jesus himself a paraklētos, which Muslims take to suggest someone of the same kind as Jesus, a human messenger.",
+      "quote": "I will ask the Father, and he will give you another Advocate to be with you always",
+      "quote_ar": "وأنا أطلب من الآب فيعطيكم معزيًا آخر ليمكث معكم إلى الأبد",
+      "cite": [
+        {"en": "John 14:16", "ar": "يوحنا 14: 16", "url": "https://bible.usccb.org/bible/john/14"},
+        {"en": "1 John 2:1", "ar": "1 يوحنا 2: 1"}
+      ],
+      "note": "New American Bible. 'Another' shows a second helper besides Jesus; by itself it does not say whether that helper is human."
+    },
+    {
+      "id": "080-e5",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The one to come will not speak on his own but will speak what he hears, which closely matches the Qur'an's description of Muhammad's revelation.",
+      "quote": "He will not speak on his own, but he will speak what he hears, and will declare to you the things that are coming",
+      "quote_ar": "لأنه لا يتكلم من نفسه، بل كل ما يسمع يتكلم به، ويخبركم بأمور آتية",
+      "cite": [
+        {"en": "John 16:13", "ar": "يوحنا 16: 13", "url": "https://bible.usccb.org/bible/john/16"},
+        {"en": "Quran 53:3-4", "ar": "النجم: 3-4"},
+        {"en": "Quran 75:18", "ar": "القيامة: 18"}
+      ],
+      "note": "53:3-4: 'Nor does he speak from desire. It is only a revelation revealed.' 75:18 has the Prophet follow the recitation given to him. The Qur'an and hadith also contain many statements about the future. The same verse of John calls the speaker 'the Spirit of truth'."
+    },
+    {
+      "id": "080-e6",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The one to come will glorify Jesus, and the Qur'an honours Jesus as the Messiah born of a virgin and clears his mother of slander.",
+      "quote": "He will glorify me",
+      "quote_ar": "ذاك يمجدني",
+      "cite": [
+        {"en": "John 16:14", "ar": "يوحنا 16: 14", "url": "https://bible.usccb.org/bible/john/16"},
+        {"en": "Quran 3:45", "ar": "آل عمران: 45"},
+        {"en": "Quran 4:156", "ar": "النساء: 156"}
+      ],
+      "note": "The same verse goes on to say he will take from what is Jesus' and declare it, and 'glorify' for Christians means more than the honour due to a prophet.",
+      "checked": "lookup.py, quran 3:45 and 4:156; https://bible-api.com/john+16:13-14?translation=web"
+    },
+    {
+      "id": "080-e7",
+      "kind": "scripture",
+      "strength": "weak",
+      "claim": "Jesus says the Advocate cannot come unless he goes, although the Gospels already speak of the Holy Spirit as active before and during his ministry.",
+      "quote": "For if I do not go, the Advocate will not come to you",
+      "quote_ar": "لأنه إن لم أنطلق لا يأتيكم المعزي",
+      "cite": [
+        {"en": "John 16:7", "ar": "يوحنا 16: 7", "url": "https://bible.usccb.org/bible/john/16"},
+        {"en": "Luke 1:15", "ar": "لوقا 1: 15"},
+        {"en": "Luke 1:41", "ar": "لوقا 1: 41"},
+        {"en": "John 20:22", "ar": "يوحنا 20: 22"}
+      ],
+      "note": "Weak as a pillar: John 7:39 answers it from the same Gospel, saying the Spirit was not yet given because Jesus was not yet glorified. Also John 20:22 comes after the resurrection, so it is not 'during his ministry'.",
+      "checked": "https://bible-api.com/luke+1:15?translation=web; https://bible-api.com/john+20:22?translation=web"
+    },
+    {
+      "id": "080-e8",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The text itself identifies the Advocate as the Holy Spirit sent in Jesus' name, the Spirit of truth who remains with the disciples and will be in them.",
+      "quote": "The Advocate, the holy Spirit that the Father will send in my name.",
+      "quote_ar": "وأما المعزي، الروح القدس، الذي سيرسله الآب باسمي",
+      "cite": [
+        {"en": "John 14:26", "ar": "يوحنا 14: 26", "url": "https://bible.usccb.org/bible/john/14"},
+        {"en": "John 14:17", "ar": "يوحنا 14: 17", "url": "https://bible.usccb.org/bible/john/14"},
+        {"en": "Acts 2", "ar": "أعمال الرسل 2"}
+      ],
+      "note": "14:17: 'the Spirit of truth, which the world cannot accept, since it neither sees nor knows it. But you know it, because it remains with you, and will be in you.' Christians see the promise fulfilled at Pentecost (Acts 2), within weeks of Jesus' departure; Acts 1:5 has Jesus say the disciples will be baptized in the Holy Spirit 'not many days from now' (World English Bible). John 15:26 has Jesus himself send the Advocate from the Father.",
+      "checked": "https://bible-api.com/acts+1:4-5?translation=web; https://bible-api.com/john+15:26-27?translation=web"
+    },
+    {
+      "id": "080-e9",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "John's Gospel gives its own reason why the Spirit had to wait for Jesus: the Spirit was not yet given because Jesus was not yet glorified.",
+      "quote": "For the Holy Spirit was not yet given, because Jesus wasn’t yet glorified.",
+      "quote_ar": "لأَنَّ الرُّوحَ الْقُدُسَ لَمْ يَكُنْ قَدْ أُعْطِيَ بَعْدُ، لأَنَّ يَسُوعَ لَمْ يَكُنْ قَدْ مُجِّدَ بَعْدُ",
+      "cite": [{"en": "John 7:39", "ar": "يوحنا 7: 39", "url": "https://bible-api.com/john+7:39?translation=web"}],
+      "note": "World English Bible; Arabic from the Smith and Van Dyke version. It says the Spirit is the one 'which those believing in him were to receive'.",
+      "checked": "https://bible-api.com/john+7:39?translation=web; https://bolls.life/get-text/SVD/43/7/"
+    },
+    {
+      "id": "080-e10",
+      "kind": "scripture",
+      "strength": "weak",
+      "claim": "Muslim writers reply that 'spirit' can mean an inspired human teacher, as when 1 John tells believers to test the spirits because many false prophets have gone out, and that some phrases may reflect later interpretation.",
+      "cite": [{"en": "1 John 4:1-3", "ar": "1 يوحنا 4: 1-3", "url": "https://bible.usccb.org/bible/1john/4"}],
+      "note": "Weak as a pillar: 1 John 4 does link spirits with prophets, but John 14:26 says 'holy Spirit', and the claim of later interpretation is not shown by any manuscript cited here. Present it as the Muslim reply, for the reader to weigh.",
+      "checked": "https://bible.usccb.org/bible/1john/4"
+    },
+    {
+      "id": "080-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya in al-Jawab al-Sahih and Rahmatullah Kairanawi in Izhar al-Haqq developed the argument at length, and Munqidh al-Saqqar has set it out in recent times.",
+      "cite": [
+        {"en": "Ibn Taymiyya, al-Jawab al-Sahih", "ar": "ابن تيمية، الجواب الصحيح", "source": "ibn-taymiyya-jawab"},
+        {"en": "Rahmatullah Kairanawi, Izhar al-Haqq", "ar": "رحمة الله الهندي، إظهار الحق", "source": "kairanawi-izhar"},
+        {"en": "Munqidh al-Saqqar, Hal Bashsharat al-Kutub bi-Muhammad?", "ar": "منقذ السقار، هل بشر الكتاب المقدس بمحمد ﷺ؟", "source": "saqqar-bible"}
+      ]
+    },
+    {
+      "id": "080-e12",
+      "kind": "language",
+      "strength": "background",
+      "claim": "No known Greek manuscript of John reads periklytos ('much praised') where the text has paraklētos.",
+      "cite": [],
+      "note": "The claim that the original word was periklytos and was later changed should be avoided. The stronger Muslim arguments rest on the content of the passage."
+    }
+  ],
+  "objections": [
+    {
+      "id": "080-o1",
+      "objection": "The passage says in so many words that the Advocate is the Holy Spirit. What is left to discuss?",
+      "answer": "This is the strongest point against the Muslim reading and it must be stated first: 14:26 says it. Muslim writers answer that 'spirit' can be used of inspired human teachers and that the gloss may be later interpretation; those are arguments to weigh, not facts shown from manuscripts in this evidence.",
+      "evidence": ["080-e8", "080-e10"]
+    },
+    {
+      "id": "080-o2",
+      "objection": "Jesus promises the Advocate to the men in front of him: they know him, he remains with them and will be in them, and the world cannot see him. A man born centuries later, in Arabia, does not fit.",
+      "answer": "These phrases do fit the Christian reading more naturally, and Acts has the promise kept within weeks. Muslim writers point to the other features: 'another' Advocate, one who speaks only what he hears, tells of things to come and glorifies Jesus. A reader has to judge which reading accounts for more of the passage with fewer assumptions.",
+      "evidence": ["080-e8", "080-e4", "080-e5", "080-e6"]
+    },
+    {
+      "id": "080-o3",
+      "objection": "You ask why the Holy Spirit should need Jesus to leave; John already answers: the Spirit was not yet given because Jesus was not yet glorified.",
+      "answer": "John 7:39 does say this, so the question 'why must he go?' cannot by itself settle the matter.",
+      "evidence": ["080-e7", "080-e9"]
+    },
+    {
+      "id": "080-o4",
+      "objection": "Ibn Ishaq's Munhamanna proves nothing: it is just the Aramaic for 'comforter', taken from a Christian translation and then reworked.",
+      "answer": "That is correct about the word. Sean Anthony traces it to a Christian Palestinian Aramaic Gospel and notes that Ibn Ishaq's version is adapted. What the passage shows is that Muslims identified the Paraclete with the Prophet very early, not that the Gospel names him.",
+      "evidence": ["080-e2", "080-e3"]
+    },
+    {
+      "id": "080-o5",
+      "objection": "The Qur'an has Jesus foretell 'Ahmad', but no Gospel contains that name, and the periklytos theory that was meant to supply it has no manuscript behind it.",
+      "answer": "No known Greek manuscript of John has periklytos, and the argument should not be used. The Qur'an states that Jesus gave the good news; it does not say that John's Gospel records the name. For a Muslim the statement rests on the Qur'an's authority; the reading of John is a separate argument, made from the content of the passage.",
+      "evidence": ["080-e1", "080-e12"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "080-q1", "text": "John 14:26 explicitly identifies the Advocate as the holy Spirit, and this is central to the Christian reading.", "must_keep": true},
+    {"id": "080-q2", "text": "The claim that the Greek word was originally periklytos ('praised one') has no manuscript support and should not be used.", "must_keep": true},
+    {"id": "080-q3", "text": "Other wording also supports the Christian reading: the Spirit of truth whom the world cannot see remains with the disciples and will be in them, and Christians understand the promise as fulfilled at Pentecost.", "must_keep": true},
+    {"id": "080-q4", "text": "John 7:39 gives the Gospel's own reason why the Spirit came only after Jesus, which weakens the argument from 'if I do not go, he will not come'.", "must_keep": true},
+    {"id": "080-q5", "text": "The Aramaic al-Munhamanna means 'comforter', not 'praised one'; its identification with Muhammad is Ibn Ishaq's.", "must_keep": true},
+    {"id": "080-q6", "text": "The identification is an interpretation to be weighed against the Christian one, not something the text of John states.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 21, "why": "whether Muhammad is mentioned in the Bible"}
+  ],
+  "further_reading": [
+    {"en": "Munqidh al-Saqqar, talk on Muhammad in the Torah and Gospel (Arabic)", "ar": "منقذ السقار، محاضرة عن محمد ﷺ في التوراة والإنجيل", "url": "https://www.youtube.com/watch?v=KSdXkfGHRAI&t=347s", "source": "saqqar-bible"}
+  ]
+}

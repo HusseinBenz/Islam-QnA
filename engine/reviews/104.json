@@ -1,0 +1,9 @@
+{
+  "id": 104,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation", "problem": "'Some scholars therefore limit his acceptance to the Companions' presents their position as following from Ibn Rajab's remark, which the evidence does not say (and that remark reaches as far as the first three generations).", "fix": "Drop 'therefore'.", "small": true},
+    {"part": "inoculation", "problem": "The objection ends on what Ahmad would say to a claim made today, and the reply only says the point remains open.", "fix": "Optionally add that, on the advice in the report itself, a speaker who has only failed to find dissent should say exactly that.", "small": true}
+  ]
+}

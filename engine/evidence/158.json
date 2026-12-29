@@ -1,0 +1,368 @@
+{
+  "id": 158,
+  "question": "Does the Qur'an misunderstand the Trinity?",
+  "question_ar": "هل أخطأ القرآن في فهم التثليث؟",
+  "opposing_view": {
+    "claim": "The Qur'an has God ask Jesus whether he told people to take him and his mother as two gods, as though the Christian Trinity were God, Jesus and Mary. No major church teaches that, so the author did not know the doctrine he was rejecting.",
+    "fair_concern": "Anyone who criticises another faith should first describe it accurately; people are right to object when they are argued against for beliefs they do not hold.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, p. 114",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 114",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "158-a2"
+    ]
+  },
+  "items": [
+    {
+      "id": "158-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Qur'an 5:116 is a question to Jesus about people taking him and his mother as gods besides God; the verse does not say 'Trinity' or 'three', does not mention the Holy Spirit, and does not set out anyone's creed.",
+      "quote": "O Jesus, Son of Mary, did you say to the people, 'Take me and my mother as deities besides Allāh?'",
+      "quote_ar": "أَأَنتَ قُلْتَ لِلنَّاسِ اتَّخِذُونِي وَأُمِّيَ إِلَٰهَيْنِ مِن دُونِ اللَّهِ",
+      "cite": [
+        {
+          "en": "Quran 5:116",
+          "ar": "المائدة: 116"
+        }
+      ],
+      "note": "What the verse does not say is plain from its text. That it is not meant as a definition of the Trinity is an interpretation; some classical commentators connected it with 5:73 (see 158-e8).",
+      "checked": "lookup.py, quran 5:116"
+    },
+    {
+      "id": "158-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Where the Qur'an says 'do not say Three', it sets that against God being one and having no son, and calls Jesus God's messenger, His word and a spirit from Him; Mary is named only as the one who received that word.",
+      "quote": "So believe in Allāh and His messengers. And do not say, \"Three\"; desist - it is better for you. Indeed, Allāh is but one God. Exalted is He above having a son.",
+      "quote_ar": "فَآمِنُوا بِاللَّهِ وَرُسُلِهِ ۖ وَلَا تَقُولُوا ثَلَاثَةٌ ۚ انتَهُوا خَيْرًا لَّكُمْ ۚ إِنَّمَا اللَّهُ إِلَٰهٌ وَاحِدٌ ۖ سُبْحَانَهُ أَن يَكُونَ لَهُ وَلَدٌ",
+      "cite": [
+        {
+          "en": "Quran 4:171",
+          "ar": "النساء: 171"
+        }
+      ],
+      "note": "The verse is addressed to the People of the Scripture and opens by telling them not to go to excess in religion.",
+      "checked": "lookup.py, quran 4:171"
+    },
+    {
+      "id": "158-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The passage that rejects 'Allah is the third of three' also rejects 'Allah is the Messiah' and answers both from the Messiah's humanity: he was a messenger, he told people to worship his Lord, and he and his mother ate food.",
+      "quote": "The Messiah, son of Mary, was not but a messenger; [other] messengers have passed on before him. And his mother was a supporter of truth. They both used to eat food.",
+      "quote_ar": "مَّا الْمَسِيحُ ابْنُ مَرْيَمَ إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ الرُّسُلُ وَأُمُّهُ صِدِّيقَةٌ ۖ كَانَا يَأْكُلَانِ الطَّعَامَ",
+      "cite": [
+        {
+          "en": "Quran 5:72-75",
+          "ar": "المائدة: 72-75"
+        }
+      ],
+      "note": "5:75 mentions Mary right after 'third of three' (5:73). A critic can read this as support for his view that she is counted among the three; the verse also honours her as truthful.",
+      "checked": "lookup.py, quran 5:72-77"
+    },
+    {
+      "id": "158-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an speaks of someone 'taking as his god' his own desire, so in its usage the phrase can describe how a thing is treated in practice, not only what a person professes in a creed.",
+      "quote": "Have you seen the one who takes as his god his own desire?",
+      "quote_ar": "أَرَأَيْتَ مَنِ اتَّخَذَ إِلَٰهَهُ هَوَاهُ",
+      "cite": [
+        {
+          "en": "Quran 25:43",
+          "ar": "الفرقان: 43"
+        }
+      ],
+      "note": "The same usage is in 45:23. Applying it to 5:116 is an argument from the Qur'an's language, not a statement in the verse.",
+      "checked": "lookup.py, quran 25:43 and 45:23"
+    },
+    {
+      "id": "158-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The Catholic Church states the doctrine as one God in three persons, the Father, the Son and the Holy Spirit, and not as three gods; Mary is not one of the persons.",
+      "quote": "We do not confess three Gods, but one God in three persons",
+      "cite": [
+        {
+          "en": "Catechism of the Catholic Church, 253",
+          "ar": "التعليم المسيحي للكنيسة الكاثوليكية، 253",
+          "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.html"
+        }
+      ],
+      "note": "This is the Catholic statement of a doctrine shared by the major churches. That Mary is not one of the persons follows from the persons being Father, Son and Holy Spirit.",
+      "checked": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.html"
+    },
+    {
+      "id": "158-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Catholic Church says Christians have honoured Mary from the most ancient times as 'Mother of God' and fled to her protection, while holding that this devotion differs essentially from the adoration given to Father, Son and Holy Spirit.",
+      "quote": "This very special devotion ... differs essentially from the adoration which is given to the incarnate Word and equally to the Father and the Holy Spirit",
+      "cite": [
+        {
+          "en": "Catechism of the Catholic Church, 971",
+          "ar": "التعليم المسيحي للكنيسة الكاثوليكية، 971",
+          "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_6_mary_-_mother_of_christ,_mother_of_the_church.html"
+        }
+      ],
+      "note": "Both halves matter: real prayer and devotion to Mary, and an explicit denial that it is worship. Do not say Catholics or Orthodox worship Mary.",
+      "checked": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_6_mary_-_mother_of_christ,_mother_of_the_church.html"
+    },
+    {
+      "id": "158-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Qurtubi raises the objection that Christians did not take Mary as a god, and answers that in saying she gave birth not to a man but to God they were bound to rank her with the one she bore, so it was as if they had said it.",
+      "quote_ar": "فإن قيل : فالنصارى لم يتخذوا مريم إلها فكيف قال ذلك فيهم ؟",
+      "cite": [
+        {
+          "en": "al-Qurtubi, *Tafsir*, on Quran 5:116",
+          "ar": "تفسير القرطبي، المائدة: 116",
+          "url": "",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "His answer is an argument by implication: it is what he thought followed from their belief, not what Christians said they believed.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/5:116"
+    },
+    {
+      "id": "158-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir reports two readings of 'third of three': the three hypostases, or, as al-Suddi and others said, the making of the Messiah and his mother into two gods with God; he judged the second the more apparent.",
+      "quote_ar": "وقال السدي وغيره : نزلت في جعلهم المسيح وأمه إلهين مع الله ، فجعلوا الله ثالث ثلاثة بهذا الاعتبار",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on Quran 5:73",
+          "ar": "تفسير ابن كثير، المائدة: 73",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "This cuts against anyone who says Muslims never read the Qur'an as putting Mary among the three. His other reading describes the hypostases as Father, Son and the Word proceeding from the Father to the Son, which is also not the Church's formula.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/5:73"
+    },
+    {
+      "id": "158-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari took 'third of three' to be the belief of most Christians before they split into Jacobites, Melkites and Nestorians: one eternal substance in three hypostases, which he lists as a father, a son and a 'spouse' between them.",
+      "quote_ar": "الإله القديم جوهر واحد يعم ثلاثة أقانيم: أبًا والدًا غير مولود، وابنًا مولودًا غير والد، وزوجًا متتبَّعة بينهما",
+      "cite": [
+        {
+          "en": "al-Tabari, *Tafsir*, on Quran 5:73",
+          "ar": "تفسير الطبري، المائدة: 73",
+          "url": "",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "He introduces the formula with 'as has reached us'. It gets one substance and three hypostases right, but puts a 'spouse' where Christians have the Holy Spirit. The same page also reports al-Suddi's reading (God, the Messiah and his mother).",
+      "checked": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/5:73"
+    },
+    {
+      "id": "158-e10",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Historians of the Qur'an and Christianity such as Sidney Griffith and Gabriel Reynolds read its wording about Christians as deliberate rhetoric, a polemical portrayal, and not as a sign of ignorance or of borrowing from a heretical sect.",
+      "quote": "in passages involving Christianity in the Qur'an we should look for the Qur'an's creative use of rhetoric, and not for the influence of Christian heretics.",
+      "cite": [
+        {
+          "en": "Gabriel Said Reynolds, quoted in Mun'im Sirry, *Scriptural Polemics* (Oxford University Press, 2014), p. 47",
+          "ar": "غابرييل سعيد رينولدز، نقلاً عن منعم سري، *Scriptural Polemics* (مطبعة جامعة أكسفورد، 2014)، ص 47",
+          "url": "https://books.google.com/books?id=_G2VAwAAQBAJ&pg=PA47"
+        }
+      ],
+      "note": "Sirry also quotes Griffith on the Qur'an's 'seeming misstatement': it 'should therefore not be thought to be a mistake, but rather a ... caricature' meant to show the wrongness of the belief from an Islamic point of view. So these scholars do not say the Qur'an reproduces the creed accurately; they say it is arguing, not reporting. Quotations were read as reproduced in a footnote of the Wikipedia article, not in the book itself.",
+      "checked": "https://en.wikipedia.org/wiki/Islamic_view_of_the_Trinity (footnote quoting Sirry p. 47)"
+    },
+    {
+      "id": "158-e11",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Epiphanius, a fourth-century bishop, describes women in Arabia who offered bread in Mary's name, and condemns them: Father, Son and Holy Spirit are to be worshipped, but no one is to worship Mary.",
+      "quote": "Honor Mary, but let the Father, the Son, and the Holy Spirit be worshiped, but let no one worship Mary",
+      "cite": [
+        {
+          "en": "Epiphanius, *Panarion* 79",
+          "ar": "أبيفانيوس، *باناريون* 79",
+          "url": "https://www.ewtn.com/catholicism/library/collyridianism-10779"
+        }
+      ],
+      "note": "Weak as a reply: Epiphanius is the only source, historians such as Averil Cameron doubt the group existed as described, and nothing shows it survived to the seventh century. Do not say the Qur'an was answering this sect.",
+      "checked": "https://www.ewtn.com/catholicism/library/collyridianism-10779; https://en.wikipedia.org/wiki/Islamic_view_of_the_Trinity (on Cameron)"
+    },
+    {
+      "id": "158-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Describing a doctrine wrongly and rejecting it are different things: the Qur'an's objections (God has no son, the Messiah is a servant who ate food, no one besides God is to be worshipped) reach the Trinity as the churches state it, because that doctrine holds that the Son is fully God and is to be worshipped.",
+      "cite": [],
+      "note": "This shows the Qur'an disagrees with the real doctrine on its central point. It does not show that the Qur'an states that doctrine in the churches' own terms."
+    },
+    {
+      "id": "158-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an tells Muslims to argue with Jews and Christians in the best way and to say that their God and the Muslims' God is one, while it disputes what some of them say about Him.",
+      "quote": "And our God and your God is one; and we are Muslims [in submission] to Him.",
+      "quote_ar": "وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَاحِدٌ وَنَحْنُ لَهُ مُسْلِمُونَ",
+      "cite": [
+        {
+          "en": "Quran 29:46",
+          "ar": "العنكبوت: 46"
+        }
+      ],
+      "note": "The verse makes an exception for those among them who commit injustice.",
+      "checked": "lookup.py, quran 29:46"
+    },
+    {
+      "id": "158-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The Catholic Church itself teaches that Muslims, who reject the Trinity, adore together with Christians the one, merciful God.",
+      "quote": "together with us they adore the one, merciful God",
+      "cite": [
+        {
+          "en": "Catechism of the Catholic Church, 841",
+          "ar": "التعليم المسيحي للكنيسة الكاثوليكية، 841",
+          "url": "https://www.vatican.va/archive/ENG0015/__P29.HTM"
+        }
+      ],
+      "note": "Not every Christian church or theologian agrees.",
+      "checked": "https://www.vatican.va/archive/ENG0015/__P29.HTM"
+    }
+  ],
+  "objections": [
+    {
+      "id": "158-o1",
+      "objection": "Christians have never held that Mary is a goddess, so 5:116 accuses them of something that did not exist.",
+      "answer": "True of official doctrine: the churches deny that devotion to Mary is worship and do not count her in the Trinity. But the verse does not mention the Trinity; it asks about taking Jesus and his mother as gods, a phrase the Qur'an can use of how something is treated in practice. Christians did honour her as Mother of God and seek her protection, and al-Qurtubi argued that this amounted by implication to what the verse describes. Whether such devotion is worship is a real disagreement between the two faiths, and a Christian may fairly reject the description.",
+      "evidence": [
+        "158-e1",
+        "158-e4",
+        "158-e6",
+        "158-e7"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "158-o2",
+      "objection": "Your own classical commentators understood the Trinity as God, Jesus and Mary, so the Qur'an plainly taught them that.",
+      "answer": "Some did: al-Suddi and others read 'third of three' that way, and Ibn Kathir preferred that reading. Others, among them al-Tabari, explained it by one substance in three hypostases, though he names the third a 'spouse'. The commentators' knowledge of Christian theology was uneven, and their readings are interpretations of the verse, not its words.",
+      "evidence": [
+        "158-e8",
+        "158-e9"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "158-o3",
+      "objection": "The Qur'an never states the doctrine as Christians hold it: no persons, no one essence, no Holy Spirit as the third. If its author knew it, why not quote it?",
+      "answer": "It is correct that the Qur'an does not set out the creed. Its wording is brief and polemical: it goes to what follows from the doctrine (a son of God, the Messiah as God, a 'three'), and historians such as Reynolds and Griffith read this as rhetoric rather than report. That does not prove what its first hearers knew; it shows that the absence of the technical terms is not by itself evidence of error.",
+      "evidence": [
+        "158-e2",
+        "158-e3",
+        "158-e10",
+        "158-e12"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "158-o4",
+      "objection": "The Qur'an argues that God cannot have a son without a wife, but Christians do not believe God fathered a son physically. It is attacking a straw man.",
+      "answer": "Christians do deny any physical begetting. The verse about a wife (6:101) comes straight after one about people who assigned God partners from the jinn and invented sons and daughters for Him, so it need not be read as a description of Christian belief. The Qur'an's answer to Christians does not rest on biology: it denies that God takes a son at all and says every being in the heavens and earth comes to Him as a servant.",
+      "evidence": [
+        "158-e2",
+        "158-e12"
+      ],
+      "cite": [
+        {
+          "en": "Quran 6:100-101",
+          "ar": "الأنعام: 100-101"
+        },
+        {
+          "en": "Quran 19:88-93",
+          "ar": "مريم: 88-93"
+        }
+      ],
+      "allegations": []
+    },
+    {
+      "id": "158-o5",
+      "objection": "Islam treats Judaism and Christianity as corrupted and rejects the Trinity and Christ's divinity, yet claims to worship the same God. That is a contradiction.",
+      "answer": "The rejection is real: Islam holds that the Trinity and the divinity of Christ are wrong and tells the People of the Scripture not to go to excess. There is no contradiction in saying two communities address the same God, the Creator and God of Abraham, while disagreeing about what is true of Him. The Catholic Church says the same of Muslims, though it regards their view of Christ as mistaken.",
+      "evidence": [
+        "158-e2",
+        "158-e13",
+        "158-e14"
+      ],
+      "cite": [
+        {
+          "en": "Quran 5:77",
+          "ar": "المائدة: 77"
+        }
+      ],
+      "allegations": [
+        "158-a1"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "158-q1",
+      "text": "Islam does reject the Trinity and the divinity of Christ. Clearing up what a verse describes does not remove that disagreement.",
+      "must_keep": true
+    },
+    {
+      "id": "158-q2",
+      "text": "The Qur'an does not set out the Trinity in the churches' own terms (three persons, one essence, the Holy Spirit as third), and some respected commentators, including al-Suddi and Ibn Kathir, read 'third of three' as God, Jesus and Mary.",
+      "must_keep": true
+    },
+    {
+      "id": "158-q3",
+      "text": "The major churches do not count Mary in the Trinity and deny that their devotion to her is worship.",
+      "must_keep": true
+    },
+    {
+      "id": "158-q4",
+      "text": "The sect of women who offered bread to Mary rests on one hostile source and should not be presented as the explanation of 5:116.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 22,
+      "why": "what Islam says about Jesus"
+    },
+    {
+      "article": 24,
+      "why": "how Islam views Jews, Christians and others"
+    },
+    {
+      "article": 77,
+      "why": "Why does the Qur'an share stories with earlier scriptures?"
+    },
+    {
+      "article": 159,
+      "why": "Why does the Qur'an say Jesus was not crucified?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Mun'im Sirry, *Scriptural Polemics: The Qur'an and Other Religions* (Oxford University Press, 2014)",
+      "ar": "منعم سري، *Scriptural Polemics: The Qur'an and Other Religions* (مطبعة جامعة أكسفورد، 2014)",
+      "url": "",
+      "source": ""
+    }
+  ]
+}

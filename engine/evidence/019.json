@@ -1,0 +1,447 @@
+{
+  "id": 19,
+  "question": "How do we know Muhammad ﷺ was truly a prophet?",
+  "question_ar": "كيف نعرف أن محمدًا ﷺ نبيّ حقًّا؟",
+  "opposing_view": {
+    "claim": "A gifted man can be admired, sincere and hugely successful and still be wrong. Muhammad may have invented his message, or honestly mistaken the workings of his own mind for revelation; neither good character nor a large following shows that God spoke to him.",
+    "fair_concern": "A claim to speak for God asks a great deal of people, so it is reasonable to want more than admiration before accepting it, and to remember how often followers have trusted leaders who were mistaken.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "019-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Muhammad first called Quraysh publicly, they said before hearing his message that they had never found him anything but truthful; Abu Lahab then rejected the message.",
+      "quote": "We have never known you to lie",
+      "quote_ar": "ما جربنا عليك إلا صدقًا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4770",
+          "ar": "صحيح البخاري 4770",
+          "url": "https://sunnah.com/bukhari:4770",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The original adds that for forty years Meccans called him al-Amin, the Trustworthy, and left valuables with him. That detail comes from the biographical literature and the original gives no source for it: usable as background only.",
+      "checked": "lookup.py, bukhari:4770"
+    },
+    {
+      "id": "019-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Heraclius questioned Abu Sufyan, then the Prophet's enemy, who conceded that Muhammad had not been accused of lying or known to break his word, that his followers were growing and none left out of dislike for the religion; Heraclius reasoned that a man who would not lie about people would not lie about God.",
+      "quote_ar": "لَمْ يَكُنْ لِيَذَرَ الْكَذِبَ عَلَى النَّاسِ وَيَكْذِبَ عَلَى اللَّهِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7",
+          "ar": "صحيح البخاري 7",
+          "url": "https://sunnah.com/bukhari:7",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Abu Sufyan added that a truce was then running and he did not know what Muhammad would do in it. He says he would have lied had he not feared his companions would report it. The report ends with Heraclius not embracing Islam.",
+      "checked": "lookup.py, bukhari:7"
+    },
+    {
+      "id": "019-e3",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "The leaders of Mecca offered him wealth, kingship and marriage if he would stop preaching, and he refused, bearing years of mockery, boycott and violence.",
+      "cite": [],
+      "note": "The offer comes from the biographical literature, not from the two Sahih collections; the original gives no source and its chain was not verified. The persecution itself is widely accepted. Do not rest the case on the offer."
+    },
+    {
+      "id": "019-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "As a leader in Medina he lived plainly: Aisha describes two months without a cooking fire, Umar wept at the marks a mat had left on his side, and he died with his armour in pledge for barley.",
+      "quote": "Allah's Messenger (ﷺ) died while his (iron) armor was mortgaged to a Jew for thirty Sas of barley",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2567",
+          "ar": "صحيح البخاري 2567",
+          "url": "https://sunnah.com/bukhari:2567",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4913",
+          "ar": "صحيح البخاري 4913",
+          "url": "https://sunnah.com/bukhari:4913",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2916",
+          "ar": "صحيح البخاري 2916",
+          "url": "https://sunnah.com/bukhari:2916",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1551",
+          "ar": "صحيح مسلم 1551",
+          "url": "https://sunnah.com/muslim:1551",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Aisha's account says neighbours among the Ansar sometimes sent milk. It was not constant want: after Khaybar the household had a yearly allowance of dates and barley (Sahih Muslim 1551).",
+      "checked": "lookup.py, bukhari:2567, bukhari:4913, bukhari:2916, muslim:1551"
+    },
+    {
+      "id": "019-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When the sun was eclipsed on the day his son Ibrahim died and people said it was for the child, he denied it, turning down a sign that was being handed to him.",
+      "quote": "The sun and the moon do not eclipse because of the death or life (i.e. birth) of someone.",
+      "quote_ar": "إِنَّ الشَّمْسَ وَالْقَمَرَ لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1043",
+          "ar": "صحيح البخاري 1043",
+          "url": "https://sunnah.com/bukhari:1043",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Strong evidence against cynical manipulation.",
+      "checked": "lookup.py, bukhari:1043"
+    },
+    {
+      "id": "019-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "He separated his own opinion from what he conveyed from God: when his guess about pollinating date palms proved unhelpful he said so, and told people not to hold to his guesses.",
+      "quote": "it was just a personal opinion of mine, and do not go after my personal opinion; but when I say to you anything on behalf of Allah, then do accept it",
+      "quote_ar": "فَإِنِّي إِنَّمَا ظَنَنْتُ ظَنًّا فَلاَ تُؤَاخِذُونِي بِالظَّنِّ وَلَكِنْ إِذَا حَدَّثْتُكُمْ عَنِ اللَّهِ شَيْئًا فَخُذُوا بِهِ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2361",
+          "ar": "صحيح مسلم 2361",
+          "url": "https://sunnah.com/muslim:2361",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Shows that he openly admitted an error in a worldly matter. A critic may answer that this leaves open whether he could tell the two apart.",
+      "checked": "lookup.py, muslim:2361"
+    },
+    {
+      "id": "019-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an he recited reproaches him, for turning away from a blind man and over the taking of captives at Badr, which is unexpected in a book a man writes to raise himself.",
+      "quote": "He [i.e., the Prophet (ﷺ) ] frowned and turned away Because there came to him the blind man",
+      "quote_ar": "عَبَسَ وَتَوَلَّىٰ أَن جَاءَهُ الْأَعْمَىٰ",
+      "cite": [
+        {
+          "en": "Quran 80:1-4",
+          "ar": "عبس: 1-4"
+        },
+        {
+          "en": "Quran 8:67-68",
+          "ar": "الأنفال: 67-68"
+        },
+        {
+          "en": "Sahih Muslim 1763",
+          "ar": "صحيح مسلم 1763",
+          "url": "https://sunnah.com/muslim:1763",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Mostafa Mahmoud, Dialogue with an Atheist, pp. 93–94",
+          "ar": "مصطفى محمود، حوار مع صديقي الملحد، ص 93–94 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "Muslim 1763 reports that the Prophet chose ransom for the Badr captives and was found weeping the next day when 8:67 came. Lead with 80:1-4; the captives passage concerns war and needs explanation of its own.",
+      "checked": "lookup.py, quran 80:1-4, 8:67-68, muslim:1763"
+    },
+    {
+      "id": "019-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "He was told to declare that he did not know what would be done with him or with his hearers, a modest claim for someone inventing a religion.",
+      "quote": "nor do I know what will be done with me or with you. I only follow that which is revealed to me",
+      "quote_ar": "وَمَا أَدْرِي مَا يُفْعَلُ بِي وَلَا بِكُمْ ۖ إِنْ أَتَّبِعُ إِلَّا مَا يُوحَىٰ إِلَيَّ",
+      "cite": [
+        {
+          "en": "Quran 46:9",
+          "ar": "الأحقاف: 9"
+        }
+      ],
+      "checked": "lookup.py, quran 46:9"
+    },
+    {
+      "id": "019-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an appeals to the years he had already lived among his people, who knew him, and to the fact that he had not recited or written a scripture before.",
+      "quote": "for I had remained among you a lifetime before it. Then will you not reason?",
+      "quote_ar": "فَقَدْ لَبِثْتُ فِيكُمْ عُمُرًا مِّن قَبْلِهِ ۚ أَفَلَا تَعْقِلُونَ",
+      "cite": [
+        {
+          "en": "Quran 10:16",
+          "ar": "يونس: 16"
+        },
+        {
+          "en": "Quran 29:48",
+          "ar": "العنكبوت: 48"
+        }
+      ],
+      "note": "The book is the main part of the case; whether he wrote it is treated in answer 16.",
+      "checked": "lookup.py, quran 10:16, 29:48"
+    },
+    {
+      "id": "019-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The first revelation frightened him and he did not at once know what to make of it; Khadija, who knew him best, argued from his character that God would not disgrace him.",
+      "quote": "You keep good relations with your kith and kin, help the poor and the destitute, serve your guests generously",
+      "quote_ar": "إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3",
+          "ar": "صحيح البخاري 3",
+          "url": "https://sunnah.com/bukhari:3",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "His fear does not look like the bearing of a man launching a project. It shows sincerity, not by itself that the experience was from God. The same report has Waraqa identify what came to him with what came to Moses.",
+      "checked": "lookup.py, bukhari:3"
+    },
+    {
+      "id": "019-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A claimant to prophethood is either among the most truthful of people or among the most lying, and the two are not hard to tell apart: many circumstances around a single person can together give firm knowledge, as they did for those who knew him before any public miracle (Ibn Taymiyya).",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, Encyclopedia of Responses to Arab Atheists, PDF pp. 172–173, 244",
+          "ar": "هيثم طلعت علي سرور، موسوعة الرد على الملحدين العرب، ص 172–173, 244 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "Deals with truth against lying. Honest error is a third possibility and needs its own answer.",
+      "checked": "page numbers as given in the lead from 'python engine/evidence.py brief 019'"
+    },
+    {
+      "id": "019-e12",
+      "kind": "history",
+      "strength": "background",
+      "claim": "In twenty-three years he turned warring, idol-worshipping tribes, among whom infant daughters were buried alive, into one community built on worship of one God, learning, charity and law, which went on to shape world history.",
+      "cite": [
+        {
+          "en": "Quran 81:8-9",
+          "ar": "التكوير: 8-9"
+        }
+      ],
+      "note": "The verses confirm the practice of burying daughters. The scale of the change is widely accepted, but success does not by itself show prophethood.",
+      "checked": "lookup.py, quran 81:8-9"
+    },
+    {
+      "id": "019-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Thomas Carlyle told a Victorian audience that the old charge of deliberate imposture could no longer be believed.",
+      "quote": "A false man found a religion? Why, a false man cannot build a brick house!",
+      "quote_ar": "رجل كاذب يؤسس دينًا؟ إن الرجل الكاذب لا يقدر أن يبني بيتًا من الطوب!",
+      "cite": [
+        {
+          "en": "Thomas Carlyle, On Heroes (1841)",
+          "ar": "توماس كارلايل، «الأبطال» (1841)",
+          "url": "https://www.gutenberg.org/ebooks/1091",
+          "source": "carlyle-heroes"
+        }
+      ],
+      "note": "Carlyle defends sincerity, not Islamic prophethood. In the same lecture he calls the Qur'an in translation toilsome reading and a 'wearisome confused jumble'.",
+      "checked": "https://www.gutenberg.org/cache/epub/1091/pg1091.txt (lecture II)"
+    },
+    {
+      "id": "019-e14",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Alphonse de Lamartine ranked Muhammad's greatness above that of figures of modern history, and Michael Hart placed him first among the most influential people.",
+      "quote": "If greatness of purpose, smallness of means, and astounding results are the three criteria of human genius, who could dare to compare any great man in modern history with Muhammad?",
+      "quote_ar": "إذا كانت عظمة الغاية، وصغر الوسائل، وعظم النتائج، هي المقاييس الثلاثة لعبقرية الإنسان، فمن يجرؤ أن يقارن أي عظيم في التاريخ الحديث بمحمد؟",
+      "cite": [
+        {
+          "en": "Alphonse de Lamartine, Histoire de la Turquie (1854)",
+          "ar": "ألفونس دو لامارتين، «تاريخ تركيا» (1854)",
+          "url": "",
+          "source": "lamartine-turquie"
+        },
+        {
+          "en": "Michael H. Hart, The 100",
+          "ar": "مايكل هارت، «المئة»",
+          "url": "",
+          "source": "hart-100"
+        }
+      ],
+      "note": "Both speak of genius and influence, not of revelation. Hart's words, as the original quotes them: 'supremely successful on both the religious and secular levels'. His ranking measures influence, not truth.",
+      "checked": "wording as in the original answer; Hart's ranking and phrase also seen in web search results from secondary sites"
+    },
+    {
+      "id": "019-e15",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The historian W. Montgomery Watt held that treating Muhammad as an impostor creates more problems than it solves, and that he was sincere; Watt did not conclude that everything Muhammad proclaimed was true.",
+      "quote": "raises more problems than it solves",
+      "cite": [
+        {
+          "en": "W. Montgomery Watt, Muhammad at Mecca",
+          "ar": "مونتغمري وات، «محمد في مكة»",
+          "url": "",
+          "source": "watt-mecca"
+        },
+        {
+          "en": "W. Montgomery Watt, Muhammad: Prophet and Statesman, excerpt in the Internet Medieval Sourcebook",
+          "ar": "مونتغمري وات، Muhammad: Prophet and Statesman، مقتطف في Internet Medieval Sourcebook",
+          "url": "https://sourcebooks.web.fordham.edu/med/watt.asp",
+          "source": ""
+        }
+      ],
+      "note": "In the excerpt Watt calls Muhammad sincere, explains his ideas through 'creative imagination', and says that does not imply all of them are true or sound. He must not be presented as affirming prophethood.",
+      "checked": "https://sourcebooks.web.fordham.edu/med/watt.asp"
+    },
+    {
+      "id": "019-e16",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Either he lied, or he was mistaken about his own experience, or he told the truth: long hardship with little to gain counts heavily against lying, so the serious remaining question is sincere error, which has to be tested against what he brought.",
+      "cite": [],
+      "note": "The original argues further that the deluded do not produce a coherent scripture, a legal system and a lasting civilisation. As a general rule that is contestable; use it only as one consideration among several."
+    }
+  ],
+  "objections": [
+    {
+      "id": "019-o1",
+      "objection": "Grant that he was honest. Sincere people hear voices and believe them. A vivid experience, or what Watt called creative imagination, explains everything without God.",
+      "answer": "This is the strongest reply and honesty alone does not defeat it. What bears on it is the content and the pattern: he was frightened by the first experience and did not seek it; he kept what he conveyed from God apart from his own opinion; the recitation at times reproaches him and leaves him not knowing his own fate; and it came from a man with no earlier record of reciting scripture. These make error harder to hold but the decision still rests on examining the Qur'an and the message itself.",
+      "evidence": [
+        "019-e10",
+        "019-e6",
+        "019-e7",
+        "019-e8",
+        "019-e9",
+        "019-e16"
+      ]
+    },
+    {
+      "id": "019-o2",
+      "objection": "The Western names prove nothing. Carlyle, Lamartine, Hart and Watt admired him, yet they did not accept that he was a prophet.",
+      "answer": "Correct, and the answer should say so. They are useful for one limited point: informed outsiders rejected the charge of deliberate fraud or recognised the scale of what he did. Their praise is not evidence that God spoke to him, and they should not be quoted as if it were.",
+      "evidence": [
+        "019-e13",
+        "019-e14",
+        "019-e15"
+      ]
+    },
+    {
+      "id": "019-o3",
+      "objection": "He did gain: he became ruler of Arabia, commanded armies, took many wives and had a share of war gains. So the motive was there.",
+      "answer": "He did become a head of state, and the household later had a fixed provision. But the claim began years before any of that was in sight and brought him hostility first, and when power came the sound reports describe a plain life and a debt for barley at his death. This answers greed for wealth better than it answers every possible motive; the marriages are dealt with in answer 86.",
+      "evidence": [
+        "019-e4",
+        "019-e1",
+        "019-e9",
+        "019-e10"
+      ]
+    },
+    {
+      "id": "019-o4",
+      "objection": "Every story about his honesty and simplicity was collected by people who already believed in him.",
+      "answer": "Most of it does come from Muslim transmission, which is a real limit. Within that record the believers preserved things that do not flatter a legend: the Qur'an's reproaches, his fear after the first revelation, his wrong guess about date palms, and his refusal to take the eclipse as a sign for his son. Some reports set his truthfulness on the lips of opponents. A reader who distrusts the whole record must still account for why it keeps such things.",
+      "evidence": [
+        "019-e1",
+        "019-e2",
+        "019-e5",
+        "019-e6",
+        "019-e7",
+        "019-e10"
+      ]
+    },
+    {
+      "id": "019-o5",
+      "objection": "Other founders had devoted followers and built lasting civilisations too. Success shows nothing about truth.",
+      "answer": "Success alone does not show prophethood, and the case should not rest on it. It is one consideration that sits beside the character of the man, the absence of a plausible selfish motive and, above all, the content of what he brought.",
+      "evidence": [
+        "019-e12",
+        "019-e16"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "019-q1",
+      "text": "The historians outside Islam quoted here did not accept him as a prophet. They support his sincerity or his greatness, not the truth of the revelation.",
+      "must_keep": true
+    },
+    {
+      "id": "019-q2",
+      "text": "Evidence of honesty counts strongly against deliberate lying but does not by itself rule out sincere error. The case is cumulative and depends on the message as well as the man.",
+      "must_keep": true
+    },
+    {
+      "id": "019-q3",
+      "text": "A large following and a lasting civilisation do not on their own prove that a claim is from God.",
+      "must_keep": true
+    },
+    {
+      "id": "019-q4",
+      "text": "The reports of his character come mainly through Muslim tradition, and the offer of wealth and kingship rests on biographical reports and not on the two Sahih collections.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 16,
+      "why": "whether he wrote the Qur'an himself"
+    },
+    {
+      "article": 74,
+      "why": "what his conduct tells us about his claim"
+    },
+    {
+      "article": 78,
+      "why": "how Islam's teachings figure in the case for prophethood"
+    },
+    {
+      "article": 75,
+      "why": "the Qur'an's literary challenge"
+    },
+    {
+      "article": 130,
+      "why": "whether he thought he was possessed at first"
+    },
+    {
+      "article": 86,
+      "why": "his marriages"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Martin Lings, *Muhammad*",
+      "ar": "مارتن لينغز، «محمد»",
+      "url": "",
+      "source": "lings-muhammad"
+    },
+    {
+      "en": "Safi-ur-Rahman al-Mubarakpuri, *The Sealed Nectar*",
+      "ar": "صفي الرحمن المباركفوري، «الرحيق المختوم»",
+      "url": "",
+      "source": "mubarakpuri-nectar"
+    },
+    {
+      "en": "Thomas Carlyle, On Heroes (1841)",
+      "ar": "توماس كارلايل، «الأبطال» (1841)",
+      "url": "https://www.gutenberg.org/ebooks/1091",
+      "source": "carlyle-heroes"
+    },
+    {
+      "en": "Alphonse de Lamartine, Histoire de la Turquie (1854)",
+      "ar": "ألفونس دو لامارتين، «تاريخ تركيا» (1854)",
+      "url": "",
+      "source": "lamartine-turquie"
+    }
+  ]
+}

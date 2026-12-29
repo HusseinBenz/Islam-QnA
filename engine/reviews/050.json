@@ -1,0 +1,8 @@
+{
+  "id": 50,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation response, 'That is different from forbidding sincere inquiry, which Abraham's question shows'", "problem": "The closing 'which' can be read as pointing to 'forbidding', the opposite of what is meant.", "fix": "Write: 'That is not a ban on sincere inquiry: Abraham's question was answered, not rebuked.'", "small": true}
+  ]
+}

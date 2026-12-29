@@ -1,0 +1,349 @@
+{
+  "id": 5,
+  "question": "Who is Prophet Muhammad ﷺ?",
+  "question_ar": "من هو النبي محمد ﷺ؟",
+  "opposing_view": {
+    "claim": "Muhammad was a seventh-century Arabian religious and political leader whose admirers have turned him into a flawless figure; he fought wars, married many women and lived with slavery, and there is no good reason to accept him as God's messenger.",
+    "fair_concern": "A person held up as a model for billions should be described truthfully, not only through praise.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "005-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Muslims hold him to be the final messenger of God, sent to all of humanity, on the Qur'an's own statement.",
+      "quote": "Muḥammad is not the father of [any] one of your men, but [he is] the Messenger of Allāh and seal [i.e., last] of the prophets.",
+      "quote_ar": "مَّا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ اللَّهِ وَخَاتَمَ النَّبِيِّينَ",
+      "cite": [
+        {
+          "en": "Quran 33:40",
+          "ar": "الأحزاب: 40"
+        },
+        {
+          "en": "Quran 34:28",
+          "ar": "سبأ: 28"
+        }
+      ],
+      "note": "This states what Muslims believe and why; it is not by itself an argument to someone who does not accept the Qur'an. The same book insists he is a human being (18:110).",
+      "checked": "lookup.py, quran 33:40, 34:28, 18:110"
+    },
+    {
+      "id": "005-e2",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Born in Mecca around 570 CE, he received revelation at forty, preached thirteen years in Mecca and ten in Medina (twenty-three in all), and then died.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3851",
+          "ar": "صحيح البخاري 3851",
+          "url": "https://sunnah.com/bukhari:3851",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The report of Ibn Abbas gives the age and the periods. The year 570 is the original answer's and is approximate. The first revelation came through the angel in the cave of Hira (Bukhari 3).",
+      "checked": "lookup.py, bukhari:3851 and bukhari:3"
+    },
+    {
+      "id": "005-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Before he was a prophet his townsmen called him al-Amin, the Trustworthy: when the clans disputed while rebuilding the Kaaba, they welcomed him as arbiter by that name.",
+      "quote_ar": "أتاكم الأمين",
+      "cite": [
+        {
+          "en": "Musnad Ahmad, hadith of al-Sa'ib ibn Abdullah, 3:425",
+          "ar": "مسند أحمد، حديث السائب بن عبد الله، 3/425",
+          "url": "https://islamweb.net/ar/library/index.php?page=bookcontents&flag=1&bk_no=6&ID=14957",
+          "source": "ahmad-musnad"
+        }
+      ],
+      "note": "Numbered 15504 or 15078 depending on the edition. Al-Albani is reported to grade its chain hasan.",
+      "checked": "https://islamweb.net/ar/library/index.php?page=bookcontents&flag=1&bk_no=6&ID=14957; http://www.ahlalhdeeth.com/vb/showthread.php?t=137225 (al-Albani's grading, search result summary)"
+    },
+    {
+      "id": "005-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When the first revelation frightened him, his wife Khadija, who knew him closely, answered from his record: he kept family ties, carried the weak, helped the needy, hosted guests and aided those struck by calamity.",
+      "quote": "You keep good relations with your kith and kin, help the poor and the destitute, serve your guests generously and assist the deserving calamity-afflicted ones.",
+      "quote_ar": "إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3",
+          "ar": "صحيح البخاري 3",
+          "url": "https://sunnah.com/bukhari:3",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "This supports the original's claim that he fed the poor and stood by the weak, and it describes his life before prophethood.",
+      "checked": "lookup.py, bukhari:3"
+    },
+    {
+      "id": "005-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says he had not read or written scripture before it, and calls him the unlettered prophet.",
+      "quote": "And you did not recite before it any scripture, nor did you inscribe one with your right hand.",
+      "quote_ar": "وَمَا كُنتَ تَتْلُو مِن قَبْلِهِ مِن كِتَابٍ وَلَا تَخُطُّهُ بِيَمِينِكَ",
+      "cite": [
+        {
+          "en": "Quran 29:48",
+          "ar": "العنكبوت: 48"
+        },
+        {
+          "en": "Quran 7:157",
+          "ar": "الأعراف: 157"
+        }
+      ],
+      "checked": "lookup.py, quran 29:48 and 7:157"
+    },
+    {
+      "id": "005-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an he delivered challenges any doubter to produce a single sura like it; Muslims hold that it remains unmatched.",
+      "quote": "then produce a sūrah the like thereof",
+      "quote_ar": "فَأْتُوا بِسُورَةٍ مِّن مِّثْلِهِ",
+      "cite": [
+        {
+          "en": "Quran 2:23",
+          "ar": "البقرة: 23"
+        }
+      ],
+      "note": "That the challenge is unmet is a believer's judgement about literary quality, not something a reader can measure. Present it as the Qur'an's challenge, and link to the answer on its authorship.",
+      "checked": "lookup.py, quran 2:23"
+    },
+    {
+      "id": "005-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "He saw good character as central to his mission, and the Qur'an describes him as of great character and sent as a mercy.",
+      "quote": "I was sent to perfect good character.",
+      "quote_ar": "بُعِثْتُ لأُتَمِّمَ حُسْنَ الأَخْلاَقِ",
+      "cite": [
+        {
+          "en": "Malik, al-Muwatta (Book of Good Character), no. 1640",
+          "ar": "مالك، الموطأ، كتاب حسن الخلق، رقم 1640",
+          "url": ""
+        },
+        {
+          "en": "al-Bukhari, al-Adab al-Mufrad 273",
+          "ar": "البخاري، الأدب المفرد 273",
+          "source": "bukhari-adab"
+        },
+        {
+          "en": "Quran 68:4",
+          "ar": "القلم: 4"
+        },
+        {
+          "en": "Quran 21:107",
+          "ar": "الأنبياء: 107"
+        }
+      ],
+      "note": "Al-Muwatta gives it without a chain ('it reached me'); it is supported by the connected report from Abu Hurayra in al-Adab al-Mufrad ('to perfect righteous character'), graded sahih by al-Albani.",
+      "checked": "lookup.py, malik:1640, quran 68:4 and 21:107; https://dorar.net/hadith/sharh/91770 (al-Albani's grading, search result summary)"
+    },
+    {
+      "id": "005-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "His wife Aisha summed up his character as the Qur'an itself, and reported that he never struck a woman or a servant.",
+      "quote_ar": "فَإِنَّ خُلُقَ نَبِيِّ اللَّهِ صلى الله عليه وسلم كَانَ الْقُرْآنَ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 746",
+          "ar": "صحيح مسلم 746",
+          "url": "https://sunnah.com/muslim:746a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2328",
+          "ar": "صحيح مسلم 2328",
+          "url": "https://sunnah.com/muslim:2328a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "2328 adds that he did not take revenge for himself, only when what God had made inviolable was violated, and excepts fighting in God's cause.",
+      "checked": "lookup.py, muslim:746 and muslim:2328"
+    },
+    {
+      "id": "005-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "He refused to let rank buy exemption from the law, saying that he would apply it even to his own daughter.",
+      "quote": "By Allah, if Fatima, the daughter of Muhammad stole, I would cut off her hand",
+      "quote_ar": "وَايْمُ اللَّهِ، لَوْ أَنَّ فَاطِمَةَ ابْنَةَ مُحَمَّدٍ سَرَقَتْ لَقَطَعْتُ يَدَهَا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3475",
+          "ar": "صحيح البخاري 3475",
+          "url": "https://sunnah.com/bukhari:3475",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Said when his Companions sought leniency for a woman of a prominent clan. It shows equality before the law; it does not mean law in his community treated everyone alike in every respect.",
+      "checked": "lookup.py, bukhari:3475"
+    },
+    {
+      "id": "005-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "He made freeing a slave a way of salvation from the Fire, and in his last words charged his followers with prayer and with fearing God over those they owned.",
+      "quote": "Prayer, prayer; fear Allah about those whom your right hands possess",
+      "quote_ar": "الصَّلاَةَ الصَّلاَةَ اتَّقُوا اللَّهَ فِيمَا مَلَكَتْ أَيْمَانُكُمْ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 5156",
+          "ar": "سنن أبي داود 5156",
+          "url": "https://sunnah.com/abudawud:5156",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 2517",
+          "ar": "صحيح البخاري 2517",
+          "url": "https://sunnah.com/bukhari:2517",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "5156 is graded sahih by al-Albani. 2517 speaks of freeing a Muslim slave. These show encouragement and protection, not abolition.",
+      "checked": "lookup.py, abudawud:5156 and bukhari:2517"
+    },
+    {
+      "id": "005-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "He measured a man's goodness by how he treats his family, named women among the things made dear to him, and in his farewell pilgrimage sermon told men to fear God concerning women and to provide for them fittingly.",
+      "quote": "The best of you is the best to his wives, and I am the best of you to my wives",
+      "quote_ar": "خَيْرُكُمْ خَيْرُكُمْ لأَهْلِهِ وَأَنَا خَيْرُكُمْ لأَهْلِي",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 3895",
+          "ar": "جامع الترمذي 3895",
+          "url": "https://sunnah.com/tirmidhi:3895",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sunan al-Nasa'i 3939",
+          "ar": "سنن النسائي 3939",
+          "url": "https://sunnah.com/nasai:3939"
+        },
+        {
+          "en": "Sahih Muslim 1218",
+          "ar": "صحيح مسلم 1218",
+          "url": "https://sunnah.com/muslim:1218a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "3895 is graded sahih and 3939 hasan sahih. 'Ahl' in the Arabic means family or household; the English rendering says wives. The same sermon (1218) permits light discipline in a stated case, so do not present it as only gentle; that question belongs to answer 139.",
+      "checked": "lookup.py, tirmidhi:3895, nasai:3939, muslim:1218"
+    },
+    {
+      "id": "005-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Michael Hart, a non-Muslim author, ranked him first in his list of the most influential persons in history, because he was supremely successful on both the religious and the secular level.",
+      "cite": [
+        {
+          "en": "Michael H. Hart, The 100: A Ranking of the Most Influential Persons in History",
+          "ar": "مايكل هارت، المئة: ترتيب أكثر الشخصيات تأثيرًا في التاريخ",
+          "url": "https://en.wikipedia.org/wiki/The_100:_A_Ranking_of_the_Most_Influential_Persons_in_History",
+          "source": "hart-100"
+        }
+      ],
+      "note": "Hart ranked influence, not goodness. The original's wording 'for his lasting impact on civilization, law, ethics, and human rights' is not Hart's stated reason; do not put 'ethics and human rights' in his mouth.",
+      "checked": "https://en.wikipedia.org/wiki/The_100:_A_Ranking_of_the_Most_Influential_Persons_in_History (search result summary)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "005-o1",
+      "objection": "This is a devotional portrait. The same man led armies, married many women, including Aisha while she was a child, and owned slaves.",
+      "answer": "Those facts belong to the record and should not be hidden: he fought, he had several wives, and slavery continued in his community. What the sources also show is the character reported by those closest to him, a refusal to put his own family above the law, and repeated charges to treat the weak well. Each disputed matter needs its own examination, and several have their own answers.",
+      "evidence": [
+        "005-e4",
+        "005-e8",
+        "005-e9",
+        "005-e10",
+        "005-e11"
+      ]
+    },
+    {
+      "id": "005-o2",
+      "objection": "Admirable conduct and great influence do not show that a man was a prophet.",
+      "answer": "Correct, neither alone proves it, and Hart's ranking is about influence only. The Muslim case is cumulative: his known honesty before the claim, an unlettered life followed by the Qur'an and its challenge, and conduct consistent with sincerity. It is examined more fully in the answers on the Qur'an's authorship and on proofs of prophethood.",
+      "evidence": [
+        "005-e3",
+        "005-e4",
+        "005-e5",
+        "005-e6",
+        "005-e12"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "005-q1",
+      "text": "Hart's ranking measures influence, not virtue or truth, and his reason was religious and secular success, not ethics or human rights.",
+      "must_keep": true
+    },
+    {
+      "id": "005-q2",
+      "text": "He encouraged freeing slaves and required good treatment, but did not abolish slavery; slaves remained in his community and household. Do not say he ended it.",
+      "must_keep": true
+    },
+    {
+      "id": "005-q3",
+      "text": "That he is God's final messenger, and that the Qur'an is unmatched, are matters of Muslim faith argued for, not neutral historical facts.",
+      "must_keep": true
+    },
+    {
+      "id": "005-q4",
+      "text": "Details of his life come mainly from Muslim sources, and dates such as the birth year 570 are approximate.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 16,
+      "why": "whether he wrote the Qur'an himself"
+    },
+    {
+      "article": 74,
+      "why": "what his conduct says about his claim to prophethood"
+    },
+    {
+      "article": 147,
+      "why": "what historians can know about him"
+    },
+    {
+      "article": 25,
+      "why": "war and the spread of Islam"
+    },
+    {
+      "article": 11,
+      "why": "Aisha's age at marriage"
+    },
+    {
+      "article": 86,
+      "why": "his multiple marriages"
+    },
+    {
+      "article": 139,
+      "why": "the discipline clause in the farewell sermon and Quran 4:34"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Martin Lings, *Muhammad: His Life Based on the Earliest Sources*",
+      "ar": "مارتن لينغز، *محمد: حياته استنادًا إلى أقدم المصادر*",
+      "source": "lings-muhammad"
+    },
+    {
+      "en": "Safiur-Rahman al-Mubarakpuri, *The Sealed Nectar*",
+      "ar": "صفي الرحمن المباركفوري، *الرحيق المختوم*",
+      "source": "mubarakpuri-nectar"
+    }
+  ]
+}

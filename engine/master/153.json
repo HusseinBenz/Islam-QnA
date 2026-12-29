@@ -1,0 +1,88 @@
+{
+  "id": 153,
+  "question": "Is halal slaughter cruel to animals?",
+  "summary": "It can involve real pain. Without stunning, an animal stays conscious for a time after the cut, longer in cattle, and major welfare bodies judge this painful. Yet much halal meat comes from stunned animals, and the Prophet ﷺ's command to spare the animal gives Muslims reason to take that evidence seriously.",
+  "mirror": [
+    "A knife crosses the throat of an animal that is awake. It does not die at once. For some seconds, and in a large animal perhaps much longer, it may still feel what has been done to it. If stunning first could prevent that, what justifies leaving it in?",
+    "This is why the law in many places requires a stun, and why some have banned slaughter without one. The instinct is a decent one. A creature that can suffer should not suffer more than it must, and a religious custom, however sincere, is not by itself a reason to accept avoidable pain."
+  ],
+  "pivot": "Good intentions do not dull an animal's pain, and a word on a label does not say how it died. So what does the Islamic rule actually ask for, and what happens to the animal when the knife is used?",
+  "core": {
+    "heading": "What the rule asks and what the animal feels",
+    "claim": "**Islam's own rule requires that the animal be spared, so evidence that it suffers at the cut is something a Muslim has to reckon with.**",
+    "pillars": [
+      {
+        "lead": "A command about the manner of death",
+        "body": [
+          "> *\"when you slaughter, slaughter in a good way. So every one of you should sharpen his knife, and let the slaughtered animal die comfortably\"* (Sahih Muslim 1955)",
+          "The duty reaches back before the blade. Seeing an emaciated camel, the Prophet ﷺ told its owners to fear God over animals that cannot speak (Sunan Abi Dawud 2548). A woman entered the Fire for starving a tied cat (Sahih al-Bukhari 3318), and those who used a tied creature as a target were cursed (Sahih al-Bukhari 5515)."
+        ],
+        "evidence": [
+          "153-e1",
+          "153-e2",
+          "153-e3",
+          "153-e4"
+        ]
+      },
+      {
+        "lead": "What the research finds without a stun",
+        "body": [
+          "The findings are uncomfortable. The European Food Safety Authority's panel reported that sheep lose brain responsiveness fairly quickly, but cattle slowly. In one small study of cattle, spontaneous brain activity was not lost until 19 to 113 seconds after the cut (EFSA, 2004).",
+          "Britain's Farm Animal Welfare Council (2003) was persuaded that *\"such a massive injury would result in very significant pain and distress in the period before insensibility supervenes\"*. An EEG study of lightly anaesthetised calves also found that the brain registers the unstunned neck cut as painful (Gibson and others, 2009)."
+        ],
+        "evidence": [
+          "153-e8",
+          "153-e9",
+          "153-e10"
+        ]
+      },
+      {
+        "lead": "Halal does not always mean unstunned",
+        "body": [
+          "The Food Standards Agency's 2022 survey of England and Wales found that 89% of red meat animals and 95% of poultry were stunned. Half of all sheep were killed by halal methods with stunning, while 23% of sheep were killed without it. This was a one-week sample, and other countries differ."
+        ],
+        "evidence": [
+          "153-e11"
+        ]
+      }
+    ],
+    "warrant": {
+      "lead": "Why the research binds more than the label",
+      "body": [
+        "The hadith states an aim: the animal is to suffer as little as the act allows. It does not say which method achieves that. Evidence about pain therefore bears on whether the command is being kept, and defending a habit is a different thing from obeying it."
+      ]
+    },
+    "qualifier": {
+      "lead": "What cannot honestly be claimed",
+      "body": [
+        "Without a stun, an animal stays sensible for a time after the cut: a few seconds in sheep, considerably longer in cattle and sometimes much longer. Major welfare bodies judge this painful. Pain is hard to measure, but slaughter without stunning has not been proven painless, however sharp the knife.",
+        "The texts command a merciful death without settling the science. Muslims also differ, as on other [questions of Sharia](article.html?id=27): the International Islamic Fiqh Academy's starting point is slaughter without stunning. Nor does a halal label certify that an animal was fed, handled and killed as the Prophet commanded."
+      ],
+      "keeps": [
+        "153-q1",
+        "153-q2",
+        "153-q3"
+      ]
+    }
+  },
+  "inoculation": {
+    "heading": "Why not simply require the stun?",
+    "objection": "If mercy really is the rule, stun every animal. Instead, Muslims ask to be exempted from laws written to protect animals. When mercy and ritual collide, ritual wins.",
+    "response": [
+      "Part of this stands. The Academy does hold that slaughter is in principle done without stunning (Resolution 95 (3/10), 1997), and some Muslims insist on none, fearing the animal may die before the cut or holding to the classical method.",
+      "That fear has a root in scripture, which forbids as food an animal killed by a violent blow unless it was slaughtered while still alive (Quran 5:3). This excludes a stun that kills, but can leave room for one the animal could recover from.",
+      "The same Academy accepts meat after an electric shock that keeps the animal alive, within technical limits, though not for poultry. By 2003 many halal slaughterhouses had made non-lethal stunning routine (Welfare Council, para 184), and European courts have let states require a stun. Stunning can fail, which is a reason to do it well."
+    ],
+    "evidence": [
+      "153-e7",
+      "153-e6",
+      "153-e9",
+      "153-e12",
+      "153-e8"
+    ]
+  },
+  "close": "An animal that can suffer should not be made to suffer more than necessary. Muslims have a command of their own pointing the same way, and it is fair to hold them to it.",
+  "handled": [
+    "153-o1"
+  ]
+}

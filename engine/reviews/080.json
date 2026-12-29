@@ -1,0 +1,9 @@
+{
+  "id": 80,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "core claim", "problem": "In 'what else is said about this helper, where several details fit him closely', 'him' reads at first as the helper, not Muhammad.", "fix": "Write 'where several details fit the Prophet closely'.", "small": true},
+    {"part": "core, pillar 3", "problem": "The pillar shows how early the Muslim reading is but does not say that age is no proof of it (note on 080-e2 and the answer to 080-o4).", "fix": "Add one sentence: this shows how early the argument is, not that it is right.", "small": true}
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "id": 30,
+  "question": "Why do Muslim women wear the hijab?",
+  "question_ar": "لماذا ترتدي المسلمة الحجاب؟",
+  "opposing_view": {
+    "claim": "The hijab is not a free act of piety. It is an imposed rule that makes women answerable for men's desire, marked off free Muslim women from slaves and outsiders, and today serves as a public badge of a legal and political order.",
+    "fair_concern": "No woman should be forced, hidden, ranked or left open to abuse because of what she wears, and men should answer for their own behaviour.",
+    "cite": [
+      {"en": "cspii.org, “Veiling”", "ar": "موقع cspii.org، صفحة “Veiling”", "url": "https://www.cspii.org/methodology/research-reports/veiling/", "source": "cspii"}
+    ],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "030-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an's passage on modesty addresses men first, telling them to restrain their gaze and guard their chastity.",
+      "quote": "Tell the believing men to lower their gaze and guard their chastity. That is purer for them.",
+      "quote_ar": "قل للمؤمنين يغضوا من أبصارهم ويحفظوا فروجهم ذلك أزكى لهم",
+      "cite": [{"en": "Quran 24:30", "ar": "النور: 30", "url": "", "source": ""}],
+      "note": "The command to men carries no condition about how the woman in front of them is dressed, or who she is."
+    },
+    {
+      "id": "030-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The next verse asks believing women for the same restraint and tells them to draw their head-coverings over their chests; Aisha reports that the early emigrant women acted on it by cutting cloth to cover themselves.",
+      "quote": "And tell the believing women to reduce [some] of their vision and guard their private parts and not expose their adornment except that which [necessarily] appears thereof and to wrap [a portion of] their headcovers over their chests",
+      "quote_ar": "وليضربن بخمرهن على جيوبهن",
+      "cite": [
+        {"en": "Quran 24:31", "ar": "النور: 31", "url": "", "source": ""},
+        {"en": "Sahih al-Bukhari 4758", "ar": "صحيح البخاري 4758", "url": "https://sunnah.com/bukhari:4758", "source": "bukhari-sahih"}
+      ],
+      "note": "Jurists differ on what 'that which appears' covers, and so on the face. The English rendering of Bukhari 4758 says the women covered their faces; the Arabic verb there means they covered with the cloth, and its reach is debated. The verse also lists relatives and others before whom the rule is relaxed.",
+      "checked": "lookup.py, quran 24:31 and bukhari:4758"
+    },
+    {
+      "id": "030-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an tells the Prophet's wives, daughters and the believing women to draw their outer garments over themselves, giving as a reason that they will be recognised and not harmed.",
+      "quote": "be recognised and not be harmed",
+      "quote_ar": "ذلك أدنى أن يعرفن فلا يؤذين",
+      "cite": [{"en": "Quran 33:59", "ar": "الأحزاب: 59", "url": "", "source": ""}],
+      "note": "Never present this verse without 030-e4: the classical reading of 'recognised' is 'recognised as free women'."
+    },
+    {
+      "id": "030-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical commentators, Ibn Kathir among them following Mujahid, read 33:59 as marking free women out from slave women, and al-Bayhaqi judged the reports sound in which Umar kept slave women from dressing as free women; jurists in that line also required slave women to cover where there was fear of temptation or harassment.",
+      "cite": [
+        {"en": "Ibn Kathir, commentary on Quran 33:59", "ar": "تفسير ابن كثير، الأحزاب: 59", "url": "", "source": "ibn-kathir-tafsir"},
+        {"en": "al-Bayhaqi, al-Sunan al-Kubra, on the reports from Umar", "ar": "البيهقي، السنن الكبرى، في الآثار عن عمر", "url": "", "source": ""}
+      ],
+      "note": "This is the fact the critics build on and it must not be denied. Some scholars are said to have read 'women of the believers' as including slave women, but that view was not verified here, so do not state it.",
+      "checked": "web search, https://islamqa.info/en/answers/198645"
+    },
+    {
+      "id": "030-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the verses around 33:59 the Qur'an condemns harming believing men and women who have done nothing to deserve it, and threatens the hypocrites, the diseased of heart and the rumour-mongers of Medina if they do not stop.",
+      "quote": "And those who harm believing men and believing women for [something] other than what they have earned [i.e., deserved] have certainly borne upon themselves a slander and manifest sin.",
+      "quote_ar": "والذين يؤذون المؤمنين والمؤمنات بغير ما اكتسبوا فقد احتملوا بهتانا وإثما مبينا",
+      "cite": [{"en": "Quran 33:58", "ar": "الأحزاب: 58", "url": "", "source": ""}, {"en": "Quran 33:60–61", "ar": "الأحزاب: 60–61", "url": "", "source": ""}],
+      "note": "The blame falls on the one who harms. 33:58 speaks of believers, men and women, free or not. 33:60–61 is a severe threat of expulsion and killing against persistent troublemakers, so quote 33:58 rather than 33:61.",
+      "checked": "lookup.py, quran 33:58 33:60-61"
+    },
+    {
+      "id": "030-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet put the duty on the man who looks: he turned al-Fadl's face away from a woman al-Fadl was gazing at, and told Jarir to turn his eyes away from a sudden glance.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 6228", "ar": "صحيح البخاري 6228", "url": "https://sunnah.com/bukhari:6228", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 2159", "ar": "صحيح مسلم 2159", "url": "https://sunnah.com/muslim:2159", "source": "muslim-sahih"}
+      ],
+      "note": "The woman of Khath'am came to ask a question about pilgrimage and got her answer. Jurists who hold the face may be shown have used this report; others answer that she was in the state of pilgrimage.",
+      "checked": "lookup.py, bukhari:6228 muslim:2159"
+    },
+    {
+      "id": "030-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Women outside the circle of free Muslims were not left without protection: owners are forbidden to force slave women into prostitution, and the Prophet said he would himself plead against anyone who wrongs a non-Muslim under covenant.",
+      "quote": "And do not compel your slave girls to prostitution, if they desire chastity",
+      "quote_ar": "ولا تكرهوا فتياتكم على البغاء إن أردن تحصنا",
+      "cite": [
+        {"en": "Quran 24:33", "ar": "النور: 33", "url": "", "source": ""},
+        {"en": "Sunan Abi Dawud 3052", "ar": "سنن أبي داود 3052", "url": "https://sunnah.com/abudawud:3052", "source": "abu-dawud-sunan"}
+      ],
+      "note": "Abu Dawud 3052 is graded sahih by al-Albani and weak by Zubair Ali Zai. Neither text touches an owner's own right to concubinage, which classical law permitted; see answer 142.",
+      "checked": "lookup.py, quran 24:33 and abudawud:3052"
+    },
+    {
+      "id": "030-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Rank before God is by righteousness, not by birth, people or status.",
+      "quote": "Indeed, the most noble of you in the sight of Allāh is the most righteous of you.",
+      "quote_ar": "إن أكرمكم عند الله أتقاكم",
+      "cite": [{"en": "Quran 49:13", "ar": "الحجرات: 13", "url": "", "source": ""}],
+      "note": "This answers a claim of worth before God. It does not undo legal differences between free and slave in classical law.",
+      "checked": "lookup.py, quran 49:13"
+    },
+    {
+      "id": "030-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "After Khaybar the Companions said they would know whether Safiyya had been taken as a wife or as a slave by whether the Prophet screened her; he did.",
+      "cite": [{"en": "Sahih al-Bukhari 5085", "ar": "صحيح البخاري 5085", "url": "https://sunnah.com/bukhari:5085", "source": "bukhari-sahih"}],
+      "note": "The word is hijab in its older sense of a screen or seclusion, the rule for the Mothers of the Believers. The report does show that covering marked a wife's standing apart from a concubine's.",
+      "checked": "lookup.py, bukhari:5085"
+    },
+    {
+      "id": "030-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Jurists differ over the face: many hold that the face and hands may be shown, others, notably Hanbalis and the relied-upon Shafi'i view, that they must be covered before unrelated men; and a woman in pilgrim dress is told not to wear the face veil.",
+      "cite": [
+        {"en": "Dar al-Ifta al-Misriyyah, fatwa 4865", "ar": "دار الإفتاء المصرية، فتوى رقم 4865", "url": "https://www.dar-alifta.org/en/fatwa/details/4865", "source": ""},
+        {"en": "IslamQA, answer 21536", "ar": "الإسلام سؤال وجواب، جواب رقم 21536", "url": "https://islamqa.info/en/answers/21536", "source": ""},
+        {"en": "Sahih al-Bukhari 1838", "ar": "صحيح البخاري 1838", "url": "https://sunnah.com/bukhari:1838", "source": "bukhari-sahih"}
+      ],
+      "note": "Even some who do not count the face as something that must be hidden require covering it where temptation is feared, as many later Hanafis did. Those who require the veil hold that a woman in pilgrim dress may still draw a cloth over her face when men pass.",
+      "checked": "web search, https://www.dar-alifta.org/en/fatwa/details/4865 and https://islamqa.info/en/answers/21536 ; lookup.py, bukhari:1838"
+    },
+    {
+      "id": "030-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Covering did not mean confinement: in the Prophet's time women were told they could go out for their needs, a divorced woman was told to go and harvest her dates, men were told not to bar women from the mosques, and Aisha carried water to the wounded at Uhud and was consulted by the Companions on hard questions.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 5237", "ar": "صحيح البخاري 5237", "url": "https://sunnah.com/bukhari:5237", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 1483", "ar": "صحيح مسلم 1483", "url": "https://sunnah.com/muslim:1483", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 900", "ar": "صحيح البخاري 900", "url": "https://sunnah.com/bukhari:900", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 2880", "ar": "صحيح البخاري 2880", "url": "https://sunnah.com/bukhari:2880", "source": "bukhari-sahih"},
+        {"en": "Jami' al-Tirmidhi 3883", "ar": "جامع الترمذي 3883", "url": "https://sunnah.com/tirmidhi:3883", "source": "tirmidhi-jami"}
+      ],
+      "note": "Bukhari 5237 was said to Sawda, a wife of the Prophet, to whom the strictest rule applied. Tirmidhi 3883 is graded sahih. The original adds that men travelled to learn from Aisha.",
+      "checked": "lookup.py, bukhari:5237 muslim:1483 bukhari:900 bukhari:2880 tirmidhi:3883"
+    },
+    {
+      "id": "030-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Islam holds that faith cannot be compelled and that a deed counts before God by its intention, so covering under force is not by itself worship.",
+      "quote": "There is no compulsion in religion",
+      "quote_ar": "لا إكراه في الدين",
+      "cite": [
+        {"en": "Quran 2:256", "ar": "البقرة: 256", "url": "", "source": ""},
+        {"en": "Sahih al-Bukhari 1", "ar": "صحيح البخاري 1", "url": "https://sunnah.com/bukhari:1", "source": "bukhari-sahih"}
+      ],
+      "note": "2:256 is about accepting the religion. It does not by itself settle what a state may enforce on Muslims; see 030-e13.",
+      "checked": "lookup.py, quran 2:256 and bukhari:1"
+    },
+    {
+      "id": "030-e13",
+      "kind": "logic",
+      "strength": "weak",
+      "claim": "Forcing a woman to cover is a wrong that Islam does not teach, just as forcing her to uncover is.",
+      "cite": [],
+      "note": "The half about forced uncovering is sound. The half about forced covering is stated too flatly: 2:256 concerns conversion, and many jurists have held that authorities and guardians may require the dress they consider obligatory. Present it as a view argued from the need for intention, not as settled law."
+    },
+    {
+      "id": "030-e14",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Head-covering as devotion is not peculiar to Islam: the New Testament asks women to cover their heads in prayer, Christian nuns cover their hair, and Mary is shown covered in almost every image made of her.",
+      "cite": [{"en": "1 Corinthians 11:5–6", "ar": "كورنثوس الأولى 11: 5–6", "url": "", "source": ""}],
+      "note": "A comparison, not a proof. The surrounding passage gives reasons about the order of man and woman, and many Christians do not apply it today."
+    },
+    {
+      "id": "030-e15",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Gallup's surveys, as reported by Esposito and Mogahed, found that Muslim women in many countries did not regard their religion as the obstacle to their progress, and that most wanted both their rights and their faith.",
+      "cite": [{"en": "John L. Esposito and Dalia Mogahed, *Who Speaks for Islam?*", "ar": "جون إسبوزيتو وداليا مجاهد، *من يتحدث باسم الإسلام؟*", "url": "", "source": "esposito-who-speaks"}],
+      "note": "The finding as given is about religion and progress in general, not the headscarf in particular. Surveys cannot show that no individual woman is coerced."
+    },
+    {
+      "id": "030-e16",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Women in hijab work as surgeons, judges, professors, engineers and athletes; Tawakkol Karman received the Nobel Peace Prize in 2011 and Ibtihaj Muhammad won an Olympic medal for the United States in 2016, both wearing it.",
+      "cite": [],
+      "note": "Shows that covering is compatible with public achievement; it does not show that every covered woman chose it."
+    }
+  ],
+  "objections": [
+    {
+      "id": "030-o1",
+      "objection": "The verse says women cover so as to be recognised and not abused. So the uncovered, meaning slaves and non-Muslims, are fair game, and the Muslim woman's safety is bought at their expense.",
+      "answer": "It is true that the classical reading takes 'recognised' as recognised to be free women, in a town where some men pestered women they took for slaves. It does not follow that anyone may be abused. Naming who a garment protects from harassment does not permit harassing others: the next-door verse condemns harming the innocent and threatens the troublemakers, men are told to restrain their eyes with no condition about the woman, forced prostitution of slave women is forbidden, and wronging a covenanted non-Muslim is condemned. Jurists also required slave women to cover where there was fear of harm. The captive and concubinage texts he reads alongside are a real matter of classical law, dealt with in its own answer; they concern slavery, not an uncovered head.",
+      "evidence": ["030-e3", "030-e4", "030-e5", "030-e1", "030-e6", "030-e7"],
+      "cite": [
+        {"en": "cspii.org, “Veiling”", "ar": "موقع cspii.org، صفحة “Veiling”", "url": "https://www.cspii.org/methodology/research-reports/veiling/", "source": "cspii"},
+        {"en": "cspii.org, “What the books leave out australian university academics”", "ar": "موقع cspii.org، صفحة “What the books leave out australian university academics”", "url": "https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/", "source": "cspii"}
+      ],
+      "allegations": ["030-a1"]
+    },
+    {
+      "id": "030-o2",
+      "objection": "The veil was a badge of rank, not of modesty. It told free Muslim wives apart from slaves and outsiders and announced that the Muslims stood above everyone else.",
+      "answer": "Part of this is right. A sound report shows that screening Safiyya was how people knew she was a wife and not a slave, and classical law dressed slave women differently from free women. The line drawn there was between free and slave, which is a status that no longer exists, and in the Safiyya case it concerned the household of the Prophet. The command to believing women in 24:31 comes with the call to restraint and repentance, not with a claim of rank, and the Qur'an sets nobility before God in righteousness alone. A garment that shows which community one belongs to, like a nun's habit, is not by itself a claim that others are worth less. The Rayhana story he cites comes from Ibn Ishaq; it was not checked here and adds nothing that the Safiyya report does not already show.",
+      "evidence": ["030-e9", "030-e4", "030-e2", "030-e8"],
+      "cite": [
+        {"en": "Sahih al-Bukhari 5085", "ar": "صحيح البخاري 5085", "url": "https://sunnah.com/bukhari:5085", "source": "bukhari-sahih"},
+        {"en": "cspii.org, “Veiling”", "ar": "موقع cspii.org، صفحة “Veiling”", "url": "https://www.cspii.org/methodology/research-reports/veiling/", "source": "cspii"}
+      ],
+      "allegations": ["030-a4"]
+    },
+    {
+      "id": "030-o3",
+      "objection": "Covering is not a choice but a compulsory rule, and it makes women responsible for men's desire instead of telling men to control themselves.",
+      "answer": "Mainstream law does count covering as a duty, as it counts prayer a duty, and that should be said plainly. It is not a transfer of responsibility: the Qur'an addresses men first, gives women the same command of restraint, and the Prophet turned the man's face away when a man stared. Nothing in these texts excuses a man because a woman was uncovered. A duty owed to God is still different from a rule enforced by others, since a deed counts by its intention.",
+      "evidence": ["030-e1", "030-e2", "030-e6", "030-e12"],
+      "cite": [
+        {"en": "cspii.org, “Veiling”", "ar": "موقع cspii.org، صفحة “Veiling”", "url": "https://www.cspii.org/methodology/research-reports/veiling/", "source": "cspii"}
+      ],
+      "allegations": ["030-a2", "030-a5"]
+    },
+    {
+      "id": "030-o4",
+      "objection": "For many authorities the duty includes the face, and women are to stay indoors and be hidden from public life.",
+      "answer": "Some schools do require the face to be covered; others do not, and pilgrim dress forbids the face veil. The verse that says to stay in your houses (33:33) and the request from behind a partition (33:53) are addressed to the households of the Prophet; some classical jurists extend staying home to all women in a qualified way. Even the Prophet's wives were told they could go out for their needs, and other women worked, went to the mosque and served on campaigns.",
+      "evidence": ["030-e10", "030-e11"],
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 62–63", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 62–63 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"},
+        {"en": "Quran 33:33", "ar": "الأحزاب: 33", "url": "", "source": ""},
+        {"en": "Quran 33:53", "ar": "الأحزاب: 53", "url": "", "source": ""}
+      ],
+      "allegations": ["030-a2"]
+    },
+    {
+      "id": "030-o5",
+      "objection": "The hijab, niqab and burqa are not just clothes. They are public flags of loyalty to Sharia above man-made law, by which Islamic norms creep into a society, and face veils hide who a person is.",
+      "answer": "The hijab is visibly religious, and a woman who wears it does hold God's law to matter. That is true of many religious dresses and says nothing about wishing to impose it on others. The command long predates modern political movements, and the claim of a plan of gradual takeover is asserted without a source. Identification is a fair public concern about face coverings specifically: the face veil is a disputed question in the law, not the same thing as the headscarf, and a woman can be asked to show who she is where there is a real need.",
+      "evidence": ["030-e3", "030-e10", "030-e14", "030-e15"],
+      "cite": [
+        {"en": "cspii.org, “The Burqa Is Not ‘Just Cloth’”", "ar": "موقع cspii.org، صفحة “The Burqa Is Not ‘Just Cloth’”", "url": "https://www.cspii.org/learn-political-islam/new-articles/the-burqa-is-not-just-cloth/", "source": "cspii"}
+      ],
+      "allegations": ["030-a3"]
+    },
+    {
+      "id": "030-o6",
+      "objection": "Making women veil shows that Islam holds a backward view of them.",
+      "answer": "The requirement is one half of an ethic of modesty that binds men too, and it did not shut women out of learning, work or public service, from Aisha's generation to women who wear it today. Many describe it as asking to be dealt with for mind and character. One may disagree with the rule without concluding that it denies women's worth.",
+      "evidence": ["030-e1", "030-e11", "030-e15", "030-e16"],
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 61", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 61 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "allegations": ["030-a5"]
+    },
+    {
+      "id": "030-o7",
+      "objection": "If it is a free choice, why are women in some Muslim societies punished or shamed for not wearing it?",
+      "answer": "Coercion happens, by some states and some families, and it should be called what it is when it takes the form of threats or humiliation. Forced covering is not an act of worship. It would be wrong to claim that no Muslim jurist ever allowed enforcement. The same respect for conscience objects to governments that force women to uncover.",
+      "evidence": ["030-e12", "030-e13"],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "030-q1", "text": "Mainstream Muslim law counts covering as a religious obligation, not an optional custom; the woman's choice is the choice to obey.", "must_keep": true},
+    {"id": "030-q2", "text": "Covering can be made into oppression: a woman who is forced, threatened or shamed into it is being wronged, and some states and families do force it.", "must_keep": true},
+    {"id": "030-q3", "text": "Classical commentators read 33:59 as distinguishing free women from slave women, and classical law gave slave women a lighter rule of dress.", "must_keep": true},
+    {"id": "030-q4", "text": "In the Prophet's own time screening could mark a wife off from a concubine, and concubinage was permitted.", "must_keep": true},
+    {"id": "030-q5", "text": "Jurists differ on the face veil, and many hold it obligatory; what is said here about the headscarf should not be taken to say that all scholars treat the face as optional.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 142, "why": "captives and concubines"},
+    {"article": 28, "why": "whether Islam approved of slavery"}
+  ],
+  "further_reading": [
+    {"en": "Jamal Badawi, *Gender Equity in Islam*", "ar": "جمال بدوي، *العدل بين الجنسين في الإسلام*", "url": "", "source": "badawi-gender"},
+    {"en": "Zakir Naik, *Answers to Non-Muslims' Common Questions about Islam*", "ar": "ذاكر نايك، *إجابات عن أسئلة غير المسلمين الشائعة حول الإسلام*", "url": "", "source": "naik-answers"}
+  ]
+}

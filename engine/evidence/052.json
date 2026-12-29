@@ -1,0 +1,346 @@
+{
+  "id": 52,
+  "question": "How can I compare two worldviews fairly?",
+  "question_ar": "كيف أقارن بين رؤيتين فكريتين بإنصاف؟",
+  "opposing_view": {
+    "claim": "A 'fair comparison' offered by a believer is rigged: the questions are picked to suit his religion, its own difficulties are treated as open while the other side's count against it, and since religions contradict one another there is little reason to take any of them as an answer.",
+    "fair_concern": "A comparison is worth nothing if one side chooses the test; each view, including the one I am being invited to, must face its own hardest questions."
+  },
+  "items": [
+    {
+      "id": "052-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A fair comparison states each view in the strongest form its holders would accept, puts the same questions to both, demands the same standard of proof, asks which handles the evidence as a whole best, and records what stays open and what would change one's mind.",
+      "cite": [],
+      "note": "A difficulty in one view is a reason to examine the alternatives by the same standard, not by itself a reason to adopt one of them. The common mistake is comparing one's own view, with all its difficulties in sight, to an alternative seen only at its most attractive."
+    },
+    {
+      "id": "052-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an asks claimants for proof and faults holding a belief merely because one's forefathers held it.",
+      "quote": "Produce your proof, if you should be truthful.",
+      "quote_ar": "قل هاتوا برهانكم إن كنتم صادقين",
+      "cite": [
+        {
+          "en": "Quran 2:111",
+          "ar": "البقرة: 111"
+        },
+        {
+          "en": "Quran 2:170",
+          "ar": "البقرة: 170"
+        }
+      ],
+      "note": "2:111 answers an exclusive claim to Paradise; 2:170 answers those who say they follow what they found their fathers doing. The principle binds the Muslim's own claims as much as others'.",
+      "checked": "lookup.py, quran 2:111 and 2:170"
+    },
+    {
+      "id": "052-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In a dispute with idol worshippers the Prophet is told to put the matter courteously: one of us is rightly guided and one is in clear error.",
+      "quote": "Say: Who provides for you from the heavens and the earth? Say: God. And indeed, either we or you are upon guidance or in clear error.",
+      "quote_ar": "قُلْ مَن يَرْزُقُكُم مِّنَ السَّمَاوَاتِ وَالْأَرْضِ ۖ قُلِ اللَّهُ ۖ وَإِنَّا أَوْ إِيَّاكُمْ لَعَلَىٰ هُدًى أَوْ فِي ضَلَالٍ مُّبِينٍ",
+      "cite": [
+        {
+          "en": "Quran 34:24",
+          "ar": "سبأ: 24"
+        }
+      ],
+      "note": "The verse answers its own opening question ('Say: God') before the courteous 'we or you'. It is a model of tone, not of having no view: see 052-e4."
+    },
+    {
+      "id": "052-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari and Ibn Kathir read 34:24 as a gracious way of saying that only one side can be right, not as doubt: al-Tabari calls it declaring the opponent wrong in the most courteous manner, and Ibn Kathir says the case for God's oneness had already been made.",
+      "quote_ar": "أن ذلك أمر من الله لنبيه بتكذيب من أمره بخطابه بهذا القول بأجمل التكذيب",
+      "cite": [
+        {
+          "en": "al-Tabari, *Jami' al-Bayan*, on 34:24",
+          "ar": "الطبري، *جامع البيان*، تفسير سبأ: 24",
+          "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura34-aya24.html",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 34:24",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير سبأ: 24",
+          "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura34-aya24.html",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Both quote Qatada: the Companions said to the polytheists, we and you are not on one course; one of the two parties is rightly guided. 'Ikrima and Ziyad read it as: we are on guidance and you are in clear error. So the original answer's 'it does not say we are right and you are wrong' is true of the wording only; do not present the verse as suspended judgment.",
+      "checked": "https://quran.ksu.edu.sa/tafseer/tabary/sura34-aya24.html ; https://quran.ksu.edu.sa/tafseer/katheer/sura34-aya24.html"
+    },
+    {
+      "id": "052-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an asks its hearers to step away from the crowd and think, in pairs or alone; Ibn Kathir explains this as standing sincerely for God, without whim or partisanship.",
+      "quote": "I advise you of one thing: that you stand for God, in pairs and individually, and then reflect",
+      "quote_ar": "قُلْ إِنَّمَا أَعِظُكُم بِوَاحِدَةٍ ۖ أَن تَقُومُوا لِلَّهِ مَثْنَىٰ وَفُرَادَىٰ ثُمَّ تَتَفَكَّرُوا",
+      "cite": [
+        {
+          "en": "Quran 34:46",
+          "ar": "سبأ: 46"
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 34:46",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير سبأ: 46",
+          "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura34-aya46.html",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The verse continues: 'There is not in your companion any madness.' The reflection it asks for is first about whether the Prophet was mad, as his opponents said. Using it for comparing worldviews is a fair extension, but say it is one.",
+      "checked": "lookup.py, quran 34:46; https://quran.ksu.edu.sa/tafseer/katheer/sura34-aya46.html"
+    },
+    {
+      "id": "052-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an commands justice even toward a hated people, and even against oneself and one's family.",
+      "quote": "Do not let hatred of a people lead you to injustice. Be just; that is nearer to righteousness",
+      "quote_ar": "وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ۚ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ",
+      "cite": [
+        {
+          "en": "Quran 5:8",
+          "ar": "المائدة: 8"
+        },
+        {
+          "en": "Quran 4:135",
+          "ar": "النساء: 135"
+        }
+      ],
+      "note": "Both verses speak first of testimony and conduct toward people. Applying them to the treatment of ideas one dislikes is an extension. 4:135 also warns against following one's own inclination.",
+      "checked": "lookup.py, quran 5:8 and 4:135"
+    },
+    {
+      "id": "052-e7",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Many wrongs are never put right in this life; a view without an afterlife can condemn them and work for justice, but must accept that many victims will never receive it, while Islam holds that every deed will be requited.",
+      "quote": "Whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it",
+      "quote_ar": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ",
+      "cite": [
+        {
+          "en": "Quran 99:7-8",
+          "ar": "الزلزلة: 7-8"
+        }
+      ],
+      "note": "The question is which account fits better with the widely shared conviction that justice matters. This is a consideration to weigh, not a proof that the judgment exists."
+    },
+    {
+      "id": "052-e8",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Science explains many regularities but assumes that the universe has a stable, mathematical order that minds can grasp; theism accounts for this by a wise Creator, and other views must give their own account or take it as a brute fact.",
+      "cite": [
+        {
+          "en": "Quran 67:3-4",
+          "ar": "الملك: 3-4"
+        }
+      ],
+      "note": "67:3-4 invites the reader to look at the heavens again and again for flaws. It is an invitation to examine, not a statement about mathematics; do not claim the verse foretold science."
+    },
+    {
+      "id": "052-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "One who relies on the Qur'an alone should ask how that view understands the Qur'an's own commands to obey the Messenger, and how practices such as the form of prayer, learned through the Sunnah, are known.",
+      "quote": "whatever the Messenger gives you, take it",
+      "quote_ar": "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ",
+      "cite": [
+        {
+          "en": "Quran 4:59",
+          "ar": "النساء: 59"
+        },
+        {
+          "en": "Quran 4:80",
+          "ar": "النساء: 80"
+        },
+        {
+          "en": "Quran 59:7",
+          "ar": "الحشر: 7"
+        }
+      ],
+      "note": "This question is internal to Muslims; it does not compare Islam with another worldview. 59:7 occurs in a passage about distributing property gained without fighting; it is commonly read more widely, but 4:59 and 4:80 are the plainer support."
+    },
+    {
+      "id": "052-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Leaving a position because of a hard question does not dissolve the question: it, or a harder one, may wait in the new position, so only comparing the answers settles anything.",
+      "cite": [],
+      "note": "Example: someone troubled by suffering under belief in God may find that without God, suffering raises questions about meaning and moral standards that are just as pressing. This does not show that the original question has been answered."
+    },
+    {
+      "id": "052-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Disagreement shows that contradictory answers cannot all be right, not that none is right: people also disagree about history, ethics and unsettled science without concluding there is nothing to find.",
+      "cite": [],
+      "note": "Disagreement is a reason to examine the answers, which is the subject of this page. It does not by itself say which is right."
+    },
+    {
+      "id": "052-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an and the Sunnah expect difference: the messengers brought one core call to worship God alone, communities were given different laws, and people later differed.",
+      "quote": "To each of you We prescribed a law and a method. Had Allāh willed, He would have made you one nation [united in religion], but [He intended] to test you in what He has given you",
+      "quote_ar": "لكل جعلنا منكم شرعة ومنهاجا ولو شاء الله لجعلكم أمة واحدة ولكن ليبلوكم في ما آتاكم",
+      "cite": [
+        {
+          "en": "Quran 5:48",
+          "ar": "المائدة: 48"
+        },
+        {
+          "en": "Quran 21:25",
+          "ar": "الأنبياء: 25"
+        },
+        {
+          "en": "Quran 2:213",
+          "ar": "البقرة: 213"
+        },
+        {
+          "en": "Sahih al-Bukhari 3443",
+          "ar": "صحيح البخاري 3443",
+          "url": "https://sunnah.com/bukhari:3443",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 3443: the prophets are like half-brothers by one father; their mothers differ and their religion is one. This explains difference from inside Islam; it is not independent proof to someone who does not accept the Qur'an.",
+      "checked": "lookup.py, quran 5:48, 21:25, 2:213 and bukhari:3443"
+    },
+    {
+      "id": "052-e13",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "'Everything is relative' is either itself relative, and need not be accepted, or absolute, and so false; and saying that nothing about reality can be known is already a claim about reality.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 43, 103",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 43, 103 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "This defeats only the global forms. A moral relativist, or a modest agnostic who says only that the evidence about God is balanced, escapes it and must be answered with reasons and evidence.",
+      "checked": "page numbers taken from the leads in 'python engine/evidence.py brief 052' (the book was read for the brief; not reopened here)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "052-o1",
+      "objection": "Religions give conflicting answers, and even Islam says earlier communities had different laws, so there is no reason to think any of them, or the question they claim to answer, is real.",
+      "answer": "It is true that religions conflict and that Islam says earlier communities had different laws. Conflict shows they cannot all be right; it does not show none is, or that the question is empty. Difference of law is not contradiction of fact: the Qur'an describes one call to worship God alone with differing laws (5:48, 21:25). That is Islam's own account and does not prove it to an outsider; the rival claims still have to be weighed one by one.",
+      "evidence": [
+        "052-e11",
+        "052-e12",
+        "052-e1"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 149",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 149 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "052-a1"
+      ]
+    },
+    {
+      "id": "052-o2",
+      "objection": "The questions are loaded: justice after death and the order of nature are ones theism answers comfortably. Where are the questions that are hard for it, such as suffering, or why God is not plainer?",
+      "answer": "This is a fair demand. The same method requires Islam to face its own hardest questions: why there is so much suffering, why sincere people disagree, why the evidence is not overwhelming. The three questions are examples, not the whole list. Suffering is treated in its own answers.",
+      "evidence": [
+        "052-e1",
+        "052-e10"
+      ]
+    },
+    {
+      "id": "052-o3",
+      "objection": "Wanting justice does not make it happen. An afterlife that rights every wrong is wishful thinking, and people without one can ground justice perfectly well.",
+      "answer": "Right that a longing is not proof. The point is narrower: the two views differ in what they imply for victims who are never vindicated, and that difference belongs in the comparison. People without belief in an afterlife can and do condemn wrong and pursue justice; whether their account of why it binds is adequate is a further question to argue, not to assume.",
+      "evidence": [
+        "052-e7",
+        "052-e1"
+      ]
+    },
+    {
+      "id": "052-o4",
+      "objection": "'God made it orderly' explains nothing: it just moves the brute fact from the universe to God.",
+      "answer": "Every account takes something as basic. The fair question is what each takes as basic and how much that explains: theism offers a mind as the source of order that minds can grasp; the alternative takes the order itself as given. The consideration does not settle the matter alone and needs the arguments for God's existence.",
+      "evidence": [
+        "052-e8"
+      ]
+    },
+    {
+      "id": "052-o5",
+      "objection": "34:24 is not even-handed: the Qur'an has already decided that the other side is wrong.",
+      "answer": "Correct about its conclusion. Al-Tabari and Ibn Kathir read it as a courteous way of declaring the opponents mistaken, after argument. What it models is manners and a shared test, that one side is wrong and reasons must show which, not the absence of a position. A fair inquirer may hold a view while examining the other's case honestly.",
+      "evidence": [
+        "052-e3",
+        "052-e4",
+        "052-e2"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "052-q1",
+      "text": "34:24 is courteous, not undecided: the classical commentators read it as saying, gently, that the other side is mistaken.",
+      "must_keep": true
+    },
+    {
+      "id": "052-q2",
+      "text": "No worldview has zero difficulties, Islam included; some questions may remain open.",
+      "must_keep": true
+    },
+    {
+      "id": "052-q3",
+      "text": "A view without an afterlife can still condemn harm and seek justice in this life, and many people who hold it do.",
+      "must_keep": true
+    },
+    {
+      "id": "052-q4",
+      "text": "The question about the Sunnah is internal to Muslims and does not compare Islam with other worldviews.",
+      "must_keep": true
+    },
+    {
+      "id": "052-q5",
+      "text": "The questions on justice and intelligibility are considerations to weigh; they do not by themselves establish Islam, and the hard questions for Islam must be put too.",
+      "must_keep": true
+    },
+    {
+      "id": "052-q6",
+      "text": "Changing position does not by itself resolve the issue that prompted the change; this is no argument that no one should ever change.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 94,
+      "why": "why Muslims read the Sunnah"
+    },
+    {
+      "article": 65,
+      "why": "a hard question for theism: suffering if God is good"
+    },
+    {
+      "article": 12,
+      "why": "the arguments for God's existence"
+    },
+    {
+      "article": 33,
+      "why": "having doubts and asking questions"
+    },
+    {
+      "article": 175,
+      "why": "Can there be morality without God?"
+    }
+  ],
+  "further_reading": []
+}

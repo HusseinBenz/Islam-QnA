@@ -1,0 +1,9 @@
+{
+  "id": 100,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2, al-A'zami", "problem": "His tracing of early collections is stated without saying that other historians are more sceptical than he is (100-e12 note). The later sentence on Goldziher and Schacht speaks of chains, not of his findings.", "fix": "Add a short clause in pillar 2 or the response: other historians are more sceptical than al-A'zami about what these early collections show.", "small": true},
+    {"part": "inoculation, third response paragraph", "problem": "'Abd al-Razzaq is not placed in time, so a general reader cannot see why passing through him limits the check back to Hammam.", "fix": "Write 'both pass through 'Abd al-Razzaq (d. 211 AH), a later compiler'.", "small": true}
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "id": 41,
+  "question": "How does Islamic teaching use reason?",
+  "question_ar": "كيف تستخدم النصوص الإسلامية الاستدلال العقلي؟",
+  "opposing_view": {
+    "claim": "Religion is a passive creed of submission: commands to be accepted without thought, which shuts out change and free inquiry.",
+    "fair_concern": "Nobody should be asked to switch off their judgment, and claims that affect a whole life ought to be open to questioning.",
+    "cite": [
+      {
+        "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 55–59",
+        "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 55–59 (الترجمة الإنجليزية)",
+        "url": "",
+        "source": "mahmoud-dialogue"
+      }
+    ],
+    "allegations": [
+      "041-a2"
+    ]
+  },
+  "items": [
+    {
+      "id": "041-e1",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya and Ibn Abi al-'Izz stress that the Qur'an does not only tell people what to believe but gives them the rational proofs for it.",
+      "quote": "It gives them the rational proofs (*al-adilla al-'aqliyya*) for it.",
+      "quote_ar": "بل يذكر أدلته العقلية",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Majmu' al-Fatawa*, 3:184",
+          "ar": "ابن تيمية، *مجموع الفتاوى* 3/184",
+          "url": "",
+          "source": "ibn-taymiyya-majmu"
+        },
+        {
+          "en": "Ibn Abi al-'Izz, *Sharh al-'Aqida al-Tahawiyya*, 1:76",
+          "ar": "ابن أبي العز، *شرح العقيدة الطحاوية* 1/76",
+          "url": "",
+          "source": "ibn-abi-al-izz-tahawiyya"
+        }
+      ]
+    },
+    {
+      "id": "041-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an repeatedly asks its listeners to reason and reflect, and faults those who do not use their understanding.",
+      "quote": "Will you not reason?",
+      "quote_ar": "أَفَلَا تَعْقِلُونَ",
+      "cite": [
+        {
+          "en": "Quran 2:44",
+          "ar": "البقرة: 44"
+        },
+        {
+          "en": "Quran 4:82",
+          "ar": "النساء: 82"
+        },
+        {
+          "en": "Quran 8:22",
+          "ar": "الأنفال: 22"
+        },
+        {
+          "en": "Quran 22:46",
+          "ar": "الحج: 46"
+        }
+      ],
+      "note": "4:82 is the verse asking 'Do they not reflect upon the Qur'an?' and it offers a test: were it from other than God, much contradiction would be found in it.",
+      "checked": "lookup.py, quran 2:44, 4:82, 8:22, 22:46"
+    },
+    {
+      "id": "041-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an argues from what its listeners already accept: the One who created the heavens and earth, or gave life the first time, is able to give life to the dead.",
+      "quote": "Do they not see that God, who created the heavens and the earth and did not tire in creating them, is able to give life to the dead?",
+      "quote_ar": "أَوَلَمْ يَرَوْا أَنَّ اللَّهَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَلَمْ يَعْيَ بِخَلْقِهِنَّ بِقَادِرٍ عَلَىٰ أَن يُحْيِيَ الْمَوْتَىٰ",
+      "cite": [
+        {
+          "en": "Quran 46:33",
+          "ar": "الأحقاف: 33"
+        },
+        {
+          "en": "Quran 36:79",
+          "ar": "يس: 79"
+        }
+      ],
+      "note": "36:79 in the original's words: 'Say: He will give them life who produced them the first time'. The argument presupposes a Creator, which the Prophet's audience accepted."
+    },
+    {
+      "id": "041-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an sets out the options: humans came from nothing, or made themselves, or something else made them; the first two collapse, leaving the third.",
+      "quote": "Or were they created by nothing, or were they the creators of themselves?",
+      "quote_ar": "أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ",
+      "cite": [
+        {
+          "en": "Quran 52:35–36",
+          "ar": "الطور: 35–36"
+        }
+      ]
+    },
+    {
+      "id": "041-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an shows where a rival view leads: several independent ultimate powers would mean competing wills, while an ordered universe points to one will.",
+      "quote": "Had there been within them gods besides God, they would both have been ruined",
+      "quote_ar": "لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا",
+      "cite": [
+        {
+          "en": "Quran 21:22",
+          "ar": "الأنبياء: 22"
+        },
+        {
+          "en": "Quran 23:91",
+          "ar": "المؤمنون: 91"
+        }
+      ],
+      "note": "23:91 adds that each god would take what it created and some would seek to overcome others. A critic may ask why several gods could not simply agree; theologians give a fuller argument from mutual hindrance, which this answer does not set out.",
+      "checked": "lookup.py, quran 21:22 and 23:91"
+    },
+    {
+      "id": "041-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an argues through dialogue: Abraham reasons from the setting of star, moon and sun that what disappears cannot be Lord of all, and moves his argument with a king to ground the king cannot claim.",
+      "quote": "God brings up the sun from the east, so bring it up from the west",
+      "quote_ar": "فَإِنَّ اللَّهَ يَأْتِي بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ",
+      "cite": [
+        {
+          "en": "Quran 6:76–79",
+          "ar": "الأنعام: 76–79"
+        },
+        {
+          "en": "Quran 2:258",
+          "ar": "البقرة: 258"
+        }
+      ]
+    },
+    {
+      "id": "041-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet let people reason from their own experience: he led a man troubled by his child's darker colour to the answer by asking about the colours of his camels, and he taught by putting questions.",
+      "quote": "Perhaps this son of yours also has such a strain,",
+      "quote_ar": "وهذا عسى أن يكون نزعه عرق",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6847",
+          "ar": "صحيح البخاري 6847",
+          "url": "https://sunnah.com/bukhari:6847",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1500",
+          "ar": "صحيح مسلم 1500",
+          "url": "https://sunnah.com/muslim:1500a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 61",
+          "ar": "صحيح البخاري 61",
+          "url": "https://sunnah.com/bukhari:61",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2581",
+          "ar": "صحيح مسلم 2581",
+          "url": "https://sunnah.com/muslim:2581",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "6847 and 1500 are the camel hadith. 61 asks which tree resembles a believer (the palm). 2581 asks 'Do you know who the bankrupt one is?' and reframes success: the truly bankrupt come with prayer and fasting but also with wrongs done to others, and pay with their good deeds."
+    },
+    {
+      "id": "041-e8",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A conclusion can be rational without direct sight if it best explains what we observe, as physicists infer subatomic particles from tracks and signals in detectors.",
+      "quote": "A conclusion can be rational without direct sight, if it is the best explanation of what we do observe.",
+      "quote_ar": "قد تكون النتيجة عقلية دون مشاهدة مباشرة، إذا كانت أفضل تفسير لما نشاهده.",
+      "cite": [
+        {
+          "en": "CERN, How a detector works",
+          "ar": "سيرن، كيف يعمل جهاز الرصد",
+          "url": "https://home.cern/science/experiments/how-detector-works/"
+        }
+      ],
+      "note": "The original grants that the kind of evidence in physics differs from that in theology; only the principle of inference is shared."
+    },
+    {
+      "id": "041-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A view can be tested by asking whether it is consistent and what follows from it; for example, what denying any afterlife implies for the many wrongs never put right in this life.",
+      "cite": [
+        {
+          "en": "Quran 45:21–22",
+          "ar": "الجاثية: 21–22"
+        }
+      ],
+      "note": "Other example from the original: someone who says hadith are never evidence but quotes one when it supports them. The original adds that a secular person can still oppose injustice; the Qur'an's point is that ultimate justice requires accountability beyond death. 45:21 rejects the idea that evildoers will be treated like those who believe and do good, in life and in death. 45:22 says God created the heavens and earth in truth and so that every soul may be repaid for what it earned, without being wronged. So the passage argues from a world created by a just God; on its own, the fact that wrongs go unpunished does not show there is an afterlife.",
+      "checked": "lookup.py, quran 45:21 and 45:22"
+    },
+    {
+      "id": "041-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Reason is given a large role (God's existence, the possibility of revelation, the evidence for Muhammad's prophethood) but has limits: details of the unseen come through reliable revelation, and Ibn Taymiyya argued that sound reason and authentic revelation do not truly conflict.",
+      "quote": "details of the unseen, such as what happens after death or the names and attributes of God, are known through reliable revelation.",
+      "quote_ar": "أما تفاصيل الغيب، كأحوال ما بعد الموت وأسماء الله وصفاته، فتُعرف بالوحي الثابت.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*",
+          "ar": "ابن تيمية، *درء تعارض العقل والنقل*",
+          "url": "",
+          "source": "ibn-taymiyya-dar"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 191–192",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 191–192 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "The classical distinction: reason may reject what is contradictory, but not what it merely has no access to, such as the details of paradise and hell.",
+      "checked": "original answer; engine brief for 041, lead with page citation (Surur)"
+    },
+    {
+      "id": "041-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an rebukes following inherited belief without understanding, asks claimants to produce proof, invites people to stand in pairs or alone and think, and forbids pursuing what one has no knowledge of.",
+      "quote": "Produce your proof, if you should be truthful.",
+      "quote_ar": "هَاتُوا بُرْهَانَكُمْ إِن كُنتُمْ صَادِقِينَ",
+      "cite": [
+        {
+          "en": "Quran 2:170",
+          "ar": "البقرة: 170"
+        },
+        {
+          "en": "Quran 5:104",
+          "ar": "المائدة: 104"
+        },
+        {
+          "en": "Quran 2:111",
+          "ar": "البقرة: 111"
+        },
+        {
+          "en": "Quran 27:64",
+          "ar": "النمل: 64"
+        },
+        {
+          "en": "Quran 34:46",
+          "ar": "سبأ: 46"
+        },
+        {
+          "en": "Quran 17:36",
+          "ar": "الإسراء: 36"
+        }
+      ],
+      "note": "The quoted words are from 2:111 and 27:64. 2:170 and 5:104 answer those who say they follow what they found their fathers doing. 34:46 asks its hearers to consider the Prophet's case 'in pairs and individually, and then give thought'.",
+      "checked": "lookup.py, quran 2:170, 5:104, 2:111, 27:64, 34:46, 17:36"
+    },
+    {
+      "id": "041-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that a judge who strives to reach the right ruling and is right has two rewards, and if he strives and errs still has one.",
+      "quote": "When a judge gives a decision, having tried his best to decide correctly and is right, there are two rewards for him; and if he gave a judgment after having tried his best (to arrive at a correct decision) but erred, there is one reward for him",
+      "quote_ar": "إذا حكم الحاكم فاجتهد ثم أصاب فله أجران، وإذا حكم فاجتهد ثم أخطأ فله أجر",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7352",
+          "ar": "صحيح البخاري 7352",
+          "url": "https://sunnah.com/bukhari:7352",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1716",
+          "ar": "صحيح مسلم 1716",
+          "url": "https://sunnah.com/muslim:1716a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "About a qualified judge's effort (ijtihad). It shows that independent effort and honest error have a place in Islamic law, not that every opinion on every matter is rewarded.",
+      "checked": "lookup.py, bukhari:7352 and muslim:1716"
+    },
+    {
+      "id": "041-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Sunni creed holds that nothing is like God and that He has no need of the Throne: He carries the Throne and its bearers by His power, and being above something does not mean being held up by it.",
+      "quote_ar": "وهو مستغن عن العرش وما دونه",
+      "cite": [
+        {
+          "en": "Ibn Abi al-'Izz, *Sharh al-'Aqida al-Tahawiyya*, on 'He has no need of the Throne'",
+          "ar": "ابن أبي العز، *شرح العقيدة الطحاوية*، عند قوله: وهو مستغن عن العرش وما دونه",
+          "url": "https://ar.wikisource.org/wiki/%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9_%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9/%D9%82%D9%88%D9%84%D9%87:(%D9%88%D9%87%D9%88_%D9%85%D8%B3%D8%AA%D8%BA%D9%86_%D8%B9%D9%86_%D8%A7%D9%84%D8%B9%D8%B1%D8%B4_%D9%88%D9%85%D8%A7_%D8%AF%D9%88%D9%86%D9%87)",
+          "source": "ibn-abi-al-izz-tahawiyya"
+        },
+        {
+          "en": "Quran 42:11",
+          "ar": "الشورى: 11"
+        },
+        {
+          "en": "Quran 2:255",
+          "ar": "البقرة: 255"
+        }
+      ],
+      "note": "The Arabic words are al-Tahawi's creed; the explanation is Ibn Abi al-'Izz's. 42:11: 'There is nothing like unto Him, and He is the Hearing, the Seeing.' 2:255 says preserving the heavens and earth does not tire Him.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9_%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9/%D9%82%D9%88%D9%84%D9%87:(%D9%88%D9%87%D9%88_%D9%85%D8%B3%D8%AA%D8%BA%D9%86_%D8%B9%D9%86_%D8%A7%D9%84%D8%B9%D8%B1%D8%B4_%D9%88%D9%85%D8%A7_%D8%AF%D9%88%D9%86%D9%87) ; lookup.py, quran 42:11 and 2:255"
+    },
+    {
+      "id": "041-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Muslim scholars have differed on how to understand the Chair and the Throne: early reports read the Chair as God's knowledge, as the place of the two feet, or as the Throne itself; Ibn Kathir describes the way of the early Muslims as accepting the words on God's rising above the Throne without likening God to creation or denying them.",
+      "quote": "without discussing its true essence, equating it (with the attributes of the creation), or altering or denying it",
+      "cite": [
+        {
+          "en": "al-Tabari, *Jami' al-Bayan*, commentary on Quran 2:255",
+          "ar": "الطبري، *جامع البيان*، تفسير البقرة: 255",
+          "url": "https://quran.com/2:255/tafsirs/ar-tafsir-al-tabari"
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on Quran 7:54",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير الأعراف: 54",
+          "url": "https://quran.com/7:54/tafsirs/en-tafisr-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The knowledge reading is reported from Ibn Abbas through Sa'id ibn Jubayr; al-Tabari says the Qur'an's apparent wording supports it, though he also gives weight to a report from the Prophet. Ibn Abi al-'Izz holds that what is preserved from Ibn Abbas is 'the place of the two feet' and rejects the knowledge reading. Other theologians, al-Razi among them, hold that where decisive reason rules out the apparent sense, a text is reinterpreted or its meaning left to God (Ibn Taymiyya, Dar', opening of vol. 1, reports and rejects this rule). The quoted English is from the translation of Ibn Kathir on quran.com, speaking of God's rising above the Throne (istiwa').",
+      "checked": "https://quran.com/2:255/tafsirs/ar-tafsir-al-tabari ; https://quran.com/7:54/tafsirs/en-tafisr-ibn-kathir ; https://ar.wikisource.org/wiki/%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9_%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9/%D9%88%D9%82%D9%88%D9%84%D9%87_:_(_%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%B4_%D9%88%D8%A7%D9%84%D9%83%D8%B1%D8%B3%D9%8A_%D8%AD%D9%82_)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "041-o1",
+      "objection": "Religion is rigid and petrified: it asks for passive submission and leaves no room for change or free thought.",
+      "answer": "Islam does ask for submission to God, and some matters of creed and law are treated as settled. But the Qur'an does not ask for that submission blindly: it argues, invites listeners to test its claims, faults those who only copy their forefathers and demands proof from claimants. Within the law, a qualified judge's honest effort is rewarded even when he errs. That believers can still be rigid in practice is a fair complaint; it is not what these texts ask.",
+      "evidence": [
+        "041-e1",
+        "041-e2",
+        "041-e11",
+        "041-e12"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 55–59",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 55–59 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "041-a2"
+      ]
+    },
+    {
+      "id": "041-o2",
+      "objection": "A God with a Chair that extends over the heavens and earth and a Throne carried by eight is pictured in crude physical terms that a reasoning person cannot make sense of.",
+      "answer": "The texts do say this (2:255, 69:17). They also say nothing is like God and that He does not tire, and Sunni creed holds He has no need of the Throne, so it does not hold Him up as a chair holds a man. How to understand the words is debated: some affirm them without likening or asking how, some early and later scholars interpret them, for instance the Chair as God's knowledge. Reason can reject a contradiction; it cannot by itself describe the unseen.",
+      "evidence": [
+        "041-e13",
+        "041-e14",
+        "041-e10"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 129",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 129 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "041-a1"
+      ]
+    },
+    {
+      "id": "041-o3",
+      "objection": "The Qur'an's arguments only work for people who already believe what it assumes, so it is persuasion inside a faith and not reasoning.",
+      "answer": "Some arguments do start from shared belief, as the appeal to the first creation assumes a Creator. Others do not: the question whether humans came from nothing, made themselves or were made by another, and the test of whether a view is consistent with its own consequences, can be weighed by anyone.",
+      "evidence": [
+        "041-e3",
+        "041-e4",
+        "041-e9"
+      ]
+    },
+    {
+      "id": "041-o4",
+      "objection": "When reason is told to stop at revelation, it is no longer free: the hard questions are simply declared off limits.",
+      "answer": "Reason is not asked to accept contradictions. In this account it first examines whether God exists and whether the revelation is trustworthy, and only then accepts from it details it has no way to observe. A critic may dispute that first step, and that is where the argument has to be had.",
+      "evidence": [
+        "041-e10",
+        "041-e8"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "041-q1",
+      "text": "Reason has limits: details of the unseen, such as what happens after death or God's names and attributes, are known through reliable revelation and not worked out by reason.",
+      "must_keep": true
+    },
+    {
+      "id": "041-q2",
+      "text": "The kind of evidence in physics differs from the kind in theology; only the principle of inferring the best explanation is shared.",
+      "must_keep": true
+    },
+    {
+      "id": "041-q3",
+      "text": "A secular person can still oppose injustice; the Qur'an's point is that ultimate justice requires accountability beyond death.",
+      "must_keep": true
+    },
+    {
+      "id": "041-q4",
+      "text": "Islam does ask for submission to God and treats some matters as settled; the claim is that this rests on reasons, not that every question stays open, nor that every Muslim argues well.",
+      "must_keep": true
+    },
+    {
+      "id": "041-q5",
+      "text": "The Throne and Chair are spoken of in concrete language, and Muslim scholars have long differed on how to understand it.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 12,
+      "why": "how we know God exists"
+    },
+    {
+      "article": 120,
+      "why": "does reason have to give way to revelation?"
+    },
+    {
+      "article": 173,
+      "why": "Can I believe in God without following a religion?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Sa'ud al-'Arifi, *Al-Adilla al-'Aqliyya al-Naqliyya 'ala Usul al-I'tiqad*",
+      "ar": "سعود العريفي، *الأدلة العقلية النقلية على أصول الاعتقاد*",
+      "url": ""
+    },
+    {
+      "en": "Zahir al-Alma'i, *Manahij al-Jadal fi al-Qur'an*",
+      "ar": "زاهر الألمعي، *مناهج الجدل في القرآن*",
+      "url": ""
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 66,
+  "question": "Why do some prayers seem to go unanswered?",
+  "question_ar": "لماذا يبدو أن بعض الدعاء لا يُستجاب؟",
+  "opposing_view": {
+    "claim": "People pray sincerely, for good things and for a long time, and receive nothing, so the promise 'Call upon Me, I will respond to you' is either untrue or worded so that nothing could ever count against it.",
+    "fair_concern": "Someone who has begged for something good and been met with silence deserves an honest account, not to be told that it was their own fault.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "066-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God promises to respond to those who call on Him.",
+      "quote": "Your Lord has said: Call upon Me, I will respond to you.",
+      "quote_ar": "وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ",
+      "cite": [{"en": "Quran 40:60", "ar": "غافر: 60", "url": "", "source": ""}]
+    },
+    {
+      "id": "066-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God says He is near and answers the caller when he calls.",
+      "quote": "When My servants ask you about Me, I am near. I respond to the call of the caller when he calls upon Me.",
+      "quote_ar": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ",
+      "cite": [{"en": "Quran 2:186", "ar": "البقرة: 186", "url": "", "source": ""}]
+    },
+    {
+      "id": "066-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that a sincere, blameless prayer receives one of three things: what was asked, a reward stored for the Hereafter, or the turning away of an equal harm.",
+      "quote": "There is no Muslim who calls upon God with a prayer that contains no sin and no cutting of family ties, except that God gives him one of three things: either He hastens his request for him, or He stores it for him in the Hereafter, or He turns away from him an equal evil.",
+      "quote_ar": "ما من مسلم يدعو بدعوة ليس فيها إثم ولا قطيعة رحم إلا أعطاه الله بها إحدى ثلاث: إما أن تعجل له دعوته، وإما أن يدخرها له في الآخرة، وإما أن يصرف عنه من السوء مثلها",
+      "cite": [
+        {"en": "Musnad Ahmad 11133", "ar": "مسند أحمد 11133", "url": "", "source": "ahmad-musnad"},
+        {"en": "Jami' al-Tirmidhi 3573", "ar": "جامع الترمذي 3573", "url": "https://sunnah.com/tirmidhi:3573", "source": "tirmidhi-jami"}
+      ],
+      "note": "The original's text goes on: the Companions said, 'Then we will pray much.' He said, 'God is more [generous].' The Tirmidhi report, from 'Ubada ibn al-Samit, is graded hasan sahih; its wording has two of the three (granting it, or turning away a like harm) and not the stored reward.",
+      "checked": "lookup.py, tirmidhi:3573 (Musnad Ahmad 11133 taken from the original)"
+    },
+    {
+      "id": "066-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "People do not always know what is good for them, so not receiving what one wants is not by itself harm.",
+      "quote": "Perhaps you dislike something while it is good for you, and perhaps you love something while it is bad for you",
+      "quote_ar": "وَعَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ ۖ وَعَسَىٰ أَن تُحِبُّوا شَيْئًا وَهُوَ شَرٌّ لَّكُمْ",
+      "cite": [{"en": "Quran 2:216", "ar": "البقرة: 216", "url": "", "source": ""}],
+      "note": "The verse is about the duty of fighting; the sentence quoted states a general principle, but it was not said about prayer."
+    },
+    {
+      "id": "066-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet warned that giving up out of haste stands in the way of an answer.",
+      "quote": "The prayer of any one of you is answered so long as he is not hasty, saying: 'I prayed, and I was not answered.'",
+      "quote_ar": "يُستجاب لأحدكم ما لم يعجل، يقول: دعوت فلم يُستجب لي",
+      "cite": [{"en": "Sahih al-Bukhari 6340", "ar": "صحيح البخاري 6340", "url": "https://sunnah.com/bukhari:6340", "source": "bukhari-sahih"}]
+    },
+    {
+      "id": "066-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Being hasty means saying one has prayed again and again without result, and then abandoning prayer.",
+      "quote": "I prayed and prayed and did not see it answered",
+      "quote_ar": "قد دعوت وقد دعوت فلم أر يستجيب لي، فيستحسر عند ذلك ويدع الدعاء",
+      "cite": [{"en": "Sahih Muslim 2735", "ar": "صحيح مسلم 2735", "url": "https://sunnah.com/muslim:2735a", "source": "muslim-sahih"}]
+    },
+    {
+      "id": "066-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim compares prayer to a weapon: its effect depends on the weapon, the strength of the arm that wields it and the absence of obstacles. He lists sincerity, presence of heart, humility, persistence, praise of God and blessings on the Prophet, blessed times, and avoiding what blocks an answer.",
+      "cite": [{"en": "Ibn al-Qayyim, *Al-Da' wa-l-Dawa'*, p. 26", "ar": "ابن القيم، *الداء والدواء*، ص 26", "url": "", "source": "ibn-qayyim-dawa"}]
+    },
+    {
+      "id": "066-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Unlawful income is named as an obstacle: a dusty traveller raises his hands crying 'O Lord', but his food, drink and clothing are unlawful.",
+      "quote": "So how can he be answered?",
+      "quote_ar": "فأنى يستجاب لذلك؟",
+      "cite": [{"en": "Sahih Muslim 1015", "ar": "صحيح مسلم 1015", "url": "https://sunnah.com/muslim:1015", "source": "muslim-sahih"}]
+    },
+    {
+      "id": "066-e9",
+      "kind": "hadith",
+      "strength": "background",
+      "claim": "Prayer and practical effort go together: the Prophet told a man to tie his camel and then trust in God.",
+      "quote": "tie your camel",
+      "quote_ar": "اعقلها وتوكل",
+      "cite": [{"en": "Jami' al-Tirmidhi 2517", "ar": "جامع الترمذي 2517", "url": "https://sunnah.com/tirmidhi:2517", "source": "tirmidhi-jami"}],
+      "note": "The chain is disputed: al-Tirmidhi calls it gharib and records that Yahya al-Qattan considered it rejected (munkar), while al-Albani and others grade it hasan. Usable as advice, not as a pillar.",
+      "checked": "lookup.py, tirmidhi:2517"
+    },
+    {
+      "id": "066-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Prophets prayed through long hardship: Zechariah asked for a child when old and grey, saying he had never been disappointed in calling on God, and Jacob, after long loss, took his grief to God alone and did not give up hope.",
+      "quote": "never have I been in my supplication to You, my Lord, unhappy [i.e., disappointed].",
+      "quote_ar": "وَلَمْ أَكُن بِدُعَائِكَ رَبِّ شَقِيًّا",
+      "cite": [
+        {"en": "Quran 19:4", "ar": "مريم: 4", "url": "", "source": ""},
+        {"en": "Quran 12:83-86", "ar": "يوسف: 83-86", "url": "", "source": ""}
+      ],
+      "note": "The original says 'Prophets themselves waited years for what they prayed for' without a citation. These verses show a prayer in old age and a long sorrow; they do not give a number of years for how long either had been asking.",
+      "checked": "lookup.py, quran 19:4, 12:83, 12:86"
+    },
+    {
+      "id": "066-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Asking in trust differs from setting God a test with a deadline: the first is worship, the second treats God as a device to be checked, and a single person's answered or unanswered prayer does not by itself settle whether God exists.",
+      "quote": "If You're real, make this happen by Friday.",
+      "quote_ar": "إن كنت موجودًا فاجعل هذا يحدث قبل الجمعة",
+      "cite": [],
+      "note": "Whether God exists rests on broader evidence (see answer 58)."
+    },
+    {
+      "id": "066-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an presents God's knowledge as reaching the smallest things: not a leaf falls without His knowing it, and not an atom's weight escapes Him.",
+      "quote": "Not a leaf falls but that He knows it.",
+      "quote_ar": "وَمَا تَسْقُطُ مِن وَرَقَةٍ إِلَّا يَعْلَمُهَا",
+      "cite": [
+        {"en": "Quran 6:59", "ar": "الأنعام: 59", "url": "", "source": ""},
+        {"en": "Quran 10:61", "ar": "يونس: 61", "url": "", "source": ""},
+        {"en": "Quran 67:14", "ar": "الملك: 14", "url": "", "source": ""}
+      ],
+      "note": "67:14 asks: does He who created not know, while He is the Subtle, the Aware?",
+      "checked": "lookup.py, quran 6:59, 10:61, 67:14"
+    },
+    {
+      "id": "066-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Upholding the heavens and the earth does not tire God, and neither drowsiness nor sleep overtakes Him, so attention to a small thing takes nothing away from a great one.",
+      "quote": "Neither drowsiness overtakes Him nor sleep.",
+      "quote_ar": "لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ",
+      "cite": [{"en": "Quran 2:255", "ar": "البقرة: 255", "url": "", "source": ""}],
+      "note": "The closing inference ('takes nothing away') is the writer's reasoning from the verse, not its wording.",
+      "checked": "lookup.py, quran 2:255"
+    },
+    {
+      "id": "066-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In a hadith qudsi God says that if all humans and jinn asked at once and He gave each what he asked, it would take from what He has no more than a needle takes from the sea, and He invites them to ask even for food and clothing.",
+      "quote_ar": "يَا عِبَادِي كُلُّكُمْ جَائِعٌ إِلاَّ مَنْ أَطْعَمْتُهُ فَاسْتَطْعِمُونِي أُطْعِمْكُمْ",
+      "cite": [{"en": "Sahih Muslim 2577", "ar": "صحيح مسلم 2577", "url": "https://sunnah.com/muslim:2577", "source": "muslim-sahih"}],
+      "note": "The Arabic quote is the line about asking for food: 'all of you are hungry except those I have fed, so ask Me for food and I will feed you'.",
+      "checked": "lookup.py, muslim:2577"
+    },
+    {
+      "id": "066-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an ties the removal of what people pray about to God's will.",
+      "quote": "and He would remove that for which you invoked Him if He willed",
+      "quote_ar": "فَيَكْشِفُ مَا تَدْعُونَ إِلَيْهِ إِن شَاءَ",
+      "cite": [{"en": "Quran 6:41", "ar": "الأنعام: 41", "url": "", "source": ""}],
+      "note": "So the promise of a response in 40:60 is not a promise that every request is granted as worded. The verse addresses idolaters who turn to God alone in a crisis.",
+      "checked": "lookup.py, quran 6:41"
+    }
+  ],
+  "objections": [
+    {
+      "id": "066-o1",
+      "objection": "'One of three things' covers every possible outcome: getting it, not getting it now, or not getting it at all. A promise that nothing could count against says nothing.",
+      "answer": "It is true that no unanswered request can, on this teaching, disprove the promise, and the teaching should not be offered as proof that prayer works. It is an account of how a believer understands silence, resting on trust in the God who made the promise; whether that God exists is argued from other evidence. The promise is to respond, and the Qur'an does not say each request is granted as worded.",
+      "evidence": ["066-e3", "066-e11", "066-e15", "066-e4"]
+    },
+    {
+      "id": "066-o2",
+      "objection": "The list of conditions and obstacles is an escape: when a prayer fails, the person can always be blamed for weak faith, haste or unlawful money.",
+      "answer": "The sources do name obstacles, chiefly unlawful income and giving up. They are calls to examine oneself, not verdicts: a delay says very little about its reason and nothing certain about the person, and prophets themselves prayed through long hardship. A sincere prayer that meets the conditions may still not be granted as asked.",
+      "evidence": ["066-e8", "066-e6", "066-e7", "066-e10", "066-e3"]
+    },
+    {
+      "id": "066-o3",
+      "objection": "A God who manages every falling leaf, stumbling foot, fly in a dish and dead telephone is busy with trivia, which is an implausible and unworthy idea of God; small personal requests are beneath Him.",
+      "answer": "The Qur'an does say that not a leaf falls without His knowing. The charge of triviality assumes an attention that is limited, so that small things crowd out great ones, or a dignity that is lowered by noticing them. Upholding the heavens and earth does not tire Him, giving every asker what he asks takes nothing noticeable from what He has, and the One who created a thing knows it. Not knowing small things would be the lack; knowing them is part of knowing everything.",
+      "evidence": ["066-e12", "066-e13", "066-e14"],
+      "cite": [{"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 9", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 9 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}],
+      "allegations": ["066-a1"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "066-q1", "text": "A person can pray sincerely, for something good, for a long time, and still not receive it; sometimes they never do. That experience is real, and others are still waiting.", "must_keep": true},
+    {"id": "066-q2", "text": "A delay tells us very little about its reason, and nothing certain about the spiritual state of the person praying. The conditions of prayer are a call to self-reflection, not a verdict on anyone.", "must_keep": true},
+    {"id": "066-q3", "text": "Personal experience of answered or unanswered prayer does not by itself settle whether God exists.", "must_keep": true},
+    {"id": "066-q4", "text": "Prayer does not replace effort or help: change what can be changed, seek practical help and speak to someone, since waiting is easier in company.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 65, "why": "life includes hardship, loss and waiting"},
+    {"article": 58, "why": "the broader evidence for whether God exists"}
+  ],
+  "further_reading": [
+    {"en": "Ibn al-Qayyim, *Al-Da' wa-l-Dawa'*", "ar": "ابن القيم، *الداء والدواء*", "url": "", "source": "ibn-qayyim-dawa"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": 128,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier, last sentence", "problem": "'None of these cases' now follows the concessions and the Sura 66 reports, so a reader can take 'these cases' to mean those rather than the rebukes and refusals that 128-q6 refers to. The summary does state the point clearly.", "fix": "Write 'And the rebukes, refusals and delay described above count against a self-serving author but do not by themselves prove that the Qur'an is from God.'", "small": true},
+    {"part": "more, 128-o5", "problem": "'When Umar later remarked on Sawda again, a revelation let the women go out' does not say why this matters. The point in 128-e11 is that it went against what Umar wanted.", "fix": "Write 'When Umar later remarked on Sawda again, a revelation let the women go out despite his remark'.", "small": true},
+    {"part": "pillar 3, eclipse paragraph", "problem": "Under 'A month with no verse', the eclipse report is the Prophet's own saying, not a revelation, and the paragraph does not say what it shows.", "fix": "Add one sentence: 'This was his own word, not a verse, and it turned down a sign that would have raised his standing.'", "small": true},
+    {"part": "more, 128-o3", "problem": "The claim drops the critic's point that booty was placed at the disposal of God and the Messenger (Quran 8:1).", "fix": "Add 'booty was placed at God's and the Messenger's disposal' to the claim.", "small": true},
+    {"part": "inoculation, response paragraph 1", "problem": "'The favours are not imaginary' and 'The wives and the authority are real' say the same thing twice.", "fix": "Merge into one sentence: 'Such calculation is possible in theory, and the wives and the authority are real.'", "small": true}
+  ]
+}

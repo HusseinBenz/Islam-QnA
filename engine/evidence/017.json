@@ -1,0 +1,484 @@
+{
+  "id": 17,
+  "question": "Has the Quran been changed over time?",
+  "question_ar": "هل تغيّر القرآن عبر الزمن؟",
+  "opposing_view": {
+    "claim": "The Qur'an Muslims read is not simply what Muhammad recited: Muslim books themselves record passages that are missing from it and rival copies that a caliph burned, and some modern historians think the text was shaped long after him.",
+    "fair_concern": "A claim about history should be tested by the evidence, including the awkward reports in one's own books, and not accepted only because it is cherished.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 30–31",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 30–31",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "017-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Qur'an was kept by memory and by writing together in the Prophet's lifetime: it was reviewed with Gabriel every year, twice in the final year, and the Prophet called Zayd to write down what was revealed.",
+      "quote": "Many Companions memorised all of it during the Prophet's lifetime, and the Prophet himself reviewed it with the angel Gabriel every year, and twice in his final year",
+      "quote_ar": "كَانَ يَعْرِضُ عَلَى النَّبِيِّ صلى الله عليه وسلم الْقُرْآنَ كُلَّ عَامٍ مَرَّةً، فَعَرَضَ عَلَيْهِ مَرَّتَيْنِ فِي الْعَامِ الَّذِي قُبِضَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4998",
+          "ar": "صحيح البخاري 4998",
+          "url": "https://sunnah.com/bukhari:4998",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4990",
+          "ar": "صحيح البخاري 4990",
+          "url": "https://sunnah.com/bukhari:4990",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "4990: when 4:95 was revealed the Prophet said 'Call Zaid for me and let him bring the board, the inkpot and the scapula bone', and dictated it. The original says he also told the scribes where each passage belonged; it gives no source for that. Its 'many Companions memorised all of it' is not proved by these two reports: Bukhari 5003 and 5004 have Anas naming only four who had 'collected' the Qur'an in the Prophet's time, and the two lists differ. Do not put a number on the memorisers.",
+      "checked": "lookup.py, bukhari:4998, bukhari:4990, bukhari:5003, bukhari:5004"
+    },
+    {
+      "id": "017-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "After many reciters died at Yamama, Abu Bakr, urged by Umar, had Zayd ibn Thabit, one of the Prophet's scribes, gather the Qur'an into one collection from written materials and from people's memories.",
+      "quote_ar": "فَتَتَبَّعْتُ الْقُرْآنَ أَجْمَعُهُ مِنَ الْعُسُبِ وَاللِّخَافِ وَصُدُورِ الرِّجَالِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4986",
+          "ar": "صحيح البخاري 4986",
+          "url": "https://sunnah.com/bukhari:4986",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The report also says Zayd found the end of Sura 9 written with only one man, Abu Khuzaima. The original says Zayd accepted a written passage only with witnesses; that condition is not in 4986, so do not cite 4986 for it. The same report shows the fear that 'a large part of the Qur'an may be lost' if more reciters died, which is why it was collected.",
+      "checked": "lookup.py, bukhari:4986"
+    },
+    {
+      "id": "017-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "About 650, Uthman had a committee copy Abu Bakr's collection, sent the copies to the provinces, and ordered all other Qur'anic writings burnt, in order to end disputes over recitation.",
+      "quote_ar": "وَأَمَرَ بِمَا سِوَاهُ مِنَ الْقُرْآنِ فِي كُلِّ صَحِيفَةٍ أَوْ مُصْحَفٍ أَنْ يُحْرَقَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4987",
+          "ar": "صحيح البخاري 4987",
+          "url": "https://sunnah.com/bukhari:4987",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The original omits the burning. It is in the same report it cites, so the answer should say it openly.",
+      "checked": "lookup.py, bukhari:4987"
+    },
+    {
+      "id": "017-e4",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Ali is reported to have defended Uthman's treatment of the copies as done with the agreement of the Companions present.",
+      "cite": [
+        {
+          "en": "Ibn Abi Dawud, *al-Masahif* (report of Suwayd ibn Ghafala); al-Qastallani, *Irshad al-Sari*, 7:449",
+          "ar": "ابن أبي داود، *المصاحف* (رواية سويد بن غفلة)؛ القسطلاني، *إرشاد الساري*، 7/449",
+          "url": ""
+        }
+      ],
+      "note": "al-Qastallani is reported to grade its chain sound. Seen only in a search summary of the dorar.net entry, not on the page itself, so use it as context and do not quote it.",
+      "checked": "web search summary of https://dorar.net/h/2DqANkxt/osoul"
+    },
+    {
+      "id": "017-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Early Qur'an manuscripts survive in several cities; leaves at Birmingham were radiocarbon dated to between 568 and 645 CE, and their text matches the Qur'an read today.",
+      "quote": "In 2015 the University of Birmingham announced that leaves in its collection had been radiocarbon dated to between 568 and 645 CE, which is within or very close to the Prophet's lifetime. Their text matches the Quran read today.",
+      "quote_ar": "وفي سنة 2015 أعلنت جامعة برمنغهام أن رقوقًا في مكتبتها أُرّخت بالكربون المشع بين سنتي 568 و645م، أي في حياة النبي ﷺ أو قريبًا جدًّا منها. ونصها يطابق القرآن المتلو اليوم.",
+      "cite": [
+        {
+          "en": "University of Birmingham announcement (2015) on its Qur'an leaves",
+          "ar": "إعلان جامعة برمنغهام (2015) عن رقوق المصحف لديها",
+          "url": ""
+        },
+        {
+          "en": "M. Mustafa al-A'zami, *The History of the Qur'anic Text*",
+          "ar": "محمد مصطفى الأعظمي، *تاريخ النص القرآني*",
+          "url": "",
+          "source": "azami-history"
+        }
+      ],
+      "note": "The leaves hold only a small part of the Qur'an. Radiocarbon dates the parchment, not the ink. The original's broader line, 'The oldest manuscripts match what Muslims recite today', is too strong: see the Sana'a palimpsest (017-e15)."
+    },
+    {
+      "id": "017-e6",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Today very many people, including children, know the whole Qur'an by heart, many reciters hold certificates naming their chain of teachers back to the Prophet, and reciters from distant countries recite the same words.",
+      "quote": "A reciter in Indonesia and a reciter in Morocco, who have never met and share no language, will recite the same words.",
+      "quote_ar": "قارئ في إندونيسيا وقارئ في المغرب، لم يلتقيا ولا تجمعهما لغة، يتلوان الكلمات نفسها.",
+      "cite": [],
+      "note": "The original says 'millions' without a source; do not give a figure. Recitations differ between canonical readings, so 'the same words' holds within a reading. Present memorisation shows stability of what was handed down; it does not by itself show what was recited in the seventh century."
+    },
+    {
+      "id": "017-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet himself taught that the Qur'an was revealed in seven ways of recitation, so differences among recitations are not all later changes.",
+      "quote_ar": "إن هذا القرآن أُنزل على سبعة أحرف",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4992",
+          "ar": "صحيح البخاري 4992",
+          "url": "https://sunnah.com/bukhari:4992",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "In 4992 Umar and Hisham recite Sura 25 differently and the Prophet approves both. The original says the canonical recitations differ in pronunciation and occasionally a word, and that each is traced to the Prophet through its own chain. How the seven ways relate to today's canonical readings is debated; do not equate the two.",
+      "checked": "lookup.py, bukhari:4992"
+    },
+    {
+      "id": "017-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an promises that God will guard it.",
+      "quote": "Indeed, it is We who sent down the Reminder, and indeed, We will be its guardian.",
+      "quote_ar": "إنا نحن نزلنا الذكر وإنا له لحافظون",
+      "cite": [
+        {
+          "en": "Quran 15:9",
+          "ar": "الحجر: 9"
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir*, on 15:9",
+          "ar": "ابن كثير، *التفسير*، عند الحجر: 9",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "This shows what Muslims believe and why they took preservation so seriously. It cannot serve as historical proof to someone who does not accept the Qur'an, since it would be the text vouching for itself."
+    },
+    {
+      "id": "017-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself says that God may abrogate a verse or cause it to be forgotten, and Umar cited this when explaining why the Companions left some of what Ubayy still recited.",
+      "quote": "We do not abrogate a verse or cause it to be forgotten except that We bring forth [one] better than it or similar to it.",
+      "quote_ar": "ما ننسخ من آية أو ننسها نأت بخير منها أو مثلها",
+      "cite": [
+        {
+          "en": "Quran 2:106",
+          "ar": "البقرة: 106"
+        },
+        {
+          "en": "Quran 87:6-7",
+          "ar": "الأعلى: 6–7"
+        },
+        {
+          "en": "Sahih al-Bukhari 5005",
+          "ar": "صحيح البخاري 5005",
+          "url": "https://sunnah.com/bukhari:5005",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "87:6-7: 'you will not forget, except what Allah should will'. In 5005 Umar calls Ubayy the best reciter yet says 'we leave some of what he recites', while Ubayy refuses to give up what he heard from the Prophet. So the question of withdrawn material was known and discussed openly in the first generation, and it was not agreed in every detail.",
+      "checked": "lookup.py, quran 2:106, 87:6-7, bukhari:5005"
+    },
+    {
+      "id": "017-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Umar declared from the pulpit that a verse of stoning was among what God sent down, that they recited and understood it, and that the Prophet applied the penalty and they did after him; he warned that people might later say they did not find stoning in God's Book and go astray by abandoning a duty God had revealed.",
+      "quote": "and the verse of stoning was included in what was sent down to him. We recited it, retained it in our memory and understood it.",
+      "quote_ar": "فَكَانَ مِمَّا أَنْزَلَ اللَّهُ آيَةُ الرَّجْمِ، فَقَرَأْنَاهَا وَعَقَلْنَاهَا وَوَعَيْنَاهَا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6830",
+          "ar": "صحيح البخاري 6830",
+          "url": "https://sunnah.com/bukhari:6830",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1691",
+          "ar": "صحيح مسلم 1691",
+          "url": "https://sunnah.com/muslim:1691",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The English wording is Muslim 1691; the Arabic is Bukhari 6830. The same sermon mentions another line once recited, forbidding people to disown their fathers. The report is sound; do not dispute it.",
+      "checked": "lookup.py, bukhari:6830, muslim:1691"
+    },
+    {
+      "id": "017-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Umar also said he would have written the stoning passage into the Book but for fear people would say he had added to it, which shows he knew it was not part of the written Qur'an and would not put it there on his own authority.",
+      "quote": "had it not been so that the people might say: ‘Umar made an addition to Allah’s Book, I would have written it (there)",
+      "quote_ar": "لَوْلاَ أَنْ يَقُولَ النَّاسُ زَادَ عُمَرُ فِي كِتَابِ اللَّهِ عَزَّ وَجَلَّ لَكَتَبْتُهَا",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4418",
+          "ar": "سنن أبي داود 4418",
+          "url": "https://sunnah.com/abudawud:4418",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded sahih by al-Albani and others. This tells against 'dropped by accident': the man who urged the first collection (017-e2) knew the passage and left it out knowingly.",
+      "checked": "lookup.py, abudawud:4418"
+    },
+    {
+      "id": "017-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Sound collections record other passages once recited as Qur'an that are not in it: a message from the dead of Bi'r Ma'una, lines Abu Musa says he was made to forget, and Aisha's report on the number of sucklings.",
+      "quote": "we recited the Verse till later it was cancelled",
+      "quote_ar": "قُرْآنًا قَرَأْنَاهُ حَتَّى نُسِخَ بَعْدُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4095",
+          "ar": "صحيح البخاري 4095",
+          "url": "https://sunnah.com/bukhari:4095",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4090",
+          "ar": "صحيح البخاري 4090",
+          "url": "https://sunnah.com/bukhari:4090",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1050",
+          "ar": "صحيح مسلم 1050",
+          "url": "https://sunnah.com/muslim:1050",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1452",
+          "ar": "صحيح مسلم 1452",
+          "url": "https://sunnah.com/muslim:1452",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Anas in Bukhari says the Bi'r Ma'una line was abrogated (nusikha) or lifted (rufi'a). Abu Musa (Muslim 1050) says he was made to forget two passages except a few lines. Aisha (Muslim 1452) says ten sucklings were replaced by five, and that the Prophet died while these were 'recited of the Qur'an'; that last clause is the hardest for the Muslim account and must not be left out if the report is used.",
+      "checked": "lookup.py, bukhari:4090, bukhari:4095, muslim:1050, muslim:1452"
+    },
+    {
+      "id": "017-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ibn Mas'ud, a leading reciter, objected to giving up his own reading for Uthman's copies and told people to keep back their copies.",
+      "quote": "After whose mode of recitation you command me to recite?",
+      "quote_ar": "عَلَى قِرَاءَةِ مَنْ تَأْمُرُونِي أَنْ أَقْرَأَ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2462",
+          "ar": "صحيح مسلم 2462",
+          "url": "https://sunnah.com/muslim:2462",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3104",
+          "ar": "جامع الترمذي 3104",
+          "url": "https://sunnah.com/tirmidhi:3104",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Tirmidhi 3104 adds that he resented Zayd, a younger man, being given the copying, and that some of the best Companions disliked what Ibn Mas'ud said. The Prophet had named him among four to learn the Qur'an from (Bukhari 4999). So the original's 'none of them objected that the text had been altered' is too broad: his complaint was about whose reading and copy should stand, and there was one.",
+      "checked": "lookup.py, muslim:2462, tirmidhi:3104, bukhari:4999"
+    },
+    {
+      "id": "017-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The historian Nicolai Sinai, having weighed the case for a late closing of the text, concludes that the traditional dating of the standard consonantal text to 650 or earlier should remain the default view.",
+      "quote": "the traditional dating of the standard rasm (excepting certain orthographical features) to 650 or earlier",
+      "cite": [
+        {
+          "en": "Nicolai Sinai, \"When did the consonantal skeleton of the Quran reach closure? Part II\", *Bulletin of SOAS* 77 (2014), pp. 509–521",
+          "ar": "نيكولاي سيناي، \"When did the consonantal skeleton of the Quran reach closure? Part II\"، *مجلة مدرسة الدراسات الشرقية والأفريقية* 77 (2014)، ص 509–521",
+          "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/when-did-the-consonantal-skeleton-of-the-quran-reach-closure-part-ii1/022A637F114CD329041BA679B28CABDE"
+        }
+      ],
+      "note": "Sinai is not a Muslim apologist; he is an academic who treats the late-closure case seriously, including arguments that the text was fixed under Abd al-Malik or stayed open until about 700. 'Rasm' is the consonantal skeleton, without vowel marks. His conclusion is a default judgement, not certainty, and it concerns the date, not divine origin. New material, not in the original.",
+      "checked": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/when-did-the-consonantal-skeleton-of-the-quran-reach-closure-part-ii1/022A637F114CD329041BA679B28CABDE"
+    },
+    {
+      "id": "017-e15",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The erased lower text of a Sana'a palimpsest, dated by radiocarbon to between 578 and 669 CE, differs from the standard text in sura order and in words added, omitted or substituted, and Behnam Sadeghi and Mohsen Goudarzi take it as direct evidence that non-Uthmanic text types really existed.",
+      "quote": "direct documentary evidence for the reality of the non-'Uthmanic text types",
+      "cite": [
+        {
+          "en": "Behnam Sadeghi and Mohsen Goudarzi, \"Ṣan'ā' 1 and the Origins of the Qur'ān\", *Der Islam* 87 (2012)",
+          "ar": "بهنام صادقي ومحسن گودرزي، \"Ṣan'ā' 1 and the Origins of the Qur'ān\"، مجلة *Der Islam* 87 (2012)",
+          "url": "https://en.wikipedia.org/wiki/Sanaa_manuscript"
+        }
+      ],
+      "note": "The variants resemble those reported for Companion codices such as Ibn Mas'ud's and Ubayy's. Within suras the verse order is mostly the standard one. The upper text, written over it, is of the standard (Uthmanic) type. Read through the encyclopedia article, not the journal itself. New material, not in the original.",
+      "checked": "https://en.wikipedia.org/wiki/Sanaa_manuscript"
+    }
+  ],
+  "objections": [
+    {
+      "id": "017-o1",
+      "objection": "By Umar's own account a verse of stoning was revealed and recited, yet it is not in the Qur'an while its law is still said to bind. So a revealed verse fell out of the book, and Umar's warning even blocks any reform of the law.",
+      "answer": "The report is sound and says what the critic says: Umar held that such a verse was sent down and recited. What it does not show is an accident. Umar, who had pressed for the first collection, says he would not write it in for fear of being accused of adding to God's Book, so he knew its place and left it out. Muslim scholars explain this as a verse whose recitation was withdrawn while its ruling stayed, which 2:106 allows for in general terms. That explanation rests on Muslim reports and belief; a reader outside the faith may still count it as text once recited and now gone. The penalty itself rests in law on the Prophet's practice: Ali said he stoned 'according to the Sunna of Allah's Messenger'. Whether and how it applies today is a separate question, treated in answer 106, where some modern scholars (Muhammad Abu Zahra doubting the reports, Mustafa al-Zarqa calling it a discretionary penalty) differ from the classical majority.",
+      "evidence": [
+        "017-e10",
+        "017-e11",
+        "017-e9",
+        "017-e2"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6812",
+          "ar": "صحيح البخاري 6812",
+          "url": "https://sunnah.com/bukhari:6812",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 174–175",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 174–175",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Jonathan Brown, Stoning and Hand Cutting, Yaqeen Institute",
+          "ar": "جوناثان براون، Stoning and Hand Cutting، معهد يقين",
+          "url": "https://yaqeeninstitute.org/read/paper/stoning-and-hand-cutting-understanding-the-hudud-and-the-shariah-in-islam"
+        }
+      ],
+      "allegations": [
+        "017-a1"
+      ]
+    },
+    {
+      "id": "017-o2",
+      "objection": "Muslim tradition records passages once recited as Qur'an that were later removed or forgotten, such as the message of the men killed at Bi'r Ma'una. So the text has not been preserved perfectly or without variation.",
+      "answer": "The fact is right, and the sources are stronger than the one the critic cites: Bukhari has the Bi'r Ma'una line, and Muslim has others. The same reports call it abrogation or God-caused forgetting, which the Qur'an itself announces (2:106, 87:6-7), during the period of revelation, not editing by later hands. The claim of preservation is that the text the Prophet left as Qur'an, last reviewed twice in his final year, is what was collected; it was never that every line once recited is still in the book. The hardest case is Aisha's wording that the five sucklings were still recited when the Prophet died. One reading is that the abrogation came so late that some were still reciting it; that reading was not checked against a commentary here, and the difficulty should be admitted.",
+      "evidence": [
+        "017-e12",
+        "017-e9",
+        "017-e1"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 30–31",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 30–31",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "017-a3"
+      ]
+    },
+    {
+      "id": "017-o3",
+      "objection": "The Qur'an as it now stands may not come from Muhammad or from Uthman's editors at all; it may have been shaped by social and cultural pressures over the first two Islamic centuries.",
+      "answer": "Some modern historians, John Wansbrough among them, have argued for a late text, and the question is a fair one to test. The physical evidence has since told against it: Qur'anic leaves such as those at Birmingham and the Sana'a palimpsest have radiocarbon ranges reaching back to the Prophet's own lifetime. Sinai, after reviewing the late-closure arguments, keeps 650 or earlier as the default date for the standard consonantal text. Limits remain: early manuscripts are partial, radiocarbon dates the skin and not the writing and can run early, and spelling and vowel marking developed later. The evidence bears on when the text was fixed, not on whether it is from God.",
+      "evidence": [
+        "017-e14",
+        "017-e5",
+        "017-e15",
+        "017-e3"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 30",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 30",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "017-a2"
+      ]
+    },
+    {
+      "id": "017-o4",
+      "objection": "Uthman burned the other copies, so of course today's copies agree: the evidence that would show otherwise was destroyed.",
+      "answer": "Uthman did order the other writings burnt, and Bukhari says so plainly. The stated reason was to stop disputes over recitation, the copy kept was taken from the collection made under Abu Bakr, and Ali is reported to have said the Companions present agreed. Not all were content: Ibn Mas'ud objected. The burning does mean that the other copies cannot now be fully compared, and one rare survivor of another text type shows that they did differ in places.",
+      "evidence": [
+        "017-e3",
+        "017-e4",
+        "017-e13",
+        "017-e15"
+      ]
+    },
+    {
+      "id": "017-o5",
+      "objection": "The Companions' own codices differed, Ibn Mas'ud is reported to have left out the last two suras, and the Sana'a palimpsest has another text. Which of these is the Qur'an?",
+      "answer": "Differences existed: the palimpsest shows them on the page, and Ubayy was asked about something Ibn Mas'ud said, which commentators take to be that the last two suras were not part of the Qur'an; Ubayy answered that the Prophet had told him they were revealed. Muslims account for wording differences partly by the seven ways of recitation and partly by withdrawn material, but not every variant can be shown to be one or the other. What was fixed under Uthman is the community's agreed text, resting on a collection by a scribe of the Prophet. That is a strong case for a stable and very early text; it is not a case that no one ever recited anything differently.",
+      "evidence": [
+        "017-e15",
+        "017-e13",
+        "017-e7",
+        "017-e9"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4977",
+          "ar": "صحيح البخاري 4977",
+          "url": "https://sunnah.com/bukhari:4977",
+          "source": "bukhari-sahih"
+        }
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "017-q1",
+      "text": "Sound Muslim reports record passages once recited as revelation that are not in the Qur'an today. 'Word for word what the Prophet recited' can only mean the text he left as Qur'an, and the explanation that the rest was withdrawn is a Muslim account that manuscripts cannot test.",
+      "must_keep": true
+    },
+    {
+      "id": "017-q2",
+      "text": "Uthman ordered other copies burnt, and the process was not free of dispute: Ibn Mas'ud objected. It is too much to say that no one objected.",
+      "must_keep": true
+    },
+    {
+      "id": "017-q3",
+      "text": "Not every early manuscript matches today's text: the erased lower text of the Sana'a palimpsest differs in places.",
+      "must_keep": true
+    },
+    {
+      "id": "017-q4",
+      "text": "There are a number of canonical recitations, which differ in pronunciation and occasionally in a word.",
+      "must_keep": true
+    },
+    {
+      "id": "017-q5",
+      "text": "The earliest manuscripts are partial, and radiocarbon dates the parchment, so they support an early text but cannot by themselves check every word; an early and stable text does not by itself prove the Qur'an is from God.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 106,
+      "why": "the law of stoning and why classical jurists applied it"
+    },
+    {
+      "article": 16,
+      "why": "whether Muhammad wrote the Qur'an himself"
+    },
+    {
+      "article": 160,
+      "why": "Did other people's words end up in the Qur'an?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "M. Mustafa al-A'zami, *The History of the Qur'anic Text*",
+      "ar": "محمد مصطفى الأعظمي، *تاريخ النص القرآني*",
+      "url": "",
+      "source": "azami-history"
+    },
+    {
+      "en": "Nicolai Sinai, \"When did the consonantal skeleton of the Quran reach closure?\", *Bulletin of SOAS* 77 (2014)",
+      "ar": "نيكولاي سيناي، \"When did the consonantal skeleton of the Quran reach closure?\"، *مجلة مدرسة الدراسات الشرقية والأفريقية* 77 (2014)",
+      "url": ""
+    }
+  ]
+}

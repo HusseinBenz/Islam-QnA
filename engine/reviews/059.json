@@ -1,0 +1,10 @@
+{
+  "id": 59,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, response", "problem": "The page never says the command to Abraham came in a dream (059-e8), so 'A prophet's dream is revelation' arrives without warning.", "fix": "Open with: 'The command is there. It came in a dream, and father and son take it in earnest (Quran 37:102).'", "small": true},
+    {"part": "pillar 3", "problem": "A critic may answer that the Qur'an itself says God is not questioned about what He does (21:23, objection 059-o5). The page does not mention it.", "fix": "Add one sentence: 'The verse saying God is not questioned about what He does (Quran 21:23) speaks of holding Him to account; asking to understand is another matter.'", "small": true},
+    {"part": "qualifier, last paragraph", "problem": "'Muslim theologians differed too' follows a paragraph about loss, so 'too' has nothing to attach to. The Ash'ari position is also given without the reason the evidence records (059-e3), and may read as if they held God's acts to be arbitrary.", "fix": "Write: 'Muslim theologians differed on how to put this: the Ash'aris denied that God acts for a purpose, lest He seem to need it, while Ibn al-Qayyim affirmed wise purposes.'", "small": true}
+  ]
+}

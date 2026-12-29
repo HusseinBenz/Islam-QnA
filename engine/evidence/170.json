@@ -1,0 +1,458 @@
+{
+  "id": 170,
+  "question": "What does Islam say about homosexuality?",
+  "question_ar": "ماذا يقول الإسلام في المثلية الجنسية؟",
+  "opposing_view": {
+    "claim": "Same-sex attraction is natural and not chosen, and a relationship between consenting adults wrongs no one, so a religion that forbids it, and whose classical jurists prescribed punishment for it, condemns people for what they are.",
+    "fair_concern": "No one should be hated, humiliated or harmed for feelings they did not choose, and adults should be safe from others prying into or policing their private lives.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "170-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an records the prophet Lot condemning his people's sexual approach to men instead of women as an immorality and a transgression.",
+      "quote": "Indeed, you approach men with desire, instead of women. Rather, you are a transgressing people.",
+      "quote_ar": "إِنَّكُمْ لَتَأْتُونَ الرِّجَالَ شَهْوَةً مِّن دُونِ النِّسَاءِ ۚ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ",
+      "cite": [
+        {
+          "en": "Quran 7:80-81",
+          "ar": "الأعراف: 80-81"
+        },
+        {
+          "en": "Quran 27:54-55",
+          "ar": "النمل: 54-55"
+        }
+      ],
+      "note": "7:80 calls it an immorality no people had committed before them. The story continues with their destruction (7:84), a punishment the Qur'an attributes to God, not a penalty it hands to people.",
+      "checked": "lookup.py, quran 7:80-84 and 27:54-55"
+    },
+    {
+      "id": "170-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Lot's rebuke sets approaching males against the spouses God created, so it names the act itself and the choice of partner, not only violence.",
+      "quote": "Do you approach males among the worlds and leave what your Lord has created for you as mates?",
+      "quote_ar": "أَتَأْتُونَ الذُّكْرَانَ مِنَ الْعَالَمِينَ",
+      "cite": [
+        {
+          "en": "Quran 26:165-166",
+          "ar": "الشعراء: 165-166"
+        }
+      ],
+      "note": "Elsewhere the same people are also blamed for obstructing the road and doing evil openly in their gatherings (29:29), and they came after Lot's guests (11:78-79). Their wrongs were more than one.",
+      "checked": "lookup.py, quran 26:165-166, 29:29, 11:78-79"
+    },
+    {
+      "id": "170-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an gives one general rule of chastity: sexual relations outside the unions it recognises are transgression, so the limit does not fall on same-sex acts alone.",
+      "quote": "But whoever seeks beyond that, then those are the transgressors",
+      "quote_ar": "فَمَنِ ابْتَغَىٰ وَرَاءَ ذَٰلِكَ فَأُولَٰئِكَ هُمُ الْعَادُونَ",
+      "cite": [
+        {
+          "en": "Quran 23:5-7",
+          "ar": "المؤمنون: 5-7"
+        },
+        {
+          "en": "Quran 30:21",
+          "ar": "الروم: 21"
+        }
+      ],
+      "note": "The recognised unions in 23:6 are wives and 'those their right hands possess' (slave women). Do not paraphrase the verse as 'marriage only' without saying so; concubinage is the subject of answer 142. 30:21 describes spouses as a source of tranquillity, affection and mercy.",
+      "checked": "lookup.py, quran 23:5-7 and 30:21"
+    },
+    {
+      "id": "170-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical scholars agreed that sexual intercourse between men is forbidden.",
+      "quote_ar": "أجمع أهل العلم على تحريم اللواط",
+      "cite": [
+        {
+          "en": "Ibn Qudama, al-Mughni, Book of Prescribed Punishments (on liwat)",
+          "ar": "ابن قدامة، المغني، كتاب الحدود (مسألة حد اللواط)",
+          "url": "https://www.islamweb.net/ar/library/content/15/6264/%D9%85%D8%B3%D8%A3%D9%84%D8%A9-%D9%82%D8%A7%D9%84-%D8%AD%D8%AF-%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%B7",
+          "source": "ibn-qudama-mughni"
+        }
+      ],
+      "note": "The agreement is on the prohibition. The penalty was disputed (170-e10).",
+      "checked": "https://www.islamweb.net/ar/library/content/15/6264/%D9%85%D8%B3%D8%A3%D9%84%D8%A9-%D9%82%D8%A7%D9%84-%D8%AD%D8%AF-%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%B7"
+    },
+    {
+      "id": "170-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that what passes within the soul is not held against a person as long as he does not act on it or speak it, so an inclination is not itself a sin.",
+      "quote": "Allah forgives my followers those (evil deeds) their souls may whisper or suggest to them as long as they do not act (on it) or speak",
+      "quote_ar": "إِنَّ اللَّهَ تَجَاوَزَ لأُمَّتِي عَمَّا وَسْوَسَتْ أَوْ حَدَّثَتْ بِهِ أَنْفُسَهَا، مَا لَمْ تَعْمَلْ بِهِ أَوْ تَكَلَّمْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6664",
+          "ar": "صحيح البخاري 6664",
+          "url": "https://sunnah.com/bukhari:6664",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 127",
+          "ar": "صحيح مسلم 127",
+          "url": "https://sunnah.com/muslim:127a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Khaled El-Rouayheb, Before Homosexuality in the Arab-Islamic World, 1500-1800 (University of Chicago Press, 2005)",
+          "ar": "خالد الرويهب، Before Homosexuality in the Arab-Islamic World, 1500-1800 (مطبعة جامعة شيكاغو، 2005)"
+        }
+      ],
+      "note": "The hadith is general; applying it to same-sex attraction is a direct application, not its stated subject. El-Rouayheb, a modern historian, shows that pre-modern Arab-Islamic culture had no concept matching 'homosexuality' as an identity and that jurists punished acts, not motives, separating anal intercourse from other acts and from chaste love.",
+      "checked": "lookup.py, bukhari:6664 and muslim:127; https://en.wikipedia.org/wiki/Before_Homosexuality_in_the_Arab-Islamic_World,_1500%E2%80%931800"
+    },
+    {
+      "id": "170-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Islam protects private life: believers are told not to spy, to cover one another's faults rather than expose them, not to publicise their own sins, and an accusation of sexual immorality against chaste women without four witnesses is itself punished.",
+      "quote": "whoever screened a Muslim, Allah will screen him on the Day of Resurrection",
+      "quote_ar": "وَمَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللَّهُ يَوْمَ الْقِيَامَةِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2442",
+          "ar": "صحيح البخاري 2442",
+          "url": "https://sunnah.com/bukhari:2442",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6069",
+          "ar": "صحيح البخاري 6069",
+          "url": "https://sunnah.com/bukhari:6069",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 49:12",
+          "ar": "الحجرات: 12"
+        },
+        {
+          "en": "Quran 24:4",
+          "ar": "النور: 4"
+        }
+      ],
+      "note": "6069 faults those who openly announce what God had kept hidden. 24:4 speaks of accusing chaste women of unlawful intercourse; do not present it as a verse about same-sex acts.",
+      "checked": "lookup.py, bukhari:2442, bukhari:6069, quran 49:12 and 24:4"
+    },
+    {
+      "id": "170-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "No sinner is told to despair: God forgives all sins to those who turn to Him, and the Prophet forbade cursing a repeat offender who loved God and His Messenger.",
+      "quote": "do not despair of the mercy of Allāh. Indeed, Allāh forgives all sins.",
+      "quote_ar": "لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا",
+      "cite": [
+        {
+          "en": "Quran 39:53",
+          "ar": "الزمر: 53"
+        },
+        {
+          "en": "Sahih al-Bukhari 6780",
+          "ar": "صحيح البخاري 6780",
+          "url": "https://sunnah.com/bukhari:6780",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "6780 concerns a man repeatedly punished for drinking wine. It shows that a repeated sin did not put him outside the community or make him a target for abuse.",
+      "checked": "lookup.py, quran 39:53 and bukhari:6780"
+    },
+    {
+      "id": "170-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Disapproving of an act does not license mockery, insult or injustice toward a person.",
+      "quote": "do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness.",
+      "quote_ar": "وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ۚ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ",
+      "cite": [
+        {
+          "en": "Quran 5:8",
+          "ar": "المائدة: 8"
+        },
+        {
+          "en": "Quran 49:11",
+          "ar": "الحجرات: 11"
+        }
+      ],
+      "note": "49:11 forbids ridicule, insult and offensive nicknames among believers. Both verses are general principles.",
+      "checked": "lookup.py, quran 5:8 and 49:11"
+    },
+    {
+      "id": "170-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report from Ibn Abbas has the Prophet ordering that both partners in the act of Lot's people be killed; several scholars graded it sound, while its chain and wording are disputed.",
+      "quote": "Whomever you find doing the actions of the people of Lut then kill the one doing it, and the one it is done to",
+      "quote_ar": "مَنْ وَجَدْتُمُوهُ يَعْمَلُ عَمَلَ قَوْمِ لُوطٍ فَاقْتُلُوا الْفَاعِلَ وَالْمَفْعُولَ بِهِ",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 1456",
+          "ar": "جامع الترمذي 1456",
+          "url": "https://sunnah.com/tirmidhi:1456",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sunan Abi Dawud 4462",
+          "ar": "سنن أبي داود 4462",
+          "url": "https://sunnah.com/abudawud:4462",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "al-Shinqiti, Adwa' al-Bayan (on the penalty for the act of Lot's people)",
+          "ar": "الشنقيطي، أضواء البيان (مبحث عقوبة اللواط)",
+          "source": "shinqiti-adwa"
+        }
+      ],
+      "note": "Graded sahih or hasan by al-Albani, Ahmad Shakir and others. Against that: al-Tirmidhi says it is known from Ibn Abbas only by this route (through 'Amr ibn Abi 'Amr from 'Ikrima), and that Ibn Ishaq narrated it from the same 'Amr with a curse and no mention of killing; Abu Dawud records a remark that weakens 'Amr's narration; al-Tirmidhi says the parallel from Abu Hurayra has a problem in its chain. Ibn Hajar, as quoted by al-Shinqiti, says its narrators were deemed reliable but it is disputed. Ibn al-Talla' states that it is not established that the Prophet ever stoned anyone for this act or judged a case of it.",
+      "checked": "lookup.py, tirmidhi:1456, abudawud:4462, abudawud:4463; http://www.al-eman.com/الكتب/أضواء البيان في إيضاح القرآن بالقرآن **/i222&n77&p1"
+    },
+    {
+      "id": "170-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical jurists differed over the penalty: death for both, married or not (Malik, a report from Ahmad, a view of al-Shafi'i); the same as for unlawful intercourse (another view of al-Shafi'i, Abu Yusuf and others); or a discretionary penalty, not a fixed one (Abu Hanifa).",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 1456 (al-Tirmidhi's comment)",
+          "ar": "جامع الترمذي 1456 (كلام الترمذي)",
+          "url": "https://sunnah.com/tirmidhi:1456",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Ibn Qudama, al-Mughni, Book of Prescribed Punishments (on liwat)",
+          "ar": "ابن قدامة، المغني، كتاب الحدود (مسألة حد اللواط)",
+          "url": "https://www.islamweb.net/ar/library/content/15/6264/%D9%85%D8%B3%D8%A3%D9%84%D8%A9-%D9%82%D8%A7%D9%84-%D8%AD%D8%AF-%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%B7",
+          "source": "ibn-qudama-mughni"
+        }
+      ],
+      "note": "Ibn Qudama himself rejects the view that there is no fixed penalty. Abu Hanifa still held the act to be a grave sin open to punishment by the authorities. These are legal penalties for a proven act, carried out by a ruler or judge, never a licence for private violence.",
+      "checked": "lookup.py, tirmidhi:1456; https://www.islamweb.net/ar/library/content/15/6264/%D9%85%D8%B3%D8%A3%D9%84%D8%A9-%D9%82%D8%A7%D9%84-%D8%AD%D8%AF-%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%B7; https://www.islamweb.net/ar/fatwa/187635/ (only the ruler or his deputy carries out hudud, search result summary)"
+    },
+    {
+      "id": "170-e11",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "A large genetic study published in 2019 found that genes play a part in same-sex sexual behaviour but do not determine it: all the variants tested accounted for 8 to 25% of the variation and could not predict any individual's behaviour.",
+      "quote": "do not allow meaningful prediction of an individual's sexual behavior",
+      "cite": [
+        {
+          "en": "Andrea Ganna et al., 'Large-scale GWAS reveals insights into the genetic architecture of same-sex sexual behavior', Science 365 (2019)",
+          "ar": "أندريا غانا وآخرون، دراسة ارتباط على مستوى الجينوم حول السلوك الجنسي المثلي، مجلة Science، المجلد 365 (2019)",
+          "url": "https://doi.org/10.1126/science.aat7693"
+        }
+      ],
+      "note": "The study of 477,522 people measured behaviour (ever having had a same-sex partner), not attraction. The same abstract says twin and family studies show the behaviour is partly genetically influenced. It does not show that orientation is chosen; non-genetic does not mean voluntary.",
+      "checked": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31467194&rettype=abstract&retmode=text"
+    },
+    {
+      "id": "170-e12",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "The American Psychological Association says there is no scientific consensus on what causes sexual orientation, that most people experience little or no sense of choice about it, and that therapy to change it has not been shown safe or effective.",
+      "quote": "most people experience little or no sense of choice about their sexual orientation",
+      "cite": [
+        {
+          "en": "American Psychological Association, Answers to Your Questions for a Better Understanding of Sexual Orientation and Homosexuality",
+          "ar": "الجمعية الأمريكية لعلم النفس، إجابات عن أسئلتكم لفهم أفضل للتوجه الجنسي والمثلية",
+          "url": "https://www.apa.org/topics/lgbtq/orientation.pdf"
+        }
+      ],
+      "note": "The same document calls same-sex relationships a normal form of human bonding. That is the Association's position and not one Islam shares; do not quote it as supporting the ruling.",
+      "checked": "https://www.apa.org/topics/lgbtq/orientation.pdf"
+    },
+    {
+      "id": "170-e13",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "That something occurs in nature, among animals or as an inborn tendency in people, does not show that acting on it is right: animals are not a source of morals and do many things no one would defend in people, and people have inborn impulses that they are expected to govern.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, Encyclopedia of Responses to Arab Atheists, PDF p. 122",
+          "ar": "هيثم طلعت علي سرور، موسوعة الرد على الملحدين العرب، ص 122 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "This is a point about moving from 'is' to 'ought'. It does not require denying the animal observations, and it does not by itself show that the act is wrong.",
+      "checked": "self-contained argument; lead taken from the brief (surur-atheism, PDF p. 122)"
+    },
+    {
+      "id": "170-e14",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Consent is necessary but does not by itself settle that an act is good; a Muslim holds that the Creator, who knows what people do not, may forbid what adults freely agree to, so the real disagreement is over where moral law comes from.",
+      "quote": "perhaps you love a thing and it is bad for you. And Allāh knows, while you know not.",
+      "quote_ar": "وَعَسَىٰ أَن تُحِبُّوا شَيْئًا وَهُوَ شَرٌّ لَّكُمْ ۗ وَاللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ",
+      "cite": [
+        {
+          "en": "Quran 2:216",
+          "ar": "البقرة: 216"
+        },
+        {
+          "en": "Quran 33:36",
+          "ar": "الأحزاب: 36"
+        },
+        {
+          "en": "Sahih al-Bukhari 1975",
+          "ar": "صحيح البخاري 1975",
+          "url": "https://sunnah.com/bukhari:1975",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "2:216 is said about the duty to fight; it is used here for the general principle in its closing words. In 1975 the Prophet tells a man that his own body has a right over him. The argument persuades only so far as one accepts that God exists and has spoken; say so.",
+      "checked": "lookup.py, quran 2:216, 33:36 and bukhari:1975"
+    }
+  ],
+  "objections": [
+    {
+      "id": "170-o1",
+      "objection": "Consent is the only thing that can make a sexual relationship right or wrong. Religion has no business forbidding what two adults freely agree to.",
+      "answer": "Islam agrees that force is a grave wrong, but not that agreement makes everything right. 'Only consent counts' is itself a moral premise that needs defending, not a neutral starting point. Many people hold that some freely agreed acts are still wrong. For a Muslim, God, not preference, sets the moral law, and the body is held in trust. A person who does not believe this will not be persuaded by the ruling alone; the question then turns to God and revelation. The ruling also does not give others a right to pry into private lives.",
+      "evidence": [
+        "170-e14",
+        "170-e3",
+        "170-e6"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, Encyclopedia of Responses to Arab Atheists, PDF pp. 29–30",
+          "ar": "هيثم طلعت علي سرور، موسوعة الرد على الملحدين العرب، ص 29–30 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "170-a1"
+      ]
+    },
+    {
+      "id": "170-o2",
+      "objection": "Same-sex attraction is inborn and also occurs among animals, so it is natural and a religion has no good ground for forbidding the conduct.",
+      "answer": "Partly true: research finds some genetic and other biological influence, and most people do not experience their orientation as a choice. But no single cause is known, genes do not determine behaviour, and in any case an inborn or natural tendency does not settle what one ought to do. Animal behaviour is not a moral standard. Islam's ruling is on acts, and does not depend on attraction being chosen.",
+      "evidence": [
+        "170-e11",
+        "170-e12",
+        "170-e13",
+        "170-e5"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, Encyclopedia of Responses to Arab Atheists, PDF pp. 120–122",
+          "ar": "هيثم طلعت علي سرور، موسوعة الرد على الملحدين العرب، ص 120–122 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "170-a2"
+      ]
+    },
+    {
+      "id": "170-o3",
+      "objection": "The story of Lot condemns rape, violence against guests and highway robbery, not loving relationships between adults.",
+      "answer": "Some modern writers argue this, and the story does include those wrongs (29:29, 11:78-79). But Lot's words name approaching men with desire instead of women, and leaving the spouses God created, without mentioning force (7:81, 26:165-166, 27:55). The classical scholars agreed on the prohibition. The Qur'an does not discuss modern forms of partnership by name, but its general rule of chastity leaves no recognised union between two men or two women.",
+      "evidence": [
+        "170-e1",
+        "170-e2",
+        "170-e3",
+        "170-e4"
+      ]
+    },
+    {
+      "id": "170-o4",
+      "objection": "Islam commands that gay people be killed.",
+      "answer": "Feeling attraction carries no penalty. The penalties discussed concern a proven sexual act. A hadith prescribing death exists and several scholars graded it sound, and many classical jurists did prescribe death; that must be admitted. But the report's chain and wording are disputed, Ibn al-Talla' states that no case is established of the Prophet applying it, and Abu Hanifa held there is no fixed penalty. The Qur'an's Lot passages give no legal penalty for people to apply. Punishment belongs to lawful authority, not to individuals, families or mobs.",
+      "evidence": [
+        "170-e9",
+        "170-e10",
+        "170-e5",
+        "170-e6"
+      ]
+    },
+    {
+      "id": "170-o5",
+      "objection": "If people do not choose their attraction, forbidding them to act on it condemns them to loneliness for how they were made.",
+      "answer": "This is the hardest point and it should not be brushed aside: for someone attracted only to the same sex the ruling can ask for long, even lifelong, restraint. Islam does not count the attraction as sin, asks no one to announce or confess it, and offers mercy to anyone who falls and repents. The Muslim's answer is that life is a trial in which different people are tested differently, and that God does not charge a soul beyond its capacity (2:286). That is an answer of faith; it does not make the burden light, and change of orientation must not be promised.",
+      "evidence": [
+        "170-e5",
+        "170-e7",
+        "170-e8",
+        "170-e12",
+        "170-e14"
+      ],
+      "cite": [
+        {
+          "en": "Quran 2:286",
+          "ar": "البقرة: 286"
+        }
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "170-q1",
+      "text": "Islam does forbid sexual acts between people of the same sex, and classical scholars agreed on this. An answer must not suggest otherwise. The texts quoted here speak mainly of men; do not present them as verses about women.",
+      "must_keep": true
+    },
+    {
+      "id": "170-q2",
+      "text": "Classical law did prescribe punishment for the act, and many jurists prescribed death, resting on a report whose authenticity and meaning are debated. Do not present the penalty as a modern invention or as something no Muslim scholar held.",
+      "must_keep": true
+    },
+    {
+      "id": "170-q3",
+      "text": "Most people do not experience their orientation as chosen, and there is some biological influence. Do not call it simply a choice, and do not promise that prayer or therapy will change it.",
+      "must_keep": true
+    },
+    {
+      "id": "170-q4",
+      "text": "Feeling an attraction is not the same as acting on it: the attraction is not a sin, and a person who has it remains a Muslim with the same dignity and hope of God's mercy. Nothing here permits mockery, abuse or violence.",
+      "must_keep": true
+    },
+    {
+      "id": "170-q5",
+      "text": "The case rests finally on belief that God has spoken. Arguments about nature or consent can answer particular objections but do not by themselves prove the ruling to someone who rejects revelation.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 175,
+      "why": "where moral law comes from, which the consent question turns on"
+    },
+    {
+      "article": 106,
+      "why": "penalties for unlawful intercourse and the strict proof they require"
+    },
+    {
+      "article": 34,
+      "why": "God's forgiveness for anyone who turns back"
+    },
+    {
+      "article": 65,
+      "why": "why people are tested with hardship"
+    },
+    {
+      "article": 142,
+      "why": "the concubinage mentioned in 23:6"
+    },
+    {
+      "article": 67,
+      "why": "If God has decreed our actions, how can we be responsible?"
+    },
+    {
+      "article": 123,
+      "why": "What does freedom mean in Islam?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Khaled El-Rouayheb, Before Homosexuality in the Arab-Islamic World, 1500-1800 (University of Chicago Press, 2005)",
+      "ar": "خالد الرويهب، Before Homosexuality in the Arab-Islamic World, 1500-1800 (مطبعة جامعة شيكاغو، 2005)"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": 133,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 'What was said about religion as they left', last sentence", "problem": "'Even parents were not to force the faith on a child' is a general rule about any child. 133-e12 records only that the verse was revealed about Ansar parents' own children who had been raised as Jews.", "fix": "Write 'Even their own parents were not to force Islam on these children', as the 133-o5 reply already does in substance.", "small": true},
+    {"part": "more, 133-o2 reply", "problem": "The reply leans on al-Waqidi's account for the page's own point (intended treachery, not faith) without saying that al-Tabari gives no chain for it, which 133-o2 records.", "fix": "Write 'Both remarks stand in al-Waqidi's account, for which al-Tabari gives no chain'.", "small": true},
+    {"part": "more, 133-o3 claim", "problem": "The claim opens with 'He broke his own ban', so it has no named subject when read by itself.", "fix": "Write 'Muhammad broke his own ban'.", "small": true},
+    {"part": "summary, second sentence", "problem": "'The reports show' is firmer than reports that differ about al-Nadir and are thin for the Qaynuqa.", "fix": "Write 'The reports describe that opposition as broken faith and fighting'.", "small": true}
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "id": 101,
+  "question": "How do hadith scholars decide whether a report is sound?",
+  "question_ar": "كيف يحكم المحدّثون بصحة الحديث؟",
+  "opposing_view": {
+    "claim": "The hadith were passed on by fallible people, flooded with forgeries and gathered into the major books long after the Prophet. A scholar's grade of 'sound' is a later judgement about names in a chain, and cannot tell us what Muhammad actually said or did, although Islamic law is built on it.",
+    "fair_concern": "A claim that binds people's lives should rest on evidence that has been tested, by people willing to say when it fails the test.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 24–27, 30–31",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 24–27, 30–31",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "101-e1",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Salah defines a sound (sahih) hadith by five conditions: upright transmitters, accurate transmitters, an unbroken chain to the Prophet, no contradiction of more reliable transmission (shudhudh) and no hidden defect ('illa).",
+      "quote_ar": "فهو الحديث المسند الذي يتصل إسناده بنقل العدل الضابط عن العدل الضابط إلى منتهاه، ولا يكون شاذا ولا معللا",
+      "cite": [
+        {
+          "en": "Ibn al-Salah, *Ma'rifat Anwa' 'Ulum al-Hadith*, the first type, on the sound hadith",
+          "ar": "ابن الصلاح، *معرفة أنواع علوم الحديث*، النوع الأول: معرفة الصحيح",
+          "url": "https://ar.wikisource.org/wiki/%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AD/%D8%A7%D9%84%D9%86%D9%88%D8%B9_%D8%A7%D9%84%D8%A3%D9%88%D9%84",
+          "source": "ibn-salah-muqaddima"
+        }
+      ],
+      "note": "In the original's words: integrity means honest, upright, with no record of lying; accuracy means usually preserving and conveying correctly, by memory or a well-kept book. The first three conditions concern the people and the chain; the last two are found by comparing versions. His book is the handbook most later works are built on.",
+      "checked": "https://ar.wikisource.org/wiki/%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AD/%D8%A7%D9%84%D9%86%D9%88%D8%B9_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+    },
+    {
+      "id": "101-e2",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Comparing the versions that different students report from one teacher lets critics locate an error at a particular narrator or link instead of accepting or rejecting a report wholesale.",
+      "quote": "Critics would ask whether the tenth student was known for weak memory, or whether he heard the report at a different session.",
+      "quote_ar": "فيسأل النقاد: هل عُرف العاشر بسوء الحفظ؟ أم سمعه في مجلس آخر؟",
+      "cite": [],
+      "note": "The case: nine students of a teacher report one wording and the tenth another. Depending on the answer, the tenth version may be judged an error (shadhdh). Critics such as 'Ali ibn al-Madini, Ahmad ibn Hanbal, al-Bukhari and al-Daraqutni wrote books on hidden defects ('ilal). Reliability was not all-or-nothing: it could differ by teacher, by period (some memories declined in old age) and by whether the man read from his book or recited. The courtroom parallel: two honest witnesses who differ are not both assumed to be lying. The method needs more than one route; a report with a single route cannot be tested this way."
+    },
+    {
+      "id": "101-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Continuity required that each transmitter really received the report from the one before: al-Bukhari is reported to have required evidence that they met, Muslim argued that being contemporaries who could have met suffices for a narrator not known to conceal gaps, and works record who heard from whom.",
+      "cite": [
+        {
+          "en": "Sahih Muslim, Introduction",
+          "ar": "صحيح مسلم، المقدمة",
+          "url": "",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Salah al-Din al-'Ala'i, *Jami' al-Tahsil fi Ahkam al-Marasil*",
+          "ar": "صلاح الدين العلائي، *جامع التحصيل في أحكام المراسيل*",
+          "url": "",
+          "source": "alai-jami-tahsil"
+        }
+      ],
+      "note": "Concealing gaps is called tadlis. Al-Bukhari's condition is 'reported': he did not lay it out in his book. So the two leading compilers did not apply an identical test."
+    },
+    {
+      "id": "101-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Grades form a scale (sound, good, weak, fabricated), and Ibn al-Salah says that 'sound' means the conditions are met, not that the report is certain in reality, while 'not sound' does not prove it false.",
+      "quote_ar": "وليس من شرطه أن يكون مقطوعا به في نفس الأمر",
+      "cite": [
+        {
+          "en": "Ibn al-Salah, *Ma'rifat Anwa' 'Ulum al-Hadith*, the first type",
+          "ar": "ابن الصلاح، *معرفة أنواع علوم الحديث*، النوع الأول",
+          "url": "https://ar.wikisource.org/wiki/%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AD/%D8%A7%D9%84%D9%86%D9%88%D8%B9_%D8%A7%D9%84%D8%A3%D9%88%D9%84",
+          "source": "ibn-salah-muqaddima"
+        },
+        {
+          "en": "al-Nawawi, *Sharh Sahih Muslim*, introduction, 1:20",
+          "ar": "النووي، *شرح صحيح مسلم*، المقدمة 1/20",
+          "url": "https://shamela.ws/book/1711/20",
+          "source": "nawawi-sharh-muslim"
+        }
+      ],
+      "note": "Sound (sahih) meets all conditions; good (hasan) has a somewhat lighter accuracy somewhere; weak (da'if) fails a condition; fabricated (mawdu') is shown to be invented. A weak report may be strengthened by other independent chains. Ibn al-Salah holds that what al-Bukhari and Muslim both recorded does give certain knowledge, apart from a few wordings criticised by al-Daraqutni and others; al-Nawawi says most scholars held that single-chain reports, even these, give only strong probability. Critics weighing the clues differently may grade a report differently.",
+      "checked": "https://ar.wikisource.org/wiki/%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AD/%D8%A7%D9%84%D9%86%D9%88%D8%B9_%D8%A7%D9%84%D8%A3%D9%88%D9%84 ; al-Nawawi's view reused from store item 097-e10 (https://shamela.ws/book/1711/20)"
+    },
+    {
+      "id": "101-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an tells believers to investigate a report from an unreliable person before acting, and in its rule on debts provides for one witness erring and another reminding, so it treats human testimony as usable but in need of checking.",
+      "quote": "if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance",
+      "quote_ar": "إن جاءكم فاسق بنبإ فتبينوا أن تصيبوا قوما بجهالة",
+      "cite": [
+        {
+          "en": "Quran 49:6",
+          "ar": "الحجرات: 6"
+        },
+        {
+          "en": "Quran 2:282",
+          "ar": "البقرة: 282"
+        }
+      ],
+      "note": "Neither verse is about hadith as such; applying them to reports about the Prophet is an argument from the principle.",
+      "checked": "lookup.py, quran 49:6 and 2:282"
+    },
+    {
+      "id": "101-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The first generation knew that false or mistaken reports were a danger: the Prophet warned against lying about him and of people who would bring unheard reports, al-Zubayr gave that warning when asked why he narrated little, 'Umar asked for a second witness, and Aisha rejected a wording reported from 'Umar.",
+      "quote": "whoever tells a lie against me (intentionally), then (surely) let him occupy his seat in Hell-fire",
+      "quote_ar": "ومن كذب على متعمدا فليتبوأ مقعده من النار",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 110",
+          "ar": "صحيح البخاري 110",
+          "url": "https://sunnah.com/bukhari:110",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 107",
+          "ar": "صحيح البخاري 107",
+          "url": "https://sunnah.com/bukhari:107",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6245",
+          "ar": "صحيح البخاري 6245",
+          "url": "https://sunnah.com/bukhari:6245",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1288",
+          "ar": "صحيح البخاري 1288",
+          "url": "https://sunnah.com/bukhari:1288",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim, Introduction",
+          "ar": "صحيح مسلم، المقدمة",
+          "url": "https://sunnah.com/muslim/introduction",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "In the introduction to Muslim the Prophet says people toward the end of his community will tell you what neither you nor your fathers have heard, so beware of them. In 6245 Abu Musa was asked for proof that the Prophet had said a rule about asking permission to enter, and one witness confirmed it. In 1288 Aisha denied that the Prophet said a believer is punished for his family's weeping. Forgery and honest error are different problems; these show awareness of both.",
+      "checked": "lookup.py, bukhari:110, bukhari:107, bukhari:6245, bukhari:1288; Sahih Muslim introduction read from lookup.py's source (ara-muslim section 0, entry 15)"
+    },
+    {
+      "id": "101-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Care and writing began early: 'Umar and a neighbour took turns attending the Prophet, he corrected a single word when al-Bara' repeated a prayer back to him, 'Abd Allah ibn 'Amr wrote what he heard, and the Prophet had a sermon written out for a man who asked.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 89",
+          "ar": "صحيح البخاري 89",
+          "url": "https://sunnah.com/bukhari:89",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 247",
+          "ar": "صحيح البخاري 247",
+          "url": "https://sunnah.com/bukhari:247",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 112",
+          "ar": "صحيح البخاري 112",
+          "url": "https://sunnah.com/bukhari:112",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 113",
+          "ar": "صحيح البخاري 113",
+          "url": "https://sunnah.com/bukhari:113",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 3004",
+          "ar": "صحيح مسلم 3004",
+          "url": "https://sunnah.com/muslim:3004",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim 3004 also records that at one stage the Prophet forbade writing anything from him except the Qur'an, while ordering oral narration; the answer on writing hadith (article 99) deals with how this fits. Hammam ibn Munabbih's notebook of reports from Abu Hurayra survives only in much later copies (article 100). These habits show care; they do not prove that any particular report was kept accurately.",
+      "checked": "lookup.py, bukhari:89, bukhari:247, bukhari:112, bukhari:113 and muslim:3004; Hammam from store item 100-e4"
+    },
+    {
+      "id": "101-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Early scholars insisted on knowing who a report came from.",
+      "quote": "This knowledge is religion, so look carefully at whom you take your religion from.",
+      "quote_ar": "إن هذا العلم دين، فانظروا عمن تأخذون دينكم",
+      "cite": [
+        {
+          "en": "Muhammad ibn Sirin, in Sahih Muslim, Introduction",
+          "ar": "محمد بن سيرين، في مقدمة صحيح مسلم",
+          "url": "https://sunnah.com/muslim/introduction",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Critics did not spare their own families: 'Ali ibn al-Madini is reported to have called his own father weak in hadith (al-Dhahabi, Siyar A'lam al-Nubala').",
+      "checked": "reused from store items 043-e4 and 098-e8; the sunnah.com page itself could not be opened"
+    },
+    {
+      "id": "101-e9",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Al-Bukhari's large figures and his much smaller book do not show that everything left out was forged: the figure he gave for unsound reports was large, but he also said he left out sound ones for length, and such counts could include Companions' sayings and count one text with two chains twice.",
+      "quote_ar": "ما أدخلت في كتابي الجامع إلا ما صحَّ وتركت من الصحاح لملال الطول",
+      "cite": [
+        {
+          "en": "Ibn al-Salah, *Ma'rifat Anwa' 'Ulum al-Hadith*, the first type",
+          "ar": "ابن الصلاح، *معرفة أنواع علوم الحديث*، النوع الأول",
+          "url": "https://ar.wikisource.org/wiki/%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AD/%D8%A7%D9%84%D9%86%D9%88%D8%B9_%D8%A7%D9%84%D8%A3%D9%88%D9%84",
+          "source": "ibn-salah-muqaddima"
+        }
+      ],
+      "note": "Ibn al-Salah reports al-Bukhari saying that he knew by heart 100,000 sound hadiths and 200,000 unsound ones; that the Sahih has 7,275 with repetitions, said to be about 4,000 without them; and that such counts may include reports from Companions and Followers and may count one hadith with two chains as two.",
+      "checked": "https://ar.wikisource.org/wiki/%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AD/%D8%A7%D9%84%D9%86%D9%88%D8%B9_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+    },
+    {
+      "id": "101-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Testing was not only of names in a chain: the conditions reach the wording, and the historian Jonathan Brown argues that early critics did examine content, usually expressing the objection as a fault in the chain.",
+      "cite": [
+        {
+          "en": "Jonathan A. C. Brown, \"How We Know Early Hadith Critics Did Matn Criticism and Why It's So Hard to Find\", *Islamic Law and Society* 15 (2008), pp. 143–184",
+          "ar": "جوناثان براون، «How We Know Early Hadith Critics Did Matn Criticism and Why It's So Hard to Find»، مجلة Islamic Law and Society، المجلد 15 (2008)، ص 143–184",
+          "url": "https://dergipark.org.tr/en/pub/usul/article/309997"
+        }
+      ],
+      "note": "Brown writes against a common Western view that the early critics looked only at chains. Hidden defects ('illa) may lie in the chain or the wording.",
+      "checked": "reused from store item 043-e12 (https://dergipark.org.tr/en/pub/usul/article/309997)"
+    },
+    {
+      "id": "101-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The Sunni presumption about the Companions concerns their honesty in transmission, not freedom from error.",
+      "cite": [
+        {
+          "en": "al-Ghazali, *al-Mustasfa*, 1:307",
+          "ar": "الغزالي، *المستصفى*، 1/307",
+          "url": "",
+          "source": "ghazali-mustasfa"
+        },
+        {
+          "en": "al-'Ala'i, *Jami' al-Tahsil*, p. 73",
+          "ar": "العلائي، *جامع التحصيل*، ص 73",
+          "url": "",
+          "source": "alai-jami-tahsil"
+        }
+      ],
+      "note": "This is a presumption the critic will question: the character of a Companion is not investigated the way a later narrator's is. Their accuracy can still be tested, as when Aisha disputed a wording. The answers on the Companions (articles 108 and 109) deal with it.",
+      "checked": "reused from store item 109-e1"
+    },
+    {
+      "id": "101-e12",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Academic historians are divided: Goldziher and Schacht doubted that hadith reliably record the Prophet, while Harald Motzki and others compare the chains and wordings of parallel reports and date some material to the late first or early second century AH.",
+      "cite": [
+        {
+          "en": "\"Hadith studies\", Wikipedia, on Western scholarship",
+          "ar": "مادة «Hadith studies» في ويكيبيديا، عن الدراسات الغربية",
+          "url": "https://en.wikipedia.org/wiki/Hadith_studies",
+          "source": ""
+        }
+      ],
+      "note": "Background only: a summary from an encyclopedia, not the scholars' own works. The page gives the date as the late seventh or early eighth century CE, which is still after the Prophet's death, and reports no consensus. Do not say Western scholarship has confirmed the traditional grades.",
+      "checked": "https://en.wikipedia.org/wiki/Hadith_studies"
+    }
+  ],
+  "objections": [
+    {
+      "id": "101-o1",
+      "objection": "Muslims themselves admit that forged hadith were everywhere, and the great books were compiled some two centuries after Muhammad. By then it was practically impossible to know what he really said or did.",
+      "answer": "Forgery was real, and the major books are later. That is why the critics' questions exist: who said it, did they meet, were they accurate, what do the other versions say. Writing and checking did not wait for the famous books. The method gives graded confidence, not certainty about everything: many reports fail it, and some stay disputed. 'Every report is true' would be wrong, and so would 'nothing can be known'.",
+      "evidence": [
+        "101-e1",
+        "101-e2",
+        "101-e6",
+        "101-e7",
+        "101-e4"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 24–27, 30–31",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 24–27, 30–31",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "101-a1"
+      ]
+    },
+    {
+      "id": "101-o2",
+      "objection": "Al-Bukhari is said to have collected some 300,000 reports and kept only a couple of thousand distinct ones. So almost all of what circulated was false.",
+      "answer": "Much that circulated was indeed unsound, on al-Bukhari's own reported figure. But the totals do not count 300,000 different sayings: they could include sayings of later generations and count each chain of one text separately. Nor was the Sahih everything he thought sound; he said he left sound reports out to keep it short. The count without repetitions that Ibn al-Salah reports is about 4,000.",
+      "evidence": [
+        "101-e9"
+      ],
+      "cite": [],
+      "allegations": [
+        "101-a1"
+      ]
+    },
+    {
+      "id": "101-o3",
+      "objection": "Modern historians such as Goldziher, Wansbrough, Crone and Cook have questioned the traditional gradings. A chain could be invented and attached to any saying.",
+      "answer": "A chain can be forged, and a chain alone proves nothing. Serious historians do doubt how far back many chains can be trusted. Others, such as Motzki, find by comparing parallel chains and wordings that some material is early. The question is open and argued report by report; the traditional grade is not accepted by academic historians simply because it was given.",
+      "evidence": [
+        "101-e12",
+        "101-e2",
+        "101-e10"
+      ],
+      "cite": [],
+      "allegations": [
+        "101-a1"
+      ]
+    },
+    {
+      "id": "101-o4",
+      "objection": "A religion that rests on the Sunnah depends on the memory and honesty of men, who forget, make mistakes and lie, with late writing and copyists' errors on top.",
+      "answer": "It does come to us through people, as most knowledge of the past does, and they can fail. The method starts from that fact: it asks about each person's honesty and accuracy, compares independent versions, and grades the result. On copying, Ibn al-Salah told readers to use a text collated against several sound manuscripts. These checks reduce error; they do not remove every possibility of it, and Ibn al-Salah did not claim that every sound grade is certain.",
+      "evidence": [
+        "101-e5",
+        "101-e2",
+        "101-e6",
+        "101-e7",
+        "101-e4"
+      ],
+      "cite": [
+        {
+          "en": "Ibn al-Salah, *Ma'rifat Anwa' 'Ulum al-Hadith*, the first type, on relying on collated copies",
+          "ar": "ابن الصلاح، *معرفة أنواع علوم الحديث*، النوع الأول، في الرجوع إلى أصل مقابَل",
+          "url": "https://ar.wikisource.org/wiki/%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AD/%D8%A7%D9%84%D9%86%D9%88%D8%B9_%D8%A7%D9%84%D8%A3%D9%88%D9%84",
+          "source": "ibn-salah-muqaddima"
+        }
+      ],
+      "allegations": [
+        "101-a2"
+      ]
+    },
+    {
+      "id": "101-o5",
+      "objection": "The critics only checked lists of names. A report could say anything at all and pass as long as its chain looked good.",
+      "answer": "A good-looking chain was not enough on its own: the report also had to be free of contradiction with stronger versions and of hidden defects, which are found by comparing wordings. Brown argues that content was examined even when the verdict was phrased as a fault in the chain.",
+      "evidence": [
+        "101-e1",
+        "101-e2",
+        "101-e10"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "101-o6",
+      "objection": "The first link is never tested, because every Companion is declared upright in advance.",
+      "answer": "It is true that Sunni critics do not investigate a Companion's honesty as they do a later narrator's. The presumption is that none invented sayings, not that none could forget or misunderstand, and their wordings could be disputed, as Aisha disputed one from 'Umar. Whether the presumption is justified is argued on its own evidence.",
+      "evidence": [
+        "101-e11",
+        "101-e6"
+      ],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "101-q1",
+      "text": "Forged and mistaken reports did circulate; a report is not sound just because it is quoted as a hadith or appears in a book.",
+      "must_keep": true
+    },
+    {
+      "id": "101-q2",
+      "text": "A 'sound' grade means the conditions are judged to be met, not that the report is certain; scholars differed over whether even the reports shared by al-Bukhari and Muslim give certainty.",
+      "must_keep": true
+    },
+    {
+      "id": "101-q3",
+      "text": "Scholars can grade the same report differently, and a few wordings in the two Sahihs were criticised by early experts such as al-Daraqutni.",
+      "must_keep": true
+    },
+    {
+      "id": "101-q4",
+      "text": "The major collections were compiled long after the Prophet, and one sound report restricted writing at an early stage.",
+      "must_keep": true
+    },
+    {
+      "id": "101-q5",
+      "text": "Many academic historians remain cautious or sceptical about how far back the chains can be trusted.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 98,
+      "why": "how hadith scholars assessed disputed transmitters"
+    },
+    {
+      "article": 102,
+      "why": "what to do when a sound hadith seems to conflict with something else"
+    },
+    {
+      "article": 100,
+      "why": "how reports were preserved before the major books"
+    },
+    {
+      "article": 99,
+      "why": "whether the Prophet forbade writing hadith"
+    },
+    {
+      "article": 152,
+      "why": "Does Islam require female genital cutting?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn al-Salah, *Ma'rifat Anwa' 'Ulum al-Hadith*, ed. Nur al-Din 'Itr, the sections on the sahih, shadhdh and mu'allal",
+      "ar": "ابن الصلاح، *معرفة أنواع علوم الحديث*، تحقيق نور الدين عتر، أبواب الصحيح والشاذ والمعلل",
+      "url": "",
+      "source": "ibn-salah-muqaddima"
+    },
+    {
+      "en": "Sahih Muslim, Introduction, on continuity between contemporaries",
+      "ar": "صحيح مسلم، المقدمة، في الاتصال بين المتعاصرين",
+      "url": "",
+      "source": "muslim-sahih"
+    },
+    {
+      "en": "Salah al-Din al-'Ala'i, *Jami' al-Tahsil fi Ahkam al-Marasil*",
+      "ar": "صلاح الدين العلائي، *جامع التحصيل في أحكام المراسيل*",
+      "url": "",
+      "source": "alai-jami-tahsil"
+    }
+  ]
+}

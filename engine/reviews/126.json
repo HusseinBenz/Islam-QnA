@@ -1,0 +1,10 @@
+{
+  "id": 126,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "mirror, first paragraph", "problem": "The critic's two claims are put mildly. 'At moments that quantum theory will not name' describes a limit on prediction, not an event without a cause, and 'turning up in empty space' stops short of appearing from nothing. 'Physical laws are all there is' then arrives without a step leading to it.", "fix": "Put it as holders would: atoms decay with nothing deciding when, particles appear out of empty space; so things can happen uncaused and come from nothing, and physical laws may be all there is.", "small": true},
+    {"part": "qualifier, third paragraph", "problem": "'Showing that takes a philosophical argument of its own' follows a sentence saying God is not the answer by default, so 'that' can be read as pointing to the denial.", "fix": "'Showing that God is the answer takes a philosophical argument of its own, which has to face who created God.'", "small": true},
+    {"part": "inoculation, response", "problem": "The reply moves from 'whatever begins to exist needs a cause' (pillar 3) to 'nothing does not produce things' without saying that the second is the narrower principle. 126-o2 also notes that the premise concerns things beginning to exist, which the reply leaves out.", "fix": "Add a sentence: the premise at issue is about things beginning to exist, and the argument asks only for this much of it, that nothing does not produce things.", "small": true}
+  ]
+}

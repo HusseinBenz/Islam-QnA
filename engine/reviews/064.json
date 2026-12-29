@@ -1,0 +1,10 @@
+{
+  "id": 64,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3", "problem": "'The Qur'an's first hearers' is wider than the evidence, which speaks of the idolaters it addressed, and 'did not count that as enough' drops that what was missing was worship of Him alone.", "fix": "Say 'The idolaters the Qur'an addressed already agreed that God made the heavens and earth, and it did not count that as enough without worship of Him alone.'", "small": true},
+    {"part": "inoculation response", "problem": "'Left unquestioned' is cited to 23:115, which speaks of being made without purpose and not returned; the questioning comes from 21:23.", "fix": "Cite 21:23 as well, or say 'never to be brought back to Him'.", "small": true},
+    {"part": "qualifier", "problem": "'Nor is He unmoved by it' suggests that God is moved or changed, which a careful Muslim reader may dispute.", "fix": "Say 'Nor is He indifferent to it.'", "small": true}
+  ]
+}

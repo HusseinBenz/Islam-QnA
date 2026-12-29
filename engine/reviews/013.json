@@ -1,0 +1,25 @@
+{
+  "id": 13,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {
+      "part": "inoculation response, third paragraph",
+      "problem": "'These verses show only that worldly reward and satisfaction are not denied' follows straight after 11:16 and the Fire. The limit is on why the verses are cited here, but as written it describes what they say, and can look like playing down 11:16.",
+      "fix": "Write: 'They are cited here only to show that worldly reward and satisfaction are not denied.'",
+      "small": true
+    },
+    {
+      "part": "inoculation response, second paragraph",
+      "problem": "'It gives no one a way' has no clear subject after 'A Muslim holds this on faith'.",
+      "fix": "Write 'That belief gives no one a way to tell you that your peace is not real.'",
+      "small": true
+    },
+    {
+      "part": "core qualifier, second paragraph",
+      "problem": "'Islam holds only that these cannot bear the whole weight of a life' states a limit on all that Islam teaches about money, status, pleasure and achievement. The qualifier (013-q3) limits only the point this answer is making.",
+      "fix": "Write 'The point is not that they are bad, but that they cannot bear the whole weight of a life.'",
+      "small": true
+    }
+  ]
+}

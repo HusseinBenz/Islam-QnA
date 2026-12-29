@@ -1,0 +1,9 @@
+{
+  "id": 130,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 130-o5", "problem": "The claim says the hadith say nothing of Waraqa's 'conversion or death'. Spencer's point (130-a3) is narrower: nothing of his conversion or the details of his death. The wider wording makes the critic easier to fault, since the reply can point out that he 'died soon afterwards'.", "fix": "Write 'nothing of his conversion or of the details of his death'.", "small": true},
+    {"part": "more, 130-o3", "problem": "The claim includes the veiling point, but the reply now speaks only of the Prophet's claim and leaves the reader to infer that the gap in the chain also affects the veiling point.", "fix": "Optionally end the sentence: 'so neither his claim nor this point about veiling can be built on it'. Do not say that no ruling on veiling exists or rests elsewhere.", "small": true}
+  ]
+}

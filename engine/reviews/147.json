@@ -1,0 +1,19 @@
+{
+  "id": 147,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {
+      "part": "pillar 3",
+      "problem": "The Constitution of Medina is called widely accepted as early and authentic, with the note that it survives only in later works. The evidence also records that historians argue over its date and over whether it is one document or several.",
+      "fix": "Add: 'though historians argue over its date and whether it is one document'.",
+      "small": true
+    },
+    {
+      "part": "more, claim on Mecca (147-o3)",
+      "problem": "The page prints Patricia Crone as the source after the claim, and the claim opens 'Even if a man existed', which is not a doubt she held. Pillar 1 quotes her saying there is no doubt he existed, so a reader is unlikely to be misled for long.",
+      "fix": "Open the claim with 'Mecca may be a later setting for his life, since...' and drop 'Even if a man existed'.",
+      "small": true
+    }
+  ]
+}

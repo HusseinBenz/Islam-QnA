@@ -1,0 +1,458 @@
+{
+  "id": 163,
+  "question": "Why were non-Muslims told to leave Arabia?",
+  "question_ar": "لماذا أُمر بإخراج غير المسلمين من جزيرة العرب؟",
+  "opposing_view": {
+    "claim": "On his deathbed Muhammad ordered Jews, Christians and polytheists out of the Arabian Peninsula so that only Muslims would remain. That is removing people from their homes because of their religion, and it sits badly with any claim that Islam is tolerant.",
+    "fair_concern": "No one should lose a home their family has lived in for generations because of what they believe.",
+    "cite": [
+      {
+        "en": "Robert Spencer, The Truth about Muhammad, pp. 159, 165",
+        "ar": "روبرت سبنسر، الحقيقة حول محمد، ص 159, 165",
+        "url": "",
+        "source": "spencer-truth"
+      },
+      {
+        "en": "Sahih Muslim 1767",
+        "ar": "صحيح مسلم 1767",
+        "url": "https://sunnah.com/muslim:1767",
+        "source": "muslim-sahih"
+      },
+      {
+        "en": "Sahih al-Bukhari 4431",
+        "ar": "صحيح البخاري 4431",
+        "url": "https://sunnah.com/bukhari:4431",
+        "source": "bukhari-sahih"
+      }
+    ],
+    "allegations": [
+      "163-a2"
+    ]
+  },
+  "items": [
+    {
+      "id": "163-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Shortly before his death the Prophet gave orders that included removing the polytheists from the Arabian Peninsula, together with receiving visiting delegations as generously as he had done.",
+      "quote": "Turn the pagans out of the 'Arabian Peninsula; respect and give gifts to the foreign delegations as you have seen me dealing with them.",
+      "quote_ar": "أَخْرِجُوا الْمُشْرِكِينَ مِنْ جَزِيرَةِ الْعَرَبِ، وَأَجِيزُوا الْوَفْدَ بِنَحْوِ مَا كُنْتُ أُجِيزُهُمْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4431",
+          "ar": "صحيح البخاري 4431",
+          "url": "https://sunnah.com/bukhari:4431",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3053",
+          "ar": "صحيح البخاري 3053",
+          "url": "https://sunnah.com/bukhari:3053",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1637",
+          "ar": "صحيح مسلم 1637",
+          "url": "https://sunnah.com/muslim:1637",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The Arabic word is al-mushrikin, those who associate partners with God. In Bukhari 3053 a narrator reports that al-Mughira ibn Abd al-Rahman, asked what the Arabian Peninsula is, said: Mecca, Medina, al-Yamama and Yemen. That definition is wider than the one most jurists applied (see e7, e8).",
+      "checked": "lookup.py, bukhari:4431, bukhari:3053, muslim:1637"
+    },
+    {
+      "id": "163-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A second sound report names Jews and Christians and says the aim was to leave only Muslims there.",
+      "quote": "I will expel the Jews and Christians from the Arabian Peninsula and will not leave any but Muslim",
+      "quote_ar": "لأُخْرِجَنَّ الْيَهُودَ وَالنَّصَارَى مِنْ جَزِيرَةِ الْعَرَبِ حَتَّى لاَ أَدَعَ إِلاَّ مُسْلِمًا",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1767",
+          "ar": "صحيح مسلم 1767",
+          "url": "https://sunnah.com/muslim:1767",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Narrated by Umar from the Prophet. This is the critic's strongest text and it should be stated plainly.",
+      "checked": "lookup.py, muslim:1767"
+    },
+    {
+      "id": "163-e3",
+      "kind": "hadith",
+      "strength": "background",
+      "claim": "Malik's Muwatta records the reason as religious: two religions were not to remain together in Arabia. Umar acted on it after satisfying himself that the Prophet had said it, and paid the Jews of Fadak the value of their half of the land and fruit.",
+      "quote": "Two deens shall not co-exist in the Arabian Peninsula.",
+      "quote_ar": "لاَ يَجْتَمِعُ دِينَانِ فِي جَزِيرَةِ الْعَرَبِ",
+      "cite": [
+        {
+          "en": "Muwatta Malik 1615",
+          "ar": "موطأ مالك 1615",
+          "url": "https://sunnah.com/malik:1615",
+          "source": ""
+        }
+      ],
+      "note": "Ibn Shihab al-Zuhri reports this without saying who told him, so the chain to the Prophet is broken. Salim al-Hilali grades it sound on the strength of other reports. 'Deen' means religion.",
+      "checked": "lookup.py, malik:1615"
+    },
+    {
+      "id": "163-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself bars polytheists from the Sacred Mosque in Mecca.",
+      "quote": "indeed the polytheists are unclean, so let them not approach al-Masjid al-Ḥarām after this, their [final] year.",
+      "quote_ar": "إِنَّمَا الْمُشْرِكُونَ نَجَسٌ فَلَا يَقْرَبُوا الْمَسْجِدَ الْحَرَامَ بَعْدَ عَامِهِمْ هَٰذَا",
+      "cite": [
+        {
+          "en": "Quran 9:28",
+          "ar": "التوبة: 28"
+        }
+      ],
+      "note": "The verse speaks of polytheists and of the Sacred Mosque, not of the whole peninsula and not of every mosque. The same verse tells Muslims that if they fear losing income by this, God will provide.",
+      "checked": "lookup.py, quran 9:28"
+    },
+    {
+      "id": "163-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the same surah, a polytheist who asks for protection is to be given it, allowed to hear God's words, and then escorted to a place of safety.",
+      "quote": "And if any one of the polytheists seeks your protection, then grant him protection so that he may hear the words of Allāh [i.e., the Qur’ān]. Then deliver him to his place of safety.",
+      "quote_ar": "وَإِنْ أَحَدٌ مِّنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَامَ اللَّهِ ثُمَّ أَبْلِغْهُ مَأْمَنَهُ",
+      "cite": [
+        {
+          "en": "Quran 9:6",
+          "ar": "التوبة: 6"
+        }
+      ],
+      "note": "Shows that the restriction did not make a polytheist's life forfeit. The surah's setting is the conflict with the Arabian polytheists.",
+      "checked": "lookup.py, quran 9:6"
+    },
+    {
+      "id": "163-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Jews of Khaybar had been allowed to stay after their defeat on a stated condition that the arrangement could be ended; Umar later removed Jews and Christians from the Hijaz and moved the Khaybar Jews to Tayma and Jericho.",
+      "quote": "We will let you stay on this condition, as long as we wish.",
+      "quote_ar": "نُقِرُّكُمْ بِهَا عَلَى ذَلِكَ مَا شِئْنَا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2338",
+          "ar": "صحيح البخاري 2338",
+          "url": "https://sunnah.com/bukhari:2338",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1551",
+          "ar": "صحيح مسلم 1551",
+          "url": "https://sunnah.com/muslim:1551",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The Arabic of the two places is Tayma and Ariha. Tayma is in Arabia but outside the Hijaz; this is what al-Nawawi's argument in e7 rests on. Ariha is usually identified with Jericho.",
+      "checked": "lookup.py, bukhari:2338, muslim:1551"
+    },
+    {
+      "id": "163-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Umar gave an immediate reason for removing the Jews of Khaybar: his son had been attacked there at night and injured, and they were suspected; a member of the community protested that the Prophet had let them stay, and Umar paid them the value of their share of the produce in money and goods.",
+      "quote": "`Umar then drove them out and paid them the price of their properties in the form of fruits, money, camel saddles and ropes, etc",
+      "quote_ar": "فَأَجْلاَهُمْ عُمَرُ وَأَعْطَاهُمْ قِيمَةَ مَا كَانَ لَهُمْ مِنَ الثَّمَرِ مَالاً وَإِبِلاً وَعُرُوضًا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2730",
+          "ar": "صحيح البخاري 2730",
+          "url": "https://sunnah.com/bukhari:2730",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The blame rests on suspicion ('the only people whom we suspect'); no trial is recorded.",
+      "checked": "lookup.py, bukhari:2730"
+    },
+    {
+      "id": "163-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Nawawi concludes from the move to Tayma that the Prophet meant removal from only part of the peninsula, namely the Hijaz.",
+      "quote_ar": "مُرَادَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِإِخْرَاجِ الْيَهُودِ وَالنَّصَارَى مِنْ جَزِيرَةِ الْعَرَبِ إِخْرَاجُهُمْ مِنْ بَعْضِهَا وَهُوَ الْحِجَازُ خَاصَّةً لِأَنَّ تَيْمَاءَ مِنْ جَزِيرَةِ الْعَرَبِ لَكِنَّهَا لَيْسَتْ مِنَ الْحِجَازِ",
+      "cite": [
+        {
+          "en": "al-Nawawi, Sharh Muslim, commentary on the Khaybar report",
+          "ar": "النووي، شرح مسلم، التعليق على حديث خيبر",
+          "url": "https://www.abuaminaelias.com/expel-jews-christians-arabian-peninsula/",
+          "source": "nawawi-sharh-muslim"
+        }
+      ],
+      "note": "The Hijaz is the western region containing Mecca and Medina. The wording was read as quoted on the linked page, not in a printed edition.",
+      "checked": "https://www.abuaminaelias.com/expel-jews-christians-arabian-peninsula/"
+    },
+    {
+      "id": "163-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Hajar reports as the majority view that the ban on residence applies to the Hijaz only (Mecca, Medina, al-Yamama and their surroundings), since all agree non-Muslims are not barred from Yemen although it is part of Arabia; the schools also differ on entry to the sanctuary of Mecca.",
+      "quote_ar": "لَكِنَّ الَّذِي يُمْنَعُ الْمُشْرِكُونَ مِنْ سُكْنَاهُ مِنْهَا الْحِجَازُ خَاصَّةً",
+      "cite": [
+        {
+          "en": "Ibn Hajar, Fath al-Bari, commentary on the expulsion report",
+          "ar": "ابن حجر، فتح الباري، شرح حديث الإخراج",
+          "url": "https://www.abuaminaelias.com/expel-jews-christians-arabian-peninsula/",
+          "source": "ibn-hajar-fath"
+        }
+      ],
+      "note": "Positions on entry as he gives them: the Hanafis allow it apart from the mosque itself; Malik allows entry to the sanctuary for trade; al-Shafi'i allows no entry to the sanctuary except with the ruler's permission for a benefit to Muslims. Read as quoted on the linked page, which numbers the passage 2888.",
+      "checked": "https://www.abuaminaelias.com/expel-jews-christians-arabian-peninsula/"
+    },
+    {
+      "id": "163-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Jews were still living and trading in Medina when the Prophet died: his armour was then in pledge with a Jew for barley.",
+      "quote": "Allah's Messenger (ﷺ) died while his (iron) armor was mortgaged to a Jew for thirty Sas of barley",
+      "quote_ar": "تُوُفِّيَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَدِرْعُهُ مَرْهُونَةٌ عِنْدَ يَهُودِيٍّ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2916",
+          "ar": "صحيح البخاري 2916",
+          "url": "https://sunnah.com/bukhari:2916",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "It shows that the Prophet had not himself cleared Medina of Jews. It does not cancel the order he left.",
+      "checked": "lookup.py, bukhari:2916"
+    },
+    {
+      "id": "163-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Umar, the caliph who carried out the removals, charged his successor on his deathbed to keep faith with protected non-Muslims, to fight in their defence and not to burden them beyond their means.",
+      "quote": "he should observe the convention agreed upon with them, and fight on their behalf (to secure their safety) and he should not over-tax them beyond their capability",
+      "quote_ar": "أَنْ يُوفَى لَهُمْ بِعَهْدِهِمْ، وَأَنْ يُقَاتَلَ مِنْ وَرَائِهِمْ، وَلاَ يُكَلَّفُوا إِلاَّ طَاقَتَهُمْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3052",
+          "ar": "صحيح البخاري 3052",
+          "url": "https://sunnah.com/bukhari:3052",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:3052"
+    },
+    {
+      "id": "163-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The historian Harry Munt argues that the evidence for a large expulsion is contradictory, doubts that it happened on a wide scale (certainly not in the decades just after the Prophet), and sees the later legal ban as bound up with drawing communal boundaries around sacred places.",
+      "quote": "the contradictory nature of the evidence for this expulsion casts serious doubt on whether such a widespread action actually took place",
+      "cite": [
+        {
+          "en": "Harry Munt, \"'No two religions': Non-Muslims in the early Islamic Hijaz\", Bulletin of SOAS 78:2 (2015)",
+          "ar": "هاري مونت، \"'No two religions': Non-Muslims in the early Islamic Hijaz\"، نشرة مدرسة الدراسات الشرقية والإفريقية 78:2 (2015)",
+          "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/no-two-religions-nonmuslims-in-the-early-islamic-hijaz/D77237D1182616BAEBC65501EA36F162",
+          "source": ""
+        }
+      ],
+      "note": "One historian's argument, read from the abstract only. It questions reports that Muslim scholarship counts as sound, so present it as his view and do not use it to deny that Umar removed anyone.",
+      "checked": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/no-two-religions-nonmuslims-in-the-early-islamic-hijaz/D77237D1182616BAEBC65501EA36F162 (abstract)"
+    },
+    {
+      "id": "163-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Jews went on living in Yemen, in the south of the peninsula, under Muslim rule until most emigrated to Israel in 1949–1950.",
+      "cite": [
+        {
+          "en": "Wikipedia, \"Yemenite Jews\"",
+          "ar": "ويكيبيديا الإنجليزية، مقالة \"Yemenite Jews\"",
+          "url": "https://en.wikipedia.org/wiki/Yemenite_Jews",
+          "source": ""
+        }
+      ],
+      "note": "Their history under that rule includes severe persecution: the Mawza exile of 1679 and a decree under which Jewish orphans were taken and converted. The point is only that the expulsion order was not applied to them.",
+      "checked": "https://en.wikipedia.org/wiki/Yemenite_Jews"
+    },
+    {
+      "id": "163-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A non-Muslim captive was kept inside the Prophet's own mosque, was released, and only afterwards declared his Islam.",
+      "quote": "They fastened him to one of the pillars of the mosque.",
+      "quote_ar": "فَرَبَطُوهُ بِسَارِيَةٍ مِنْ سَوَارِي الْمَسْجِدِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 462",
+          "ar": "صحيح البخاري 462",
+          "url": "https://sunnah.com/bukhari:462",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The man is Thumama ibn Uthal. He was a prisoner, so this shows that presence in a mosque was possible, not that he was a visitor by choice.",
+      "checked": "lookup.py, bukhari:462"
+    },
+    {
+      "id": "163-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In Medina the Prophet told a Jewish group that he meant to remove them from the land, inviting them to accept Islam to be safe and letting those with property sell it.",
+      "quote": "I want to expel you from this land. So, if anyone amongst you owns some property, he is permitted to sell it",
+      "quote_ar": "إِنِّي أُرِيدُ أَنْ أُجْلِيَكُمْ مِنْ هَذِهِ الأَرْضِ، فَمَنْ يَجِدْ مِنْكُمْ بِمَالِهِ شَيْئًا فَلْيَبِعْهُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3167",
+          "ar": "صحيح البخاري 3167",
+          "url": "https://sunnah.com/bukhari:3167",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The opening words are 'Embrace Islam and you will be safe'. A critic will quote this as conversion or exile. The report does not name the group.",
+      "checked": "lookup.py, bukhari:3167"
+    },
+    {
+      "id": "163-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The general rule toward non-Muslims who neither fight Muslims over religion nor drive them from their homes is kindness and justice.",
+      "quote": "Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them.",
+      "quote_ar": "لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَارِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ",
+      "cite": [
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        }
+      ],
+      "note": "A general principle. It does not by itself settle the rule about residence in the Hijaz.",
+      "checked": "lookup.py, quran 60:8"
+    }
+  ],
+  "objections": [
+    {
+      "id": "163-o1",
+      "objection": "The words are clear: Jews, Christians and polytheists out, only Muslims left. Talk of hostile tribes or politics is an excuse; this is exclusion by religion.",
+      "answer": "He is right about the words. The reports are sound and the line drawn is religious, so it should not be explained away as only a security measure. What the reports do not say on their own is how far 'the Arabian Peninsula' reaches. Most jurists, going by what was actually done, limited the rule to residence in the Hijaz, the region of the two sanctuaries (al-Nawawi, Ibn Hajar). The order is about where people may live, not an order to kill them or force their belief. The believer's case is that one religion's sacred homeland was set apart; whether that is just depends on accepting that God may set a place apart, and the answer should say so openly.",
+      "evidence": [
+        "163-e1",
+        "163-e2",
+        "163-e3",
+        "163-e7",
+        "163-e8"
+      ]
+    },
+    {
+      "id": "163-o2",
+      "objection": "It was carried out. Umar uprooted communities that had lived there for generations, including people who had been given agreements.",
+      "answer": "Removals did happen under Umar according to sound reports. The Khaybar Jews had been kept on explicitly revocable terms. Umar's own speech also gives an immediate cause: his son had been attacked at Khaybar at night and injured, and he held the Jews there responsible. A man of the community objected that Muhammad had let them stay. Umar paid them the value of their share of the produce in money, camels and goods, and Malik reports compensation at Fadak too. This does not remove the cost: people lost their homes, the report rests the blame on suspicion and records no trial, and the removal went beyond those accused. How large the wider expulsion was is questioned by at least one modern historian.",
+      "evidence": [
+        "163-e3",
+        "163-e6",
+        "163-e16",
+        "163-e10",
+        "163-e11"
+      ]
+    },
+    {
+      "id": "163-o3",
+      "objection": "So the choice was conversion or exile, and it shows what Islam wants for non-Muslims everywhere.",
+      "answer": "In the Medina report acceptance of Islam was indeed offered as the way to stay safe, and that should be admitted. But the rule that followed concerns one region. Outside it non-Muslims remained under protection that Umar himself told his successor to honour and defend, Jews lived in Yemen into the twentieth century, and even in Medina Jews were still trading with the Prophet when he died. It is not a rule that non-Muslims must leave every Muslim land.",
+      "evidence": [
+        "163-e14",
+        "163-e9",
+        "163-e10",
+        "163-e12",
+        "163-e15"
+      ]
+    },
+    {
+      "id": "163-o4",
+      "objection": "Non-Muslims are still shut out of Mecca altogether, and Islamic law manuals say they may not enter any other mosque without permission. That is open discrimination.",
+      "answer": "The bar on Mecca's Sacred Mosque rests on the Qur'an (9:28), and the Shafi'i school extends it to the whole sanctuary; the Hanafis and Malik allowed more. It is a religious restriction on a holy precinct and should be called that. For other mosques the schools differ: the Shafi'is allow entry with a Muslim's permission (the school whose manual the critic cites), the Hanafis with or without it, the Malikis only for a real need, and the Hanbalis generally forbid it apart from building and upkeep. A permission rule for a house of worship is not a general ban, and a non-Muslim was kept in the Prophet's own mosque. These are rulings about mosque etiquette; they do not decide what police may do under the law of a non-Muslim country.",
+      "evidence": [
+        "163-e4",
+        "163-e8",
+        "163-e13"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Mosques and Islamic Centers”",
+          "ar": "موقع cspii.org، صفحة “Mosques and Islamic Centers”",
+          "url": "https://www.cspii.org/methodology/research-reports/mosques-and-islamic-centers/",
+          "source": "cspii"
+        },
+        {
+          "en": "Islamweb, fatwa 81478, on non-Muslim visitors to mosques",
+          "ar": "إسلام ويب، الفتوى 81478 (بالإنجليزية) في دخول غير المسلمين المساجد",
+          "url": "https://islamweb.net/en/fatwa/81478/non-muslim-tourists-visiting-mosques",
+          "source": ""
+        }
+      ],
+      "allegations": [
+        "163-a1"
+      ]
+    },
+    {
+      "id": "163-o5",
+      "objection": "Calling it 'only the Hijaz' is a modern softening; the text says the whole peninsula, and early narrators counted Yemen in it.",
+      "answer": "The narrower reading is not modern: al-Nawawi and Ibn Hajar, both classical, state it, and Ibn Hajar calls it the majority view, pointing to the agreement that Yemen's non-Muslims were not barred. But the critic is right that the wording is wider and that al-Mughira, quoted in Sahih al-Bukhari, counted Yemen as part of the peninsula. The limit comes from reading the text together with what was done, and some scholars took the words more broadly.",
+      "evidence": [
+        "163-e1",
+        "163-e6",
+        "163-e7",
+        "163-e8",
+        "163-e12"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "163-q1",
+      "text": "The order is in the soundest hadith collections and it draws a religious line: it names Jews, Christians and polytheists. It was not only about particular hostile tribes.",
+      "must_keep": true
+    },
+    {
+      "id": "163-q2",
+      "text": "Removals were carried out under Umar and people lost their homes. The stated cause at Khaybar was an attack for which the community was suspected; no trial is recorded.",
+      "must_keep": true
+    },
+    {
+      "id": "163-q3",
+      "text": "A restriction on where non-Muslims may live in the Hijaz, and on entering Mecca, is still part of classical law. It is not the same as equal freedom of residence for all religions, and the answer should not claim it is.",
+      "must_keep": true
+    },
+    {
+      "id": "163-q4",
+      "text": "How much of Arabia the order covers is a matter of juristic interpretation; limiting it to the Hijaz is the majority reading as Ibn Hajar reports it, not the plain wording of the reports.",
+      "must_keep": true
+    },
+    {
+      "id": "163-q5",
+      "text": "That Jews remained in Yemen shows the order was not applied there. It does not show they were always treated well; they were at times persecuted severely.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 24,
+      "why": "how Islam views people of other faiths"
+    },
+    {
+      "article": 137,
+      "why": "what protected (dhimmi) status meant for non-Muslims"
+    },
+    {
+      "article": 132,
+      "why": "what happened at Khaybar"
+    },
+    {
+      "article": 133,
+      "why": "the earlier expulsions from Medina"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Harry Munt, \"'No two religions': Non-Muslims in the early Islamic Hijaz\", Bulletin of SOAS 78:2 (2015)",
+      "ar": "هاري مونت، \"'No two religions': Non-Muslims in the early Islamic Hijaz\"، نشرة مدرسة الدراسات الشرقية والإفريقية 78:2 (2015)",
+      "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/no-two-religions-nonmuslims-in-the-early-islamic-hijaz/D77237D1182616BAEBC65501EA36F162",
+      "source": ""
+    }
+  ]
+}

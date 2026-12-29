@@ -1,0 +1,587 @@
+{
+  "id": 16,
+  "question": "Did Muhammad ﷺ write the Quran himself?",
+  "question_ar": "هل ألّف محمد ﷺ القرآن من عنده؟",
+  "opposing_view": {
+    "claim": "The Quran is Muhammad's own composition: a gifted and serious man, who may well have believed in his mission, is a simpler explanation for a remarkable book than a message from God.",
+    "fair_concern": "Extraordinary claims should not be accepted on a book's or a tradition's own say-so; a natural explanation deserves to be tried first.",
+    "cite": [
+      {
+        "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 172–173, 249–251",
+        "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 172–173, 249–251 من ملف PDF",
+        "url": "",
+        "source": "surur-atheism"
+      }
+    ],
+    "allegations": [
+      "016-a4"
+    ]
+  },
+  "items": [
+    {
+      "id": "016-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Before his own community the Quran states that Muhammad had not read or written scripture before it, that he had lived a lifetime among them before reciting it, and that he had not been given knowledge of poetry.",
+      "quote": "You did not recite any book before this, nor did you write one with your right hand. Otherwise those who follow falsehood would have had cause for doubt.",
+      "quote_ar": "وما كنت تتلو من قبله من كتاب ولا تخطه بيمينك إذا لارتاب المبطلون",
+      "cite": [
+        {
+          "en": "Quran 29:48",
+          "ar": "سورة العنكبوت: 48",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 10:16",
+          "ar": "يونس: 16",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 36:69",
+          "ar": "يس: 69",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The original adds that he composed no line of poetry in forty years and that his people knew he could not read or write. See qualifier 016-q2 on how far the literacy point goes.",
+      "checked": "lookup.py, quran 29:48, 10:16, 36:69"
+    },
+    {
+      "id": "016-e2",
+      "kind": "language",
+      "strength": "background",
+      "claim": "The Quran's manner is neither poetry nor ordinary prose, and differs from the Prophet's own everyday speech as preserved in the hadith.",
+      "cite": [
+        {
+          "en": "Halim Sayoud, “Author discrimination between the Holy Quran and Prophet's statements”, *Literary and Linguistic Computing* 27(4), 2012, pp. 427–444",
+          "ar": "حليم صيود، دراسة أسلوبية للتمييز بين مؤلف القرآن ومؤلف أحاديث النبي (بالإنجليزية)، مجلة *Literary and Linguistic Computing*، المجلد 27، العدد 4، 2012، ص 427–444",
+          "url": "https://dblp.uni-trier.de/rec/journals/lalc/Sayoud12.html",
+          "source": ""
+        }
+      ],
+      "note": "Sayoud's study reports two distinct styles. Only its bibliographic record and a summary of its aim were checked, not the full paper. Hadith are often transmitted by meaning, and one person can use different registers, so a style difference supports the point but does not settle authorship.",
+      "checked": "https://dblp.uni-trier.de/rec/journals/lalc/Sayoud12.html (record and search summary)"
+    },
+    {
+      "id": "016-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran openly challenged those who doubted it to produce its like, even a single chapter, with any helpers they chose, and said they would not.",
+      "quote": "Say: If mankind and jinn gathered to produce the like of this Quran, they could not produce the like of it, even if they helped one another.",
+      "quote_ar": "قل لئن اجتمعت الإنس والجن على أن يأتوا بمثل هذا القرآن لا يأتون بمثله ولو كان بعضهم لبعض ظهيرا",
+      "cite": [
+        {
+          "en": "Quran 17:88",
+          "ar": "سورة الإسراء: 88",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 2:23–24",
+          "ar": "البقرة: 23–24",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 10:38",
+          "ar": "يونس: 38",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 11:13",
+          "ar": "هود: 13",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The challenge asks for the like of the whole (17:88), ten suras (11:13) or one sura (2:23, 10:38), not a single verse. 'You will never be able to' is 2:24.",
+      "checked": "lookup.py, quran 2:23-24, 10:38, 11:13, 17:88"
+    },
+    {
+      "id": "016-e4",
+      "kind": "history",
+      "strength": "background",
+      "claim": "His Arab opponents prized eloquence and had every reason to meet the challenge, which would have ended his mission without a battle, yet what they are known for is boycott, persecution and war.",
+      "cite": [],
+      "note": "The original gives no source. It shows the challenge was not answered in a way that persuaded people, not by itself that it could not be."
+    },
+    {
+      "id": "016-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran repeatedly reproaches or corrects Muhammad himself, over a blind man he turned from, a thing he forbade himself, leave he gave, captives taken, and a concern he hid; Aisha said that had he concealed anything he would have concealed the last of these.",
+      "cite": [
+        {
+          "en": "Quran 80:1–10",
+          "ar": "عبس: 1–10",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 66:1; 9:43",
+          "ar": "التحريم: 1، التوبة: 43",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 8:67–68",
+          "ar": "الأنفال: 67–68",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 33:37",
+          "ar": "الأحزاب: 37",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih Muslim 177",
+          "ar": "صحيح مسلم 177",
+          "url": "",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "8:67–68 is addressed to the believers' wish for gain; Mostafa Mahmoud applies it to the Prophet's decision about the captives. 80:1–10 is the clearest case. 33:37 concerns Zayd, his adopted son, and Zayd's wife: it faults the Prophet for concealing what God would disclose and for fearing people, and the same verse goes on to say that God married her to him once Zayd had no more need of her, so that believers would not be barred from marrying the former wives of adopted sons. Critics cite it as revelation suiting his wishes (see answer 128), so the rebuke should not be given without saying this.",
+      "checked": "lookup.py, quran 80:1-10, 66:1, 9:43, 8:67-68, 33:37, muslim:177"
+    },
+    {
+      "id": "016-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Aisha was slandered, a month passed with no revelation about her while the Prophet was in evident difficulty; he did not produce a verse to end it at once.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4750",
+          "ar": "صحيح البخاري 4750",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The report says he had stayed a month without receiving revelation concerning her case. 'A forger would have produced a verse on the first day' is an inference, not part of the report.",
+      "checked": "lookup.py, bukhari:4750"
+    },
+    {
+      "id": "016-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When the sun was eclipsed on the day his son Ibrahim died and people said it was for Ibrahim, the Prophet denied it instead of using it.",
+      "quote": "The sun and the moon are two signs of God. They are not eclipsed for the death or life of anyone",
+      "quote_ar": "إن الشمس والقمر آيتان من آيات الله، لا ينكسفان لموت أحد ولا لحياته",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1060",
+          "ar": "صحيح البخاري 1060",
+          "url": "",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1043",
+          "ar": "صحيح البخاري 1043",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Cite 1060 for this wording. The original cites 1043, which has the same story and statement but without the words 'two signs of God'.",
+      "checked": "lookup.py, bukhari:1043, bukhari:1060"
+    },
+    {
+      "id": "016-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran has Muhammad disclaim powers a self-promoter would claim: he does not know what will be done with him or his followers, may not change the text on demand, had not expected to receive it, and would be destroyed if he invented sayings about God.",
+      "cite": [
+        {
+          "en": "Quran 46:9",
+          "ar": "الأحقاف: 9",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 10:15–16",
+          "ar": "يونس: 15–16",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 28:86; 42:52",
+          "ar": "القصص: 86، الشورى: 52",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 69:44–47",
+          "ar": "الحاقة: 44–47",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 94",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 94 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "These are statements within the text; they bear on the character of its speaker and do not on their own prove who that is.",
+      "checked": "lookup.py, quran 46:9, 10:15-16, 28:86, 42:52, 69:44-47"
+    },
+    {
+      "id": "016-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran invites its readers to test its origin by looking for contradiction, and it appeared over twenty-three years, in peace and war, in answer to unplanned events.",
+      "quote": "Do they not reflect on the Quran? Had it been from other than Allah, they would have found in it much contradiction.",
+      "quote_ar": "أفلا يتدبرون القرآن ولو كان من عند غير الله لوجدوا فيه اختلافا كثيرا",
+      "cite": [
+        {
+          "en": "Quran 4:82",
+          "ar": "سورة النساء: 82",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The test is in the verse. That the Quran passes it is the Muslim judgement; critics allege contradictions, and particular cases are answered elsewhere.",
+      "checked": "lookup.py, quran 4:82"
+    },
+    {
+      "id": "016-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "After a Persian defeat of the Byzantines, the Quran announced that the Byzantines would overcome within a few years (bid', three to nine), and early reports say this happened and that Abu Bakr wagered on it.",
+      "quote": "within a few years",
+      "quote_ar": "في بضع سنين",
+      "cite": [
+        {
+          "en": "Quran 30:2–4",
+          "ar": "الروم: 2–4",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3193, 3194",
+          "ar": "جامع الترمذي 3193، 3194",
+          "url": "",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "The wager reports are graded differently: al-Tirmidhi accepts them and al-Albani is listed as weakening both. Al-Tirmidhi 3192 records another reading, 'ghalabat' (the Byzantines have won), tied to Badr; the standard reading is 'ghulibat' (have been defeated). No dates for the battles were checked here.",
+      "checked": "lookup.py, quran 30:2-4, tirmidhi:3192, tirmidhi:3193, tirmidhi:3194"
+    },
+    {
+      "id": "016-e11",
+      "kind": "quran",
+      "strength": "weak",
+      "claim": "The Quran declared that Abu Lahab, a living enemy, was destined for the Fire, and he never accepted Islam, though pretending to would seemingly have embarrassed it.",
+      "cite": [
+        {
+          "en": "Quran 111:1–5",
+          "ar": "سورة المسد: 1–5",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Likely to be knocked down: a feigned conversion would not falsify the sura, since the Quran also condemns hypocrites, and an open enemy had little motive to pretend. The sura speaks of his ruin and the Fire, not in so many words of 'dying in disbelief'.",
+      "checked": "lookup.py, quran 111:1-5"
+    },
+    {
+      "id": "016-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The charge of human help was made in Muhammad's lifetime and the Quran records it: that a man taught him, that others helped him, and that old tales were dictated to him; it answers that the man pointed to did not speak clear Arabic and that the source is the One who knows what is hidden.",
+      "cite": [
+        {
+          "en": "Quran 16:103",
+          "ar": "النحل: 103",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 25:4–6",
+          "ar": "الفرقان: 4–6",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 3",
+          "ar": "صحيح البخاري 3",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 3 is the meeting with Waraqa, a Christian who wrote from the Gospel: old and blind, he heard the Prophet after the first revelation, affirmed it, and died soon after. The same report shows the Prophet returning frightened and saying he feared for himself. The language reply at 16:103 shows who did not phrase the text; it does not by itself exclude a supplier of information.",
+      "checked": "lookup.py, quran 16:103, 25:4-6, bukhari:3"
+    },
+    {
+      "id": "016-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet died leaving no money, only a white mule, his arms and land given in charity, with his armour pawned for barley.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2739",
+          "ar": "صحيح البخاري 2739",
+          "url": "",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2916",
+          "ar": "صحيح البخاري 2916",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The original also says he refused wealth and kingship. That offer is told in the biographical literature; its chain was not checked here, so treat it as background. By the end of his life he led a state, so the point is what he kept, not what he could command.",
+      "checked": "lookup.py, bukhari:2739, bukhari:2916"
+    },
+    {
+      "id": "016-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "W. Montgomery Watt, a non-Muslim historian, judged that calling Muhammad an impostor creates more problems than it solves.",
+      "quote": "To suppose Muhammad an impostor raises more problems than it solves.",
+      "cite": [
+        {
+          "en": "W. Montgomery Watt, *Muhammad at Mecca*",
+          "ar": "مونتغمري وات، *محمد في مكة*",
+          "url": "",
+          "source": "watt-mecca"
+        }
+      ],
+      "note": "The Arabic original paraphrases rather than quotes. Watt is speaking of sincerity only. He did not conclude that God authored the Quran (see qualifier 016-q1)."
+    },
+    {
+      "id": "016-e15",
+      "kind": "logic",
+      "strength": "weak",
+      "claim": "Either Muhammad lied, or he was deceived, or he told the truth; poverty and refusal of gain count against lying, and twenty-three years of consistent law, morals and community-building count against delusion.",
+      "cite": [],
+      "note": "As a strict three-way choice it is open to attack: a critic offers a sincere, capable man whose words arose from his own mind without his knowing. The argument needs the other evidence (dictation of rebukes, style, challenge, content) before the third option follows."
+    },
+    {
+      "id": "016-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet described revelation as something that came upon him from outside, at times very hard to bear, and those beside him reported its physical effects.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2",
+          "ar": "صحيح البخاري 2",
+          "url": "",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4592",
+          "ar": "صحيح البخاري 4592",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Aisha saw him sweat on a very cold day; Zayd felt his thigh grow heavy while a verse came. These show how it was experienced and observed, not what caused it.",
+      "checked": "lookup.py, bukhari:2, bukhari:4592"
+    }
+  ],
+  "objections": [
+    {
+      "id": "016-o1",
+      "objection": "A man of Muhammad's gifts could have written a great book. Great people produce great works, and that is a far simpler explanation than God.",
+      "answer": "Genius is a fair hypothesis and must be tested against what the book and its bearer are like. He had not been a writer or poet, its style differs from his recorded speech, it reproaches its supposed author, it waited a month when he most needed it, and he turned down a ready-made sign at his son's death. A merely 'great man' explanation has to cover all of these together. None of them alone rules it out.",
+      "evidence": [
+        "016-e1",
+        "016-e2",
+        "016-e5",
+        "016-e6",
+        "016-e7"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 91",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 91 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "016-a1"
+      ]
+    },
+    {
+      "id": "016-o2",
+      "objection": "He had sources: Waraqa, Jews and Christians, a foreigner he sat with, what he heard on trading journeys. Not being able to read is no barrier to learning by ear.",
+      "answer": "Oral learning is possible in principle, and the Quran itself records that people alleged it. The one foreigner pointed to did not speak clear Arabic; Waraqa died soon after the first revelation, while revelation continued. These answer named candidates, not every possible conversation, so illiteracy narrows the options without closing them.",
+      "evidence": [
+        "016-e12",
+        "016-e1"
+      ]
+    },
+    {
+      "id": "016-o3",
+      "objection": "He need not have been a liar. A sincere man can take what rises from his own mind for a voice from God, which is how Watt himself explained it.",
+      "answer": "It is true that sincerity does not prove correctness, and that Watt stopped at sincerity. The reply must rest on features of the text and the experience: a voice that addresses and rebukes him, a style unlike his own speech, a challenge and a claim about the future, and an experience he met with fear and did not expect. These weigh against self-suggestion; they do not strictly exclude it.",
+      "evidence": [
+        "016-e14",
+        "016-e15",
+        "016-e5",
+        "016-e8",
+        "016-e12",
+        "016-e16"
+      ]
+    },
+    {
+      "id": "016-o4",
+      "objection": "Nobody has ever seen God send a book down. A modern person can hardly believe an angel called Gabriel came from heaven to hand one man a message.",
+      "answer": "It is true that nobody today can observe the event, and the reports of its effects do not show its cause. But whether it is believable depends first on whether God exists; if He does, speaking to a human being through an angel involves no contradiction. The claim is then judged as other claims about the past are, by the messenger and what he brought.",
+      "evidence": [
+        "016-e16",
+        "016-e3",
+        "016-e9"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 91",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 91 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "016-a2"
+      ]
+    },
+    {
+      "id": "016-o5",
+      "objection": "The only proof that the Quran is God's flawless word is that the Quran says so. That is circular.",
+      "answer": "A bare appeal to the claim would be circular, and it is not the argument. The Quran addresses doubters and hands them tests that reach outside its own assertion: produce a chapter like it, look for contradiction, watch what was said would happen. The case also draws on the life of the man who brought it. A reader may judge the tests, but judging them does not presume the conclusion.",
+      "evidence": [
+        "016-e3",
+        "016-e9",
+        "016-e10",
+        "016-e6",
+        "016-e7"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “The Koran”",
+          "ar": "موقع cspii.org، صفحة “The Koran”",
+          "url": "https://www.cspii.org/learn-political-islam/articles/koran/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "016-a3"
+      ]
+    },
+    {
+      "id": "016-o6",
+      "objection": "The literary challenge proves nothing. Who judges a 'like' chapter? Taste is subjective, Muslims would never accept a rival, and a winning side writes the history.",
+      "answer": "The judgement is partly one of taste and needs command of Arabic, so it cannot work like a measurement. Its force is historical: the first hearers were masters of that speech, hostile, and free to answer for years while he was weak, and they turned to other means. That is strong circumstantial evidence, not a demonstration.",
+      "evidence": [
+        "016-e3",
+        "016-e4",
+        "016-e2"
+      ]
+    },
+    {
+      "id": "016-o7",
+      "objection": "A shrewd leader writes in a few self-rebukes and delays to look honest, and elsewhere revelation arrives just when he wants something.",
+      "answer": "Any honest sign can be re-read as a clever one, but that reading has a cost: the rebukes were recited publicly and permanently, and the month of silence left his own household exposed. The charge that verses served his wishes is a separate question with its own answer.",
+      "evidence": [
+        "016-e5",
+        "016-e6",
+        "016-e7"
+      ]
+    },
+    {
+      "id": "016-o8",
+      "objection": "The Byzantine prediction is vague, may have been worded after the event, can be read the opposite way, and Abu Lahab's case is no real test.",
+      "answer": "The verse fixes a window of a few years, which is a real risk, and reports place the wager before the outcome. Another reading exists and the wager reports are graded differently, and the dating of the verse rests on Muslim tradition. Abu Lahab is the weaker example and should not carry weight.",
+      "evidence": [
+        "016-e10",
+        "016-e11"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "016-q1",
+      "text": "Watt defended Muhammad's sincerity, not the Muslim belief that God authored the Quran. He explained it through 'creative imagination' and held that a sincere man can still be mistaken.",
+      "must_keep": true
+    },
+    {
+      "id": "016-q2",
+      "text": "Not being able to read does not rule out learning by ear. The word 'ummi' can also mean people without a scripture, and the report of the Hudaybiyya-era document (Bukhari 4251) is worded so that it can be read as his writing a few words.",
+      "must_keep": true
+    },
+    {
+      "id": "016-q3",
+      "text": "These points build a cumulative case. No single one proves divine authorship; the literary challenge in particular needs Arabic to judge and is not a laboratory test.",
+      "must_keep": true
+    },
+    {
+      "id": "016-q4",
+      "text": "Bucaille's and Miller's arguments from science are debated; the answer should not rest on a claim that the Quran has been scientifically verified.",
+      "must_keep": false
+    },
+    {
+      "id": "016-q5",
+      "text": "The act of revelation itself was not something others could observe and cannot be re-observed now.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 75,
+      "why": "the literary challenge in detail"
+    },
+    {
+      "article": 160,
+      "why": "whether other people's words or teaching entered the Quran"
+    },
+    {
+      "article": 130,
+      "why": "his fear at the first revelation and the charge of possession"
+    },
+    {
+      "article": 128,
+      "why": "whether revelations came to suit his wishes"
+    },
+    {
+      "article": 76,
+      "why": "future events the Quran describes"
+    },
+    {
+      "article": 19,
+      "why": "the case for his prophethood"
+    },
+    {
+      "article": 12,
+      "why": "whether God exists, on which revelation depends"
+    },
+    {
+      "article": 127,
+      "why": "Did Muhammad ﷺ recite the \"Satanic verses\"?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Muhammad Abdullah Draz, *The Qur'an: An Eternal Challenge*",
+      "ar": "محمد عبد الله دراز، *النبأ العظيم*",
+      "url": "",
+      "source": "draz-naba"
+    },
+    {
+      "en": "Gary Miller, *The Amazing Qur'an*",
+      "ar": "غاري ميلر، *القرآن المذهل*",
+      "url": "",
+      "source": "miller-amazing"
+    },
+    {
+      "en": "Maurice Bucaille, *The Bible, the Qur'an and Science*",
+      "ar": "موريس بوكاي، *القرآن والتوراة والإنجيل والعلم*",
+      "url": "",
+      "source": "bucaille-science"
+    }
+  ]
+}

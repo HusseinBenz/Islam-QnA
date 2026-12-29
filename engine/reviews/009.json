@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more 009-o5, reply", "problem": "'That was done at the prayer ground' follows 'there he ordered a man who confessed to be stoned', so 'That' can be read as the order and not the stoning.", "fix": "Write 'The stoning was carried out at the prayer ground (Sahih al-Bukhari 6820)'.", "small": true},
+    {"part": "more 009-o5, reply", "problem": "'Past public use binds no mosque today' is a little flatter than the bundle, which says that business once done there does not make it a duty of every mosque.", "fix": "Write 'that this business was once done there does not make it a duty of every mosque'.", "small": true},
+    {"part": "inoculation, response, second paragraph", "problem": "'Muslims read it with the purpose of prayer given in Quran 20:14' speaks for Muslims generally; the evidence offers this as a reading and records no survey of who holds it.", "fix": "Write 'It can be read with the purpose of prayer given in Quran 20:14'.", "small": true},
+    {"part": "more 009-o3, reply", "problem": "'A translator read Heraclius his letter' is ambiguous about whose letter it was.", "fix": "Write 'a translator read the Prophet's letter, Qur'anic verse included, to Heraclius'.", "small": true}
+  ]
+}

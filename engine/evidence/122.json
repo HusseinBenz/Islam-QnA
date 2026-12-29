@@ -1,0 +1,320 @@
+{
+  "id": 122,
+  "question": "How should we read claims that science and Islam conflict?",
+  "question_ar": "كيف نفحص القول بأن العلم يتعارض مع الإسلام؟",
+  "opposing_view": {
+    "claim": "Science keeps overturning what religion says about nature, so where the two differ religion is wrong, and believers escape only by reinterpreting their texts after the fact.",
+    "fair_concern": "Beliefs about the world should answer to evidence, and nobody should be allowed to move the goalposts to protect what they already believe."
+  },
+  "items": [
+    {
+      "id": "122-e1",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In 1887 Michelson and Morley set out to measure the earth's motion through the ether that leading physics assumed light needed, and their precise apparatus found almost none of the expected effect.",
+      "cite": [
+        {
+          "en": "A. A. Michelson and E. W. Morley, \"On the Relative Motion of the Earth and the Luminiferous Ether,\" *American Journal of Science* (1887), pp. 333–345",
+          "ar": "ميكلسون ومورلي، «في الحركة النسبية للأرض والأثير المضيء»، *المجلة الأمريكية للعلوم* (1887)، ص 333–345",
+          "url": "https://ajsonline.org/article/62505-on-the-relative-motion-of-the-earth-and-the-luminiferous-ether"
+        }
+      ]
+    },
+    {
+      "id": "122-e2",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Einstein's special relativity (1905) explained the behaviour of light without an ether; classical physics was not thrown away, since its equations still work for bridges, orbits and engines, but measurement had shown the limits of a highly successful theory.",
+      "quote": "Classical physics was not thrown away. Its equations still work superbly for bridges, orbits and engines.",
+      "quote_ar": "ولم تُترك الفيزياء الكلاسيكية، فمعادلاتها ما زالت ممتازة للجسور والمدارات والمحركات",
+      "cite": [
+        {
+          "en": "Albert Einstein, \"On the Electrodynamics of Moving Bodies\" (1905)",
+          "ar": "ألبرت أينشتاين، «في الديناميكا الكهربائية للأجسام المتحركة» (1905)"
+        }
+      ],
+      "note": "The original does not say Einstein built his theory on this experiment; do not say it did."
+    },
+    {
+      "id": "122-e3",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Science corrects itself, so its claims differ in status: direct observations, well-confirmed theories, leading hypotheses, and philosophical interpretations attached to science.",
+      "quote": "not every scientific claim has the same status",
+      "quote_ar": "الدعاوى العلمية ليست في منزلة واحدة",
+      "cite": []
+    },
+    {
+      "id": "122-e4",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Religious claims differ in status too: a clear verse is not the same as one scholar's reading of an ambiguous one, and a mass-transmitted teaching is not the same as a weak report.",
+      "quote": "A clear verse is different from one scholar's interpretation of an ambiguous one. A mass-transmitted teaching is different from a weak report.",
+      "quote_ar": "فالآية الواضحة غير فهم عالم لآية محتملة، والتعليم المتواتر غير الخبر الضعيف",
+      "cite": []
+    },
+    {
+      "id": "122-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya argued that what is established with certainty by reason or observation does not conflict with what is authentically revealed and correctly understood; when they seem to, either the finding is not established, or the text is not authentic, or it has been misread.",
+      "quote": "When they seem to conflict, one of the two has been overstated",
+      "quote_ar": "فإذا بدا التعارض فأحد الأمرين مبالغ فيه",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*",
+          "ar": "ابن تيمية، *درء تعارض العقل والنقل*",
+          "source": "ibn-taymiyya-dar"
+        }
+      ],
+      "note": "The principle cuts both ways: it can send the reader back to the finding or back to the text."
+    },
+    {
+      "id": "122-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A claim of conflict can be tested in three steps: name exactly what was observed and what is extrapolated; read the text in context, asking how certain its wording, transmission and interpretation are; then ask whether the two say incompatible things about the same thing in the same respect.",
+      "quote": "Do they make incompatible claims **about the same thing, in the same respect**?",
+      "quote_ar": "هل يتعارضان **في الأمر نفسه ومن الجهة نفسها**؟",
+      "cite": [],
+      "note": "One may describe appearance and the other mechanism, or one how and the other why. It also asks whether classical commentators read the text differently from the critic."
+    },
+    {
+      "id": "122-e7",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "There are two opposite mistakes: forcing a conflict by reading a verse as literally as possible against usage and context, and forcing a 'scientific miracle' by reading the latest theory into a verse that does not clearly say it, which collapses if the theory changes.",
+      "quote": "if the theory changes, as the ether did, the \"miracle\" collapses, and the Qur'an appears to fall with it",
+      "quote_ar": "فإن تغيرت النظرية، كما تغير الأثير، سقط «الإعجاز»، وبدا كأن القرآن سقط معه",
+      "cite": [],
+      "note": "Critics force conflicts, and so do some believers who then feel obliged to reject the science."
+    },
+    {
+      "id": "122-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Shatibi warned against claiming that the Qur'an contains every science, and against reading into it meanings that the Arabs who first heard it could not have understood.",
+      "cite": [
+        {
+          "en": "Al-Shatibi, *Al-Muwafaqat*, on reading the sciences into the Qur'an",
+          "ar": "الشاطبي، *الموافقات*، في تحميل القرآن العلوم",
+          "source": "shatibi-muwafaqat"
+        }
+      ]
+    },
+    {
+      "id": "122-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Many apparent conflicts are with philosophical claims made in the name of science, such as that only matter exists, that only experiments give knowledge, or that the universe explains itself; these are not findings and should be discussed as philosophy.",
+      "quote": "Those are not scientific findings, and they should be discussed as philosophy",
+      "quote_ar": "وهذه ليست نتائج علمية، وينبغي أن تُناقش فلسفةً",
+      "cite": []
+    },
+    {
+      "id": "122-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an speaks of nature as signs that point people to God and invites them to reflect on creation; it is a book of guidance and need not be made into a textbook.",
+      "quote": "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding",
+      "quote_ar": "إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ",
+      "cite": [
+        {
+          "en": "Quran 3:190",
+          "ar": "آل عمران: 190"
+        },
+        {
+          "en": "Quran 29:20",
+          "ar": "العنكبوت: 20"
+        }
+      ],
+      "note": "29:20 tells people to travel through the land and observe how creation began.",
+      "checked": "lookup.py, quran 3:190-191, 29:20"
+    },
+    {
+      "id": "122-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself says that the heavens and earth are a greater creation than human beings, so it does not rest human worth on being the biggest thing in existence.",
+      "quote": "The creation of the heavens and earth is greater than the creation of mankind, but most of the people do not know.",
+      "quote_ar": "لَخَلْقُ السَّمَاوَاتِ وَالْأَرْضِ أَكْبَرُ مِنْ خَلْقِ النَّاسِ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ",
+      "cite": [
+        {
+          "en": "Quran 40:57",
+          "ar": "غافر: 57"
+        }
+      ],
+      "note": "In context the verse argues that the God who made these can raise the dead. It is not a statement about astronomy.",
+      "checked": "lookup.py, quran 40:57"
+    },
+    {
+      "id": "122-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Qur'an human standing comes from being honoured by God and bearing a trust, not from where the earth sits; it also says there was a long time when the human being was nothing worth mentioning.",
+      "quote": "And We have certainly honored the children of Adam",
+      "quote_ar": "وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ",
+      "cite": [
+        {
+          "en": "Quran 17:70",
+          "ar": "الإسراء: 70"
+        },
+        {
+          "en": "Quran 33:72",
+          "ar": "الأحزاب: 72"
+        },
+        {
+          "en": "Quran 76:1",
+          "ar": "الإنسان: 1"
+        }
+      ],
+      "note": "45:13 also says what is in the heavens and earth has been made to serve people, so the Qur'an does give humans a special role. Do not present 76:1 as a prediction of geology.",
+      "checked": "lookup.py, quran 17:70, 33:72, 76:1, 45:13"
+    },
+    {
+      "id": "122-e13",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The historian Dennis Danielson argues that moving the earth from the centre was not a demotion: in the physics of Copernicus's day the centre was the lowest place in the universe, and making the earth a planet raised it.",
+      "quote": "the centre of the Universe was the cosmic low point",
+      "cite": [
+        {
+          "en": "Dennis Danielson, \"Who Was Copernicus?\" (CSCA); see also \"The Great Copernican Cliché,\" *American Journal of Physics* 69 (2001), pp. 1029–1035",
+          "ar": "دينيس دانيلسون، «من كان كوبرنيكوس؟»، وانظر «الكليشيه الكوبرنيكي الكبير»، *المجلة الأمريكية للفيزياء* 69 (2001)، ص 1029–1035",
+          "url": "https://csca.ca/uploads/resources/pamphlets/danielson-bw.pdf"
+        }
+      ],
+      "note": "Danielson also says many Christian theologians at first thought the new model contrary to scripture. His argument is about European thought.",
+      "checked": "https://csca.ca/uploads/resources/pamphlets/danielson-bw.pdf"
+    },
+    {
+      "id": "122-e14",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "How big the universe is, how old it is and where the earth sits are measurements; whether human beings have worth and a duty to their Maker does not follow from any of them.",
+      "cite": []
+    },
+    {
+      "id": "122-e15",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim rejected as plainly false the report that the world's span is seven thousand years, so that figure is not an Islamic teaching about the age of the earth.",
+      "quote_ar": "وهذا الحديث من أبين الكذب",
+      "cite": [
+        {
+          "en": "Ibn al-Qayyim, *al-Manar al-Munif*, on reports that contradict the Qur'an",
+          "ar": "ابن القيم، *المنار المنيف*، في مخالفة الحديث صريح القرآن",
+          "url": "https://shamela.ws/book/1247/20"
+        }
+      ],
+      "note": "His reason is that the figure would make the time of the Hour known, which the Qur'an rules out; he was not arguing from geology. Al-Tabari and some later writers did accept figures of this kind.",
+      "checked": "https://shamela.ws/book/1247/20"
+    }
+  ],
+  "objections": [
+    {
+      "id": "122-o1",
+      "objection": "Astronomy and geology show that the earth is not the centre, that it is tiny and that it is very old, so religion's picture of humanity's place has been discredited.",
+      "answer": "The findings about position, size and age are not what Islam rests human worth on. The Qur'an says the heavens and earth are greater than humankind and grounds human standing in honour and a trust. Even in Europe the old centre was not a place of honour. Muslim astronomers did work with an earth-centred model, which shows that a picture of the age can be revised without touching the claim that people answer to their Maker.",
+      "evidence": [
+        "122-e11",
+        "122-e12",
+        "122-e13",
+        "122-e14",
+        "122-e15"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 189",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 189 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "122-a1"
+      ]
+    },
+    {
+      "id": "122-o2",
+      "objection": "Your principle can never lose: whenever a finding contradicts a text, you say the finding is uncertain or the text was misread.",
+      "answer": "It can lose on a particular point. It allows that a reading was wrong or a report inauthentic, and it does not let a believer dismiss an established finding. That certain knowledge and true revelation cannot conflict is a theological position, not something an experiment proves. Each claim still has to be tested on both sides, with the same standard of evidence, and left open where the evidence is incomplete.",
+      "evidence": [
+        "122-e5",
+        "122-e6",
+        "122-e4",
+        "122-e7"
+      ]
+    },
+    {
+      "id": "122-o3",
+      "objection": "If even the ether was wrong, then you can wave away any theory you dislike as something that may change tomorrow.",
+      "answer": "That does not follow. The example shows limits being found by better measurement, while the older equations kept working. Theories differ in how well they are confirmed, so doubt has to be earned by evidence about the particular claim, not by the bare fact that science revises itself.",
+      "evidence": [
+        "122-e2",
+        "122-e3"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "122-q1",
+      "text": "The principle that established knowledge and sound revelation do not conflict is a theological position; testing any particular claim of conflict still takes work on both sides.",
+      "must_keep": true
+    },
+    {
+      "id": "122-q2",
+      "text": "Where the evidence on either side is incomplete, the honest course is to leave the question open.",
+      "must_keep": true
+    },
+    {
+      "id": "122-q3",
+      "text": "Science is our best method for studying nature; that it corrects itself is its strength and is no licence to set aside findings one dislikes.",
+      "must_keep": true
+    },
+    {
+      "id": "122-q4",
+      "text": "Muslim astronomers before modern times worked with an earth-centred model, the common picture of their age; this should not be denied.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 71,
+      "why": "the sun setting in a spring"
+    },
+    {
+      "article": 72,
+      "why": "the earth described as spread out"
+    },
+    {
+      "article": 50,
+      "why": "leaving a question open"
+    },
+    {
+      "article": 58,
+      "why": "how the Qur'an speaks about nature"
+    },
+    {
+      "article": 121,
+      "why": "whether science can answer every question"
+    },
+    {
+      "article": 62,
+      "why": "evolution and a creator"
+    },
+    {
+      "article": 168,
+      "why": "Does medical science contradict Qur'an 31:34 about the womb?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Hasan al-Asmari, *Al-Nazariyyat al-'Ilmiyya al-Haditha*, 1:227–228 and 321",
+      "ar": "حسن الأسمري، *النظريات العلمية الحديثة*، 1/227–228 و321"
+    },
+    {
+      "en": "Mustafa Mahmud, *Einstein wa-l-Nisbiyya*, pp. 37–38",
+      "ar": "مصطفى محمود، *أينشتاين والنسبية*، ص 37–38"
+    }
+  ]
+}

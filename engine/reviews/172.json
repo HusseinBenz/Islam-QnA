@@ -1,0 +1,8 @@
+{
+  "id": 172,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, second paragraph of the response", "problem": "The objector has just said \"Forget the first humans\", and the reply opens by saying the research is not about the religion of the first humans. The rest of the reply does meet the point about earlier prophets and admits what history cannot show, so nothing is misleading.", "fix": "If touched again, open with what the research is evidence of, for example \"That research is evidence about what Israelites wrote and worshipped.\"", "small": true}
+  ]
+}

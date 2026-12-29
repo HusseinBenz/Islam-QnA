@@ -1,0 +1,185 @@
+{
+  "id": 71,
+  "question": "Does the Qur'an say the sun goes into a muddy spring?",
+  "question_ar": "هل يقول القرآن إن الشمس تدخل في عينٍ موحلة؟",
+  "opposing_view": {
+    "claim": "Qur'an 18:86 says that Dhu al-Qarnayn reached the place where the sun sets and found it going down into a muddy spring, which is an ancient picture of the world that the Creator would not have taught.",
+    "fair_concern": "A book that claims to come from the Creator should not be wrong about the world He made, and believers should not reinterpret a text only to escape embarrassment."
+  },
+  "items": [
+    {
+      "id": "071-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse reports what Dhu al-Qarnayn found when he travelled to the far west: he found the sun setting in a dark, muddy spring.",
+      "quote": "Until, when he reached the setting place of the sun, he **found** it setting in a spring of dark mud, and he found near it a people.",
+      "quote_ar": "حَتَّىٰ إِذَا بَلَغَ مَغْرِبَ الشَّمْسِ وَجَدَهَا تَغْرُبُ فِي عَيْنٍ حَمِئَةٍ وَوَجَدَ عِندَهَا قَوْمًا",
+      "cite": [{"en": "Quran 18:86", "ar": "الكهف: 86"}]
+    },
+    {
+      "id": "071-e2",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "The key word is wajadaha, 'he found it': the verse places the description within what he saw from the place he reached, and does not state on its own authority that the sun sets in a spring.",
+      "quote_ar": "وَجَدَهَا",
+      "cite": [{"en": "Quran 18:86", "ar": "الكهف: 86"}]
+    },
+    {
+      "id": "071-e3",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Ordinary speech describes the world as the observer sees it: someone who says the sun went down into the sea knows it did not, and we still say sunrise and sunset.",
+      "cite": [],
+      "note": "The original's illustration is a person watching sunset from a beach."
+    },
+    {
+      "id": "071-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Four verses later the same idiom is used for sunrise: he found it rising on a people who had no shelter from it, which no one takes to mean that it came out of the ground beside them.",
+      "quote": "he found it rising on a people for whom We had not made against it any shield",
+      "quote_ar": "وَجَدَهَا تَطْلُعُ عَلَىٰ قَوْمٍ لَّمْ نَجْعَل لَّهُم مِّن دُونِهَا سِتْرًا",
+      "cite": [{"en": "Quran 18:90", "ar": "الكهف: 90"}],
+      "note": "Al-Qaffal, quoted by al-Qurtubi, uses 18:90 to make this point.",
+      "checked": "lookup.py, quran 18:90; https://api.quran.com/api/v4/tafsirs/90/by_ayah/18:86"
+    },
+    {
+      "id": "071-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir explains that he saw the sun as though it were setting into the ocean, as anyone who goes to the coast sees it, while in reality it does not leave its sphere; reaching its setting place in the sky is impossible.",
+      "cite": [{"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, 5:511, on 18:86", "ar": "ابن كثير، *تفسير القرآن العظيم* 5/511، تفسير الكهف 86", "url": "", "source": "ibn-kathir-tafsir"}],
+      "note": "Ibn Kathir names the fourth sphere, following the astronomy of his time.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/18:86"
+    },
+    {
+      "id": "071-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Qurtubi records the explanation that the sun is far larger than the earth and could not enter any spring on it, so the words describe how it appears to the eye at the western limit of inhabited land.",
+      "cite": [{"en": "Al-Qurtubi, *Al-Jami' li-Ahkam al-Qur'an*, 13:370, on 18:86", "ar": "القرطبي، *الجامع لأحكام القرآن* 13/370، تفسير الكهف 86", "url": "", "source": "qurtubi-tafsir"}],
+      "note": "Al-Qurtubi quotes this from al-Qaffal, who cites 'some scholars'; he also records other views.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/18:86"
+    },
+    {
+      "id": "071-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Baydawi and the authors of Tafsir al-Jalalayn give similar readings: the spring is where the sun appeared to him to set.",
+      "cite": [
+        {"en": "Al-Baydawi, *Anwar al-Tanzil*, 3:291", "ar": "البيضاوي، *أنوار التنزيل* 3/291", "url": "", "source": "baydawi-tafsir"},
+        {"en": "*Tafsir al-Jalalayn*, 1:303", "ar": "*تفسير الجلالين* 1/303", "url": "", "source": "jalalayn-tafsir"}
+      ]
+    },
+    {
+      "id": "071-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Elsewhere the Qur'an describes the sun as moving in its own orbit.",
+      "quote": "It is not for the sun to overtake the moon, nor does the night outstrip the day. Each is swimming in an orbit.",
+      "quote_ar": "لَا الشَّمْسُ يَنبَغِي لَهَا أَن تُدْرِكَ الْقَمَرَ وَلَا اللَّيْلُ سَابِقُ النَّهَارِ ۚ وَكُلٌّ فِي فَلَكٍ يَسْبَحُونَ",
+      "cite": [{"en": "Quran 36:40", "ar": "يس: 40"}],
+      "note": "Do not present this as a statement of modern astronomy."
+    },
+    {
+      "id": "071-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says God created night and day, sun and moon, each swimming in an orbit.",
+      "quote": "It is He who created the night and the day and the sun and the moon, each swimming in an orbit.",
+      "quote_ar": "وَهُوَ الَّذِي خَلَقَ اللَّيْلَ وَالنَّهَارَ وَالشَّمْسَ وَالْقَمَرَ ۖ كُلٌّ فِي فَلَكٍ يَسْبَحُونَ",
+      "cite": [{"en": "Quran 21:33", "ar": "الأنبياء: 33"}]
+    },
+    {
+      "id": "071-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Not every early authority spoke of appearance: the reports from Ibn 'Abbas and others discuss whether the spring is muddy or hot, and al-Tabari held it possible that the sun sets in a hot, muddy spring.",
+      "quote_ar": "جائز أن تكون الشمس تغرب في عين حارّة ذات حمأة وطين",
+      "cite": [{"en": "Al-Tabari, Tafsir, on 18:86", "ar": "الطبري، التفسير، الكهف: 86", "url": "", "source": "tabari-tafsir"}],
+      "note": "Al-Tabari is reconciling the two accepted readings, hami'a (muddy) and hamiya (hot).",
+      "checked": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/18:86"
+    },
+    {
+      "id": "071-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report in Abu Dawud has the Prophet telling Abu Dharr at sunset that the sun sets in a spring of hot water.",
+      "quote": "It sets in a spring of warm water (Hamiyah)",
+      "quote_ar": "فَإِنَّهَا تَغْرُبُ فِي عَيْنِ حَامِيَةٍ",
+      "cite": [{"en": "Sunan Abi Dawud 4002", "ar": "سنن أبي داود 4002", "url": "https://sunnah.com/abudawud:4002", "source": "abu-dawud-sunan"}],
+      "note": "Al-Albani grades the chain sahih. Others prefer the wording in Bukhari and Muslim (071-e12).",
+      "checked": "lookup.py, abudawud:4002"
+    },
+    {
+      "id": "071-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Bukhari's and Muslim's versions of the Prophet's question to Abu Dharr about the setting sun mention no spring: the sun goes until it prostrates beneath the Throne.",
+      "quote_ar": "فَإِنَّهَا تَذْهَبُ حَتَّى تَسْجُدَ تَحْتَ الْعَرْشِ",
+      "cite": [
+        {"en": "Sahih al-Bukhari 3199", "ar": "صحيح البخاري 3199", "url": "https://sunnah.com/bukhari:3199", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 159", "ar": "صحيح مسلم 159", "url": "https://sunnah.com/muslim:159", "source": "muslim-sahih"}
+      ],
+      "note": "This wording raises its own questions about the sun's movement; scholars treat the prostration as belonging to the unseen. Do not argue from it beyond the absence of the spring.",
+      "checked": "lookup.py, bukhari:3199, muslim:159; https://m.islamqa.info/api/posts/answer/download/176375?lang=ar"
+    },
+    {
+      "id": "071-e13",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "The reading of 18:86 as appearance was the standard one long before modern astronomy.",
+      "cite": [],
+      "note": "Overstated. The reading is old and held by major commentators, but al-Tabari and earlier reports do not put it that way. Say that it was available and classical, not that it was the standard or only one."
+    }
+  ],
+  "objections": [
+    {
+      "id": "071-o1",
+      "objection": "The verse says he reached the place where the sun sets, so it treats that place as real and the spring as where the sun goes.",
+      "answer": "Ibn Kathir reads 'the setting of the sun' as the farthest land to the west, since reaching the sun's own setting place is impossible. What follows is what he found there, the same way of speaking used for sunrise in 18:90.",
+      "evidence": ["071-e2", "071-e4", "071-e5"]
+    },
+    {
+      "id": "071-o2",
+      "objection": "The Prophet himself said the sun sets in a hot spring, so the literal meaning was intended.",
+      "answer": "The report exists and al-Albani grades its chain sound. The versions in Bukhari and Muslim of Abu Dharr's account have no spring, and the hot-spring wording comes through al-Hakam ibn 'Utayba by way of Sufyan ibn Husayn, so some scholars judge the agreed wording to be the sound one. This is a disagreement over a narration. Those who accept the wording must read it, like the verse, as speaking of how the sunset looks, which is harder here because the words answer where the sun sets; say so and do not call the matter closed.",
+      "evidence": ["071-e11", "071-e12"],
+      "cite": [{"en": "IslamQA, answer 176375 (Arabic)", "ar": "الإسلام سؤال وجواب، الفتوى 176375", "url": "https://islamqa.info/ar/answers/176375", "source": ""}]
+    },
+    {
+      "id": "071-o3",
+      "objection": "Early Muslims took the spring literally; 'it only looked that way' was thought up after science showed otherwise.",
+      "answer": "Partly true: al-Tabari allowed a literal spring. But Ibn Kathir, al-Qaffal as quoted by al-Qurtubi, al-Baydawi and al-Jalalayn gave the appearance reading centuries before modern astronomy, and it rests on the verse's own word, 'found'.",
+      "evidence": ["071-e10", "071-e5", "071-e6", "071-e7", "071-e2"]
+    },
+    {
+      "id": "071-o4",
+      "objection": "A sun in an orbit around a fixed earth is still ancient astronomy, so the orbit verses do not rescue the text.",
+      "answer": "The point of 36:40 and 21:33 here is limited: a text that puts the sun in its own course is not saying it drops into a pool on earth. They say that the sun moves; they do not set out a model of the heavens, and should not be offered as a modern scientific discovery.",
+      "evidence": ["071-e8", "071-e9"]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "071-q1",
+      "text": "Some of the commentators who read the verse as appearance also accepted parts of pre-modern astronomy now known to be wrong.",
+      "must_keep": true
+    },
+    {
+      "id": "071-q2",
+      "text": "Not every early authority read the verse as describing appearance; al-Tabari held a literal spring to be possible.",
+      "must_keep": true
+    },
+    {
+      "id": "071-q3",
+      "text": "A report in Abu Dawud, with a chain al-Albani grades sound, has the Prophet saying the sun sets in a spring of hot water.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {"article": 72, "why": "whether 'spread out the earth' means it is flat"},
+    {"article": 122, "why": "claims that science and Islam conflict"}
+  ],
+  "further_reading": []
+}

@@ -1,0 +1,169 @@
+{
+  "id": 72,
+  "question": "Does \"spread out the earth\" mean the earth is flat?",
+  "question_ar": "هل تعني عبارة «مدّ الأرض» أن الأرض مسطحة؟",
+  "opposing_view": {
+    "claim": "The Qur'an says God spread the earth out, stretched it and laid it flat, so its author took the earth to be flat, and Muslims only reread those words once science had shown otherwise.",
+    "fair_concern": "A book claimed to be from God should not teach something false about the world, and its defenders should not change what its words mean whenever the facts require it.",
+    "cite": [
+      {"en": "Quran 13:3", "ar": "الرعد: 3"},
+      {"en": "Quran 88:20", "ar": "الغاشية: 20"}
+    ]
+  },
+  "items": [
+    {
+      "id": "072-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verses that speak of spreading the earth out name, in the same breath, things people see and use: mountains, rivers, fruits, growth.",
+      "quote": "And it is He who spread out the earth (madda al-ard) and placed in it firm mountains and rivers.",
+      "quote_ar": "وَهُوَ الَّذِي مَدَّ الْأَرْضَ وَجَعَلَ فِيهَا رَوَاسِيَ وَأَنْهَارًا",
+      "cite": [
+        {"en": "Quran 13:3", "ar": "الرعد: 3"},
+        {"en": "Quran 15:19", "ar": "الحجر: 19"}
+      ],
+      "note": "15:19 in the original: \"And the earth, We spread it out and cast in it firm mountains.\"",
+      "checked": "lookup.py, quran 13:3 and 15:19"
+    },
+    {
+      "id": "072-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself gives the purpose of the spreading: that people may travel the earth's roads. It is a description of the earth as it serves those who live on it.",
+      "quote": "And Allāh has made for you the earth an expanse. That you may follow therein roads of passage.",
+      "quote_ar": "والله جعل لكم الأرض بساطا ۝ لتسلكوا منها سبلا فجاجا",
+      "cite": [
+        {"en": "Quran 71:19-20", "ar": "نوح: 19-20"},
+        {"en": "Quran 2:22", "ar": "البقرة: 22"}
+      ],
+      "note": "These verses are not in the original. 2:22 calls the earth a bed and the sky a ceiling, plainly the language of what a person on the ground sees.",
+      "checked": "lookup.py, quran 71:19-20 and 2:22"
+    },
+    {
+      "id": "072-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Fakhr al-Din al-Razi held that the spreading of the earth does not contradict its being a sphere, because each small part of a very large sphere looks like a flat surface.",
+      "quote_ar": "لأن الكرة إذا كانت في غاية الكبر كان كل جزء صغير منها يُشاهد كالسطح المستوي",
+      "cite": [{"en": "al-Razi, *Mafatih al-Ghayb*, 19:4, on Quran 13:3", "ar": "الرازي، *مفاتيح الغيب* 19/4، تفسير الرعد 3", "url": "", "source": "razi-tafsir"}],
+      "note": "Al-Razi died in the early thirteenth century (606 AH); the original places the passage in the twelfth. Either way it long predates modern science."
+    },
+    {
+      "id": "072-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Hazm reported that none of the Muslim scholars he counted as true leading authorities denied that the earth is spherical.",
+      "quote_ar": "أن أحدًا من أئمة المسلمين المستحقين لاسم الإمامة بالعلم لم ينكر أن الأرض كروية",
+      "cite": [{"en": "Ibn Hazm, *al-Fasl fi al-Milal wa'l-Ahwa' wa'l-Nihal*, 2:78", "ar": "ابن حزم، *الفصل في الملل والأهواء والنحل* 2/78", "url": "", "source": "ibn-hazm-fasl"}],
+      "note": "Keep his limit: he speaks of the leading authorities, not of every Muslim or every commentator. His passage answers objectors who said that proofs had already established a round earth while the common people said otherwise (إن البراهين قد صحت بأن الأرض كروية والعامة تقول غير ذلك), so the case for a round earth was known when he wrote.",
+      "checked": "https://kalemtayeb.com/safahat/item/17097 (the opening of the passage)"
+    },
+    {
+      "id": "072-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Ibn Hazm cited as evidence the verse in which God wraps night over day and day over night.",
+      "quote": "wraps the night over the day and wraps the day over the night",
+      "quote_ar": "يُكَوِّرُ اللَّيْلَ عَلَى النَّهَارِ وَيُكَوِّرُ النَّهَارَ عَلَى اللَّيْلِ",
+      "cite": [
+        {"en": "Quran 39:5", "ar": "الزمر: 5"},
+        {"en": "Ibn Hazm, *al-Fasl*, 2:78", "ar": "ابن حزم، *الفصل* 2/78", "url": "", "source": "ibn-hazm-fasl"}
+      ],
+      "note": "Present it as a verse that fits a round earth well and that a classical scholar read that way, not as a proof.",
+      "checked": "lookup.py, quran 39:5"
+    },
+    {
+      "id": "072-e6",
+      "kind": "language",
+      "strength": "weak",
+      "claim": "The verb yukawwiru is related to kura, 'ball', and so describes wrapping something round a ball.",
+      "quote": "The verb *yukawwiru* is related to *kura*",
+      "cite": [{"en": "Quran 39:5", "ar": "الزمر: 5"}],
+      "note": "Do not rely on it. No dictionary was checked for the derivation, and the two words do not obviously share a root (k-w-r against the letters of kura). The verb's sense of winding one thing round another is safe; the 'ball' etymology is open to challenge."
+    },
+    {
+      "id": "072-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The commentator al-Sa'di states, on the verse about the earth being laid out flat, that its flatness does not contradict its being a round sphere.",
+      "quote_ar": "واعلم أن تسطيحها لا ينافي أنها كرة مستديرة",
+      "cite": [{"en": "al-Sa'di, *Tafsir*, on Quran 88:20", "ar": "تفسير السعدي، الغاشية: 20", "url": "https://quranpedia.net/surah/1/88/20", "source": "sadi-tafsir"}],
+      "note": "A twentieth-century commentator, so this shows how the verse is read, not what early readers said.",
+      "checked": "https://quranpedia.net/surah/1/88/20"
+    },
+    {
+      "id": "072-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Jalal al-Din al-Mahalli, in Tafsir al-Jalalayn, read the wording of 88:20 as apparently meaning that the earth is a flat surface and not a ball as the astronomers held, while saying that the astronomers' view does not break any pillar of the religion.",
+      "cite": [{"en": "*Tafsir al-Jalalayn*, on Quran 88:20", "ar": "تفسير الجلالين، الغاشية: 20", "url": "https://mtafsir.net/threads/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%A7%D9%85%D8%BA-%D8%B9%D9%84%D9%89-%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%B1%D8%B6-%D9%85%D8%B3%D8%B7%D8%AD%D8%A9.85843/post-490581", "source": "jalalayn-tafsir"}],
+      "note": "This goes against the original's flat statement that classical Muslims did not read the verses that way. Seen only as quoted by others, not in a printed text, so no wording is quoted here; some quotations add that this is the view of the scholars of the religious law.",
+      "checked": "https://mtafsir.net/threads/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%A7%D9%85%D8%BA-%D8%B9%D9%84%D9%89-%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%B1%D8%B6-%D9%85%D8%B3%D8%B7%D8%AD%D8%A9.85843/post-490581 (quotation of al-Mahalli); https://islamqa.info/ar/answers/211655 (the reading is raised there)"
+    },
+    {
+      "id": "072-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya reported the agreement of earlier scholars that the heavens and the earth are round.",
+      "cite": [{"en": "Ibn Taymiyya, *Majmu' al-Fatawa*, on the roundness of the heavens and the earth", "ar": "ابن تيمية، *مجموع الفتاوى*، في استدارة السماوات والأرض", "url": "", "source": "ibn-taymiyya-majmu"}],
+      "note": "The original gives no volume or page."
+    },
+    {
+      "id": "072-e10",
+      "kind": "language",
+      "strength": "background",
+      "claim": "The verb dahaha in 79:30 means spreading out, smoothing and making habitable, and the next verses continue in that sense; reading it as 'made egg-shaped' is not well supported.",
+      "quote": "He brought forth from it its water and its pasture, and the mountains He set firmly",
+      "quote_ar": "أَخْرَجَ مِنْهَا مَاءَهَا وَمَرْعَاهَا ۝ وَالْجِبَالَ أَرْسَاهَا",
+      "cite": [{"en": "Quran 79:30-32", "ar": "النازعات: 30-32"}],
+      "note": "The original appeals to classical dictionaries and commentaries without naming one. The Saheeh International rendering of 79:30 is 'spread'.",
+      "checked": "lookup.py, quran 79:30-32"
+    },
+    {
+      "id": "072-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Razi himself argued that the earth is round, from eclipses of the moon, the changing height of the pole star as a traveller moves north or south, and the curved shadow of the earth on the moon.",
+      "cite": [{"en": "al-Razi, *Mafatih al-Ghayb*, on Quran 2:164", "ar": "الرازي، *مفاتيح الغيب*، تفسير البقرة 164", "url": "https://shamela.ws/book/23635/787", "source": "razi-tafsir"}],
+      "note": "These are the astronomers' arguments. So his reading of the spreading was given by a man who already had their case for a round earth: its date shows it is not a modern invention, not that it owed nothing to astronomy.",
+      "checked": "https://shamela.ws/book/23635/787"
+    }
+  ],
+  "objections": [
+    {
+      "id": "072-o1",
+      "objection": "The Qur'an does not only say 'spread out'. In 88:20 the earth is made flat, and a standard commentary read it exactly so: a flat surface, not a ball.",
+      "answer": "The verb in 88:20 does speak of a flat surface, and al-Jalalayn took it that way against the astronomers; this should be said openly. But the verse asks people to look, alongside camels, sky and mountains, so it speaks of what meets the eye. A surface that is level where we stand fits a very large sphere, as al-Razi argued for the spreading and al-Sa'di for this very verse.",
+      "evidence": ["072-e8", "072-e7", "072-e3", "072-e2"],
+      "cite": [{"en": "Quran 88:17-20", "ar": "الغاشية: 17-20"}]
+    },
+    {
+      "id": "072-o2",
+      "objection": "The round-earth reading is a modern rescue: Muslims took these verses to mean a flat earth until science forced them to change.",
+      "answer": "Some did read them as flat, so it was not one voice. But the round-earth reading is old: Ibn Hazm, al-Razi and Ibn Taymiyya stated it centuries before modern science, and Ibn Hazm and Ibn Taymiyya reported it as the position of leading or earlier scholars. These dates show it is not a modern invention. They do not show it owed nothing to astronomy, whose case for a round earth was already known.",
+      "evidence": ["072-e3", "072-e4", "072-e9", "072-e8", "072-e11"]
+    },
+    {
+      "id": "072-o3",
+      "objection": "If the author had known the earth was a globe, the book would have said so. 'It only describes how things look' can excuse any error.",
+      "answer": "The verses are addressed to people on the ground and speak of habitability: roads, rivers, crops. They are not offered as a statement of geometry, so they neither teach a flat earth nor announce a round one. The appeal to appearances holds only where the words are true of what a person on the ground sees and the passage is speaking of that; here it rests on what the passages themselves mention.",
+      "evidence": ["072-e1", "072-e2", "072-e3"]
+    },
+    {
+      "id": "072-o4",
+      "objection": "Defenders claim 79:30 says the earth is egg-shaped and that 39:5 proves it is a ball. Both are stretched.",
+      "answer": "The egg reading of 79:30 is indeed not well supported; the word means spreading and preparing. 39:5 fits a round earth and Ibn Hazm cited it, but it should not be pressed into a proof, least of all on the strength of a link with the word for ball.",
+      "evidence": ["072-e10", "072-e5", "072-e6"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "072-q1", "text": "These verses describe the earth as people experience it. They are not a technical statement of its shape, so they should not be presented as teaching that it is a sphere either.", "must_keep": true},
+    {"id": "072-q2", "text": "Classical readers were not unanimous: Tafsir al-Jalalayn took 88:20 to mean a flat surface. Say that leading scholars held the earth round, not that no Muslim scholar read the verses as flat.", "must_keep": true},
+    {"id": "072-q3", "text": "The claim that dahaha means 'made egg-shaped' is not well supported and should not be used.", "must_keep": true},
+    {"id": "072-q4", "text": "The readings quoted are from later classical scholars. They do not show how the Prophet's own listeners or the earliest commentators understood the spreading.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 71, "why": "the sun setting in a muddy spring: the Qur'an speaking in the language of experience"}
+  ],
+  "further_reading": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": 91,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3, first paragraph", "problem": "'Before Islam people gave the whole estate to males' can be read as a statement about every society before Islam. Evidence 091-e10 reports Ibn Kathir speaking of the people of the pre-Islamic age (al-jahiliyya), meaning those the Quran was addressing.", "fix": "Write 'Ibn Kathir notes that in pre-Islamic Arabia people gave the whole estate to males.'", "small": true},
+    {"part": "qualifier, second paragraph", "problem": "The sentence about the uncle, the aunt and the brother's daughter carries no citation of its own. The only one that follows is Sahih al-Bukhari 6732, which supports the remainder rule and not the list of heirs.", "fix": "Add '(al-Qurtubi, on 4:11)' after 'are not on the list of heirs'.", "small": true}
+  ]
+}

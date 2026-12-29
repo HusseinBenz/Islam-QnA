@@ -1,0 +1,429 @@
+{
+  "id": 174,
+  "question": "If God exists, why can we not see Him?",
+  "question_ar": "إذا كان الله موجودًا فلماذا لا نراه؟",
+  "opposing_view": {
+    "claim": "Nobody observes God. If He existed and wanted to be believed in, He would show Himself, or give signs that no honest person could doubt; that He does neither is a reason not to believe.",
+    "fair_concern": "A person should not be asked to believe something important without good reason, and someone who sincerely looks for God and does not find Him deserves an honest reply, not blame.",
+    "cite": [
+      {
+        "en": "J. L. Schellenberg, *Divine Hiddenness and Human Reason* (Cornell University Press, 1993)",
+        "ar": "ج. ل. شلنبرغ، *Divine Hiddenness and Human Reason* (مطبعة جامعة كورنيل، 1993)",
+        "url": "https://plato.stanford.edu/entries/divine-hiddenness/"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "174-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself says that human sight does not reach God, so not seeing Him is what a Muslim expects, not a gap the religion failed to notice.",
+      "quote": "Vision perceives Him not, but He perceives [all] vision; and He is the Subtle, the Aware.",
+      "quote_ar": "لا تدركه الأبصار وهو يدرك الأبصار وهو اللطيف الخبير",
+      "cite": [
+        {
+          "en": "Quran 6:103",
+          "ar": "الأنعام: 103"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 6:103",
+          "ar": "الطبري، جامع البيان، تفسير الأنعام: 103",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/6:103",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "Commentators explain 'perceives Him not' in two main ways: sight does not see Him (in this life), or sight may see Him but never encompasses Him. al-Tabari reports both and argues for the second, so that the verse agrees with 75:22-23.",
+      "checked": "lookup.py, quran 6:103; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/6:103; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/6:103"
+    },
+    {
+      "id": "174-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Moses, a prophet who already believed, asked to see God and was told he would not; a mountain could not remain standing when God appeared to it.",
+      "quote": "\"My Lord, show me [Yourself] that I may look at You.\" [Allāh] said, \"You will not see Me, but look at the mountain; if it should remain in place, then you will see Me.\" But when his Lord appeared to the mountain, He rendered it level, and Moses fell unconscious.",
+      "quote_ar": "رب أرني أنظر إليك قال لن تراني ولكن انظر إلى الجبل فإن استقر مكانه فسوف تراني فلما تجلى ربه للجبل جعله دكا وخر موسى صعقا",
+      "cite": [
+        {
+          "en": "Quran 7:143",
+          "ar": "الأعراف: 143"
+        }
+      ],
+      "note": "The limit described is in the creature's present capacity. Moses is not condemned for longing to see; he says 'I have repented to You' afterwards. A related verse (42:51) says God addresses a human only by revelation, from behind a partition, or through a messenger.",
+      "checked": "lookup.py, quran 7:143 and 42:51"
+    },
+    {
+      "id": "174-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that no one sees God before death, and described God's veil as light that creation could not withstand if it were removed.",
+      "quote": "none amongst you would be able to see Allah, the Exalted and Glorious, until he dies",
+      "quote_ar": "تعلموا أنه لن يرى أحد منكم ربه عز وجل حتى يموت",
+      "cite": [
+        {
+          "en": "Sahih Muslim 169",
+          "ar": "صحيح مسلم 169",
+          "url": "https://sunnah.com/muslim:169",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih Muslim 179",
+          "ar": "صحيح مسلم 179",
+          "url": "https://sunnah.com/muslim:179",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim 179 says: 'His veil is the light'; if He withdrew it, 'the splendour of His countenance would consume His creation so far as His sight reaches'. Companions differed on whether the Prophet himself saw God on the night journey: Aisha firmly denied it (Bukhari 4855), Ibn Abbas is reported to have affirmed it. The quoted sentence comes in the narration about the Dajjal (book of tribulations).",
+      "checked": "lookup.py data, Sahih Muslim 169 (narration 169.04 in the book of tribulations); lookup.py, muslim:179, muslim:178 and bukhari:4855"
+    },
+    {
+      "id": "174-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Sunni belief holds that believers will see God in the Hereafter, so the claim is not that He can never be seen but that this life is not the place for it.",
+      "quote": "[Some] faces, that Day, will be radiant, Looking at their Lord.",
+      "quote_ar": "وجوه يومئذ ناضرة إلى ربها ناظرة",
+      "cite": [
+        {
+          "en": "Quran 75:22-23",
+          "ar": "القيامة: 22-23"
+        },
+        {
+          "en": "Sahih al-Bukhari 554",
+          "ar": "صحيح البخاري 554",
+          "url": "https://sunnah.com/bukhari:554",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 181",
+          "ar": "صحيح مسلم 181",
+          "url": "https://sunnah.com/muslim:181",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Bukhari 554: 'you will see your Lord as you see this moon'. The likeness is to the clearness of the seeing, not a likeness of God to the moon (42:11: 'There is nothing like unto Him'). Muslim 181 calls the sight of God the most beloved of what the people of Paradise are given. The Mu'tazila denied the vision in both worlds; Ibn Kathir rejects their view.",
+      "checked": "lookup.py, quran 75:22-23 and 42:11, bukhari:554, muslim:181; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/6:103"
+    },
+    {
+      "id": "174-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says God could send a sign that would leave people no room to hold back, and presents life instead as a test of how people act.",
+      "quote": "If We willed, We could send down to them from the sky a sign for which their necks would remain humbled.",
+      "quote_ar": "إن نشأ ننزل عليهم من السماء آية فظلت أعناقهم لها خاضعين",
+      "cite": [
+        {
+          "en": "Quran 26:4",
+          "ar": "الشعراء: 4"
+        },
+        {
+          "en": "Quran 67:2",
+          "ar": "الملك: 2"
+        }
+      ],
+      "note": "67:2: God 'created death and life to test you [as to] which of you is best in deed'. 26:4 does not itself state why God does not send such a sign; linking it to the test is a reading of the passages together.",
+      "checked": "lookup.py, quran 26:3-4 and 67:2"
+    },
+    {
+      "id": "174-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "When the final, unmistakable signs arrive, faith first adopted then will not help: the faith God asks for is one chosen while it could still be refused.",
+      "quote": "The Day that some of the signs of your Lord will come no soul will benefit from its faith as long as it had not believed before or had earned through its faith some good.",
+      "quote_ar": "يوم يأتي بعض آيات ربك لا ينفع نفسا إيمانها لم تكن آمنت من قبل أو كسبت في إيمانها خيرا",
+      "cite": [
+        {
+          "en": "Quran 6:158",
+          "ar": "الأنعام: 158"
+        }
+      ],
+      "note": "The verse speaks of signs at the end of time. 'Chosen while it could still be refused' is the writer's gloss on it, not its wording.",
+      "checked": "lookup.py, quran 6:158"
+    },
+    {
+      "id": "174-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an holds that seeing a wonder does not by itself produce belief: people can reject what they are inwardly sure of, or call what they touch magic.",
+      "quote": "And they rejected them, while their [inner] selves were convinced thereof, out of injustice and haughtiness.",
+      "quote_ar": "وجحدوا بها واستيقنتها أنفسهم ظلما وعلوا",
+      "cite": [
+        {
+          "en": "Quran 27:14",
+          "ar": "النمل: 14"
+        },
+        {
+          "en": "Quran 6:7",
+          "ar": "الأنعام: 7"
+        },
+        {
+          "en": "Quran 2:55",
+          "ar": "البقرة: 55"
+        }
+      ],
+      "note": "27:14 is about Pharaoh and his people facing the signs of Moses. 6:7: had a written page come down and they touched it, the disbelievers would call it 'obvious magic'. In 2:55 some of the Israelites refused to believe Moses until they saw God outright. These are particular people who had taken a stand, not every doubter.",
+      "checked": "lookup.py, quran 27:14, 6:7 and 2:55"
+    },
+    {
+      "id": "174-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Islam does not dismiss the wish for evidence: it says prophets were given signs, and that the Prophet Muhammad's main sign is the revelation, which can still be examined.",
+      "quote": "Every Prophet was given miracles because of which people believed, but what I have been given, is Divine Inspiration which Allah has revealed to me.",
+      "quote_ar": "ما من الأنبياء نبي إلا أعطي ما مثله آمن عليه البشر، وإنما كان الذي أوتيت وحيا أوحاه الله إلى",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4981",
+          "ar": "صحيح البخاري 4981",
+          "url": "https://sunnah.com/bukhari:4981",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 17:90-93",
+          "ar": "الإسراء: 90-93"
+        }
+      ],
+      "note": "When the Prophet's opponents demanded that he bring 'Allāh and the angels before [us]' (17:92), the reply he was given was that he was only a human messenger (17:93). The hadith does not deny that he had other miracles.",
+      "checked": "lookup.py, bukhari:4981 and quran 17:90-93"
+    },
+    {
+      "id": "174-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an points people to God through signs in the world and in themselves, not through a sight of His person.",
+      "quote": "We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth.",
+      "quote_ar": "سنريهم آياتنا في الآفاق وفي أنفسهم حتى يتبين لهم أنه الحق",
+      "cite": [
+        {
+          "en": "Quran 41:53",
+          "ar": "فصلت: 53"
+        },
+        {
+          "en": "Quran 51:20-21",
+          "ar": "الذاريات: 20-21"
+        }
+      ],
+      "note": "51:20-21: there are signs on the earth and in yourselves, 'Then will you not see?' Commentators differ on whether 'it' in 41:53 means the Qur'an, the Prophet's message or God. The arguments from creation belong to other answers.",
+      "checked": "lookup.py, quran 41:53 and 51:20-21"
+    },
+    {
+      "id": "174-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Not seeing something with the eyes does not show it is not there: we reasonably accept many things, such as other people's minds or events before we were born, from their effects, from testimony and from reasoning.",
+      "cite": [],
+      "note": "This answers only the step from 'unseen' to 'unreal'. It does not by itself show that God exists. Do not liken God to electricity or gravity as though He were a physical force that instruments could detect."
+    },
+    {
+      "id": "174-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The rule 'believe only what the senses can observe' cannot itself be observed by any sense, so it does not pass its own test.",
+      "cite": [],
+      "note": "This hits only the strict rule. A moderate empiricist can ask for public evidence without that rule, and the request is fair; meet it with arguments, not with this point alone."
+    },
+    {
+      "id": "174-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Asking for more reassurance is not itself disbelief: Abraham asked to see how God gives life to the dead so that his heart would be at rest, and was given a demonstration.",
+      "quote": "[Allāh] said, \"Have you not believed?\" He said, \"Yes, but [I ask] only that my heart may be satisfied.\"",
+      "quote_ar": "قال أولم تؤمن قال بلى ولكن ليطمئن قلبي",
+      "cite": [
+        {
+          "en": "Quran 2:260",
+          "ar": "البقرة: 260"
+        }
+      ],
+      "note": "Abraham asked to see an act of God, not God Himself, and asked as a believer. It does not promise that everyone who asks will be shown a wonder.",
+      "checked": "lookup.py, quran 2:260"
+    },
+    {
+      "id": "174-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an speaks of a sight of the heart, whose failure matters more than the limits of the eyes.",
+      "quote": "For indeed, it is not eyes that are blinded, but blinded are the hearts which are within the breasts.",
+      "quote_ar": "فإنها لا تعمى الأبصار ولكن تعمى القلوب التي في الصدور",
+      "cite": [
+        {
+          "en": "Quran 22:46",
+          "ar": "الحج: 46"
+        },
+        {
+          "en": "Sahih Muslim 8",
+          "ar": "صحيح مسلم 8",
+          "url": "https://sunnah.com/muslim:8",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "In Muslim 8 the Prophet defines excellence (ihsan) as worshipping God as though you see Him, for though you do not see Him, He sees you. Do not use 22:46 to insult a doubter.",
+      "checked": "lookup.py, quran 22:46 and muslim:8"
+    },
+    {
+      "id": "174-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "God does not punish people whom no messenger has reached, and al-Ghazali held that those who never heard of the Prophet, or heard of him only as an impostor, are excused.",
+      "quote": "And never would We punish until We sent a messenger.",
+      "quote_ar": "وما كنا معذبين حتى نبعث رسولا",
+      "cite": [
+        {
+          "en": "Quran 17:15",
+          "ar": "الإسراء: 15"
+        },
+        {
+          "en": "al-Ghazali, Faysal al-Tafriqa",
+          "ar": "الغزالي، فيصل التفرقة",
+          "url": "https://dhspriory.org/kenny/views/views32.htm",
+          "source": "ghazali-faysal"
+        }
+      ],
+      "note": "The quotation is the verse, not al-Ghazali. Al-Ghazali's excuse concerns rejecting Muhammad's prophethood; whether belief in God is required by reason alone is disputed between schools (see 174-q5). Those who knew his message properly and denied it he does not excuse.",
+      "checked": "lookup.py, quran 17:15; https://dhspriory.org/kenny/views/views32.htm; https://seekersguidance.org/answers/islamic-belief/is-imam-al-ghazalis-view-on-the-excused-ignorant-valid/"
+    }
+  ],
+  "objections": [
+    {
+      "id": "174-o1",
+      "objection": "A God who wants to be known and loved would make His existence impossible to doubt. Yet sincere people who would gladly believe remain unconvinced, which a loving God would not allow.",
+      "answer": "This is a serious argument, pressed by philosophers such as J. L. Schellenberg, and it should not be waved away. The Muslim reply is that overwhelming proof was within God's power and He withheld it on purpose: life is a test, faith forced by the final signs does not count, and knowing that God is there is not the same as accepting Him. God is just to those the message never reached. What the reply does not do is explain each sincere doubter's case, and it rests on there being wisdom that we see only in part.",
+      "evidence": [
+        "174-e5",
+        "174-e6",
+        "174-e7",
+        "174-e14"
+      ],
+      "cite": [
+        {
+          "en": "J. L. Schellenberg, *Divine Hiddenness and Human Reason* (1993)",
+          "ar": "ج. ل. شلنبرغ، *Divine Hiddenness and Human Reason* (1993)",
+          "url": "https://plato.stanford.edu/entries/divine-hiddenness/"
+        },
+        {
+          "en": "Quran 26:4",
+          "ar": "الشعراء: 4"
+        }
+      ],
+      "allegations": [
+        "174-a1"
+      ]
+    },
+    {
+      "id": "174-o2",
+      "objection": "Only what the senses can observe deserves belief. Show me God, or a visible miracle, and I will believe.",
+      "answer": "The wish for good reasons is sound. The rule as stated is not: we accept many unobserved things on the strength of their effects, testimony and reasoning, and the rule itself is not something the senses observe. God as Muslims describe Him is not an object among objects that could be put before the eyes. The Qur'an answers with signs in the world and in ourselves and with a revelation to examine, and it warns that a wonder seen is not the same as a heart convinced. If God exists, miracles are possible; whether a given one happened is a question of historical evidence.",
+      "evidence": [
+        "174-e10",
+        "174-e11",
+        "174-e9",
+        "174-e8",
+        "174-e7"
+      ],
+      "cite": [],
+      "allegations": [
+        "174-a2"
+      ]
+    },
+    {
+      "id": "174-o3",
+      "objection": "You cannot have it both ways: the Qur'an says sight does not perceive God, yet you say believers will see Him.",
+      "answer": "The two statements concern different things. Many read 6:103 as about this life. Others, including al-Tabari, read 'perceive' as 'encompass': something can be seen without being taken in completely. On either reading there is no contradiction with 75:22-23. How God will be seen is not something Sunni scholars claim to describe.",
+      "evidence": [
+        "174-e1",
+        "174-e4",
+        "174-e3"
+      ],
+      "cite": [
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 6:103",
+          "ar": "الطبري، جامع البيان، تفسير الأنعام: 103",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/6:103",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "allegations": []
+    },
+    {
+      "id": "174-o4",
+      "objection": "Saying that people would not believe even if they saw miracles is a convenient excuse that makes every doubter look stubborn.",
+      "answer": "It would be, if it were said of everyone. The passages describe particular people who had already taken a stand against their prophet. The same Qur'an records Abraham asking for reassurance and receiving it, and says people believed through the prophets' signs. A sincere question is not stubbornness.",
+      "evidence": [
+        "174-e7",
+        "174-e12",
+        "174-e8"
+      ],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "174-q1",
+      "text": "Islam does not teach that God can never be seen: Sunni belief affirms that believers will see Him in the Hereafter, without claiming to know how. The Mu'tazila, an early theological school, denied this.",
+      "must_keep": true
+    },
+    {
+      "id": "174-q2",
+      "text": "These points show why not seeing God is no evidence that He does not exist. They do not by themselves show that He does; that case has to be made separately.",
+      "must_keep": true
+    },
+    {
+      "id": "174-q3",
+      "text": "Not everyone who doubts is dishonest or proud. The verses about rejecting signs describe particular people.",
+      "must_keep": true
+    },
+    {
+      "id": "174-q4",
+      "text": "Why God gives the degree of evidence He does, and why some sincere seekers remain unsure, is not fully explained; the reply rests partly on trust in a wisdom we see only in part.",
+      "must_keep": true
+    },
+    {
+      "id": "174-q5",
+      "text": "Muslim theologians differ on whether someone no revelation reached must still recognise God by reason: most Maturidis say yes, the Ash'aris say there is no such duty before revelation.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 12,
+      "why": "how we know that God exists"
+    },
+    {
+      "article": 58,
+      "why": "creation as evidence for God"
+    },
+    {
+      "article": 23,
+      "why": "people who never heard of Islam"
+    },
+    {
+      "article": 59,
+      "why": "trusting God's wisdom when the reason is not visible"
+    },
+    {
+      "article": 121,
+      "why": "Can science answer every question about reality?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "al-Ghazali, *Faysal al-Tafriqa*",
+      "ar": "الغزالي، *فيصل التفرقة*",
+      "url": "https://dhspriory.org/kenny/views/views32.htm",
+      "source": "ghazali-faysal"
+    },
+    {
+      "en": "Ibn Kathir, *Tafsir*, on 6:103",
+      "ar": "ابن كثير، *تفسير القرآن العظيم*، عند الأنعام: 103",
+      "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/6:103",
+      "source": "ibn-kathir-tafsir"
+    },
+    {
+      "en": "Stanford Encyclopedia of Philosophy, \"Hiddenness of God\"",
+      "ar": "موسوعة ستانفورد للفلسفة، مادة «خفاء الإله»",
+      "url": "https://plato.stanford.edu/entries/divine-hiddenness/"
+    }
+  ]
+}

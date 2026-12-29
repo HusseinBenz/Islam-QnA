@@ -1,0 +1,694 @@
+{
+  "id": 144,
+  "question": "Does Islam teach hatred of Jews?",
+  "question_ar": "هل يعلّم الإسلام كراهية اليهود؟",
+  "opposing_view": {
+    "claim": "Hostility to Jews is part of Islam itself and not a misuse of it: its scripture curses them and names them the fiercest enemies, its prayer counts them among those who earned God's anger, and its Prophet fought them and foretold their killing.",
+    "fair_concern": "No religion should teach people to despise others for how they were born, and these texts are quoted today by people who preach and practise violence against Jews.",
+    "cite": [
+      {
+        "en": "cspii.org, “The Burqa Is Not ‘Just Cloth’”",
+        "ar": "موقع cspii.org، صفحة “The Burqa Is Not ‘Just Cloth’”",
+        "url": "https://www.cspii.org/learn-political-islam/new-articles/the-burqa-is-not-just-cloth/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "144-a13"
+    ]
+  },
+  "items": [
+    {
+      "id": "144-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an forbids letting hatred of any people lead to injustice, and permits kindness and justice toward those who do not fight Muslims over religion or expel them.",
+      "quote": "do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness. … Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them.",
+      "quote_ar": "وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ۚ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ … لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَارِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ",
+      "cite": [
+        {
+          "en": "Quran 5:8",
+          "ar": "المائدة: 8"
+        },
+        {
+          "en": "Quran 60:8-9",
+          "ar": "الممتحنة: 8-9"
+        }
+      ],
+      "note": "60:9 goes on to forbid taking as allies those who do fight and expel Muslims. Surat al-Ma'ida (5) is a Medinan sura, from the same period as the harsh passages.",
+      "checked": "lookup.py, quran 5:8, 60:8-9"
+    },
+    {
+      "id": "144-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an refuses to judge Jews and Christians as one block: among them are upright worshippers and trustworthy people, and their good deeds are not denied.",
+      "quote": "They are not [all] the same; among the People of the Scripture is a community standing [in obedience], reciting the verses of Allāh during periods of the night and prostrating [in prayer].",
+      "quote_ar": "لَيْسُوا سَوَاءً ۗ مِّنْ أَهْلِ الْكِتَابِ أُمَّةٌ قَائِمَةٌ يَتْلُونَ آيَاتِ اللَّهِ آنَاءَ اللَّيْلِ وَهُمْ يَسْجُدُونَ",
+      "cite": [
+        {
+          "en": "Quran 3:113-115",
+          "ar": "آل عمران: 113-115"
+        },
+        {
+          "en": "Quran 3:75",
+          "ar": "آل عمران: 75"
+        },
+        {
+          "en": "Quran 7:159",
+          "ar": "الأعراف: 159"
+        }
+      ],
+      "note": "3:75 says some return a great sum entrusted to them and others not a single coin; 7:159 speaks of a community among the people of Moses that guides by truth.",
+      "checked": "lookup.py, quran 3:75, 3:113-115, 7:159"
+    },
+    {
+      "id": "144-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Muslims may eat the food of Jews and Christians and a Muslim man may marry a chaste woman from among them, which assumes shared tables and families.",
+      "quote": "the food of those who were given the Scripture is lawful for you and your food is lawful for them.",
+      "quote_ar": "وَطَعَامُ الَّذِينَ أُوتُوا الْكِتَابَ حِلٌّ لَّكُمْ وَطَعَامُكُمْ حِلٌّ لَّهُمْ",
+      "cite": [
+        {
+          "en": "Quran 5:5",
+          "ar": "المائدة: 5"
+        }
+      ],
+      "checked": "lookup.py, quran 5:5"
+    },
+    {
+      "id": "144-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet stood for a Jew's funeral, visited a sick Jewish boy who served him, died with his armour pledged to a Jew for barley, and barred killing anyone under treaty.",
+      "quote": "Is it not a living being (soul)?",
+      "quote_ar": "أَلَيْسَتْ نَفْسًا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1312",
+          "ar": "صحيح البخاري 1312",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1356",
+          "ar": "صحيح البخاري 1356",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2916",
+          "ar": "صحيح البخاري 2916",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3166",
+          "ar": "صحيح البخاري 3166",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The quote is from 1312. In 1356 the Prophet also invited the boy to Islam and the boy accepted. 3166: whoever kills a person under treaty will not smell the scent of Paradise (not specific to Jews). These date from Medina; 2916 is at the end of his life, after the conflicts.",
+      "checked": "lookup.py, bukhari:1312, bukhari:1356, bukhari:2916, bukhari:3166"
+    },
+    {
+      "id": "144-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Jewish descent is not a stain in Islam: when the Prophet's wife Safiyya was taunted as a Jew's daughter, he answered that her forefather and uncle were prophets; and no soul bears another's sin.",
+      "quote": "you are the daughter of a Prophet, and your uncle is a Prophet, and you are married to a Prophet",
+      "quote_ar": "إِنَّكِ لاَبْنَةُ نَبِيٍّ وَإِنَّ عَمَّكِ لَنَبِيٌّ وَإِنَّكِ لَتَحْتَ نَبِيٍّ",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 3894",
+          "ar": "جامع الترمذي 3894",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Quran 6:164",
+          "ar": "الأنعام: 164"
+        },
+        {
+          "en": "Quran 49:13",
+          "ar": "الحجرات: 13"
+        }
+      ],
+      "note": "Tirmidhi calls it hasan sahih gharib; al-Albani and Shakir grade it sahih. 6:164: no bearer of burdens bears the burden of another. 49:13: the most noble are the most righteous.",
+      "checked": "lookup.py, tirmidhi:3894, quran 6:164, 49:13"
+    },
+    {
+      "id": "144-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Jews greeted the Prophet with a veiled wish for his death and Aisha cursed them back, he told her to be gentle and to avoid harshness and foul words.",
+      "quote": "Be calm, O `Aisha ! You should be kind and lenient, and beware of harshness and Fuhsh (i.e. bad words).",
+      "quote_ar": "مَهْلاً يَا عَائِشَةُ، عَلَيْكِ بِالرِّفْقِ، وَإِيَّاكِ وَالْعُنْفَ وَالْفُحْشَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6030",
+          "ar": "صحيح البخاري 6030",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "He still returned the words 'and upon you', and said his prayer against them would be answered by God while theirs against him would not.",
+      "checked": "lookup.py, bukhari:6030"
+    },
+    {
+      "id": "144-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does say that the Jews and the polytheists are the most intense in enmity toward the believers, and that those calling themselves Christians are nearest in affection.",
+      "quote": "You will surely find the most intense of the people in animosity toward the believers [to be] the Jews and those who associate others with Allāh",
+      "quote_ar": "لَتَجِدَنَّ أَشَدَّ النَّاسِ عَدَاوَةً لِّلَّذِينَ آمَنُوا الْيَهُودَ وَالَّذِينَ أَشْرَكُوا",
+      "cite": [
+        {
+          "en": "Quran 5:82",
+          "ar": "المائدة: 82"
+        },
+        {
+          "en": "al-Tabari, *Jami' al-Bayan*, on 5:82",
+          "ar": "الطبري، *جامع البيان*، تفسير المائدة: 82",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "It describes who is hostile; it contains no command to hate or harm. al-Tabari glosses it as hostility to those who believed the Prophet. Do not claim commentators confine it to Medina: the modern exegete al-Sa'di reads it as true of the two groups without restriction.",
+      "checked": "lookup.py, quran 5:82; api.quran.com tafsirs 15 (al-Tabari) and 91 (al-Sa'di) on 5:82"
+    },
+    {
+      "id": "144-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse that curses the Children of Israel for breaking their covenant itself excepts some of them and ends by ordering the Prophet to pardon and overlook.",
+      "quote": "So for their breaking of the covenant We cursed them and made their hearts hardened. … And you will still observe deceit among them, except a few of them. But pardon them and overlook [their misdeeds]. Indeed, Allāh loves the doers of good.",
+      "quote_ar": "فَبِمَا نَقْضِهِم مِّيثَاقَهُمْ لَعَنَّاهُمْ وَجَعَلْنَا قُلُوبَهُمْ قَاسِيَةً … وَلَا تَزَالُ تَطَّلِعُ عَلَىٰ خَائِنَةٍ مِّنْهُمْ إِلَّا قَلِيلًا مِّنْهُمْ ۖ فَاعْفُ عَنْهُمْ وَاصْفَحْ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُحْسِنِينَ",
+      "cite": [
+        {
+          "en": "Quran 5:13",
+          "ar": "المائدة: 13"
+        }
+      ],
+      "note": "The curse is tied to a stated act (breaking the covenant), not to birth. 5:14 goes on to fault Christians in similar terms. Whether commentators hold that the pardon still applies was not checked; do not say the point is undisputed.",
+      "checked": "lookup.py, quran 5:13-14"
+    },
+    {
+      "id": "144-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The last words of al-Fatiha, about those who earned anger and those who went astray, are identified in a report attributed to the Prophet with the Jews and the Christians.",
+      "quote": "The Jews are those who Allah is wrath with, and the Christians have strayed",
+      "quote_ar": "الْيَهُودُ مَغْضُوبٌ عَلَيْهِمْ وَالنَّصَارَى ضُلاَّلٌ",
+      "cite": [
+        {
+          "en": "Quran 1:6-7",
+          "ar": "الفاتحة: 6-7"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 2954",
+          "ar": "جامع الترمذي 2954",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Graded sahih by Shakir and hasan by al-Albani. The sura itself names no group: it is a prayer to be guided and kept from both faults, knowing the truth and refusing it, or going astray. That is a warning to the one praying as well; it asks for no harm to anyone.",
+      "checked": "lookup.py, tirmidhi:2954, quran 1:6-7"
+    },
+    {
+      "id": "144-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says that certain people who broke the Sabbath or earned God's curse were made apes and pigs.",
+      "quote": "those whom Allāh has cursed and with whom He became angry and made of them apes and pigs and slaves of ṭāghūt.",
+      "quote_ar": "مَن لَّعَنَهُ اللَّهُ وَغَضِبَ عَلَيْهِ وَجَعَلَ مِنْهُمُ الْقِرَدَةَ وَالْخَنَازِيرَ وَعَبَدَ الطَّاغُوتَ",
+      "cite": [
+        {
+          "en": "Quran 5:60",
+          "ar": "المائدة: 60"
+        },
+        {
+          "en": "Quran 2:65",
+          "ar": "البقرة: 65"
+        },
+        {
+          "en": "Quran 7:166",
+          "ar": "الأعراف: 166"
+        }
+      ],
+      "note": "2:65 and 7:166 tie the punishment to particular transgressors of the Sabbath. It is told as a past judgment on those offenders, not as a name for Jews.",
+      "checked": "lookup.py, quran 2:65, 5:59-60, 7:166"
+    },
+    {
+      "id": "144-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet said that those transformed left no descendants and that apes and pigs existed before them, so no living Jew, or animal, descends from that event.",
+      "quote": "Verily, Allah did not cause the race of those which suffered metamorphosis to grow or they were not survived by young ones. Monkeys and swine had been in existence even before (the metamorphosis of the human beings)",
+      "quote_ar": "إِنَّ اللَّهَ لَمْ يَجْعَلْ لِمَسْخٍ نَسْلاً وَلاَ عَقِبًا وَقَدْ كَانَتِ الْقِرَدَةُ وَالْخَنَازِيرُ قَبْلَ ذَلِكَ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2663",
+          "ar": "صحيح مسلم 2663",
+          "source": "muslim-sahih"
+        }
+      ],
+      "checked": "lookup.py, muslim:2663"
+    },
+    {
+      "id": "144-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A sound report foretells a fight with Jews before the Hour in which a stone calls out to a Muslim that a Jew is hiding behind it; other sound reports place Jewish followers with the Dajjal, the false messiah, at the end of time.",
+      "quote": "The Hour will not be established until you fight with the Jews, and the stone behind which a Jew will be hiding will say. \"O Muslim! There is a Jew hiding behind me, so kill him",
+      "quote_ar": "لاَ تَقُومُ السَّاعَةُ حَتَّى تُقَاتِلُوا الْيَهُودَ حَتَّى يَقُولَ الْحَجَرُ وَرَاءَهُ الْيَهُودِيُّ يَا مُسْلِمُ، هَذَا يَهُودِيٌّ وَرَائِي فَاقْتُلْهُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2926",
+          "ar": "صحيح البخاري 2926",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2922",
+          "ar": "صحيح مسلم 2922",
+          "url": "https://sunnah.com/muslim:2922",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2944",
+          "ar": "صحيح مسلم 2944",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "It is a statement about the future, not an order. 2944 says seventy thousand Jews of Isfahan will follow the Dajjal; it does not itself mention the stones, so the link between the two is an interpretation. Muslim's version of the stones report adds that the gharqad tree stays silent. The quote is Bukhari's. Muslim 2922 is missing from the lookup.py dataset and was checked online.",
+      "checked": "lookup.py, bukhari:2925, bukhari:2926, muslim:2944; https://en.tohed.com/hadith/muslim/2922"
+    },
+    {
+      "id": "144-e13",
+      "kind": "hadith",
+      "strength": "weak",
+      "claim": "A report says the Prophet ordered the killing of any Jewish man his followers got the better of, and that Muhayyisa then killed a Jewish merchant he had dealings with.",
+      "quote": "If you gain a victory over the men of Jews, kill them.",
+      "quote_ar": "مَنْ ظَفِرْتُمْ بِهِ مِنْ رِجَالِ يَهُودَ فَاقْتُلُوهُ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 3002",
+          "ar": "سنن أبي داود 3002",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Weak: al-Albani, al-Arnaut, Abd al-Hamid and Zubair Ali Zai all grade it daif. The chain runs from Ibn Ishaq through an unnamed freedman of Zayd ibn Thabit and a daughter of Muhayyisa.",
+      "checked": "lookup.py, abudawud:3002"
+    },
+    {
+      "id": "144-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In his last illness the Prophet invoked God's curse on Jews and Christians who turned their prophets' graves into places of worship, and the narrators say he was warning Muslims against doing the same.",
+      "quote": "May Allah curse the Jews and Christians for they built the places of worship at the graves of their Prophets.\" The Prophet (ﷺ) was warning (Muslims) of what those had done",
+      "quote_ar": "لَعْنَةُ اللَّهِ عَلَى الْيَهُودِ وَالنَّصَارَى اتَّخَذُوا قُبُورَ أَنْبِيَائِهِمْ مَسَاجِدَ‏.‏ يُحَذِّرُ مَا صَنَعُوا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 435",
+          "ar": "صحيح البخاري 435",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1330",
+          "ar": "صحيح البخاري 1330",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The curse is on a named practice. In the second part of 435 the words 'he was warning against what they did' are the narrators' explanation.",
+      "checked": "lookup.py, bukhari:435, bukhari:1330"
+    },
+    {
+      "id": "144-e15",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The early commentators collected by al-Tabari attribute the saying that Ezra is God's son to one Jewish man or to a group of Jews of the Prophet's time, not to all Jews.",
+      "cite": [
+        {
+          "en": "al-Tabari, *Jami' al-Bayan*, on 9:30",
+          "ar": "الطبري، *جامع البيان*، تفسير التوبة: 30",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Quran 9:30",
+          "ar": "التوبة: 30"
+        }
+      ],
+      "note": "al-Tabari reports one view that a single man, Finhas, said it, and another, from Ibn Abbas through Ibn Ishaq, naming several Jews of Medina. Other reports he gives speak of Jews generally. Grant that Judaism as a religion holds no such doctrine.",
+      "checked": "lookup.py, quran 9:30; api.quran.com tafsir 15 (al-Tabari) on 9:30"
+    },
+    {
+      "id": "144-e16",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The historian Mark Cohen concludes that medieval Jews suffered much less violence and persecution under Islam than in Christendom, though still treated as unbelievers and subject to humiliation and recurrent violence.",
+      "cite": [
+        {
+          "en": "Mark R. Cohen, *Under Crescent and Cross: The Jews in the Middle Ages*",
+          "ar": "مارك كوهين، *Under Crescent and Cross: The Jews in the Middle Ages*",
+          "url": "https://www.publishersweekly.com/978-0-691-03378-5"
+        }
+      ],
+      "note": "Verified from a published review of the book, not the book itself. The comparison is relative; do not present it as a golden age. It is about how societies behaved, not about what the texts require.",
+      "checked": "https://www.publishersweekly.com/978-0-691-03378-5"
+    },
+    {
+      "id": "144-e17",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Quran 9:30 does invoke God against those who call Ezra or the Messiah God's son; the invocation gives the believer no order, while the verse before it (9:29) orders fighting those of the People of the Scripture it describes until they pay jizya.",
+      "quote": "May Allāh destroy them; how are they deluded?",
+      "quote_ar": "قَاتَلَهُمُ اللَّهُ ۚ أَنَّىٰ يُؤْفَكُونَ",
+      "cite": [
+        {
+          "en": "Quran 9:30",
+          "ar": "التوبة: 30"
+        },
+        {
+          "en": "Quran 9:29",
+          "ar": "التوبة: 29"
+        }
+      ],
+      "note": "Do not say the passage as a whole contains no order: 9:29 does. The rules of jizya are treated in another answer (137).",
+      "checked": "lookup.py, quran 9:29-34"
+    },
+    {
+      "id": "144-e18",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says that those among the People of the Scripture who disbelieve, with the polytheists, will be in Hell, and calls them the worst of creatures.",
+      "quote": "Indeed, they who disbelieved among the People of the Scripture and the polytheists will be in the fire of Hell, abiding eternally therein. Those are the worst of creatures.",
+      "quote_ar": "إِنَّ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ وَالْمُشْرِكِينَ فِي نَارِ جَهَنَّمَ خَالِدِينَ فِيهَا ۚ أُولَٰئِكَ هُمْ شَرُّ الْبَرِيَّةِ",
+      "cite": [
+        {
+          "en": "Quran 98:6",
+          "ar": "البينة: 6"
+        }
+      ],
+      "note": "A judgment about belief and the hereafter. The verse contains no command to the believer.",
+      "checked": "lookup.py, quran 98:6"
+    }
+  ],
+  "objections": [
+    {
+      "id": "144-o1",
+      "objection": "Muhammad courted the Jews while he hoped they would accept him; when they refused, the revelations turned on them, called them cursed corrupters of scripture, claimed a superior community and moved from warnings to the sword.",
+      "answer": "There is a real change of subject and tone: the Medinan suras address Jewish communities with whom the Muslims were in religious dispute and then armed conflict, and they accuse some of distorting the scripture and breaking covenants. But the charges are aimed at conduct and often at 'a party' or 'many' of them. Medinan verses of the same period order pardon (5:13), permit shared food and marriage (5:5), deny that they are all alike (3:113) and forbid injustice out of hatred (5:8). Islam does claim to be the final revelation; that is a disagreement about truth, not a licence to mistreat. The fighting with particular tribes is treated in the answers on Qaynuqa, al-Nadir, Qurayza and Khaybar.",
+      "evidence": [
+        "144-e8",
+        "144-e1",
+        "144-e2",
+        "144-e3"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 111–115",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 111–115",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 48, 51–52, 57",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 48, 51–52, 57",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "144-a1",
+        "144-a11"
+      ]
+    },
+    {
+      "id": "144-o2",
+      "objection": "The Qur'an and early biography portray Jews as jealous, lying, plotting people who knew the truth and rejected it, preferred idolatry, are cursed, and are the Muslims' worst enemies.",
+      "answer": "The verses exist and are severe: 2:89, 4:51-52, 5:64 and 5:82 speak of rejection, siding with idolaters, curses and enmity. They arose in a conflict and describe what people said and did; none orders Muslims to hate or harm a person for being a Jew. The same book says they are not all the same, praises the upright among them, and forbids hatred to override justice. Honesty requires admitting that some Muslim commentators read 5:82 as a general judgment. On the hereafter, 98:6 does say that those of the People of the Scripture who disbelieve will be in Hell; that is a judgment on belief and gives the believer no order.",
+      "evidence": [
+        "144-e7",
+        "144-e2",
+        "144-e1",
+        "144-e6",
+        "144-e18"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 36–39",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 36–39",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 123–124, 141–142",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 123–124, 141–142",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "144-a7",
+        "144-a9"
+      ]
+    },
+    {
+      "id": "144-o3",
+      "objection": "Contempt is built into daily worship: in al-Fatiha every Muslim asks not to be like those who earned God's anger, read as the Jews, or those astray, read as the Christians, and reports call Jews liars.",
+      "answer": "The identification is real and is in a report graded sound, so it should not be denied. The words are a request for guidance, naming two failings a believer fears in himself: refusing known truth and straying from it. They ask God to keep the worshipper from them and call for nothing against anyone. The remark that the Jews are slanderers (Bukhari 4480) is the word of Abdullah ibn Salam, himself a Jewish scholar who became Muslim, about how his community would receive the news. Moses weeping in the Night Journey report (Bukhari 3887) is because more of another prophet's followers will enter Paradise; the text says nothing against Jews.",
+      "evidence": [
+        "144-e9",
+        "144-e2"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 85, 94–96",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 85, 94–96",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Sahih al-Bukhari 4480",
+          "ar": "صحيح البخاري 4480",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3887",
+          "ar": "صحيح البخاري 3887",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "144-a4"
+      ]
+    },
+    {
+      "id": "144-o4",
+      "objection": "Islam dehumanises Jews as apes and pigs: the Qur'an says God turned them into these animals, the Prophet is said to have called Banu Qurayza brothers of monkeys, and militants still use the words.",
+      "answer": "The Qur'an reports a punishment on particular offenders in the past. A sound hadith says the transformed left no descendants, so calling any living Jew an ape or a pig has no basis in it. The address to Qurayza is cited from Ibn Ishaq; its chain has not been established here, and it would in any case be words spoken to a party at war during a siege. The Prophet told Aisha to drop insults even toward Jews who had wished him death. Using these words as slurs today is wrong.",
+      "evidence": [
+        "144-e10",
+        "144-e11",
+        "144-e6"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 129",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 129",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "144-a6"
+      ]
+    },
+    {
+      "id": "144-o5",
+      "objection": "A sound hadith foretells and approves a slaughter of Jews in which even stones and trees betray them, so war on Jews is built into the faith until the end of the world.",
+      "answer": "The report is in Bukhari and Muslim and cannot be waved away. It is a prophecy about events before the Hour, not a command: it sets no duty for any Muslim today and cancels none of the rules protecting those who do not fight, including killing someone under treaty. Many Muslim writers read it with the reports of the Dajjal, whom Jewish followers will accompany, so that it concerns an army in a final war, not Jews as such; that reading is an interpretation, since Bukhari's wording does not mention the Dajjal. It has been misused to incite.",
+      "evidence": [
+        "144-e12",
+        "144-e4",
+        "144-e1"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “The Islamic Obsession with Israel: Its Doctrinal Foundations and Strategic Functions”",
+          "ar": "موقع cspii.org، صفحة “The Islamic Obsession with Israel: Its Doctrinal Foundations and Strategic Functions”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/the-islamic-obsession-with-israel/",
+          "source": "cspii"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 180",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 180",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "cspii.org, “Violent Jihad”",
+          "ar": "موقع cspii.org، صفحة “Violent Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/violent-jihad/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "144-a3",
+        "144-a12"
+      ]
+    },
+    {
+      "id": "144-o6",
+      "objection": "Muhammad gave a general order to kill any Jew who fell into Muslim hands, a friendly merchant was killed under it, and the killer's zeal converted his brother.",
+      "answer": "The report is weak: the hadith scholars who grade Abu Dawud's collection reject its chain, which passes through an unnamed man. A general order to kill Jews also does not fit the sound record: Jews went on living in Medina, the Prophet traded with one at the end of his life, and killing a person under treaty is forbidden. Do not claim that nothing violent happened with particular tribes or individuals; that is treated elsewhere.",
+      "evidence": [
+        "144-e13",
+        "144-e4"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 116–117",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 116–117",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "cspii.org, “Beheading in the Koran, Sira and Hadith”",
+          "ar": "موقع cspii.org، صفحة “Beheading in the Koran, Sira and Hadith”",
+          "url": "https://www.cspii.org/methodology/statistical-analysis-extra-information/beheading-in-the-koran-sira-and-hadith/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "144-a2"
+      ]
+    },
+    {
+      "id": "144-o7",
+      "objection": "The harshness lasted to the end: a late sura says Jews call Ezra God's son and invokes God against Jews and Christians, and on his deathbed Muhammad was still cursing them.",
+      "answer": "9:30-34 is sharp: it rejects calling any human God's son, faults taking clergy as lords and condemns 'many' religious leaders for consuming wealth unjustly. That is a theological and moral rebuke. On Ezra, al-Tabari's early authorities speak of one man or some Jews of the time, and Judaism at large teaches no such thing. The deathbed curse names a practice, shrine-building over prophets' graves, and was a warning to Muslims not to copy it.",
+      "evidence": [
+        "144-e15",
+        "144-e14",
+        "144-e17"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 165",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 165",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 155–156",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 155–156",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "144-a5",
+        "144-a8"
+      ]
+    },
+    {
+      "id": "144-o8",
+      "objection": "Counting the passages shows the point: anti-Jewish material grows from about 1% of the Meccan Qur'an to about 17% of the Medinan, more Jew-hatred than in Mein Kampf, and it now speaks as anti-Zionism.",
+      "answer": "A word count depends on what the counter labels anti-Jewish; rebukes of a people for breaking their own covenant are not hatred of a race. The Hebrew Bible's own prophets call Israel 'a sinful nation' (Isaiah 1:4) and 'a stiffnecked people' (Deuteronomy 9:6). Mein Kampf condemns Jews by birth with no way out; the Qur'an praises upright Jews, denies inherited guilt and lets a Jew's family be a Muslim's family. Opposing a state's policy is not hating Jews, but hatred can hide behind that language, and where it does it has no support in the rules above.",
+      "evidence": [
+        "144-e2",
+        "144-e5",
+        "144-e3",
+        "144-e16"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Anti-Jew Text in Trilogy”",
+          "ar": "موقع cspii.org، صفحة “Anti-Jew Text in Trilogy”",
+          "url": "https://www.cspii.org/methodology/statistical-analysis-political-islam/anti-jew-text-trilogy/",
+          "source": "cspii"
+        },
+        {
+          "en": "Isaiah 1:4",
+          "ar": "إشعياء 1: 4"
+        },
+        {
+          "en": "Deuteronomy 9:6",
+          "ar": "التثنية 9: 6"
+        }
+      ],
+      "allegations": [
+        "144-a10"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "144-q1",
+      "text": "The Qur'an does speak severely of many Jews, of the Prophet's time and earlier: it curses covenant-breakers, accuses some of distorting scripture, and calls the Jews with the polytheists the most hostile to the believers.",
+      "must_keep": true
+    },
+    {
+      "id": "144-q2",
+      "text": "Islam holds that Jews and Christians are mistaken in rejecting Muhammad, and a report graded sound applies the words of al-Fatiha about anger and straying to them. The religious disagreement is real; it is not the same as hatred of persons.",
+      "must_keep": true
+    },
+    {
+      "id": "144-q3",
+      "text": "The Prophet's conflicts with the Jewish tribes of Medina and Khaybar included war, expulsion and the execution of the men of Qurayza, and he said he would remove Jews and Christians from Arabia.",
+      "must_keep": true
+    },
+    {
+      "id": "144-q4",
+      "text": "The hadith of the stones is sound, does foretell the killing of Jews in a future war, and has been quoted to incite, as in article 7 of the 1988 Hamas covenant.",
+      "must_keep": true
+    },
+    {
+      "id": "144-q5",
+      "text": "Some Muslims today do preach hatred of Jews and quote these texts for it. The answer can say the texts do not license it, not that it does not happen.",
+      "must_keep": true
+    },
+    {
+      "id": "144-q6",
+      "text": "Jews under Muslim rule were protected but subordinate, and suffered humiliation and episodes of violence.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 84,
+      "why": "what happened to Banu Qurayza"
+    },
+    {
+      "article": 133,
+      "why": "why the Qaynuqa and al-Nadir were expelled"
+    },
+    {
+      "article": 132,
+      "why": "Khaybar"
+    },
+    {
+      "article": 163,
+      "why": "why non-Muslims were told to leave Arabia"
+    },
+    {
+      "article": 137,
+      "why": "jizya and dhimmi status"
+    },
+    {
+      "article": 162,
+      "why": "the change of prayer direction from Jerusalem"
+    },
+    {
+      "article": 155,
+      "why": "whether later war verses cancelled verses of peace"
+    },
+    {
+      "article": 24,
+      "why": "How does Islam view people of other faiths?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Yaqeen Institute, “Is Islam Antisemitic? Analyzing the Hadith About Jews, the Dajjal and the End of Times Prophecy”",
+      "ar": "معهد يقين، “Is Islam Antisemitic? Analyzing the Hadith About Jews, the Dajjal and the End of Times Prophecy”",
+      "url": "https://yaqeeninstitute.org/read/paper/is-islam-antisemitic-analyzing-the-hadith-about-jews-the-dajjal-and-the-end-of-times-prophecy"
+    },
+    {
+      "en": "The Covenant of the Islamic Resistance Movement (Hamas), 1988, article 7, Avalon Project",
+      "ar": "ميثاق حركة المقاومة الإسلامية (حماس)، 1988، المادة السابعة، مشروع أفالون",
+      "url": "https://avalon.law.yale.edu/20th_century/hamas.asp"
+    },
+    {
+      "en": "Sahih Muslim 1767",
+      "ar": "صحيح مسلم 1767",
+      "source": "muslim-sahih"
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "id": 100,
+  "question": "If the major hadith books came later, how were reports preserved before them?",
+  "question_ar": "إذا تأخرت كتب الحديث الكبرى، فكيف حُفظ الحديث قبلها؟",
+  "opposing_view": {
+    "claim": "The great hadith collections were finished more than two centuries after the Prophet, so for all that time his words circulated as unrecorded rumour and could not have been preserved without corruption.",
+    "fair_concern": "Reports handed on for generations can be changed, so it is reasonable to ask what evidence shows how they were kept before anyone relies on them.",
+    "cite": [
+      {
+        "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 584–585",
+        "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 584–585 من ملف PDF",
+        "url": "",
+        "source": "surur-atheism"
+      }
+    ],
+    "allegations": [
+      "100-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "100-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A late compilation can contain early material: what matters is how the compiler obtained it and what evidence survives of its earlier circulation, not only when the book was made.",
+      "quote": "A modern anthology of medieval poems is recent, but the poems are not.",
+      "quote_ar": "مختارات حديثة من شعر العصور الوسطى حديثة، لكن القصائد ليست حديثة.",
+      "cite": []
+    },
+    {
+      "id": "100-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Writing began in the Prophet's lifetime: 'Abd Allah ibn 'Amr wrote what he heard, with the Prophet's permission, and Abu Hurayra testifies to it.",
+      "quote": "There is none among the companions of the Prophet (ﷺ) who has narrated more Hadiths than I except `Abdullah bin `Amr (bin Al-`As) who used to write them and I never did the same",
+      "quote_ar": "مَا مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم أَحَدٌ أَكْثَرَ حَدِيثًا عَنْهُ مِنِّي، إِلاَّ مَا كَانَ مِنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو فَإِنَّهُ كَانَ يَكْتُبُ وَلاَ أَكْتُبُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 113",
+          "ar": "صحيح البخاري 113",
+          "url": "https://sunnah.com/bukhari:113",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 3646",
+          "ar": "سنن أبي داود 3646",
+          "url": "https://sunnah.com/abudawud:3646",
+          "source": ""
+        }
+      ],
+      "note": "In Abu Dawud 3646, graded sound, others told 'Abd Allah to stop writing everything and the Prophet said 'Write'. The original answer names his notebook al-Sahifa al-Sadiqa, 'the Truthful Notebook'.",
+      "checked": "lookup.py, bukhari:113 abudawud:3646"
+    },
+    {
+      "id": "100-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Written texts existed in the first generation: the Prophet ordered his sermon written out for a Yemeni who asked, and 'Ali had a written sheet with rulings from him.",
+      "quote": "Write it for Abu Shah.",
+      "quote_ar": "اكْتُبُوا لأَبِي شَاهٍ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2434",
+          "ar": "صحيح البخاري 2434",
+          "url": "https://sunnah.com/bukhari:2434",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 111",
+          "ar": "صحيح البخاري 111",
+          "url": "https://sunnah.com/bukhari:111",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "'Ali's sheet dealt with blood money, ransoming captives and a rule on retaliation.",
+      "checked": "lookup.py, bukhari:2434 bukhari:111"
+    },
+    {
+      "id": "100-e4",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Hammam ibn Munabbih's notebook of about 140 reports from Abu Hurayra can still be read today, in later manuscript copies and within the Musnad of Ahmad.",
+      "quote": "wrote down about 140 hadith from his teacher in the first Islamic century",
+      "quote_ar": "كتب عن شيخه نحو 140 حديثًا في القرن الأول",
+      "cite": [
+        {
+          "en": "*Sahifat Hammam ibn Munabbih*, ed. Muhammad Hamidullah",
+          "ar": "*صحيفة همام بن منبه*، تحقيق محمد حميد الله",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Ahmad ibn Hanbal, *Musnad*",
+          "ar": "مسند الإمام أحمد",
+          "url": "",
+          "source": "ahmad-musnad"
+        },
+        {
+          "en": "'Abd al-Razzaq, *Musannaf*",
+          "ar": "مصنف عبد الرزاق",
+          "url": "",
+          "source": "abd-al-razzaq-musannaf"
+        },
+        {
+          "en": "Sinan Erdim, study of early citations of Hammam's Sahifa, *Fırat Üniversitesi İlahiyat Fakültesi Dergisi* 19:1 (2014), in Turkish",
+          "ar": "سنان أرديم، دراسة (بالتركية) عن النقول المبكرة من صحيفة همام، *مجلة كلية الإلهيات بجامعة الفرات* 19:1 (2014)",
+          "url": "https://isamveri.org/pdfdrg/D02364/2014_1/2014_1_ERDIMS.pdf",
+          "source": ""
+        }
+      ],
+      "note": "The surviving manuscripts are much later than Hammam: one in Cairo dated 557 AH, a Damascus copy of the 6th century AH, and a Berlin copy made in 1100 AH from one of 856 AH. All come down through Ahmad ibn Yusuf al-Sulami from 'Abd al-Razzaq, who had it through Ma'mar from Hammam. No copy in Hammam's own hand survives. Erdim says Ahmad is the only compiler who transmits the whole notebook within his book. Death dates given for Hammam differ (101 or about 130 AH).",
+      "checked": "https://isamveri.org/pdfdrg/D02364/2014_1/2014_1_ERDIMS.pdf ; https://en.wikipedia.org/wiki/Sahifat_Hammam_ibn_Munabbih"
+    },
+    {
+      "id": "100-e5",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Comparing the Sahifa with the Musnad shows that the later books preserved Hammam's original text accurately.",
+      "quote": "Comparing them allows scholars to check that the later books preserved the earlier text accurately.",
+      "quote_ar": "والمقارنة بينها تتيح التحقق من أن الكتب المتأخرة حفظت النص المتقدم بدقة.",
+      "cite": [],
+      "note": "Overstated. The surviving manuscripts and Ahmad's text both run through 'Abd al-Razzaq (d. 211 AH), so their agreement mainly shows careful copying from him onward, not an independent check back to Hammam. Say only that the notebook's text was in circulation before al-Bukhari, or that other routes from Hammam's teacher or students are needed to test further back."
+    },
+    {
+      "id": "100-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The caliph 'Umar ibn 'Abd al-'Aziz (r. 717–720) ordered the Prophet's reports to be sought out and written down, showing official compilation in the early second century AH.",
+      "quote": "for I fear the loss of knowledge and the passing away of the scholars.",
+      "quote_ar": "انظر ما كان من حديث رسول الله ﷺ فاكتبه، فإني خفت دروس العلم وذهاب العلماء",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari, Book of Knowledge, chapter \"How knowledge will be taken away\" (before no. 100)",
+          "ar": "صحيح البخاري، كتاب العلم، باب كيف يُقبض العلم (قبل الحديث 100)",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Addressed to Abu Bakr ibn Hazm, judge of Medina. It is quoted in a chapter heading, not as a numbered hadith. Ibn Shihab al-Zuhri also gathered hadith systematically in this period.",
+      "checked": "lookup.py, bukhari:100 (the hadith on knowledge being taken away, which fixes the chapter's place); the letter's wording is taken from the original answer"
+    },
+    {
+      "id": "100-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Large organised works were written well before the famous collections, such as Malik's Muwatta', 'Abd al-Razzaq's Musannaf and al-Tayalisi's Musnad.",
+      "quote": "all well before the famous collections",
+      "quote_ar": "كلها قبل الكتب المشهورة بزمن طويل",
+      "cite": [
+        {
+          "en": "Malik, *al-Muwatta'*",
+          "ar": "الإمام مالك، *الموطأ*",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "'Abd al-Razzaq, *Musannaf*",
+          "ar": "مصنف عبد الرزاق",
+          "url": "",
+          "source": "abd-al-razzaq-musannaf"
+        },
+        {
+          "en": "al-Tayalisi, *Musnad*",
+          "ar": "مسند الطيالسي",
+          "url": "",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "100-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Companions and the Prophet showed habits of accuracy: 'Umar and a neighbour took turns attending him and reported to each other, and he corrected a single word when al-Bara' repeated a prayer back to him.",
+      "quote": "No, but say: Wa binabiyyika al-ladhi arsalta (in Your Prophet whom You have sent)",
+      "quote_ar": "لاَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 89",
+          "ar": "صحيح البخاري 89",
+          "url": "https://sunnah.com/bukhari:89",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6311",
+          "ar": "صحيح البخاري 6311",
+          "url": "https://sunnah.com/bukhari:6311",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 95",
+          "ar": "صحيح البخاري 95",
+          "url": "https://sunnah.com/bukhari:95",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 592–594",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 592–594 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "The correction was of 'messenger' to 'prophet'. Bukhari 95 says the Prophet would repeat a statement three times so that it was understood. These show a culture of care; they do not prove that any particular report was kept accurately.",
+      "checked": "lookup.py, bukhari:89 bukhari:6311 bukhari:95; Surur pages from the brief's lead"
+    },
+    {
+      "id": "100-e9",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Arabs memorised long poems and genealogies and the Companions memorised the Qur'an; hadith were taught in circles where students repeated and wrote, and students travelled long distances to hear a report from a living transmitter.",
+      "quote": "Students travelled long distances to hear a report directly from a living transmitter.",
+      "quote_ar": "ورحل الطلاب مسافات بعيدة ليسمعوا الخبر من راويه الحي مباشرة",
+      "cite": [
+        {
+          "en": "al-Khatib al-Baghdadi, *al-Rihla fi Talab al-Hadith*",
+          "ar": "الخطيب البغدادي، *الرحلة في طلب الحديث*",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "An oral culture and teaching circles make accurate retention plausible. Do not say that memory alone guarantees it, or that every student was examined."
+    },
+    {
+      "id": "100-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Each report carries its chain, so where several students of one teacher transmit it independently their versions can be compared and errors detected; writing, memory and chains checked one another.",
+      "quote": "When several students of the same teacher transmit the same report independently, critics can compare their versions. That is how errors were detected",
+      "quote_ar": "وإذا روى عدة تلاميذ لشيخ واحد الخبر نفسه مستقلين، أمكن للنقاد مقارنة رواياتهم، وبهذا كُشفت الأخطاء",
+      "cite": [],
+      "note": "The method works best where independent routes exist. A report with a single route cannot be tested this way."
+    },
+    {
+      "id": "100-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "At one stage the Prophet forbade writing anything from him except the Qur'an, while in the same report ordering that his words be passed on orally and warning against lying about him.",
+      "quote": "Do not take down anything from me, and he who took down anything from me except the Qur'an, he should efface that and narrate from me",
+      "quote_ar": "لاَ تَكْتُبُوا عَنِّي وَمَنْ كَتَبَ عَنِّي غَيْرَ الْقُرْآنِ فَلْيَمْحُهُ وَحَدِّثُوا عَنِّي وَلاَ حَرَجَ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 3004",
+          "ar": "صحيح مسلم 3004",
+          "url": "https://sunnah.com/muslim:3004",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "al-Khatib al-Baghdadi, *Taqyid al-'Ilm*",
+          "ar": "الخطيب البغدادي، *تقييد العلم*",
+          "url": "",
+          "source": "khatib-taqyid"
+        }
+      ],
+      "note": "Taqyid al-'Ilm gathers early reports on writing. How the restriction fits with the permissions is dealt with in the answer on writing hadith (article 99).",
+      "checked": "lookup.py, muslim:3004"
+    },
+    {
+      "id": "100-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Muhammad Mustafa al-A'zami documented many early written collections and traced their contents into the later books.",
+      "quote": "documents scores of such early written collections and traces their contents into the later books",
+      "quote_ar": "عشرات من هذه المدونات المبكرة، ويتتبع مضامينها في الكتب المتأخرة",
+      "cite": [
+        {
+          "en": "Muhammad Mustafa al-A'zami, *Studies in Early Hadith Literature*",
+          "ar": "محمد مصطفى الأعظمي، *دراسات في الحديث النبوي وتاريخ تدوينه*",
+          "url": "",
+          "source": "azami-studies"
+        }
+      ],
+      "note": "Most of these notebooks are known because later works mention or quote them, not because the originals survive. Other historians are more sceptical than al-A'zami."
+    }
+  ],
+  "objections": [
+    {
+      "id": "100-o1",
+      "objection": "The Prophet himself forbade writing his words, so talk of early notebooks cannot be right.",
+      "answer": "The restriction is real and sound, and it ordered oral transmission in the same breath. Other sound reports show permission and actual writing. So there was writing and there was also a restriction; how they fit together is explained in different ways, and not everything was written down in the Prophet's lifetime.",
+      "evidence": [
+        "100-e11",
+        "100-e2",
+        "100-e3"
+      ]
+    },
+    {
+      "id": "100-o2",
+      "objection": "The early notebooks are lost. What is called Hammam's notebook survives only in copies made centuries later, so it proves nothing about the first century.",
+      "answer": "It is true that no copy from Hammam's hand survives and the manuscripts are from the sixth century AH and later, all through 'Abd al-Razzaq. They still show a distinct written collection passed on under Hammam's name, also found in Ahmad's Musnad before al-Bukhari. They do not by themselves prove the wording goes back unchanged to Hammam or Abu Hurayra.",
+      "evidence": [
+        "100-e4",
+        "100-e5",
+        "100-e12"
+      ]
+    },
+    {
+      "id": "100-o3",
+      "objection": "Human memory is unreliable, and words passed from mouth to mouth for generations are bound to change.",
+      "answer": "Memory can fail, and that is why early Muslims did not rest on it alone: there was repetition, correction, writing, teaching circles and travel to the source, and critics compared versions. These reduce error; they do not abolish it, so each report still has to be tested.",
+      "evidence": [
+        "100-e8",
+        "100-e9",
+        "100-e10",
+        "100-e2"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 584–585",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 584–585 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ]
+    },
+    {
+      "id": "100-o4",
+      "objection": "Chains of transmitters could be invented and attached to later sayings, so a chain guarantees nothing.",
+      "answer": "Forgery did happen, and a chain on its own proves nothing. Its value lies in being testable: the men named can be examined and parallel routes compared. Historians disagree on how far back many chains can be trusted; the evidence of early writing shows transmission was under way, not that each chain is genuine.",
+      "evidence": [
+        "100-e10",
+        "100-e12",
+        "100-e7"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "100-q1",
+      "text": "The early records show that hadith writing and systematic transmission were well under way before the famous collections. They do not mean every report in every book is authentic.",
+      "must_keep": true
+    },
+    {
+      "id": "100-q2",
+      "text": "A reader assessing an individual report still needs to examine its chain, its wording and any other surviving versions.",
+      "must_keep": true
+    },
+    {
+      "id": "100-q3",
+      "text": "No first-century copy of Hammam's notebook survives; it is known through much later manuscripts that run through 'Abd al-Razzaq.",
+      "must_keep": true
+    },
+    {
+      "id": "100-q4",
+      "text": "A sound report restricted writing at one stage; transmission was at first largely oral and not everything was written in the Prophet's lifetime.",
+      "must_keep": true
+    },
+    {
+      "id": "100-q5",
+      "text": "Some Western historians, in the line of Goldziher and Schacht, doubt that many chains go back as far as they claim.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 99,
+      "why": "writing hadith in the Prophet's lifetime and the reports restricting it"
+    },
+    {
+      "article": 101,
+      "why": "how chains and versions are tested for errors"
+    },
+    {
+      "article": 147,
+      "why": "Can historians know anything about Muhammad ﷺ?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Manazir Ahsan Gilani, *Tadwin al-Hadith* (Arabic translation, Dar al-Gharb)",
+      "ar": "مناظر أحسن كيلاني، *تدوين الحديث* (الترجمة العربية، دار الغرب)",
+      "url": "",
+      "source": ""
+    },
+    {
+      "en": "Muhammad 'Ajjaj al-Khatib, *Al-Sunna Qabl al-Tadwin*",
+      "ar": "محمد عجاج الخطيب، *السنة قبل التدوين*",
+      "url": "",
+      "source": ""
+    },
+    {
+      "en": "Muhammad Matar al-Zahrani, *Tadwin al-Sunna al-Nabawiyya*",
+      "ar": "محمد مطر الزهراني، *تدوين السنة النبوية*",
+      "url": "",
+      "source": ""
+    }
+  ]
+}

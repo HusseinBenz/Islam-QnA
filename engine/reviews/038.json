@@ -1,0 +1,10 @@
+{
+  "id": 38,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2, Ibn Khaldun", "problem": "'As a general observation, not a law, he held that...' reads as if Ibn Khaldun himself said it was not a law, and the quotation that follows says 'always'. The caveat in 038-e7 is ours, not his.", "fix": "Write 'He observed that they tend to take on the victor's dress, customs and beliefs... This is one historian's observation, not a law without exceptions.'", "small": true},
+    {"part": "inoculation, 83:14 paragraph", "problem": "The verse arrives without saying why it is raised: the reader is not told that it is cited together with the Tirmidhi report in the paragraph above.", "fix": "Open with 'The verse cited with that report, ...' and keep the rest.", "small": true},
+    {"part": "inoculation, objection", "problem": "'send me off to watch my films and my friends' can be read as being told to go and watch films.", "fix": "Write 'then tell me to keep an eye on my films and my friends'.", "small": true}
+  ]
+}

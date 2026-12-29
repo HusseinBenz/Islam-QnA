@@ -1,0 +1,300 @@
+{
+  "id": 95,
+  "question": "Does following Muhammad give someone else God's authority?",
+  "question_ar": "هل في اتباع النبي محمد إعطاء غير الله حق الحكم؟",
+  "opposing_view": {
+    "claim": "Judgment belongs to God alone, so taking rulings from any human being, even a prophet, hands a creature God's authority; a believer who asks for no judge but God should follow the revealed Book and nothing a man adds to it.",
+    "fair_concern": "No human being should be able to lay duties on others in God's name on his own say-so, and religious authority has often been abused.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "095-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse usually quoted comes from a dispute with the Meccan polytheists, who wanted an arbiter other than the revelation; it rejects authority set up against God's revelation, not every human role in conveying or applying it.",
+      "quote": "Shall I seek a judge other than God, when it is He who has sent down to you the Book explained in detail?",
+      "quote_ar": "أَفَغَيْرَ اللَّهِ أَبْتَغِي حَكَمًا وَهُوَ الَّذِي أَنزَلَ إِلَيْكُمُ الْكِتَابَ مُفَصَّلًا",
+      "cite": [
+        {"en": "Quran 6:114", "ar": "الأنعام: 114", "url": "", "source": ""},
+        {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, 3:222", "ar": "ابن كثير، *تفسير القرآن العظيم* 3/222", "url": "", "source": "ibn-kathir-tafsir"},
+        {"en": "Ibn 'Ashur, *Al-Tahrir wa-l-Tanwir*, 8:14", "ar": "ابن عاشور، *التحرير والتنوير* 8/14", "url": "", "source": "ibn-ashur-tahrir"}
+      ]
+    },
+    {
+      "id": "095-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The same Qur'an gives human beings the task of judging within God's law: arbiters in a marriage dispute, two just men assessing a penalty, and judges in general.",
+      "quote": "If you fear a breach between the two, appoint an arbiter (hakam) from his family and an arbiter from hers",
+      "quote_ar": "وَإِنْ خِفْتُمْ شِقَاقَ بَيْنِهِمَا فَابْعَثُوا حَكَمًا مِّنْ أَهْلِهِ وَحَكَمًا مِّنْ أَهْلِهَا",
+      "cite": [
+        {"en": "Quran 4:35", "ar": "النساء: 35", "url": "", "source": ""},
+        {"en": "Quran 5:95", "ar": "المائدة: 95", "url": "", "source": ""},
+        {"en": "Quran 4:58", "ar": "النساء: 58", "url": "", "source": ""}
+      ],
+      "note": "Other wording in the original: 'two just men among you' (5:95, ﴿يَحْكُمُ بِهِ ذَوَا عَدْلٍ مِّنكُمْ﴾) and 'When you judge between people, judge with justice' (4:58, ﴿وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ﴾). If every human role in judgment rivalled God, these would contradict 6:114. These verses show that human judging under God's command is no rivalry; they do not by themselves give the Prophet's authority, which rests on the commands to obey him."
+    },
+    {
+      "id": "095-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself commands obedience to the Messenger, makes accepting his judgment part of faith, and counts obeying him as obeying God.",
+      "quote": "Whoever obeys the Messenger has obeyed God.",
+      "quote_ar": "مَّن يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ",
+      "cite": [
+        {"en": "Quran 4:59", "ar": "النساء: 59", "url": "", "source": ""},
+        {"en": "Quran 4:65", "ar": "النساء: 65", "url": "", "source": ""},
+        {"en": "Quran 4:80", "ar": "النساء: 80", "url": "", "source": ""}
+      ],
+      "note": "Other wording in the original: 'O you who believe, obey God and obey the Messenger and those in authority among you. And if you disagree over anything, refer it to God and the Messenger.' (4:59, ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ ۖ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ﴾) and 'But no, by your Lord, they will not believe until they make you judge concerning what arises between them, and then find no discomfort in themselves about what you have decided, and submit in full submission.' (4:65, ﴿فَلَا وَرَبِّكَ لَا يُؤْمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيْنَهُمْ ثُمَّ لَا يَجِدُوا فِي أَنفُسِهِمْ حَرَجًا مِّمَّا قَضَيْتَ وَيُسَلِّمُوا تَسْلِيمًا﴾)."
+    },
+    {
+      "id": "095-e4",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "In 4:59 the verb 'obey' is repeated for the Messenger but not for those in authority, which classical scholars read as obedience owed to him also in what is not spelled out in the Book, unlike the conditional obedience owed to rulers; 4:64 adds that every messenger was sent to be obeyed.",
+      "quote": "And We did not send any messenger except to be obeyed by permission of Allāh.",
+      "quote_ar": "وَمَا أَرْسَلْنَا مِن رَّسُولٍ إِلَّا لِيُطَاعَ بِإِذْنِ اللَّهِ",
+      "cite": [
+        {"en": "Quran 4:59", "ar": "النساء: 59", "url": "", "source": ""},
+        {"en": "Quran 4:64", "ar": "النساء: 64", "url": "", "source": ""},
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 564–565", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 564–565 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ],
+      "note": "The classical reading (al-Shatibi, al-Alusi) is as reported by Surur; their pages were not opened. The Qur'an also describes the Messenger as one who 'makes lawful for them what is good and forbids them from what is evil' (7:157, ﴿وَيُحِلُّ لَهُمُ الطَّيِّبَاتِ وَيُحَرِّمُ عَلَيْهِمُ الْخَبَائِثَ﴾), and says believers have no choice when God and His Messenger have decided a matter (33:36).",
+      "checked": "lookup.py, quran 4:59 4:64 7:157 33:36; classical reading from the brief's lead (surur-atheism, PDF pp. 564-565)"
+    },
+    {
+      "id": "095-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Messenger's authority is not independent of God's: God commissioned him to convey the revelation and to make it clear to people.",
+      "quote": "Nor does he speak from desire. It is only a revelation revealed",
+      "quote_ar": "وَمَا يَنطِقُ عَنِ الْهَوَىٰ ۝ إِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ",
+      "cite": [
+        {"en": "Quran 53:3-4", "ar": "النجم: 3–4", "url": "", "source": ""},
+        {"en": "Quran 16:44", "ar": "النحل: 44", "url": "", "source": ""}
+      ],
+      "note": "The verses around 53:3-4 speak of the revelation brought to him by Gabriel, so do not use them to claim that every word he ever uttered was revealed; Sahih Muslim 2361-2363 shows otherwise. 16:44: 'that you may make clear to the people what was sent down to them' (﴿لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ﴾).",
+      "checked": "lookup.py, quran 53:1-12 16:44"
+    },
+    {
+      "id": "095-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "What the Qur'an condemns is treating religious leaders as lords; a report of disputed grade explains this as accepting whatever they declared lawful or unlawful, and reading the fault as a human power used without God's commission or over His ruling is an interpretation, not the report's wording.",
+      "quote": "They have taken their scholars and monks as lords besides God.",
+      "quote_ar": "اتَّخَذُوا أَحْبَارَهُمْ وَرُهْبَانَهُمْ أَرْبَابًا مِّن دُونِ اللَّهِ",
+      "cite": [{"en": "Quran 9:31", "ar": "التوبة: 31", "url": "", "source": ""}],
+      "note": "The line is giving any human the power to override God's law. Scholars after the Prophet explain and apply, and their views stay accountable to the evidence."
+    },
+    {
+      "id": "095-e7",
+      "kind": "hadith",
+      "strength": "background",
+      "claim": "'Adi ibn Hatim reports the Prophet explaining 9:31: the people did not worship their scholars, but accepted whatever they declared lawful or unlawful.",
+      "quote": "they did not worship them, but when they made something lawful for them, they considered it lawful, and when they made something unlawful for them, they considered it unlawful",
+      "quote_ar": "أَمَا إِنَّهُمْ لَمْ يَكُونُوا يَعْبُدُونَهُمْ وَلَكِنَّهُمْ كَانُوا إِذَا أَحَلُّوا لَهُمْ شَيْئًا اسْتَحَلُّوهُ وَإِذَا حَرَّمُوا عَلَيْهِمْ شَيْئًا حَرَّمُوهُ",
+      "cite": [{"en": "Jami' al-Tirmidhi 3095", "ar": "جامع الترمذي 3095", "url": "https://sunnah.com/tirmidhi:3095", "source": "tirmidhi-jami"}],
+      "note": "Two cautions. (1) The grade is disputed: al-Albani and Ahmad Shakir grade it hasan, Zubair Ali Za'i grades it weak, and al-Tirmidhi himself calls it gharib and says one narrator, Ghutayf ibn A'yan, is not well known. Use it only to illustrate 9:31, never as a pillar on its own. (2) The original answer quotes it as a dialogue in which 'Adi says 'We did not worship them' and then answers 'yes'. That is not the wording of Tirmidhi 3095, where the words above are the Prophet's. Use the wording given here.",
+      "checked": "lookup.py, tirmidhi:3095"
+    },
+    {
+      "id": "095-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet separated a worldly opinion of his own from what he told people on God's behalf, and said of date-palm pollination that they knew their worldly affairs better.",
+      "quote": "do not go after my personal opinion; but when I say to you anything on behalf of Allah, then do accept it",
+      "quote_ar": "فَإِنِّي إِنَّمَا ظَنَنْتُ ظَنًّا فَلاَ تُؤَاخِذُونِي بِالظَّنِّ وَلَكِنْ إِذَا حَدَّثْتُكُمْ عَنِ اللَّهِ شَيْئًا فَخُذُوا بِهِ",
+      "cite": [
+        {"en": "Sahih Muslim 2361", "ar": "صحيح مسلم 2361", "url": "https://sunnah.com/muslim:2361", "source": "muslim-sahih"},
+        {"en": "Sahih Muslim 2363", "ar": "صحيح مسلم 2363", "url": "https://sunnah.com/muslim:2363", "source": "muslim-sahih"}
+      ],
+      "note": "In 2363: 'You have better knowledge (of a technical skill) in the affairs of the world' (أَنْتُمْ أَعْلَمُ بِأَمْرِ دُنْيَاكُمْ).",
+      "checked": "lookup.py, muslim:2361 muslim:2362 muslim:2363"
+    },
+    {
+      "id": "095-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The people around the Prophet asked whether he was commanding or only advising, and whether his own distaste made a thing forbidden: Barira declined his plea to return to her husband, and Khalid ate a lizard the Prophet would not eat, while he looked on.",
+      "quote": "Do you order me to do so?\" He said, \"No, I only intercede for him.",
+      "quote_ar": "قَالَتْ يَا رَسُولَ اللَّهِ تَأْمُرُنِي قَالَ: إِنَّمَا أَنَا أَشْفَعُ",
+      "cite": [
+        {"en": "Sahih al-Bukhari 5283", "ar": "صحيح البخاري 5283", "url": "https://sunnah.com/bukhari:5283", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 5391", "ar": "صحيح البخاري 5391", "url": "https://sunnah.com/bukhari:5391", "source": "bukhari-sahih"}
+      ],
+      "note": "In 5391 Khalid asked whether the lizard was unlawful and the Prophet said it was not, only that it was not found in his people's land and he disliked it. His seeing Khalid eat without objecting shows how tacit approval works: it establishes that something is allowed, not that it is required.",
+      "checked": "lookup.py, bukhari:5283 bukhari:5391"
+    },
+    {
+      "id": "095-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Some rulings were the Prophet's alone and are not for others to copy: the Qur'an marks a marriage permission as only for him, and he stopped his Companions from fasting continuously as he did.",
+      "quote": "[this is] only for you, excluding the [other] believers",
+      "quote_ar": "خَالِصَةً لَّكَ مِن دُونِ الْمُؤْمِنِينَ",
+      "cite": [
+        {"en": "Quran 33:50", "ar": "الأحزاب: 50", "url": "", "source": ""},
+        {"en": "Sahih al-Bukhari 1964", "ar": "صحيح البخاري 1964", "url": "https://sunnah.com/bukhari:1964", "source": "bukhari-sahih"}
+      ],
+      "note": "Bukhari 1964: he forbade continuous fasting out of mercy, and when told that he did it himself answered 'I am not similar to you' (إِنِّي لَسْتُ كَهَيْئَتِكُمْ).",
+      "checked": "lookup.py, quran 33:50; bukhari:1964"
+    },
+    {
+      "id": "095-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Qarafi distinguished what the Prophet did as conveyor of God's ruling, as judge and as head of state, and held that what he did as head of state may be undertaken by no one without the ruler's permission.",
+      "quote": "Whatever he, peace be upon him, did in the capacity of head of state, no one may undertake it without the ruler's permission, in following him.",
+      "quote_ar": "وكل ما تصرف فيه عليه السلام بوصف الإمامة لا يجوز لأحد أن يقدم عليه إلا بإذن الإمام اقتداء به عليه السلام",
+      "cite": [{"en": "Al-Qarafi, *Al-Furuq*, 1:206-207 (the thirty-sixth distinction)", "ar": "القرافي، *الفروق* 1/206-207 (الفرق السادس والثلاثون)", "url": "https://www.islamweb.net/ar/library/content/37/286/", "source": ""}],
+      "note": "The English quote is a plain rendering of the Arabic. His examples of acts of a head of state include sending out armies, collecting and spending public funds, appointing judges and governors, dividing spoils and making treaties. Jurists have differed over which capacity particular rulings belong to.",
+      "checked": "https://www.islamweb.net/ar/library/content/37/286/%D8%A7%D9%84%D9%81%D8%B1%D9%82-%D8%A8%D9%8A%D9%86-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AA%D8%B5%D8%B1%D9%81%D9%87-%D8%A8%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D9%88%D8%A8%D9%8A%D9%86-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AA%D8%B5%D8%B1%D9%81%D9%87-%D8%A8%D8%A7%D9%84%D9%81%D8%AA%D9%88%D9%89"
+    },
+    {
+      "id": "095-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "'Umar did not divide newly conquered land as the Prophet had divided Khaybar, keeping it as a common fund for the sake of later Muslims.",
+      "quote": "But for the future Muslim generations, I would have distributed the land of the villages I conquer among the soldiers as the Prophet (ﷺ) distributed the land of Khaibar",
+      "quote_ar": "لَوْلاَ آخِرُ الْمُسْلِمِينَ مَا فَتَحْتُ قَرْيَةً إِلاَّ قَسَمْتُهَا بَيْنَ أَهْلِهَا كَمَا قَسَمَ النَّبِيُّ صلى الله عليه وسلم خَيْبَرَ",
+      "cite": [
+        {"en": "Sahih al-Bukhari 2334", "ar": "صحيح البخاري 2334", "url": "https://sunnah.com/bukhari:2334", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 4235", "ar": "صحيح البخاري 4235", "url": "https://sunnah.com/bukhari:4235", "source": "bukhari-sahih"}
+      ],
+      "note": "This is a case about how a ruler handles public property when circumstances differ. It does not show that the Prophet's commands in worship or morals may be set aside.",
+      "checked": "lookup.py, bukhari:2334 bukhari:4235"
+    },
+    {
+      "id": "095-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an records God correcting the Prophet on particular decisions, and the Prophet said that as a judge deciding on what he heard he could give someone what was not rightfully his.",
+      "quote": "He [i.e., the Prophet (ﷺ) ] frowned and turned away",
+      "quote_ar": "عَبَسَ وَتَوَلَّىٰ",
+      "cite": [
+        {"en": "Quran 80:1-10", "ar": "عبس: 1–10", "url": "", "source": ""},
+        {"en": "Quran 9:43", "ar": "التوبة: 43", "url": "", "source": ""},
+        {"en": "Quran 8:67", "ar": "الأنفال: 67", "url": "", "source": ""},
+        {"en": "Quran 66:1", "ar": "التحريم: 1", "url": "", "source": ""},
+        {"en": "Sahih al-Bukhari 7169", "ar": "صحيح البخاري 7169", "url": "https://sunnah.com/bukhari:7169", "source": "bukhari-sahih"}
+      ],
+      "note": "9:43: 'why did you give them permission' (لِمَ أَذِنتَ لَهُمْ). Bukhari 7169: 'I am only a human being' (إِنَّمَا أَنَا بَشَرٌ). Sunni theology holds that he is protected in conveying the revelation and is not left uncorrected in religious error; so the corrections show a man under God's authority, not that any act of his may be discarded by a later reader.",
+      "checked": "lookup.py, quran 80:1-10 9:43 8:67 66:1; bukhari:7169"
+    },
+    {
+      "id": "095-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The commands to follow and obey him are real and are not confined to Medina: Meccan passages call all people to follow him and warn against disobeying God and His Messenger, and earlier prophets are quoted saying 'obey me'.",
+      "quote": "There has certainly been for you in the Messenger of Allāh an excellent pattern",
+      "quote_ar": "لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ",
+      "cite": [
+        {"en": "Quran 33:21", "ar": "الأحزاب: 21", "url": "", "source": ""},
+        {"en": "Quran 7:158", "ar": "الأعراف: 158", "url": "", "source": ""},
+        {"en": "Quran 72:23", "ar": "الجن: 23", "url": "", "source": ""},
+        {"en": "Quran 26:108", "ar": "الشعراء: 108", "url": "", "source": ""}
+      ],
+      "note": "Suras 7, 26 and 72 are counted as Meccan in the usual classification. 26:108 is Noah speaking: 'So fear Allāh and obey me.' The critics' total of 89 verses, with 5 in Mecca and 84 in Medina, was not checked.",
+      "checked": "lookup.py, quran 33:21 7:158 72:23 26:108"
+    },
+    {
+      "id": "095-e15",
+      "kind": "hadith",
+      "strength": "background",
+      "claim": "A principle reported from the Prophet and adopted by the jurists forbids causing harm or returning harm, so something merely permitted does not become a licence to injure.",
+      "quote": "There should be neither harming nor reciprocating harm.",
+      "quote_ar": "لاَ ضَرَرَ وَلاَ ضِرَارَ",
+      "cite": [{"en": "Sunan Ibn Majah 2340", "ar": "سنن ابن ماجه 2340", "url": "https://sunnah.com/ibnmajah:2340", "source": "ibn-majah-sunan"}],
+      "note": "Graded sahih by al-Albani and sahih through supporting routes by al-Arna'ut; Zubair Ali Za'i grades this chain weak. Applying it to a particular practice still needs evidence that the practice harms.",
+      "checked": "lookup.py, ibnmajah:2340 ibnmajah:2341"
+    }
+  ],
+  "objections": [
+    {
+      "id": "095-o1",
+      "objection": "The verses that command obedience to the Messenger mean only that people should obey what he delivered in the Qur'an, not any separate words or practice of his.",
+      "answer": "It is right that he has no authority apart from what God gave him. The wording still goes further than handing over a text: 4:59 repeats 'obey' for him, 4:64 says messengers are sent to be obeyed, 4:65 concerns his judgment in people's own disputes, and 16:44 has him make the revelation clear. Whether a given report really comes from him is a separate question that has to be tested report by report.",
+      "evidence": ["095-e3", "095-e4", "095-e5"],
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 565–566", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 565–566 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ],
+      "allegations": ["095-a5"]
+    },
+    {
+      "id": "095-o2",
+      "objection": "The Qur'an repeatedly orders people to copy Muhammad, by one count 89 times, and calls him the excellent pattern, so everything he did is a binding model for all people and all times.",
+      "answer": "The commands are real and Sunni Islam does not treat them as local. What they do not say is that every act binds in the same way, whatever the number of verses. Following him means doing what he did as he meant it: a duty as a duty, a permission as a permission. A worldly opinion, a personal taste, advice as distinct from command, and a ruling special to him are not rules for everyone, and the Companions drew these lines while he was alive.",
+      "evidence": ["095-e14", "095-e8", "095-e9", "095-e10"],
+      "cite": [
+        {"en": "cspii.org, “Mosques and Islamic Centers”", "ar": "موقع cspii.org، صفحة “Mosques and Islamic Centers”", "url": "https://www.cspii.org/methodology/research-reports/mosques-and-islamic-centers/", "source": "cspii"}
+      ],
+      "allegations": ["095-a4"]
+    },
+    {
+      "id": "095-o3",
+      "objection": "Since even what he silently tolerated counts as valid for ever, practices that are morally objectionable today cannot be put aside as belonging to his era.",
+      "answer": "Part of this is correct: in Sunni legal theory his tacit approval shows that a thing was allowed, and the passage of centuries does not by itself cancel that. What approval shows is permission, which is not a duty or even a recommendation, and a permission sits alongside other rules, including the ban on causing harm. Each disputed practice has to be judged on its own texts, their authenticity and their conditions; this answer does not settle any of them.",
+      "evidence": ["095-e9", "095-e15", "095-e8"],
+      "cite": [
+        {"en": "cspii.org, “Female Genital Mutilation in Islamic Doctrine”", "ar": "موقع cspii.org، صفحة “Female Genital Mutilation in Islamic Doctrine”", "url": "https://www.cspii.org/methodology/fgm-female-genital-mutilation/female-genital-mutilation-in-islamic-doctrine/", "source": "cspii"}
+      ],
+      "allegations": ["095-a1"]
+    },
+    {
+      "id": "095-o4",
+      "objection": "His raids, killings and wars are part of the highest standard of conduct, so they remain models that any Muslim may take up and imitate.",
+      "answer": "His campaigns are a source for the Islamic law of war; that should be admitted. They are not a warrant for private imitation: al-Qarafi placed sending armies, dividing spoils and making treaties among the acts of a head of state, which no one may undertake without the ruler's permission, and 'Umar as ruler handled conquered land differently for the sake of later generations. The limits he set on fighting are part of the same model and are treated in the answer to question 92.",
+      "evidence": ["095-e11", "095-e12"],
+      "cite": [
+        {"en": "Robert Spencer, *The Truth about Muhammad*, pp. 152, 166", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 152, 166", "url": "", "source": "spencer-truth"},
+        {"en": "cspii.org, “The Number of Times the Koran Commands Muslims to Imitate Mohammed”", "ar": "موقع cspii.org، صفحة “The Number of Times the Koran Commands Muslims to Imitate Mohammed”", "url": "https://www.cspii.org/methodology/statistical-analysis-political-islam/number-times-koran-commands-muslims-imitate-mohammed/", "source": "cspii"}
+      ],
+      "allegations": ["095-a2", "095-a3"]
+    },
+    {
+      "id": "095-o5",
+      "objection": "The demand to obey him rose sharply in Medina, when he needed political command, which shows the authority was built for his political ends.",
+      "answer": "The totals were not checked here. The call to follow and obey him is already in Meccan passages, and earlier prophets are quoted asking to be obeyed. That commands would multiply once there was a community with laws, disputes and defence is what one would expect on either view, so a count cannot show the motive. The same Qur'an that commands obedience also records him being corrected.",
+      "evidence": ["095-e14", "095-e13"],
+      "cite": [
+        {"en": "cspii.org, “The Number of Times the Koran Commands Muslims to Imitate Mohammed”", "ar": "موقع cspii.org، صفحة “The Number of Times the Koran Commands Muslims to Imitate Mohammed”", "url": "https://www.cspii.org/methodology/statistical-analysis-political-islam/number-times-koran-commands-muslims-imitate-mohammed/", "source": "cspii"}
+      ],
+      "allegations": ["095-a2"]
+    },
+    {
+      "id": "095-o6",
+      "objection": "Because his example is the highest standard, whatever he did counts as good for all time, with next to no exception.",
+      "answer": "The Qur'an itself records more than one correction, and he said his own opinion on a farming technique and his verdict on the evidence before him could be mistaken. It is also true that Sunni theology holds he was not left in error in religion, so what God did not correct there is taken as sound. That is a claim about a prophet under revelation, and it gives no one else the same standing.",
+      "evidence": ["095-e13", "095-e8"],
+      "cite": [
+        {"en": "Robert Spencer, *The Truth about Muhammad*, pp. 152, 166", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 152, 166", "url": "", "source": "spencer-truth"}
+      ],
+      "allegations": ["095-a3"]
+    },
+    {
+      "id": "095-o7",
+      "objection": "The Sunnah declares some things lawful or unlawful that the Qur'an does not mention, which is exactly the legislating beside God that 9:31 condemns.",
+      "answer": "Read as this answer reads it, 9:31 condemns giving a human being that power without God's commission or over God's ruling; the report's own wording says only that people accepted whatever their scholars declared lawful or unlawful.The Qur'an itself says of the Messenger that he makes good things lawful and forbids foul ones, and leaves believers no choice once God and His Messenger have decided. His rulings are therefore made under a commission the Book states, which no scholar has. The force of this depends on accepting that he was a messenger and that the report is authentic.",
+      "evidence": ["095-e4", "095-e6", "095-e3"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "095-q1", "text": "The danger the objector fears is real: the Qur'an warns against giving any human being authority to override God. Obedience to the Messenger is owed because God commanded it, not to him as an independent source, and scholars after him have no such standing.", "must_keep": true},
+    {"id": "095-q2", "text": "Not everything the Prophet said or did is a rule for everyone: worldly technique, personal taste, advice, rulings special to him, and acts as judge or head of state differ, and scholars do not always agree which kind a particular act is.", "must_keep": true},
+    {"id": "095-q3", "text": "Sunni Islam does treat his teaching and conduct in religion as lasting beyond his own time; a ruling or permission does not lapse merely because centuries have passed, so hard cases cannot be answered just by calling them part of his era.", "must_keep": true},
+    {"id": "095-q4", "text": "Accepting the Messenger's authority is not accepting every report attributed to him; each has to be authenticated and understood.", "must_keep": true},
+    {"id": "095-q5", "text": "This shows that, on the Qur'an's own terms, following him is not setting a rival beside God. It does not by itself establish that he was a messenger.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 45, "why": "what counts as a source of knowledge, and why no scholar's view has the authority of revelation"},
+    {"article": 96, "why": "the fuller case for the Sunnah as a source"},
+    {"article": 92, "why": "the limits the sources place on fighting"},
+    {"article": 101, "why": "how hadith scholars judge whether a report is sound"}
+  ],
+  "further_reading": [
+    {"en": "Al-Shafi'i, *Jima' al-'Ilm*", "ar": "الشافعي، *جماع العلم*", "url": "", "source": "shafii-jima"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": 141,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2, third paragraph, and inoculation, second paragraph", "problem": "The note on 141-e8 records another report from Ahmad, and that Ibn Taymiyya held she is punished unless she raises a doubt. Neither appears, so in a reply to 'you have chosen your jurists' the only harsh view shown on pregnancy is Malik's.", "fix": "Add one sentence: 'Not all agreed: there is another report from Ahmad, and Ibn Taymiyya held that she is punished unless she raises a doubt.'", "small": true},
+    {"part": "inoculation, second paragraph", "problem": "'A woman who says she was forced is spared' stands as its own sentence and can be read as a general fact, just after an objection showing that one was not.", "fix": "Begin it with 'In their view,'.", "small": true},
+    {"part": "mirror, first paragraph", "problem": "'The case for the fixed penalty collapses' is narrower than the critic's claim that the man goes free, and it brings in the reply's distinction early.", "fix": "Write 'He denies it, and he walks free.'", "small": true},
+    {"part": "pillar 1 (141-a1, resistance to reform)", "problem": "The reply to 'it rests on the Prophet's example' has to be pieced together. The page never says outright that the example concerned an accused woman and was not a rule against one who complains.", "fix": "After 'against rumour', add that it protected an accused woman and was not laid down against a woman bringing a complaint (141-e2).", "small": true}
+  ]
+}

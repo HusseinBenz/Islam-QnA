@@ -1,0 +1,11 @@
+{
+  "id": 14,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, third response paragraph", "problem": "The objection leans on punishment. The reply says it has to be argued on grounds of justice but does not say that this page leaves it unargued or where it is taken up, and then turns to 'I go to him running', which answers neither punishment nor vanity.", "fix": "Say plainly that this page does not argue the question of punishment, and introduce 7405 as a separate point, or drop it.", "small": true},
+    {"part": "pillar 2 and warrant", "problem": "The page says gratitude pleases God and then that He is no richer for worship. A hostile reader may say that being pleased is receiving something.", "fix": "Add to the warrant that not being indifferent to what is good is different from depending on it.", "small": true},
+    {"part": "pillar 3, first sentence", "problem": "'The Quran describes worship by what it does to the person' reads as the whole account. The note on 014-e7 says 29:45 also calls the remembrance of God greater.", "fix": "Write 'The Quran also describes worship by what it does to the person'.", "small": true},
+    {"part": "pillar 1, the hadith sentence", "problem": "The first-person quotation arrives without saying who speaks, so the sentence is awkward to follow.", "fix": "Write 'God says, in words the Prophet reports, that if every human and jinn were as pious as the most pious among them, that would add nothing to His dominion', keeping the quoted wording exact.", "small": true}
+  ]
+}

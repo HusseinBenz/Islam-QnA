@@ -1,0 +1,271 @@
+{
+  "id": 51,
+  "question": "Why does the Quran sometimes say 'We' when God speaks?",
+  "question_ar": "لماذا يُنسب الكلام إلى الله أحيانًا بصيغة الجمع في القرآن؟",
+  "opposing_view": {
+    "claim": "If the Qur'an teaches that God is one, why does He so often speak as \"We\"? The plural suggests more than one divine being, and Christians have pointed to it as support for the Trinity.",
+    "fair_concern": "A reader is right to expect a scripture to be clear about how many it is speaking of, and to ask what its wording means instead of being told not to notice it."
+  },
+  "items": [
+    {
+      "id": "051-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does have God speak of Himself in the plural, for instance about sending down the revelation and guarding it.",
+      "quote": "Indeed, it is We who sent down the Reminder, and indeed, We will be its guardian.",
+      "quote_ar": "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ",
+      "cite": [
+        {
+          "en": "Quran 15:9",
+          "ar": "الحجر: 9",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The original also quotes 97:1, \"Indeed, We sent it down on the Night of Decree.\""
+    },
+    {
+      "id": "051-e2",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "Arabic, like many languages, lets a single speaker of high rank use the plural for himself to express greatness, not number; grammarians call it nun al-'azama, and English has the \"royal we\".",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Al-Risala al-Tadmuriyya*, in *Majmu' al-Fatawa*, vol. 3",
+          "ar": "ابن تيمية، *الرسالة التدمرية* ضمن *مجموع الفتاوى*، المجلد الثالث",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D8%AF%D9%85%D8%B1%D9%8A%D8%A9/2",
+          "source": "ibn-taymiyya-majmu"
+        }
+      ],
+      "note": "The English \"royal we\" was used historically by monarchs. It is an illustration only; the argument rests on Arabic usage.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D8%AF%D9%85%D8%B1%D9%8A%D8%A9/2"
+    },
+    {
+      "id": "051-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya answered the Christian use of these plurals: in Arabic \"We\" can be said by one who has partners in an act, or by one great being who has many attributes and has helpers who serve him and are not partners; a wording open to more than one reading is understood by the verses that state the matter plainly.",
+      "quote_ar": "ويتكلم بها الواحد العظيم الذي له صفات تقوم كل صفة مقام واحد وله أعوان تابعون به لا شركاء له",
+      "quote": "And it is also used by the one great being who has attributes, each of which stands in the place of one individual, and who has helpers that are subject to him, not partners of his.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Al-Risala al-Tadmuriyya*, in *Majmu' al-Fatawa*, vol. 3",
+          "ar": "ابن تيمية، *الرسالة التدمرية* ضمن *مجموع الفتاوى*، المجلد الثالث",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D8%AF%D9%85%D8%B1%D9%8A%D8%A9/2",
+          "source": "ibn-taymiyya-majmu"
+        },
+        {
+          "en": "Ibn Taymiyya, *Al-Jawab al-Sahih li-man Baddala Din al-Masih*",
+          "ar": "ابن تيمية، *الجواب الصحيح لمن بدّل دين المسيح*",
+          "url": "",
+          "source": "ibn-taymiyya-jawab"
+        }
+      ],
+      "note": "The English of the quotation is our rendering. The helpers: God sends revelation through the angel Gabriel. The Tadmuriyya passage speaks of \"a Christian\" who holds on to 15:9 as showing many gods; it does not say he was one of Ibn Taymiyya's own contemporaries, so do not say so.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D8%AF%D9%85%D8%B1%D9%8A%D8%A9/2"
+    },
+    {
+      "id": "051-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Where the question is how many gods there are, the Qur'an answers in plain words: God is One.",
+      "quote": "Say: He is God, One.",
+      "quote_ar": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+      "cite": [
+        {
+          "en": "Quran 112:1",
+          "ar": "الإخلاص: 1",
+          "url": "",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "051-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an states that there is one God and no other, and speaks of Him in the singular.",
+      "quote": "Your God is one God. There is no god except Him, the Most Merciful, the Especially Merciful.",
+      "quote_ar": "وَإِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ ۖ لَّا إِلَٰهَ إِلَّا هُوَ الرَّحْمَٰنُ الرَّحِيمُ",
+      "cite": [
+        {
+          "en": "Quran 2:163",
+          "ar": "البقرة: 163",
+          "url": "",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "051-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "When God speaks of who is to be worshipped, here to Moses, He speaks as \"I\" and allows no other.",
+      "quote": "Indeed, I am God. There is no god except Me, so worship Me.",
+      "quote_ar": "إِنَّنِي أَنَا اللَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدْنِي",
+      "cite": [
+        {
+          "en": "Quran 20:14",
+          "ar": "طه: 14",
+          "url": "",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "051-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an rejects the Trinity by name, so its plurals cannot be read as teaching it without setting this verse aside.",
+      "quote": "Do not say 'Three.' Desist; it is better for you. God is only one God",
+      "quote_ar": "وَلَا تَقُولُوا ثَلَاثَةٌ ۚ انتَهُوا خَيْرًا لَّكُمْ ۚ إِنَّمَا اللَّهُ إِلَٰهٌ وَاحِدٌ",
+      "cite": [
+        {
+          "en": "Quran 4:171",
+          "ar": "النساء: 171",
+          "url": "",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "051-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "\"We\" and \"Me\" stand for the same speaker in a single verse: the One who says \"We\" sent messengers says there is no god but \"Me\".",
+      "quote": "And We sent not before you any messenger except We revealed to him that, \"There is no deity except Me, so worship Me.\"",
+      "quote_ar": "وما أرسلنا من قبلك من رسول إلا نوحي إليه أنه لا إله إلا أنا فاعبدون",
+      "cite": [
+        {
+          "en": "Quran 21:25",
+          "ar": "الأنبياء: 25",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Not in the original answer; added as a direct illustration.",
+      "checked": "lookup.py, quran 21:25"
+    },
+    {
+      "id": "051-e9",
+      "kind": "language",
+      "strength": "background",
+      "claim": "The Qur'an often moves between \"I\", \"We\" and \"He\" for God, sometimes in one passage; Arabic rhetoricians call this iltifat (a change of person) and count it a mark of eloquence that keeps the listener alert, not a change of speaker.",
+      "cite": [],
+      "note": "The original gives no source for the rhetoricians."
+    },
+    {
+      "id": "051-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself sets out how to read: its precise verses are the foundation, and following the ambiguous ones to stir discord is a fault.",
+      "quote": "It is He who has sent down to you the Book. In it are verses that are precise. They are the foundation of the Book. And others are ambiguous. As for those in whose hearts is deviation, they follow what is ambiguous, seeking discord.",
+      "quote_ar": "هُوَ الَّذِي أَنزَلَ عَلَيْكَ الْكِتَابَ مِنْهُ آيَاتٌ مُّحْكَمَاتٌ هُنَّ أُمُّ الْكِتَابِ وَأُخَرُ مُتَشَابِهَاتٌ ۖ فَأَمَّا الَّذِينَ فِي قُلُوبِهِمْ زَيْغٌ فَيَتَّبِعُونَ مَا تَشَابَهَ مِنْهُ ابْتِغَاءَ الْفِتْنَةِ",
+      "cite": [
+        {
+          "en": "Quran 3:7",
+          "ar": "آل عمران: 7",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The quotation stops partway: the verse continues with seeking an interpretation of the ambiguous."
+    },
+    {
+      "id": "051-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir explains that the clear verses are the reference point, and gives as his example Christians who argued from the Qur'an's words about Jesus, \"a spirit from Him\", while leaving aside the verses saying he is a servant of God.",
+      "quote": "He is only a servant upon whom We bestowed favour",
+      "quote_ar": "إِنْ هُوَ إِلَّا عَبْدٌ أَنْعَمْنَا عَلَيْهِ",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 3:7 (Dar Tayba ed., 2:253)",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير آل عمران 7 (طبعة دار طيبة 2/253)",
+          "url": "https://quran.com/3:7/tafsirs/ar-tafsir-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        },
+        {
+          "en": "Quran 43:59",
+          "ar": "الزخرف: 59",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 4:171",
+          "ar": "النساء: 171",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Applying the same method to \"We\" is the answer's own step; Ibn Kathir's example is about Jesus, not about the plural.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/3:7"
+    },
+    {
+      "id": "051-e12",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Mostafa Mahmoud observes a tendency: God says \"We\" for acts that involve all His attributes, such as creation and revelation, and \"I\" when addressing a creature about His own being and oneness in worship.",
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 104–105",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 104–105 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "A tendency, not a rule: in 15:49, for instance, God says \"I\" when speaking of His forgiveness and mercy, not of worship.",
+      "checked": "lookup.py, quran 15:49; the Mahmoud reference comes from the brief's lead"
+    }
+  ],
+  "objections": [
+    {
+      "id": "051-o1",
+      "objection": "A speaker who says \"We\" is more than one, so these verses point to several divine persons, such as the Trinity.",
+      "answer": "Taken by itself the plural can be said by more than one, but in Arabic it can equally be said by one great speaker. Which is meant is settled by what the Qur'an says where it speaks of the number of gods: God is One, there is no god but Him, and \"Do not say 'Three.'\" Reading \"We\" as several means preferring a wording open to two senses over verses that have one.",
+      "evidence": [
+        "051-e2",
+        "051-e3",
+        "051-e4",
+        "051-e7",
+        "051-e10"
+      ]
+    },
+    {
+      "id": "051-o2",
+      "objection": "Switching between \"I\", \"We\" and \"He\" looks like confusion, or like more than one speaker.",
+      "answer": "The change of person is a recognised feature of Arabic style, and the speaker stays the same. One verse shows it: \"We\" sent the messengers and revealed to each that there is no deity except \"Me\".",
+      "evidence": [
+        "051-e8",
+        "051-e9"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "051-q1",
+      "text": "The plural, read on its own, could at first glance bear more than one meaning. What shows it is not several gods is Arabic usage together with the plain verses on God's oneness.",
+      "must_keep": true
+    },
+    {
+      "id": "051-q2",
+      "text": "The tendency to use \"We\" for great acts and \"I\" for worship should not be presented as a rule without exception.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 22,
+      "why": "what Islam says about Jesus"
+    },
+    {
+      "article": 105,
+      "why": "how a text's meaning is established"
+    },
+    {
+      "article": 151,
+      "why": "What do the disconnected letters in the Qur'an mean?"
+    }
+  ],
+  "further_reading": []
+}

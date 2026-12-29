@@ -1,0 +1,260 @@
+{
+  "id": 94,
+  "question": "If the Quran explains everything, why do Muslims read the Sunnah?",
+  "question_ar": "إذا كان القرآن تبيانًا لكل شيء، فما الحاجة إلى السنة؟",
+  "opposing_view": {
+    "claim": "The Qur'an says it explains everything and neglects nothing, so anything outside it, hadith included, is unnecessary at best; and a report of limited transmission should not be allowed to add to, or decide the meaning of, a text whose transmission is certain.",
+    "fair_concern": "That nothing uncertain or man-made should be given the authority of God's word.",
+    "cite": [
+      {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 567–568", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 567–568 من ملف PDF", "url": "", "source": "surur-atheism"}
+    ],
+    "allegations": ["094-a1"]
+  },
+  "items": [
+    {
+      "id": "094-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse 'We have not neglected anything in the Book' (6:38) speaks of animals and birds, God's knowledge of them and their return to him, and many commentators, as al-Tabari records, understood 'the Book' there as God's comprehensive record of creation, often called the Preserved Tablet.",
+      "quote": "There is no creature on earth, nor bird that flies with its wings, but they are communities like you. We have not neglected anything in the Book. Then to their Lord they will be gathered.",
+      "quote_ar": "وَمَا مِن دَابَّةٍ فِي الْأَرْضِ وَلَا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ إِلَّا أُمَمٌ أَمْثَالُكُم ۚ مَّا فَرَّطْنَا فِي الْكِتَابِ مِن شَيْءٍ ۚ ثُمَّ إِلَىٰ رَبِّهِمْ يُحْشَرُونَ",
+      "cite": [
+        {"en": "Quran 6:38", "ar": "الأنعام: 38", "url": "", "source": ""},
+        {"en": "Quran 11:6", "ar": "هود: 6", "url": "", "source": ""},
+        {"en": "Al-Tabari, *Jami' al-Bayan*, commentary on 6:38", "ar": "الطبري، *جامع البيان*، تفسير الأنعام 38", "url": "", "source": "tabari-tafsir"}
+      ],
+      "note": "11:6 is the comparison: every creature's provision and place are 'in a clear register'."
+    },
+    {
+      "id": "094-e2",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Baydawi, al-Alusi and al-Shawkani explain 'a clarification of all things' (16:89) as all things of religion, the guidance people need: some stated in detail, some given by directing people to other sources, namely the Messenger and, in the scholars' account, recognised reasoning such as consensus and analogy that the Qur'an and Sunnah authorise.",
+      "quote": "And We have sent down to you the Book as a clarification of all things, and guidance and mercy and good tidings for the Muslims.",
+      "quote_ar": "وَنَزَّلْنَا عَلَيْكَ الْكِتَابَ تِبْيَانًا لِّكُلِّ شَيْءٍ وَهُدًى وَرَحْمَةً وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+      "cite": [
+        {"en": "Quran 16:89", "ar": "النحل: 89", "url": "", "source": ""},
+        {"en": "Al-Baydawi, *Anwar al-Tanzil*, 3:227", "ar": "البيضاوي، *أنوار التنزيل* 3/227", "url": "", "source": "baydawi-tafsir"},
+        {"en": "Al-Alusi, *Ruh al-Ma'ani*, 14:214", "ar": "الآلوسي، *روح المعاني* 14/214", "url": "", "source": "alusi-ruh"},
+        {"en": "Al-Shawkani, *Fath al-Qadir*, 3:187", "ar": "الشوكاني، *فتح القدير* 3/187", "url": "", "source": "shawkani-fath"}
+      ],
+      "note": "The original's comparison: a doctor's handbook can 'cover everything' partly by telling you which specialist to see. That is how it works, not a weakness."
+    },
+    {
+      "id": "094-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the same sura, a few verses before 'a clarification of all things', the Qur'an gives the Prophet the task of making clear to people what was sent down to them, so the Book that explains everything itself names an explainer.",
+      "quote": "And We sent down to you the Reminder so that you may make clear to the people what was sent down to them, and that they might reflect.",
+      "quote_ar": "وَأَنزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ وَلَعَلَّهُمْ يَتَفَكَّرُونَ",
+      "cite": [{"en": "Quran 16:44", "ar": "النحل: 44", "url": "", "source": ""}]
+    },
+    {
+      "id": "094-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an repeatedly makes the Messenger's guidance binding: take what he gives and leave what he forbids, obeying him is obeying God, and opposing him after guidance is clear is condemned.",
+      "quote": "Whatever the Messenger gives you, take it; and whatever he forbids you, refrain from it.",
+      "quote_ar": "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا",
+      "cite": [
+        {"en": "Quran 59:7", "ar": "الحشر: 7", "url": "", "source": ""},
+        {"en": "Quran 4:80", "ar": "النساء: 80", "url": "", "source": ""},
+        {"en": "Quran 4:115", "ar": "النساء: 115", "url": "", "source": ""},
+        {"en": "Quran 53:3–4", "ar": "النجم: 3–4", "url": "", "source": ""}
+      ],
+      "note": "4:80: 'Whoever obeys the Messenger has obeyed God.' 53:3-4: 'Nor does he speak from desire. It is only a revelation revealed.' Context a critic will raise: the sentence in 59:7 stands in a passage on the sharing of spoils taken without fighting, and 53:3-4 is commonly read as being about the revelation of the Qur'an. See the qualifiers."
+    },
+    {
+      "id": "094-e5",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "In 4:59 the verb 'obey' is stated for God and stated again for the Messenger but not for those in authority, and 4:64 says every messenger was sent to be obeyed, not merely to deliver a text.",
+      "quote_ar": "أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ",
+      "cite": [
+        {"en": "Quran 4:59", "ar": "النساء: 59", "url": "", "source": ""},
+        {"en": "Quran 4:64", "ar": "النساء: 64", "url": "", "source": ""},
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 564–565", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 564–565 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ],
+      "note": "Surur reports that al-Shatibi and al-Alusi read the repeated verb as meaning the Messenger is to be obeyed also in what is not in the Book, unlike the conditional obedience owed to rulers.",
+      "checked": "lookup.py, quran 4:59 4:64; the classical reading is as reported in the brief's lead (surur-atheism, PDF pp. 564-565)"
+    },
+    {
+      "id": "094-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says the Messenger was sent not only to recite God's verses but to teach the Book and wisdom and to purify people; al-Shafi'i identified that 'wisdom' as the Sunnah.",
+      "quote": "teach them the Book and wisdom and purify them",
+      "quote_ar": "وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ",
+      "cite": [
+        {"en": "Quran 2:129", "ar": "البقرة: 129", "url": "", "source": ""},
+        {"en": "Quran 3:164", "ar": "آل عمران: 164", "url": "", "source": ""},
+        {"en": "Quran 33:34", "ar": "الأحزاب: 34", "url": "", "source": ""},
+        {"en": "Al-Shafi'i, *Jima' al-'Ilm*", "ar": "الشافعي، *جماع العلم*", "url": "", "source": "shafii-jima"}
+      ],
+      "note": "A critic may answer that the 'wisdom' is in the Qur'an itself. The reply is that the wording lists it beside the Book, and 33:34 names both what is recited of God's verses and wisdom. This is an interpretation, though an early and weighty one. If teaching were only recitation, the added tasks would have no content.",
+      "checked": "lookup.py, quran 2:129 3:164 33:34; https://ar.wikisource.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%AC%D9%85%D8%A7%D8%B9_%D8%A7%D9%84%D8%B9%D9%84%D9%85/%D8%A8%D8%A7%D8%A8_%D8%AD%D9%83%D8%A7%D9%8A%D8%A9_%D9%82%D9%88%D9%84_%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%D8%A9_%D8%A7%D9%84%D8%AA%D9%8A_%D8%B1%D8%AF%D8%AA_%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1_%D9%83%D9%84%D9%87%D8%A7"
+    },
+    {
+      "id": "094-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When a woman told Ibn Mas'ud that she had read the whole Qur'an and not found the Prophet's curse on certain cosmetic practices in it, he pointed her to 59:7: the Qur'an contains the Sunnah's authority even where it does not contain every detail.",
+      "quote": "If you had read it, you would have found it. Have you not read: 'Whatever the Messenger gives you, take it, and whatever he forbids you, refrain from it'?",
+      "quote_ar": "لئن كنت قرأتيه لقد وجدتيه، أما قرأت: ﴿وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا﴾؟",
+      "cite": [
+        {"en": "Sahih al-Bukhari 4886", "ar": "صحيح البخاري 4886", "url": "https://sunnah.com/bukhari:4886", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 2125", "ar": "صحيح مسلم 2125", "url": "https://sunnah.com/muslim:2125a", "source": "muslim-sahih"}
+      ],
+      "note": "She said she had read that verse; he said: 'Then he forbade it.'"
+    },
+    {
+      "id": "094-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Qur'an commands prayer dozens of times but does not give the number of daily prayers, their units, what to recite or their exact times; Muslims have learned these from the Prophet's practice, and the same is true of the amounts of zakat and the rites of pilgrimage.",
+      "quote": "Pray as you have seen me pray",
+      "quote_ar": "صلوا كما رأيتموني أصلي",
+      "cite": [{"en": "Sahih al-Bukhari 631", "ar": "صحيح البخاري 631", "url": "https://sunnah.com/bukhari:631", "source": "bukhari-sahih"}]
+    },
+    {
+      "id": "094-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Other rules cannot be applied from the Qur'an's wording alone, and reports supply the detail: the minimum value for the penalty for theft, whether a Muslim and a non-Muslim inherit from each other, and whether the remarriage required after a final divorce must be consummated.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 6789", "ar": "صحيح البخاري 6789", "url": "https://sunnah.com/bukhari:6789", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 6764", "ar": "صحيح البخاري 6764", "url": "https://sunnah.com/bukhari:6764", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 2639", "ar": "صحيح البخاري 2639", "url": "https://sunnah.com/bukhari:2639", "source": "bukhari-sahih"}
+      ],
+      "note": "6789: the hand is cut for theft of a quarter dinar or more (the Qur'an's verse, 5:38, names no minimum). 6764: a Muslim does not inherit from an unbeliever, nor an unbeliever from a Muslim. 2639: the woman could not return to her first husband until the second marriage was consummated.",
+      "checked": "lookup.py, bukhari:6789 bukhari:6764 bukhari:2639 ; quran 5:38"
+    },
+    {
+      "id": "094-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Some verses presuppose facts they do not state: 'there is no blame' in going between Safa and Marwa (2:158) could be read as making it optional, until Aisha explained to Urwa that it answered people who felt scruples about the rite because of pre-Islamic practice; and 2:199 says to set out from where 'the people' do, which she identified as Arafat.",
+      "cite": [
+        {"en": "Quran 2:158", "ar": "البقرة: 158", "url": "", "source": ""},
+        {"en": "Sahih al-Bukhari 1643", "ar": "صحيح البخاري 1643", "url": "https://sunnah.com/bukhari:1643", "source": "bukhari-sahih"},
+        {"en": "Quran 2:199", "ar": "البقرة: 199", "url": "", "source": ""},
+        {"en": "Sahih al-Bukhari 4520", "ar": "صحيح البخاري 4520", "url": "https://sunnah.com/bukhari:4520", "source": "bukhari-sahih"}
+      ],
+      "note": "In 1643 Aisha adds that the Messenger established the walk between the two hills, so no one may leave it.",
+      "checked": "lookup.py, quran 2:158 2:199 ; bukhari:1643 bukhari:4520"
+    },
+    {
+      "id": "094-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Shafi'i answered those who would accept only what is certain that the law already acts on testimony, which may be mistaken: the Qur'an orders judgement by witnesses, and scholars ask more of a hadith narrator than of a witness.",
+      "cite": [
+        {"en": "Al-Shafi'i, *Jima' al-'Ilm*", "ar": "الشافعي، *جماع العلم*", "url": "", "source": "shafii-jima"},
+        {"en": "Quran 2:282", "ar": "البقرة: 282", "url": "", "source": ""},
+        {"en": "Quran 65:2", "ar": "الطلاق: 2", "url": "", "source": ""},
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 568", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 568 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ],
+      "note": "Surur puts it this way: life and property are inviolable beyond doubt, yet the testimony of two witnesses, which may be mistaken, can override that protection; so qualifying a Qur'anic rule by a well-checked report is no stranger.",
+      "checked": "lookup.py, quran 2:282 65:2; https://ar.wikisource.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%AC%D9%85%D8%A7%D8%B9_%D8%A7%D9%84%D8%B9%D9%84%D9%85/%D8%A8%D8%A7%D8%A8_%D8%AD%D9%83%D8%A7%D9%8A%D8%A9_%D9%82%D9%88%D9%84_%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%D8%A9_%D8%A7%D9%84%D8%AA%D9%8A_%D8%B1%D8%AF%D8%AA_%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1_%D9%83%D9%84%D9%87%D8%A7"
+    },
+    {
+      "id": "094-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an calls its precise verses the foundation of the Book and says it has been made easy for remembrance, while also saying that some verses are not of that precise kind.",
+      "quote": "And We have certainly made the Qur’ān easy for remembrance, so is there any who will remember?",
+      "quote_ar": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+      "cite": [
+        {"en": "Quran 3:7", "ar": "آل عمران: 7", "url": "", "source": ""},
+        {"en": "Quran 54:17", "ar": "القمر: 17", "url": "", "source": ""}
+      ],
+      "note": "Answers the claim that the book is unintelligible on its own. It does not show that every legal detail can be worked out from the text alone.",
+      "checked": "lookup.py, quran 3:7 54:17"
+    },
+    {
+      "id": "094-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "For some allusions the Sunnah supplies the setting: when a blind man, Ibn Umm Maktum, said he would fight if he could, the words 'other than the disabled' were revealed in 4:95.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 2832", "ar": "صحيح البخاري 2832", "url": "https://sunnah.com/bukhari:2832", "source": "bukhari-sahih"},
+        {"en": "Quran 4:95", "ar": "النساء: 95", "url": "", "source": ""}
+      ],
+      "checked": "lookup.py, bukhari:2832 ; quran 4:95"
+    },
+    {
+      "id": "094-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Sura 66 rebukes the Prophet for forbidding himself something God made lawful and provides release from oaths, and that lesson is clear from the text; what he forbade is not named, and sound reports give two accounts: honey (from Aisha) and a slave woman of his (from Anas).",
+      "cite": [
+        {"en": "Quran 66:1-5", "ar": "التحريم: 1-5", "url": "", "source": ""},
+        {"en": "Sahih al-Bukhari 4912", "ar": "صحيح البخاري 4912", "url": "https://sunnah.com/bukhari:4912", "source": "bukhari-sahih"},
+        {"en": "Sunan al-Nasa'i 3959", "ar": "سنن النسائي 3959", "url": "https://sunnah.com/nasai:3959", "source": ""}
+      ],
+      "note": "Nasa'i 3959 is graded sahih in its chain (al-Albani, Zubair Ali Zai, Abu Ghuddah). The reports fill in names and incident; where they differ, the text's ruling does not depend on the choice.",
+      "checked": "lookup.py, quran 66:1-5 ; bukhari:4912 nasai:3959"
+    },
+    {
+      "id": "094-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A verse on fighting states its own limit in the same sentence: fight those who fight you, and do not transgress.",
+      "quote": "Fight in the way of Allāh those who fight against you but do not transgress. Indeed, Allāh does not like transgressors.",
+      "quote_ar": "وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا ۚ إِنَّ اللَّهَ لَا يُحِبُّ الْمُعْتَدِينَ",
+      "cite": [{"en": "Quran 2:190", "ar": "البقرة: 190", "url": "", "source": ""}],
+      "note": "For the point that a charge of quoting out of context can rest on the Qur'an's own context and not only on later reports. Whether later verses abrogated this one is a separate question with its own answer.",
+      "checked": "lookup.py, quran 2:190"
+    }
+  ],
+  "objections": [
+    {
+      "id": "094-o1",
+      "objection": "The Qur'an's transmission is certain and most individual reports are only probable. A report that repeats the Qur'an is not needed, one that adds a ruling sets the probable against the certain, and one that explains a verse makes the certain depend on the uncertain.",
+      "answer": "The difference in certainty is real, and scholars state it. But the law already acts on probable evidence about matters that are certain in principle, as with witnesses, and the Qur'an itself commands that. For those who heard the Prophet, his explanation carried no doubt; the doubt concerns how a report reached later people, which is why each report is examined and graded and not accepted wholesale. And the Qur'an's own commands to pray and give zakat could not be carried out without such detail.",
+      "evidence": ["094-e11", "094-e3", "094-e8"],
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 567–568", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 567–568 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ]
+    },
+    {
+      "id": "094-o2",
+      "objection": "The Qur'an is often fragmentary and unintelligible on its own: it alludes to people and events without naming them, as with what the Prophet forbade himself and which wives are meant in 66:1-5. So it leans on later tradition of doubtful reliability, and complaining that militants quote it out of context is weak when it gives so little context.",
+      "answer": "It is true that some passages do not name the people or the incident, that reports supply them, and that the reports sometimes differ; Sunni scholarship says the Qur'an is read with the Sunnah. It does not follow that the book is unintelligible: its foundation verses are called precise, and the ruling in such a passage is usually plain even when the names are not. The tradition is also not one undifferentiated mass, since reports are graded. Context for a fighting verse often stands in the verse or passage itself.",
+      "evidence": ["094-e12", "094-e14", "094-e13", "094-e15"],
+      "cite": [
+        {"en": "Robert Spencer, *The Truth about Muhammad*, pp. 20–22, 24", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 20–22, 24", "url": "", "source": "spencer-truth"}
+      ],
+      "allegations": ["094-a2"]
+    },
+    {
+      "id": "094-o3",
+      "objection": "Prayer and similar rites can be accepted from the community's unbroken mass practice, so one need not accept the hadith collections or any individual report.",
+      "answer": "The outline of the prayer was indeed passed on by the whole community and does not hang on any one book. But accepting it already grants that something taught by the Prophet and not written in the Qur'an is binding, which is the Sunnah. The same generations passed on, just as widely, that both the Qur'an and the Sunnah are sources of law. And mass practice does not settle every detail: points such as the theft threshold or inheritance across religions rest on particular reports, so the real question becomes how to test them.",
+      "evidence": ["094-e8", "094-e9", "094-e4"],
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 582", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 582 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ],
+      "allegations": ["094-a3"]
+    },
+    {
+      "id": "094-o4",
+      "objection": "The proof texts are pulled out of context: 'Whatever the Messenger gives you, take it' is about dividing spoils, and 'Nor does he speak from desire' is about the Qur'an.",
+      "answer": "The setting of both is as the objector says, and 53:3-4 should not be pressed alone. The general reading of 59:7 is not a modern invention: the Companion Ibn Mas'ud applied it to a prohibition of the Prophet's. And the case does not rest on either verse: 16:44, 4:59, 4:64 and 4:80 speak of the Messenger's role and of obeying him without any limit to spoils.",
+      "evidence": ["094-e7", "094-e3", "094-e5", "094-e4"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "094-q1", "text": "In its immediate setting 59:7 is about the sharing of spoils taken without fighting; reading its sentence as a general rule is an interpretation, applied by Ibn Mas'ud and the scholars. 53:3-4 is commonly read as speaking of the Qur'anic revelation, so it should not carry the case alone.", "must_keep": true},
+    {"id": "094-q2", "text": "This establishes that the Prophet's teaching has authority, not that every report attributed to him is sound. Which teachings can reliably be traced to him is a further question for hadith criticism, and most individual reports give probable rather than certain knowledge.", "must_keep": true},
+    {"id": "094-q3", "text": "Some readers take 'the Book' in 6:38 to be the Qur'an; then the question remains how the Qur'an guides.", "must_keep": true},
+    {"id": "094-q4", "text": "The Qur'an does not name every person or incident it alludes to, and for some, as in sura 66, sound reports differ about what happened.", "must_keep": true},
+    {"id": "094-q5", "text": "'A clarification of all things' is understood by the commentators cited as the guidance of religion, not a catalogue of every fact.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 101, "why": "how hadith scholars decide which reports can be traced to the Prophet"},
+    {"article": 96, "why": "the wider Sunni case for the Sunnah as a source"},
+    {"article": 26, "why": "reading the verses on fighting in their context"}
+  ],
+  "further_reading": []
+}

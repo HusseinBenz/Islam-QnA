@@ -1,0 +1,176 @@
+{
+  "id": 10,
+  "question": "How can I learn more about Islam?",
+  "question_ar": "كيف أتعلم المزيد عن الإسلام؟",
+  "opposing_view": {
+    "claim": "Learning a religion from its own books, preachers and websites gives only the favourable picture, and being told to ask God for guidance assumes the answer before the study has begun.",
+    "fair_concern": "A person looking into a faith should be free to check what he is told, take his time and reach his own conclusion without pressure.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "010-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an promises that God will guide those who strive for His sake.",
+      "quote": "And those who strive for Us — We will surely guide them to Our ways.",
+      "quote_ar": "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا",
+      "cite": [{"en": "Quran 29:69", "ar": "العنكبوت: 69"}],
+      "note": "The verse ends: 'And indeed, Allāh is with the doers of good.' It speaks of those who strive for God; reading it as an encouragement to a sincere seeker is a reasonable extension. It sets no time or form for the guidance.",
+      "checked": "lookup.py, quran 29:69"
+    },
+    {
+      "id": "010-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In a hadith qudsi God invites His servants to ask Him for guidance and promises to guide them.",
+      "quote": "all of you are astray except for those I have guided, so seek guidance of Me and I shall guide you",
+      "quote_ar": "كلكم ضال إلا من هديته فاستهدوني أهدكم",
+      "cite": [{"en": "Sahih Muslim 2577", "ar": "صحيح مسلم 2577", "url": "https://sunnah.com/muslim:2577", "source": "muslim-sahih"}],
+      "checked": "lookup.py, muslim:2577"
+    },
+    {
+      "id": "010-e3",
+      "kind": "logic",
+      "strength": "weak",
+      "claim": "A prayer for guidance is one God always answers.",
+      "quote": "Ask God to guide you to the truth — that's a prayer He always answers.",
+      "cite": [],
+      "note": "Weak as worded: a reader who has prayed and felt nothing will reject it, and it cannot be checked. Say instead that the Qur'an and the Prophet promise guidance to those who sincerely seek and ask (29:69, Muslim 2577), without promising when or how. The invitation to ask can stay."
+    },
+    {
+      "id": "010-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an asks to be read with reflection and criticises failing to think about it.",
+      "quote": "Then do they not reflect upon the Qur'ān, or are there locks upon [their] hearts?",
+      "quote_ar": "أفلا يتدبرون القرآن أم على قلوب أقفالها",
+      "cite": [{"en": "Quran 47:24", "ar": "محمد: 24"}],
+      "note": "In context the verse is directed at people who heard the message and turned away.",
+      "checked": "lookup.py, quran 47:24"
+    },
+    {
+      "id": "010-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an tells people not to follow what they have no knowledge of, and holds them answerable for what they hear, see and conclude.",
+      "quote": "And do not pursue that of which you have no knowledge. Indeed, the hearing, the sight and the heart - about all those [one] will be questioned.",
+      "quote_ar": "ولا تقف ما ليس لك به علم إن السمع والبصر والفؤاد كل أولئك كان عنه مسئولا",
+      "cite": [{"en": "Quran 17:36", "ar": "الإسراء: 36"}],
+      "note": "A general rule of conduct, which fits checking claims before accepting or repeating them.",
+      "checked": "lookup.py, quran 17:36"
+    },
+    {
+      "id": "010-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an directs those who do not know to ask those who have knowledge of revelation.",
+      "quote": "So ask the people of the message [i.e., former scriptures] if you do not know.",
+      "quote_ar": "فاسألوا أهل الذكر إن كنتم لا تعلمون",
+      "cite": [{"en": "Quran 16:43", "ar": "النحل: 43"}],
+      "note": "In context it answers those who doubted that a messenger could be a man, and points them to the people of earlier scriptures. Applying it to asking knowledgeable people is an extension of its principle; say so lightly or do not stretch it.",
+      "checked": "lookup.py, quran 16:43"
+    },
+    {
+      "id": "010-e7",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Start by reading the Qur'an: in English, a good translation such as Saheeh International or The Clear Quran by Dr. Mustafa Khattab; in Arabic, with a simple commentary.",
+      "quote": "Start with a good English translation (e.g., Sahih International, or The Clear Quran by Dr. Mustafa Khattab)",
+      "quote_ar": "القرآن الكريم مع تفسير ميسّر",
+      "cite": [],
+      "note": "A translation conveys meaning; the Qur'an itself is the Arabic text (Quran 12:2 calls it an Arabic Qur'an).",
+      "checked": "original answer; lookup.py, quran 12:2"
+    },
+    {
+      "id": "010-e8",
+      "kind": "history",
+      "strength": "background",
+      "claim": "For the Prophet's life, read The Sealed Nectar (Ar-Raheeq al-Makhtum).",
+      "quote": "\"The Sealed Nectar\" (Ar-Raheeq Al-Makhtum) — A biography of Prophet Muhammad ﷺ",
+      "quote_ar": "الرحيق المختوم — سيرة النبي محمد ﷺ",
+      "cite": [{"en": "Safiur-Rahman al-Mubarakpuri, *The Sealed Nectar*", "ar": "صفي الرحمن المباركفوري، *الرحيق المختوم*", "url": "", "source": "mubarakpuri-nectar"}],
+      "note": "Written by a Muslim scholar from a position of faith; a reader may want to set it beside an academic study such as W. Montgomery Watt's (see further reading)."
+    },
+    {
+      "id": "010-e9",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Visit a local mosque, where visitors are usually welcome and introductory sessions are often offered, and talk with a Muslim friend or neighbour.",
+      "quote": "Your local mosque — most mosques welcome visitors and offer introductory sessions",
+      "quote_ar": "المسجد القريب منك — معظم المساجد ترحب بالزوار",
+      "cite": [],
+      "note": "No source for 'most mosques'; 'many mosques' is safer, and it is sensible to contact the mosque first."
+    },
+    {
+      "id": "010-e10",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Recorded lectures are another way in; the original names Mufti Menk, Omar Suleiman and Nouman Ali Khan.",
+      "quote": "Lectures by scholars like Mufti Menk, Omar Suleiman, or Nouman Ali Khan on YouTube",
+      "quote_ar": "محاضرات العلماء على يوتيوب",
+      "cite": [],
+      "note": "The Arabic original names no one. No speaker is an authority by himself, and a list of living preachers dates quickly and invites dispute about persons; the writer may simply recommend lectures by qualified scholars."
+    },
+    {
+      "id": "010-e11",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Quran.com offers the Qur'an with translations, commentary and recitation, and Sunnah.com offers the hadith collections, where not every narration is authentic and gradings should be checked.",
+      "cite": [
+        {"en": "Quran.com", "ar": "موقع Quran.com", "url": "https://quran.com/about-us", "source": ""},
+        {"en": "Sunnah.com", "ar": "موقع Sunnah.com", "url": "https://sunnah.com/about", "source": ""}
+      ],
+      "note": "The original says 'Browse authentic Hadith collections'. That is too broad: Sahih al-Bukhari and Sahih Muslim are the two Sahih collections, but others on the site, such as Sunan Abi Dawud, include narrations that scholars grade weak or dispute (for example Abu Dawud 3641 is graded sahih by al-Albani and weak by al-Arna'ut and Zubair Ali Zai).",
+      "checked": "https://quran.com/about-us; web search result quoting https://sunnah.com/about; lookup.py, abudawud:3641"
+    },
+    {
+      "id": "010-e12",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "What matters most is to come with an open heart and honest curiosity.",
+      "quote": "The most important step is to approach with an **open heart and sincere curiosity**.",
+      "quote_ar": "أهم خطوة هي أن تتقدم بـ **قلب مفتوح وفضول صادق**.",
+      "cite": []
+    }
+  ],
+  "objections": [
+    {
+      "id": "010-o1",
+      "objection": "Muslim books, preachers and websites will only show me the good side; that is recruitment, not study.",
+      "answer": "The worry is reasonable: the recommended materials are mostly Muslim ones, because they show how Muslims understand their faith. Read the Qur'an itself, check what is claimed against its source and grading, and set Muslim accounts beside academic ones such as Watt's or Armstrong's. The Qur'an asks for reflection and warns against following what one does not know.",
+      "evidence": ["010-e4", "010-e5", "010-e8", "010-e11"]
+    },
+    {
+      "id": "010-o2",
+      "objection": "Asking God to guide me assumes He exists and that Islam is true, which is what I am trying to find out.",
+      "answer": "A person in doubt can ask honestly and conditionally: 'If You are there, guide me to the truth.' That commits him to no conclusion, only to being willing to follow what he finds. It is offered alongside reading and asking, not instead of them, and no one is obliged to do it in order to study.",
+      "evidence": ["010-e2", "010-e12", "010-e5"]
+    },
+    {
+      "id": "010-o3",
+      "objection": "I have asked God for guidance and nothing happened, so the promise that He always answers is empty.",
+      "answer": "The sources promise guidance to those who strive and ask; they name no timetable and no particular experience. It should not be sold as a felt answer on demand. Keep reading, asking people and weighing the evidence; an honest search is itself what the verse speaks of.",
+      "evidence": ["010-e1", "010-e2", "010-e3"]
+    },
+    {
+      "id": "010-o4",
+      "objection": "Online there are countless Muslim voices that contradict each other, so how would a beginner know whom to trust?",
+      "answer": "Trust no voice simply for being popular. Begin with the Qur'an, ask people of knowledge, ask for the source of any claim, and check a hadith's grading. Where scholars differ, a good teacher will say so.",
+      "evidence": ["010-e6", "010-e7", "010-e10", "010-e11"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "010-q1", "text": "Guidance is promised to those who seek and ask, but no time or form of answer is promised.", "must_keep": true},
+    {"id": "010-q2", "text": "Not every narration in every hadith collection online is authentic; check the grading.", "must_keep": true},
+    {"id": "010-q3", "text": "A translation conveys the Qur'an's meaning and is not the Arabic Qur'an itself.", "must_keep": false},
+    {"id": "010-q4", "text": "No single speaker, book or website is an authority on its own; these are starting points.", "must_keep": false}
+  ],
+  "links": [],
+  "further_reading": [
+    {"en": "Safiur-Rahman al-Mubarakpuri, *The Sealed Nectar (Ar-Raheeq al-Makhtum)*", "ar": "صفي الرحمن المباركفوري، *الرحيق المختوم*", "url": "", "source": "mubarakpuri-nectar"},
+    {"en": "Martin Lings, *Muhammad: His Life Based on the Earliest Sources*", "ar": "مارتن لينغز، *محمد رسول الله وحياته اعتمادًا على أقدم المصادر*", "url": "", "source": "lings-muhammad"},
+    {"en": "W. Montgomery Watt, *Muhammad at Mecca*", "ar": "مونتغمري وات، *محمد في مكة*", "url": "", "source": "watt-mecca"},
+    {"en": "Karen Armstrong, *Muhammad: A Prophet for Our Time*", "ar": "كارين أرمسترونغ، *محمد: نبي لزماننا*", "url": "", "source": "armstrong-muhammad"}
+  ]
+}

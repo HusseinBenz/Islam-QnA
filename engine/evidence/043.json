@@ -1,0 +1,157 @@
+{
+  "id": 43,
+  "question": "What does critical thinking look like in practice?",
+  "question_ar": "كيف نمارس التفكير الناقد؟",
+  "opposing_view": {
+    "claim": "Religion asks people to accept claims on authority, so whatever a Muslim calls critical thinking stops where it would matter most: it may sort one report from another but never tests the faith itself.",
+    "fair_concern": "People should not be asked to believe more firmly than their evidence allows, or be made to feel that asking how we know something is disloyal.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "043-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an makes claiming or following what one does not know a moral matter for which a person will be questioned.",
+      "quote": "Do not pursue that of which you have no knowledge. Indeed, hearing, sight and the heart, each of these will be questioned.",
+      "quote_ar": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ ۚ إِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ أُولَٰئِكَ كَانَ عَنْهُ مَسْئُولًا",
+      "cite": [{"en": "Quran 17:36", "ar": "الإسراء: 36"}]
+    },
+    {
+      "id": "043-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an tells the Prophet to ask those who make an exclusive religious claim to produce their proof.",
+      "quote": "Say: Bring your proof, if you are truthful.",
+      "quote_ar": "قُلْ هَاتُوا بُرْهَانَكُمْ إِن كُنتُمْ صَادِقِينَ",
+      "cite": [{"en": "Quran 2:111", "ar": "البقرة: 111"}],
+      "note": "In context it answers the claim that only Jews or Christians will enter Paradise. It shows that religious claims call for proof; applying it to one's own claims is an extension of the principle.",
+      "checked": "lookup.py, quran 2:111"
+    },
+    {
+      "id": "043-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Believers are told to investigate news from an unreliable source before acting on it, so that they do not harm people out of ignorance.",
+      "quote": "if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance",
+      "quote_ar": "إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَن تُصِيبُوا قَوْمًا بِجَهَالَةٍ",
+      "cite": [{"en": "Quran 49:6", "ar": "الحجرات: 6"}],
+      "checked": "lookup.py, quran 49:6"
+    },
+    {
+      "id": "043-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Early scholars insisted on knowing where religious knowledge came from: Muslim records Muhammad ibn Sirin saying so in the introduction to his Sahih.",
+      "quote": "This knowledge is religion, so look carefully at whom you take your religion from.",
+      "quote_ar": "إن هذا العلم دين، فانظروا عمن تأخذون دينكم",
+      "cite": [{"en": "Sahih Muslim, Introduction", "ar": "صحيح مسلم، المقدمة", "url": "", "source": "muslim-sahih"}]
+    },
+    {
+      "id": "043-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "'Abd Allah ibn al-Mubarak held that without a chain of transmission anyone could attribute to religion whatever he liked.",
+      "quote": "The chain of transmission is part of religion. Were it not for the chain, anyone could say whatever he wished.",
+      "quote_ar": "الإسناد من الدين، ولولا الإسناد لقال من شاء ما شاء",
+      "cite": [{"en": "Sahih Muslim, Introduction", "ar": "صحيح مسلم، المقدمة", "url": "", "source": "muslim-sahih"}]
+    },
+    {
+      "id": "043-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Salah defines a sound hadith by five conditions: an unbroken chain, upright transmitters, accurate transmitters, no contradiction of more reliable transmitters (shudhudh) and no hidden defect ('illa).",
+      "cite": [{"en": "Ibn al-Salah, Ma'rifat Anwa' 'Ulum al-Hadith, ed. Nur al-Din 'Itr, the definition of the sound hadith", "ar": "ابن الصلاح، معرفة أنواع علوم الحديث، تحقيق نور الدين عتر، تعريف الحديث الصحيح", "url": "", "source": "ibn-salah-muqaddima"}],
+      "note": "In practice, scholars compared different versions of the same report, checked whether transmitters could have met, and tested even reliable-looking reports for errors."
+    },
+    {
+      "id": "043-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Muslim manuals on the etiquette of inquiry and debate put the burden on whoever asserts: show that a transmission is accurate, or give evidence for a claim.",
+      "quote": "If you are transmitting, show that the transmission is accurate. If you are making a claim, show the evidence.",
+      "quote_ar": "إن كنت ناقلًا فالصحة، أو مدعيًا فالدليل",
+      "cite": [{"en": "Muhammad ibn 'Ali al-Sabban, Hashiya 'ala Sharh Adab al-'Adud, p. 6, on 'Adud al-Din al-Iji's treatise on debate", "ar": "محمد بن علي الصبان، حاشية على شرح آداب العضد، ص 6، في شرح رسالة عضد الدين الإيجي", "url": "", "source": ""}]
+    },
+    {
+      "id": "043-e8",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A claim can be tested in five steps: state exactly what it says, find the earliest source you can reach, ask how that source knows, look for confirmation that does not depend on it, and ask whether the evidence supports the whole claim or only part.",
+      "cite": [],
+      "note": "A real quotation can be used to support a conclusion it does not establish. The test is meant for claims about Islam and about anything else, and can be practised on school, news or group-chat claims, using a library as well as a search engine and looking up a hadith by collection and number."
+    },
+    {
+      "id": "043-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Confidence should match evidence: hadith scholars graded reports as sound, good, weak or fabricated rather than merely true or false, and a jurist's confidence in a ruling followed the grade.",
+      "cite": [],
+      "note": "Some things are certain, some probable, some possible and some unsupported; saying \"I'm not sure\" is part of thinking well."
+    },
+    {
+      "id": "043-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an faults people for not reasoning about what they see and hear.",
+      "quote": "So have they not traveled through the earth and have hearts by which to reason and ears by which to hear?",
+      "quote_ar": "أَفَلَمْ يَسِيرُوا فِي الْأَرْضِ فَتَكُونَ لَهُمْ قُلُوبٌ يَعْقِلُونَ بِهَا أَوْ آذَانٌ يَسْمَعُونَ بِهَا",
+      "cite": [{"en": "Quran 22:46", "ar": "الحج: 46"}],
+      "note": "The setting is a call to reflect on the ruins of peoples who rejected their messengers. A related rebuke of those who \"do not use reason\" is 8:22.",
+      "checked": "lookup.py, quran 22:46 and 8:22"
+    },
+    {
+      "id": "043-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A judge who strives to reach the right ruling and errs is still rewarded, so an honest, competent effort that falls short is not treated as a sin.",
+      "quote_ar": "إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ",
+      "cite": [
+        {"en": "Sahih al-Bukhari 7352", "ar": "صحيح البخاري 7352", "url": "https://sunnah.com/bukhari:7352", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 1716", "ar": "صحيح مسلم 1716", "url": "https://sunnah.com/muslim:1716", "source": "muslim-sahih"}
+      ],
+      "note": "The hadith is about a judge exercising qualified judgment (ijtihad). Do not stretch it to every conclusion anyone reaches.",
+      "checked": "lookup.py, bukhari:7352 and muslim:1716"
+    },
+    {
+      "id": "043-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The historian Jonathan Brown argues that early Sunni hadith critics did examine the content of reports, not only their chains, while usually expressing their objections as criticisms of the chain.",
+      "cite": [{"en": "Jonathan A. C. Brown, \"How We Know Early Hadith Critics Did Matn Criticism and Why It's So Hard to Find\", Islamic Law and Society 15 (2008), pp. 143–184", "ar": "جوناثان براون، «How We Know Early Hadith Critics Did Matn Criticism and Why It's So Hard to Find»، مجلة Islamic Law and Society، المجلد 15 (2008)، ص 143–184", "url": "https://dergipark.org.tr/en/pub/usul/article/309997"}],
+      "note": "Brown writes against a common Western view that the early critics looked only at chains. The page linked is a Turkish translation with the English abstract.",
+      "checked": "https://dergipark.org.tr/en/pub/usul/article/309997"
+    }
+  ],
+  "objections": [
+    {
+      "id": "043-o1",
+      "objection": "This is critical thinking with a fence around it. A Muslim may question who reported a saying, but not whether the Qur'an is true, which is the claim that matters.",
+      "answer": "Nothing in the five steps exempts claims about Islam; they are offered for exactly those. The Qur'an itself asks for proof and forbids following what one does not know. It is fair to add that hadith criticism and debate manuals do not by themselves show that revelation is true: that has to be argued on its own evidence, and a believer who is persuaded will then give the Qur'an an authority he does not give a news report. The honest test is whether the reasons for that first step stand up when examined.",
+      "evidence": ["043-e1", "043-e2", "043-e8", "043-e10"]
+    },
+    {
+      "id": "043-o2",
+      "objection": "Checking chains of names is not critical thinking. Chains can be invented, and a report can have a fine chain and still be wrong.",
+      "answer": "Muslim critics knew both dangers: a chain was not enough by itself, since a sound report also had to be free of contradiction with stronger reports and of hidden defects, and fabrication was a grade of its own. Brown argues the early critics weighed content as well. How far chains take us back is still debated among modern historians: comparing versions can trace some reports to an early transmitter, but it cannot verify every report or prove that the event happened.",
+      "evidence": ["043-e6", "043-e9", "043-e12"],
+      "cite": [{"en": "\"Isnad-cum-matn analysis\", Wikipedia, on the limits of dating reports", "ar": "مقالة «Isnad-cum-matn analysis» في ويكيبيديا، في حدود تأريخ الروايات", "url": "https://en.wikipedia.org/wiki/Isnad-cum-matn_analysis"}]
+    },
+    {
+      "id": "043-o3",
+      "objection": "\"Bring your proof\" is a challenge thrown at opponents. It does not ask Muslims to check what they themselves repeat.",
+      "answer": "That verse does answer other people's claim. But the duty is not one-sided: 17:36 addresses what the hearer himself takes up, and 49:6 tells believers to investigate before acting on a report.",
+      "evidence": ["043-e1", "043-e2", "043-e3"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "043-q1", "text": "Not every question can be settled with certainty; some claims are only probable or possible, and saying \"I'm not sure\" is part of thinking well, not a failure.", "must_keep": true},
+    {"id": "043-q2", "text": "Testing claims can lead you to question or set some aside. The aim is better reasons for each judgment, not a guarantee that every claim made in Islam's name survives.", "must_keep": true},
+    {"id": "043-q3", "text": "The classical methods for reports and debate are tools for particular tasks; they do not by themselves prove the truth of the faith.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 101, "why": "how a report is judged sound"},
+    {"article": 49, "why": "these steps applied to checking a claim about an Islamic text"}
+  ],
+  "further_reading": []
+}

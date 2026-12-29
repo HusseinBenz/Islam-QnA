@@ -1,0 +1,153 @@
+{
+  "id": 36,
+  "question": "What does the Qur'an's image of well-made armour teach about facing doubts?",
+  "question_ar": "ماذا تعلّمنا صورة «السابغات» في القرآن عن مواجهة الشبهات؟",
+  "opposing_view": {
+    "claim": "A verse about a prophet's metalwork has nothing to say about doubt, and speaking of faith as armour suggests shutting questions out rather than thinking them through.",
+    "fair_concern": "Nobody should be taught to treat every question as an attack, or to read into a text whatever they wish it said.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "036-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God gave David bounty, made iron soft for him, and told him to make full coats of mail, measure the links and do righteousness.",
+      "quote": "And We certainly gave David favour from Us: 'O mountains, repeat [God's praises] with him, and the birds.' And We made iron soft for him, [saying]: 'Make full coats of mail (sābighāt) and measure the links precisely, and do righteousness.'",
+      "quote_ar": "وَلَقَدْ آتَيْنَا دَاوُودَ مِنَّا فَضْلًا ۖ يَا جِبَالُ أَوِّبِي مَعَهُ وَالطَّيْرَ ۖ وَأَلَنَّا لَهُ الْحَدِيدَ ۝ أَنِ اعْمَلْ سَابِغَاتٍ وَقَدِّرْ فِي السَّرْدِ ۖ وَاعْمَلُوا صَالِحًا",
+      "cite": [{"en": "Quran 34:10–11", "ar": "سبأ: 10–11"}],
+      "checked": "lookup.py, quran 34:10-11"
+    },
+    {
+      "id": "036-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The craft had a purpose, to protect people in conflict, and the fitting response to it is gratitude.",
+      "quote": "And We taught him the making of coats of armour for you, to protect you from your own violence. So will you be grateful?",
+      "quote_ar": "وَعَلَّمْنَاهُ صَنْعَةَ لَبُوسٍ لَّكُمْ لِتُحْصِنَكُم مِّن بَأْسِكُمْ ۖ فَهَلْ أَنتُمْ شَاكِرُونَ",
+      "cite": [{"en": "Quran 21:80", "ar": "الأنبياء: 80"}],
+      "note": "Saheeh International renders 'from your [enemy in] battle'.",
+      "checked": "lookup.py, quran 21:80"
+    },
+    {
+      "id": "036-e3",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "Sābigh means ample, covering fully; al-Tabari explains sābighāt as complete, full coats of mail.",
+      "quote_ar": "وهي التوامُّ الكوامل من الدروع",
+      "cite": [{"en": "al-Tabari, *Jami' al-Bayan*, on Quran 34:11", "ar": "الطبري، *جامع البيان*، تفسير سبأ: 11", "url": "", "source": "tabari-tafsir"}],
+      "checked": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/34:11"
+    },
+    {
+      "id": "036-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "On 'measure the links', the early exegete Mujahid explained that the rivets should be neither so thin that they work loose nor so thick that they split the rings.",
+      "quote_ar": "لا تدق المسمار فيقلق في الحلقة ، ولا تغلظه فيفصمها ، واجعله بقدر",
+      "cite": [
+        {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on Quran 34:10–11", "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير سبأ: 10–11", "url": "", "source": "ibn-kathir-tafsir"},
+        {"en": "al-Tabari, *Jami' al-Bayan*, on Quran 34:11", "ar": "الطبري، *جامع البيان*، تفسير سبأ: 11", "url": "", "source": "tabari-tafsir"},
+        {"en": "al-Qurtubi, *Al-Jami' li-Ahkam al-Qur'an*, on Quran 34:11", "ar": "القرطبي، *الجامع لأحكام القرآن*، تفسير سبأ: 11", "url": "", "source": "qurtubi-tafsir"}
+      ],
+      "note": "Al-Qurtubi gives the same explanation from Ibn Abbas. Al-Tabari records that the early exegetes differed on whether 'sard' means the rivets or the rings themselves.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/34:11; https://api.quran.com/api/v4/tafsirs/15/by_ayah/34:11; https://api.quran.com/api/v4/tafsirs/90/by_ayah/34:11"
+    },
+    {
+      "id": "036-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Qurtubi reports from Qatada that earlier armour was heavy plate, so David was told to measure in order to join lightness with protection, giving each its share.",
+      "quote_ar": "أي قدر ما تأخذ من هذين المعنيين بقسطه",
+      "cite": [{"en": "al-Qurtubi, *Al-Jami' li-Ahkam al-Qur'an*, on Quran 34:11", "ar": "القرطبي، *الجامع لأحكام القرآن*، تفسير سبأ: 11", "url": "", "source": "qurtubi-tafsir"}],
+      "note": "Not in the original answer. The same page reports from Ibn Zayd that rings made too small are weak and rings made too large let the wearer be struck. The wording about balance follows Qatada's report as al-Qurtubi expands it.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/34:11"
+    },
+    {
+      "id": "036-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Armour is made before the battle: the time to learn why you believe, how hadith were preserved and how scholars read texts is before an objection catches you off guard, and to hold each belief with the confidence its evidence deserves.",
+      "cite": [],
+      "note": "A reflection drawn from the image, not tafsir of the verse. Knowledge that is too thin yields to every clever slogan; knowledge that is too rigid cannot tell a certain teaching from an open question."
+    },
+    {
+      "id": "036-e7",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Armour is made of many links: no single argument carries the whole weight; reason, the Qur'an's own case, the life of the Prophet, the experience of worship and people one can ask honestly work together.",
+      "cite": [],
+      "note": "A reflection drawn from the image."
+    },
+    {
+      "id": "036-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet often prayed for his heart to be kept firm, so steadiness of faith is not achieved once and then kept without effort.",
+      "quote": "O Turner of hearts, keep my heart firm upon Your religion",
+      "quote_ar": "يا مقلّب القلوب ثبّت قلبي على دينك",
+      "cite": [{"en": "Jami' al-Tirmidhi 2140", "ar": "جامع الترمذي 2140", "url": "https://sunnah.com/tirmidhi:2140", "source": "tirmidhi-jami"}],
+      "note": "Al-Tirmidhi graded it hasan; al-Albani and Ahmad Shakir sahih; Zubair Ali Zai weak.",
+      "checked": "lookup.py, tirmidhi:2140"
+    },
+    {
+      "id": "036-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an records its opponents' objections and answers them: it meets questions instead of avoiding them.",
+      "quote": "And they do not bring you any argument except that We bring you the truth and the best explanation.",
+      "quote_ar": "وَلَا يَأْتُونَكَ بِمَثَلٍ إِلَّا جِئْنَاكَ بِالْحَقِّ وَأَحْسَنَ تَفْسِيرًا",
+      "cite": [{"en": "Quran 25:33", "ar": "الفرقان: 33"}],
+      "checked": "lookup.py, quran 25:33"
+    },
+    {
+      "id": "036-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Asked why the Qur'an was not sent down all at once, the answer was that it came in stages to strengthen the Prophet's heart: firmness is built gradually.",
+      "quote": "Thus [it is] that We may strengthen thereby your heart. And We have spaced it distinctly.",
+      "quote_ar": "كَذَٰلِكَ لِنُثَبِّتَ بِهِ فُؤَادَكَ ۖ وَرَتَّلْنَاهُ تَرْتِيلًا",
+      "cite": [{"en": "Quran 25:32", "ar": "الفرقان: 32"}],
+      "note": "Not in the original answer. The verse speaks of the Prophet and of the revelation; applying it to how a believer learns is a reflection.",
+      "checked": "lookup.py, quran 25:32"
+    },
+    {
+      "id": "036-e11",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Many Muslim writers have used the picture of armour for the habits that protect faith when a difficult question arrives.",
+      "cite": [],
+      "note": "The original names no writer and gives no source. Leave it out or present the image as this answer's own reflection."
+    }
+  ],
+  "objections": [
+    {
+      "id": "036-o1",
+      "objection": "You are reading a modern worry about doubt into a verse that is about ironwork.",
+      "answer": "The verses are about David's craft, and the commentators explain them as such. The link to facing doubts is offered openly as a lesson drawn from the image, not as the meaning of the verse. The duty to meet objections with answers does not rest on the image: the Qur'an does that itself.",
+      "evidence": ["036-e1", "036-e4", "036-e9"],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "036-o2",
+      "objection": "Armour is for keeping things out. The image teaches believers to block questions rather than weigh them.",
+      "answer": "The reflection points the other way: learn why you believe, tell what is certain from what is open, and have people you can ask honestly. A mail coat also has to balance protection with freedom to move, and the Qur'an records its opponents' arguments and replies to them.",
+      "evidence": ["036-e5", "036-e6", "036-e7", "036-e9"],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "036-q1", "text": "The lesson about doubts is a reflection drawn from the image, not a claim about what the verse is 'really' about.", "must_keep": true},
+    {"id": "036-q2", "text": "Preparation does not replace character, prayer and sincerity, and it does not make faith secure once and for all.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 42, "why": "habits of an informed faith"},
+    {"article": 43, "why": "critical thinking in practice"},
+    {"article": 56, "why": "the map of questions on this site"},
+    {"article": 125, "why": "the guide to sources"}
+  ],
+  "further_reading": []
+}

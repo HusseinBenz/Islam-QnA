@@ -1,0 +1,9 @@
+{
+  "id": 127,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, response paragraph 2", "problem": "'That argument can support a slip' opens a new paragraph straight after Sinai's reply, so a reader can take it to mean Sinai's argument rather than the one from embarrassment.", "fix": "Write 'The argument from embarrassment can support a slip'.", "small": true},
+    {"part": "more, 127-o2", "problem": "The critic's claim drops 'Bukhari himself says', which is part of its force. The reply does concede that the prostration is authentic.", "fix": "Open the claim with 'Bukhari himself records that the pagans prostrated with Muhammad'.", "small": true}
+  ]
+}

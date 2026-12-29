@@ -1,0 +1,559 @@
+{
+  "id": 26,
+  "question": "What does jihad really mean, and what about the \"sword verse\"?",
+  "question_ar": "ما معنى الجهاد حقًّا؟ وماذا عن «آية السيف»؟",
+  "opposing_view": {
+    "claim": "Jihad in the sources means above all armed struggle to make Islam dominant over non-Muslims, and Quran 9:5 orders that pagans be fought until they accept Islam; talk of an inner or purely defensive jihad is a modern softening.",
+    "fair_concern": "Nobody should be killed or coerced for their religion, and texts that armed groups quote today need an honest account, not a slogan.",
+    "cite": [
+      {
+        "en": "Quran 9:5",
+        "ar": "التوبة: 5"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "026-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In Mecca, before fighting was permitted, the Qur'an already ordered a great jihad whose instrument was the Qur'an itself, so the word covers struggle by argument.",
+      "quote": "So do not obey the disbelievers, and strive against them with it [i.e., the Qur’ān] a great striving.",
+      "quote_ar": "وجاهدهم به جهادا كبيرا",
+      "cite": [
+        {
+          "en": "Quran 25:52",
+          "ar": "الفرقان: 52"
+        }
+      ],
+      "note": "The striving here is directed at unbelievers, as critics say; its means is the Qur'an, not arms.",
+      "checked": "lookup.py, quran 25:52"
+    },
+    {
+      "id": "026-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet called struggle against one's own self jihad, and called a just word before an oppressive ruler the best jihad.",
+      "quote": "The Mujahid is one who strives against his own soul.",
+      "quote_ar": "المجاهد من جاهد نفسه",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 1621",
+          "ar": "جامع الترمذي 1621",
+          "url": "https://sunnah.com/tirmidhi:1621",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sunan Abi Dawud 4344",
+          "ar": "سنن أبي داود 4344",
+          "url": "https://sunnah.com/abudawud:4344",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Tirmidhi grades 1621 hasan sahih; it does not contain the words 'in obedience to God' that the original English adds. Abu Dawud 4344, in the original's wording: \"The best jihad is a word of truth in front of a tyrannical ruler\" («أفضل الجهاد كلمة عدل عند سلطان جائر»); the Arabic says a word of justice. Al-Albani grades it sahih.",
+      "checked": "lookup.py, tirmidhi:1621 and abudawud:4344"
+    },
+    {
+      "id": "026-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet sent a man who asked to join a campaign back to serve his parents, and ranked prayer on time and kindness to parents above jihad.",
+      "quote": "Then strive in serving them",
+      "quote_ar": "ففيهما فجاهد",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3004",
+          "ar": "صحيح البخاري 3004",
+          "url": "https://sunnah.com/bukhari:3004",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 527",
+          "ar": "صحيح البخاري 527",
+          "url": "https://sunnah.com/bukhari:527",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Rankings of deeds differ between reports: Bukhari 26 puts jihad second only to faith, and Bukhari 2785 says the man asking found no deed equal to it. Do not say jihad ranks low. For women the Prophet named an accepted hajj as the best jihad (Bukhari 1520).",
+      "checked": "lookup.py, bukhari:3004, bukhari:527, bukhari:26, bukhari:2785, bukhari:1520"
+    },
+    {
+      "id": "026-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim counts thirteen levels of jihad: against one's own soul, against Satan, against unbelievers and hypocrites by heart, tongue, wealth and life, and against oppression, innovation and wrongdoing.",
+      "cite": [
+        {
+          "en": "Ibn al-Qayyim, Zad al-Ma'ad, 3/9–11",
+          "ar": "ابن القيم، زاد المعاد، 3/9–11",
+          "source": "ibn-qayyim-zad"
+        }
+      ],
+      "note": "The original's list leaves out the level against unbelievers and hypocrites; include it. Armed struggle is one means within that level. Volume and page as given in the page checked, which reproduces the passage.",
+      "checked": "https://islamqa.info/ar/answers/20214 (quotes Zad al-Ma'ad 3/9–11)"
+    },
+    {
+      "id": "026-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Permission to fight came to people who were being fought and had been expelled; the command is to fight those who fight, without transgressing, and to accept peace when the enemy leans to it.",
+      "quote": "Fight in the way of Allah those who fight you, but do not transgress. Indeed, Allah does not love transgressors.",
+      "quote_ar": "وقاتلوا في سبيل الله الذين يقاتلونكم ولا تعتدوا إن الله لا يحب المعتدين",
+      "cite": [
+        {
+          "en": "Quran 2:190",
+          "ar": "البقرة: 190"
+        },
+        {
+          "en": "Quran 22:39-40",
+          "ar": "الحج: 39-40"
+        },
+        {
+          "en": "Quran 8:61",
+          "ar": "الأنفال: 61"
+        }
+      ],
+      "note": "22:39, in the original's wording: \"Permission is given to those who are fought against, because they have been wronged.\" («أذن للذين يقاتلون بأنهم ظلموا»). 22:40 speaks of those evicted from their homes and of protecting monasteries, churches, synagogues and mosques. 8:61: \"If they incline to peace, then incline to it also.\" («وإن جنحوا للسلم فاجنح لها»). Thirteen years in Mecca without permission to fight is the original's account.",
+      "checked": "lookup.py, quran 2:190, 22:39-40, 8:61"
+    },
+    {
+      "id": "026-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The passage around 9:5 is about polytheists who had treaties: it exempts those who kept them and names the offence of those to be fought, who broke their oaths and attacked first.",
+      "quote": "Would you not fight against a people who broke their oaths and determined to expel the Messenger, and they had begun [the attack upon] you the first time?",
+      "cite": [
+        {
+          "en": "Quran 9:1-5",
+          "ar": "التوبة: 1-5"
+        },
+        {
+          "en": "Quran 9:13",
+          "ar": "التوبة: 13"
+        }
+      ],
+      "note": "9:4 excepts polytheists who had not failed in their treaty or aided an enemy: their treaty runs to its term. 9:7 says the same of those treated with at the Sacred Mosque. 9:2 gives four months. 9:5 releases those who repent, pray and give zakah, that is, accept Islam (9:11 calls them brothers in religion).",
+      "checked": "lookup.py, quran 9:1-15"
+    },
+    {
+      "id": "026-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse after 9:5 orders asylum for a polytheist who asks, a chance to hear the Qur'an, and safe delivery home, without making belief a condition of that safety.",
+      "quote": "If any one of the polytheists seeks your protection, grant it to him so that he may hear the word of Allah, then escort him to his place of safety.",
+      "quote_ar": "وإن أحد من المشركين استجارك فأجره حتى يسمع كلام الله ثم أبلغه مأمنه",
+      "cite": [
+        {
+          "en": "Quran 9:6",
+          "ar": "التوبة: 6"
+        }
+      ],
+      "checked": "lookup.py, quran 9:6"
+    },
+    {
+      "id": "026-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical exegesis records disagreement about 9:5: al-Dahhak called it the sword verse and said it cancelled every treaty with the polytheists, he and al-Suddi are also reported to hold it abrogated by 47:4, and Qatada held the reverse.",
+      "cite": [
+        {
+          "en": "Ibn Kathir, Tafsir, on 9:5",
+          "ar": "ابن كثير، تفسير القرآن العظيم، التوبة: 5",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/9:5",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir also reports from Ali and Ibn Abbas readings in which no open-ended covenant remained for polytheists who would not accept Islam, and notes that 2:191 restricts the verse's general wording near the Sacred Mosque. So the context reading is defensible from the passage but was not the only classical one.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/9:5"
+    },
+    {
+      "id": "026-e9",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Classical jurists treated jihad as a collective duty directed by the ruler, which included offensive campaigns to extend Muslim political rule or to deter enemies, with truces allowed but not a permanent peace.",
+      "cite": [
+        {
+          "en": "Wikipedia, \"Jihad\" (classical doctrine)",
+          "ar": "ويكيبيديا الإنجليزية، مادة Jihad (المذهب الفقهي الكلاسيكي)",
+          "url": "https://en.wikipedia.org/wiki/Jihad"
+        }
+      ],
+      "note": "A tertiary source, used here for an admission, not as a pillar. The same page reports truces of up to ten years at a time. The extension sought was of political rule; forced conversion is a different question (see answer 25).",
+      "checked": "https://en.wikipedia.org/wiki/Jihad"
+    },
+    {
+      "id": "026-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Toward non-Muslims who do not fight Muslims over religion or drive them from their homes, the Qur'an allows kindness and justice.",
+      "quote": "Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them.",
+      "cite": [
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        }
+      ],
+      "checked": "lookup.py, quran 60:8"
+    },
+    {
+      "id": "026-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet forbade killing women and children, treachery and mutilation in war, and the Qur'an likens one unjust killing to killing all humanity.",
+      "quote": "forbade the killing of women and children",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3015",
+          "ar": "صحيح البخاري 3015",
+          "url": "https://sunnah.com/bukhari:3015",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2613",
+          "ar": "سنن أبي داود 2613",
+          "url": "https://sunnah.com/abudawud:2613",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Quran 5:32",
+          "ar": "المائدة: 32"
+        }
+      ],
+      "note": "The quoted words are from Bukhari 3015. Abu Dawud 2613 (sahih): do not be treacherous, do not mutilate, do not kill a child; it also says to fight whoever disbelieves in God. 5:32 is worded as a decree to the Children of Israel and excepts retaliation and corruption in the land.",
+      "checked": "lookup.py, bukhari:3015, abudawud:2613, quran 5:32"
+    },
+    {
+      "id": "026-e12",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Malik records instructions attributed to Abu Bakr: do not kill women, children or the old, do not cut fruit trees, ruin inhabited places, slaughter animals except for food or burn bees, and leave those devoted to worship.",
+      "quote_ar": "لا تقتلن امرأة ولا صبيا ولا كبيرا هرما ولا تقطعن شجرا مثمرا",
+      "cite": [
+        {
+          "en": "Malik, al-Muwatta' 968",
+          "ar": "موطأ مالك 968",
+          "url": "https://sunnah.com/malik:968"
+        }
+      ],
+      "note": "The chain is broken (Yahya ibn Sa'id did not meet Abu Bakr); al-Hilali grades it weak. The text says bees (نحل), where the original answer says palm trees. The same report also orders striking with the sword a group with shaved crowns, which the original leaves out. Use as illustration only.",
+      "checked": "lookup.py, malik:968"
+    },
+    {
+      "id": "026-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Treaties bind Muslims: they must be kept to term with those who keep them, a feared betrayal allows only open notice, and killing a person under treaty bars the killer from Paradise.",
+      "quote": "If you [have reason to] fear from a people betrayal, throw [their treaty] back to them, [putting you] on equal terms. Indeed, Allāh does not like traitors.",
+      "cite": [
+        {
+          "en": "Quran 8:58",
+          "ar": "الأنفال: 58"
+        },
+        {
+          "en": "Quran 8:72",
+          "ar": "الأنفال: 72"
+        },
+        {
+          "en": "Quran 9:4",
+          "ar": "التوبة: 4"
+        },
+        {
+          "en": "Sahih al-Bukhari 3166",
+          "ar": "صحيح البخاري 3166",
+          "url": "https://sunnah.com/bukhari:3166",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "8:72 forbids aiding even fellow believers against a people with whom there is a treaty. 16:91 orders fulfilling covenants.",
+      "checked": "lookup.py, quran 8:58, 8:72, 9:4, 16:91, bukhari:3166"
+    },
+    {
+      "id": "026-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does not promise the believers unbroken victory: days of success alternate, they are told their defeat at Uhud came from themselves, and even the Messenger might be killed.",
+      "quote": "And these days [of varying conditions] We alternate among the people",
+      "cite": [
+        {
+          "en": "Quran 3:140",
+          "ar": "آل عمران: 140"
+        },
+        {
+          "en": "Quran 3:144",
+          "ar": "آل عمران: 144"
+        },
+        {
+          "en": "Quran 3:165",
+          "ar": "آل عمران: 165"
+        }
+      ],
+      "note": "The Qur'an also does attribute victory to God's help (3:13, 8:9, 8:17) and links the Uhud reverse to faltering and disobedience (3:152).",
+      "checked": "lookup.py, quran 3:140, 3:144, 3:152, 3:165, 3:13, 8:9, 8:17"
+    },
+    {
+      "id": "026-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an and an authentic hadith describe the Prophet's mission as one of mercy.",
+      "quote": "And We have not sent you, [O Muḥammad], except as a mercy to the worlds.",
+      "cite": [
+        {
+          "en": "Quran 21:107",
+          "ar": "الأنبياء: 107"
+        },
+        {
+          "en": "Sahih Muslim 2599",
+          "ar": "صحيح مسلم 2599",
+          "url": "https://sunnah.com/muslim:2599",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim 2599: asked to curse the polytheists, he said he was not sent to curse but as a mercy.",
+      "checked": "lookup.py, quran 21:107, muslim:2599"
+    },
+    {
+      "id": "026-e16",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Gallup polling reported by Esposito and Mogahed found that the great majority of Muslims surveyed condemned attacks on civilians, many of them giving religious reasons.",
+      "cite": [
+        {
+          "en": "John Esposito and Dalia Mogahed, Who Speaks for Islam?",
+          "ar": "جون إسبوزيتو وداليا مجاهد، من يتحدث باسم الإسلام؟",
+          "source": "esposito-who-speaks"
+        }
+      ],
+      "note": "Polling shows what Muslims believe, not what the texts mean. The original speaks of more than thirty-five countries."
+    }
+  ],
+  "objections": [
+    {
+      "id": "026-o1",
+      "objection": "Islamic war rests on a theology in which God and angels fight for Muslims, victory rewards piety against any odds and defeat is blamed on weak faith; revelations after Uhud explained the loss away, and jihadists still reason this way.",
+      "answer": "True in part: the Qur'an does credit victory to God, speaks of angels at Badr, and ties the reverse at Uhud to faltering and disobedience. But it also says days of success alternate, a similar wound had touched the enemy, and the Messenger himself could die. It rebukes and consoles; it does not guarantee victory, and providence does not settle when fighting is lawful. That question is answered by the rules on whom to fight. Armed groups can misuse the language of divine help.",
+      "evidence": [
+        "026-e14",
+        "026-e5"
+      ],
+      "cite": [
+        {
+          "en": "Quran 3:152",
+          "ar": "آل عمران: 152"
+        },
+        {
+          "en": "Quran 8:9",
+          "ar": "الأنفال: 9"
+        }
+      ],
+      "allegations": [
+        "026-a1"
+      ]
+    },
+    {
+      "id": "026-o2",
+      "objection": "Jihad is the unequalled good deed and the test of true belief, rewarded with Paradise for killing and being killed, and the order to strive against unbelievers and hypocrites is plainly military.",
+      "answer": "The merit of fighting in God's cause is real and very high: 9:111 speaks of killing and being killed, and Bukhari 2785 finds no deed equal to it. But other reports put prayer and parents above it, the Prophet told his followers not to wish to meet the enemy, and fighting for booty or fame does not count. 'Strive' is not always military: the same verb is used of arguing with the Qur'an, and the Prophet did not make war on the known hypocrite Abdullah ibn Ubayy, though 9:73 names hypocrites.",
+      "evidence": [
+        "026-e3",
+        "026-e1"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2966",
+          "ar": "صحيح البخاري 2966",
+          "url": "https://sunnah.com/bukhari:2966",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4905",
+          "ar": "صحيح البخاري 4905",
+          "url": "https://sunnah.com/bukhari:4905",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 9:111",
+          "ar": "التوبة: 111"
+        }
+      ],
+      "allegations": [
+        "026-a2"
+      ]
+    },
+    {
+      "id": "026-o3",
+      "objection": "Jihad is aimed at non-Muslims as such: to fight until God's word is uppermost and Islam prevails over every religion, raiding a people if no call to prayer is heard.",
+      "answer": "Bukhari 2810 does define fighting in God's cause as fighting so that God's word is uppermost, 48:28 speaks of Islam prevailing, and Anas reports that the Prophet held back at dawn only if he heard the call to prayer. Classical jurists taught offensive as well as defensive campaigns. The same tradition also told the commander at Khaybar to invite first, offered non-Muslims a way to keep their religion under jizya, and the Qur'an orders fighting those who fight and allows kindness to those who do not. Scholars differ on how these fit together.",
+      "evidence": [
+        "026-e9",
+        "026-e5",
+        "026-e10"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2810",
+          "ar": "صحيح البخاري 2810",
+          "url": "https://sunnah.com/bukhari:2810",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2942-2943",
+          "ar": "صحيح البخاري 2942-2943",
+          "url": "https://sunnah.com/bukhari:2942",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2612",
+          "ar": "سنن أبي داود 2612",
+          "url": "https://sunnah.com/abudawud:2612",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "allegations": [
+        "026-a3"
+      ]
+    },
+    {
+      "id": "026-o4",
+      "objection": "In the sources jihad is overwhelmingly war: by the critic's count nearly all the jihad reports in al-Bukhari concern fighting, and the 'greater' inner jihad is a marginal excuse.",
+      "answer": "In hadith chapters and law books headed 'jihad' the subject is mainly warfare, as one would expect of the chapter on the law of war; the critic's own counts were not checked here. The well-known saying about returning from the lesser to the greater jihad is weak. The wider sense does not depend on it: it rests on 25:52, on authentic reports about the self and speaking to a tyrant, and on Ibn al-Qayyim's levels.",
+      "evidence": [
+        "026-e1",
+        "026-e2",
+        "026-e4"
+      ],
+      "cite": [
+        {
+          "en": "Wikipedia, \"Jihad\" (on the 'greater jihad' report)",
+          "ar": "ويكيبيديا الإنجليزية، مادة Jihad (حديث الجهاد الأكبر)",
+          "url": "https://en.wikipedia.org/wiki/Jihad"
+        }
+      ],
+      "allegations": [
+        "026-a4"
+      ]
+    },
+    {
+      "id": "026-o5",
+      "objection": "Fighting is not voluntary: it is imposed even on the unwilling, and those who hold back or flee are threatened with punishment and Hell.",
+      "answer": "2:216 does say fighting is prescribed though disliked, 8:15-16 condemns fleeing the battle except to manoeuvre or regroup, and 48:17 warns those who turn away while excusing the blind, lame and sick. These are duties of a community at war, as armies also punish desertion. Jurists generally treat it as a collective duty, so not every person must go: 4:95 promises good to those who stay as well as those who go, and a man was sent home to his parents.",
+      "evidence": [
+        "026-e3",
+        "026-e9"
+      ],
+      "cite": [
+        {
+          "en": "Quran 2:216",
+          "ar": "البقرة: 216"
+        },
+        {
+          "en": "Quran 8:15-16",
+          "ar": "الأنفال: 15-16"
+        },
+        {
+          "en": "Quran 4:95",
+          "ar": "النساء: 95"
+        }
+      ],
+      "allegations": [
+        "026-a5"
+      ]
+    },
+    {
+      "id": "026-o6",
+      "objection": "9:5 gave Arabian pagans only conversion or death after four months, since repenting, praying and paying zakah simply means becoming Muslim.",
+      "answer": "He is right that the condition for release in 9:5 is accepting Islam, and some classical authorities read it as ending every covenant for Arabian polytheists. The passage itself still limits it: treaty-keepers are exempted to their term, the offence named is broken oaths and first attack, and an asylum seeker is to be escorted to safety even without converting. Whether it applies beyond that enemy was disputed, including by those who held it abrogated or abrogating.",
+      "evidence": [
+        "026-e6",
+        "026-e7",
+        "026-e8"
+      ],
+      "cite": [
+        {
+          "en": "Quran 9:11",
+          "ar": "التوبة: 11"
+        }
+      ],
+      "allegations": [
+        "026-a6"
+      ]
+    },
+    {
+      "id": "026-o7",
+      "objection": "Early tradition itself saw Muhammad's mission as war: Ibn Sa'd has a Jew predicting he would fight the Jews, and a saying that he was raised for jihad, not farming.",
+      "answer": "Ibn Sa'd's Tabaqat is a biographical collection that records reports of varying strength; these two are not in the major hadith collections used here, and their grading was not established, so they should carry little weight either way. The Prophet did fight. The Qur'an and an authentic report nonetheless sum up his mission as mercy.",
+      "evidence": [
+        "026-e15"
+      ],
+      "allegations": [
+        "026-a7"
+      ]
+    },
+    {
+      "id": "026-o8",
+      "objection": "Treaties with non-Muslims do not bind Muslims: 9:1 shows they can be thrown off when convenient.",
+      "answer": "9:1 does declare an end to treaties, but 9:4 and 9:7 keep those the other side honoured, 9:13 gives broken oaths as the cause, and 8:58 requires open notice, not surprise, even where betrayal is only feared. Classical law did limit truces in duration and let the ruler end them with notice, and al-Dahhak read 9:5 as cancelling all treaties.",
+      "evidence": [
+        "026-e13",
+        "026-e6",
+        "026-e8"
+      ],
+      "allegations": [
+        "026-a8"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "026-q1",
+      "text": "Fighting is a large and honoured part of jihad: in hadith chapters and law books the word mostly means armed struggle, and the Qur'an and hadith praise it very highly.",
+      "must_keep": true
+    },
+    {
+      "id": "026-q2",
+      "text": "The defensive reading is not the only one in Islamic scholarship: classical jurists also taught offensive campaigns, directed by the ruler, to extend Muslim rule.",
+      "must_keep": true
+    },
+    {
+      "id": "026-q3",
+      "text": "Early authorities differed on 9:5, some reading it as cancelling every treaty with the polytheists; its condition for release is accepting Islam.",
+      "must_keep": true
+    },
+    {
+      "id": "026-q4",
+      "text": "The popular saying about the 'lesser' and 'greater' jihad is weak and should not be used to prove the inner meaning.",
+      "must_keep": false
+    },
+    {
+      "id": "026-q5",
+      "text": "Abu Bakr's instructions come through a broken chain; the Prophet's ban on killing women and children is the firmer proof.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 25,
+      "why": "whether Islam was spread by force, the jizya and freedom of religion"
+    },
+    {
+      "article": 20,
+      "why": "how the Prophet treated enemies"
+    },
+    {
+      "article": 134,
+      "why": "Why did the early Muslims raid Meccan caravans?"
+    },
+    {
+      "article": 136,
+      "why": "Does Islam command war until the whole world submits?"
+    },
+    {
+      "article": 155,
+      "why": "Did later verses of war cancel the verses of peace?"
+    },
+    {
+      "article": 156,
+      "why": "Is most of the Qur'an about unbelievers and jihad?"
+    }
+  ],
+  "further_reading": []
+}

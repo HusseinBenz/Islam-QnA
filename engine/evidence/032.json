@@ -1,0 +1,241 @@
+{
+  "id": 32,
+  "question": "Why does a daughter inherit half of a son's share?",
+  "question_ar": "لماذا ترث البنت نصف نصيب الابن؟",
+  "opposing_view": {
+    "claim": "The Qur'an gives a son twice what it gives his sister from the same parents, which fixes a daughter at half a son's worth by divine law that no family may change.",
+    "fair_concern": "A daughter who is as much her parents' child, and often cares for them as much or more, should not be left poorer or made to feel she counts for less.",
+    "cite": [
+      {"en": "Quran 4:11", "ar": "النساء: 11"},
+      {"en": "Robert Spencer, *The Truth about Muhammad*, p. 173", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 173", "source": "spencer-truth"},
+      {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 61", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 61 (الترجمة الإنجليزية)", "source": "mahmoud-dialogue"}
+    ],
+    "allegations": ["032-a1"]
+  },
+  "items": [
+    {
+      "id": "032-e1",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In the Arabia the Qur'an addressed, estates commonly went to males only, and a dead man's relatives could claim his widow; the Qur'an stopped both.",
+      "cite": [
+        {"en": "Ibn Kathir, Tafsir, on 4:11", "ar": "تفسير ابن كثير، النساء: 11", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/4:11", "source": "ibn-kathir-tafsir"},
+        {"en": "Quran 4:19", "ar": "النساء: 19"},
+        {"en": "Sahih al-Bukhari 4579", "ar": "صحيح البخاري 4579", "url": "https://sunnah.com/bukhari:4579", "source": "bukhari-sahih"},
+        {"en": "Sunan Abi Dawud 2891", "ar": "سنن أبي داود 2891", "url": "https://sunnah.com/abudawud:2891", "source": "abu-dawud-sunan"}
+      ],
+      "note": "Ibn Kathir: أهل الجاهلية كانوا يجعلون جميع الميراث للذكور دون الإناث. Abu Dawud 2891 tells of a widow whose two daughters had been stripped of everything by their uncle; the verse came down and the Prophet ordered him to give them two thirds and their mother an eighth, keeping the rest. Its grading is disputed (hasan by al-Albani, weak by Zubair Ali Zai; Ibn Kathir notes it is known only through one narrator). The original's 'did not inherit at all' is too sweeping as a statement about every woman; say it was the custom.",
+      "checked": "lookup.py, quran 4:19, bukhari:4579 and abudawud:2891; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/4:11"
+    },
+    {
+      "id": "032-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an makes women, as well as men, heirs with an obligatory share, however small the estate.",
+      "quote": "For men is a share of what parents and close relatives leave, and for women is a share of what parents and close relatives leave, be it little or much, an obligatory share.",
+      "quote_ar": "للرجال نصيب مما ترك الوالدان والأقربون وللنساء نصيب مما ترك الوالدان والأقربون مما قل منه أو كثر نصيبا مفروضا",
+      "cite": [{"en": "Quran 4:7", "ar": "النساء: 7"}],
+      "note": "The original says this 'changed the law of the world's inheritance'; that is rhetoric and should not be repeated. It changed the law for those who followed it."
+    },
+    {
+      "id": "032-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "When sons and daughters inherit together, a son receives the share of two daughters.",
+      "quote": "Allah instructs you concerning your children: for the male, the equivalent of the share of two females",
+      "quote_ar": "يوصيكم الله في أولادكم للذكر مثل حظ الأنثيين",
+      "cite": [{"en": "Quran 4:11", "ar": "النساء: 11"}],
+      "note": "This is the critic's verse and it says what he says. 4:13-14 call these shares limits set by God, so Muslims do not treat them as open to revision."
+    },
+    {
+      "id": "032-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The two-to-one ratio also applies to full or paternal brothers and sisters, to husband compared with wife, and to father and mother when they alone inherit.",
+      "cite": [
+        {"en": "Quran 4:176", "ar": "النساء: 176"},
+        {"en": "Quran 4:12", "ar": "النساء: 12"},
+        {"en": "Quran 4:11", "ar": "النساء: 11"}
+      ],
+      "note": "4:12: a husband takes half or a quarter where a wife takes a quarter or an eighth. 4:11: with no child and the parents alone inheriting, the mother takes a third, leaving the rest to the father. So 'half' is not only a rule about daughters; it covers some of the commonest pairs.",
+      "checked": "lookup.py, quran 4:11, 4:12 and 4:176"
+    },
+    {
+      "id": "032-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The bridal gift is paid by the husband and belongs to the wife.",
+      "cite": [{"en": "Quran 4:4", "ar": "النساء: 4"}],
+      "note": "The husband may accept part of it only if she gives it up willingly. A daughter receives a mahr when she marries; a son pays one. Its size is not fixed and may be small."
+    },
+    {
+      "id": "032-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A husband must house, feed and clothe his wife and children according to his means, and a wife may take what is sufficient if he withholds it.",
+      "cite": [
+        {"en": "Quran 4:34", "ar": "النساء: 34"},
+        {"en": "Quran 2:233", "ar": "البقرة: 233"},
+        {"en": "Quran 65:7", "ar": "الطلاق: 7"},
+        {"en": "Sahih al-Bukhari 5364", "ar": "صحيح البخاري 5364", "url": "https://sunnah.com/bukhari:5364", "source": "bukhari-sahih"}
+      ],
+      "note": "Bukhari 5364: the Prophet told Hind, whose husband was stingy, to take what sufficed her and her children in a reasonable way, without his knowledge. The duty holds even if the wife is wealthy; she is not required to spend her own property on the household. 4:34 also sets men 'in charge of' women, linked to this spending; see the answer on that verse.",
+      "checked": "lookup.py, quran 4:34, 2:233, 65:7 and bukhari:5364"
+    },
+    {
+      "id": "032-e7",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "A son may also be obliged to support needy parents and unmarried sisters.",
+      "cite": [],
+      "note": "The original gives no source. Which relatives must be supported, and on what conditions, differs between the schools. Do not rest the case on it."
+    },
+    {
+      "id": "032-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "What a woman inherits or earns is her own property; no husband or brother has a claim on it.",
+      "quote": "Men shall have a share of what they have earned, and women shall have a share of what they have earned.",
+      "quote_ar": "للرجال نصيب مما اكتسبوا وللنساء نصيب مما اكتسبن",
+      "cite": [
+        {"en": "Quran 4:32", "ar": "النساء: 32"},
+        {"en": "Jamal Badawi, *Gender Equity in Islam*", "ar": "جمال بدوي، «العدل بين الجنسين في الإسلام»", "source": "badawi-gender"}
+      ],
+      "note": "The verse opens by telling people not to covet what God has given some above others: it affirms ownership and also accepts a difference."
+    },
+    {
+      "id": "032-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir explains the male's double share by the man's burden of maintenance, expenses and earning.",
+      "quote_ar": "وذلك لاحتياج الرجل إلى مؤنة النفقة والكلفة ومعاناة التجارة والتكسب وتجشم المشقة ، فناسب أن يعطى ضعفي ما تأخذه الأنثى",
+      "cite": [{"en": "Ibn Kathir, Tafsir, on 4:11", "ar": "تفسير ابن كثير، النساء: 11", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/4:11", "source": "ibn-kathir-tafsir"}],
+      "note": "Rendering: because the man needs to meet maintenance and costs and to bear the labour of trade and earning, so it was fitting that he be given twice what the female takes. The verse itself states no reason; it ends by saying God is knowing and wise. This is the commentators' explanation.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/4:11"
+    },
+    {
+      "id": "032-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In some cases male and female receive the same: mother and father each take a sixth when there are children, and half-brothers and half-sisters through the mother share equally.",
+      "cite": [
+        {"en": "Quran 4:11", "ar": "النساء: 11"},
+        {"en": "Quran 4:12", "ar": "النساء: 12"}
+      ],
+      "note": "With only a daughter, the father takes what is left over on top of his sixth. Maternal half-siblings inherit when the deceased leaves neither parents upward nor children who inherit."
+    },
+    {
+      "id": "032-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A woman can take more than a man, or inherit while a man gets nothing: a lone daughter takes half; and with a daughter, a full sister and a paternal half-brother, the sister takes the remaining half and the half-brother receives nothing on the majority view.",
+      "cite": [
+        {"en": "Quran 4:11", "ar": "النساء: 11"},
+        {"en": "Sahih al-Bukhari 6736", "ar": "صحيح البخاري 6736", "url": "https://sunnah.com/bukhari:6736", "source": "bukhari-sahih"}
+      ],
+      "note": "Bukhari 6736 shows the Prophet giving what remained to a sister after a daughter and a son's daughter. The sister beats the half-brother through closer kinship (both parents), so this shows that sex does not decide every case, not that women are preferred. These compare heirs in different positions, not a brother and sister of equal standing.",
+      "checked": "lookup.py, quran 4:11 and bukhari:6736"
+    },
+    {
+      "id": "032-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Shares turn on closeness to the deceased, generation and the set of surviving heirs as well as on sex, so one two-to-one rule cannot by itself be a general valuation of women at half.",
+      "cite": [],
+      "note": "Say that sex is often not the deciding factor, never that it does not matter."
+    },
+    {
+      "id": "032-e13",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A share has to be read with what must come out of it: a brother who inherits 20,000 must pay a mahr and support a household, while a sister who inherits 10,000 keeps all of it and receives a mahr, and so may end up holding more.",
+      "cite": [],
+      "note": "An illustration, not a guarantee. Outcomes depend on the size of the mahr, on whether the duties are honoured, on whether either marries and on what each earns."
+    },
+    {
+      "id": "032-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Gifts made in a parent's lifetime are a separate matter from inheritance: the Prophet told a father to be just among his children, and Ibn Qudama reports that Abu Hanifa, Malik and al-Shafi'i held a daughter should be given the same as a son, while the Hanbalis followed the inheritance ratio.",
+      "quote": "Be afraid of Allah, and be just to your children.",
+      "quote_ar": "فَاتَّقُوا اللَّهَ، وَاعْدِلُوا بَيْنَ أَوْلاَدِكُمْ",
+      "cite": [
+        {"en": "Sahih al-Bukhari 2587", "ar": "صحيح البخاري 2587", "url": "https://sunnah.com/bukhari:2587", "source": "bukhari-sahih"},
+        {"en": "Ibn Qudama, al-Mughni 5/387-389, as quoted in islamqa.info fatwa 178463", "ar": "ابن قدامة، المغني 5/387-389، كما نقله موقع الإسلام سؤال وجواب، الفتوى 178463", "url": "https://islamqa.info/ar/answers/178463"}
+      ],
+      "note": "The majority: تعطى الأنثى مثل ما يعطى الذكر. Ibn Qudama himself holds fairness in gifts obligatory and prefers the inheritance ratio. Jurists also differ over whether equality is a duty or a recommendation. So a parent cannot simply use gifts to tilt the estate toward one child.",
+      "checked": "lookup.py, bukhari:2587; https://islamqa.info/ar/answers/178463"
+    },
+    {
+      "id": "032-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A person may bequeath up to a third of the estate, but not to an heir, so a will cannot be used to top up a daughter's share.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 2742", "ar": "صحيح البخاري 2742", "url": "https://sunnah.com/bukhari:2742", "source": "bukhari-sahih"},
+        {"en": "Sunan Abi Dawud 2870", "ar": "سنن أبي داود 2870", "url": "https://sunnah.com/abudawud:2870", "source": "abu-dawud-sunan"}
+      ],
+      "note": "Abu Dawud 2870 is graded hasan sahih by al-Albani. A bequest can help relatives who are not heirs.",
+      "checked": "lookup.py, bukhari:2742 and abudawud:2870"
+    },
+    {
+      "id": "032-e16",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Under English common law before the reforms of 1870 and 1882, a married woman's property generally passed to her husband.",
+      "cite": [{"en": "Wikipedia, 'Married Women's Property Act 1882'", "ar": "ويكيبيديا الإنجليزية، مادة Married Women's Property Act 1882", "url": "https://en.wikipedia.org/wiki/Married_Women%27s_Property_Act_1882"}],
+      "note": "Historical contrast only, not current law. It concerns married women: unmarried women could own property, and property could be settled for a wife's separate use. It shows that separate property for wives was not obvious; it does not by itself justify the unequal share.",
+      "checked": "https://en.wikipedia.org/wiki/Married_Women%27s_Property_Act_1882"
+    }
+  ],
+  "objections": [
+    {
+      "id": "032-o1",
+      "objection": "The exceptions are side cases. In the ordinary family it is son against daughter, brother against sister, husband against wife, and there the female gets half.",
+      "answer": "For those pairs this is right and should be said plainly (4:11, 4:12, 4:176). What does not follow is that a woman is counted as half a man: parents beside children each get a sixth, maternal half-siblings share equally, and in some combinations a woman takes more. The ratio sits where the man of the pair carries the bridal gift and maintenance.",
+      "evidence": ["032-e4", "032-e10", "032-e11", "032-e6"]
+    },
+    {
+      "id": "032-o2",
+      "objection": "The reason assumes a man who supports everyone. Many women today earn, pay the bills or look after ageing parents, and many brothers support no one, yet they keep the double share.",
+      "answer": "The law puts the duty on the man whether or not the woman has money, and a man who neglects it is in breach; a wife can claim maintenance. But the share is fixed by relationship, not adjusted to what a particular brother or sister actually does or needs, and support a sister can claim from a brother is narrower and disputed. It is a fair question, to be asked of the whole system of duties and shares.",
+      "evidence": ["032-e6", "032-e8", "032-e5", "032-e13"]
+    },
+    {
+      "id": "032-o3",
+      "objection": "If the aim were fairness, parents could be left to give a capable or needy daughter more. The law forbids it.",
+      "answer": "A will cannot add to an heir's share, and the shares are called God's limits. Lifetime gifts are separate, and there most of the early school founders held a daughter should receive the same as her brother, though the Hanbalis followed two to one. Parents therefore can give equally while alive, but are told to be just among their children, so gifts are not a free way round the shares.",
+      "evidence": ["032-e15", "032-e14", "032-e3"]
+    },
+    {
+      "id": "032-o4",
+      "objection": "The list of exceptions cuts both ways: there are male heirs where the matching female inherits nothing, and leftovers go to male relatives.",
+      "answer": "It does. After the fixed shares, what remains normally goes to the nearest male relative (Bukhari 6732), and an uncle can inherit where an aunt is not an heir. A sister beside a daughter can also take the remainder, so the rule has exceptions. The point the evidence supports is narrower: the result depends on who survives and how they are related.",
+      "evidence": ["032-e11", "032-e12"],
+      "cite": [{"en": "Sahih al-Bukhari 6732", "ar": "صحيح البخاري 6732", "url": "https://sunnah.com/bukhari:6732", "source": "bukhari-sahih"}]
+    },
+    {
+      "id": "032-o5",
+      "objection": "Praising the change from 'women got nothing' sets the bar at pagan Arabia or Victorian England. A rule from God should be fair by any age's measure.",
+      "answer": "The history shows what the verses changed; it cannot alone show that the present shares are just. That case rests on the whole arrangement: a guaranteed share, separate ownership, a bridal gift and a right to be maintained, against duties laid on men. Someone who rejects a division of financial duties by sex will not be persuaded by the comparison, and the answer should say so.",
+      "evidence": ["032-e1", "032-e2", "032-e6", "032-e8", "032-e16"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "032-q1", "text": "In the commonest pairs (son and daughter, full or paternal brother and sister, husband compared with wife, father and mother inheriting alone) the male does receive twice the female.", "must_keep": true},
+    {"id": "032-q2", "text": "The shares are fixed by relationship, not by what a particular person earns or needs. Whether the financial reason still fits a household where women earn or men fail in their duty is a fair question, to be asked of the whole system.", "must_keep": true},
+    {"id": "032-q3", "text": "The cases where a woman gets more mostly compare different relations, and there are also male heirs, such as uncles, with no matching female heir.", "must_keep": true},
+    {"id": "032-q4", "text": "The verse does not state the financial reason; it is how commentators explain it. Some classical commentators also gave reasons about men's superiority, which this answer does not rest on.", "must_keep": false},
+    {"id": "032-q5", "text": "That pre-Islamic women inherited nothing describes a common custom, not a proven rule for every woman of the time.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 91, "why": "whether a woman always inherits half"},
+    {"article": 90, "why": "women's rights and duties"},
+    {"article": 140, "why": "another two-to-one rule, on witnesses"},
+    {"article": 139, "why": "Qur'an 4:34"}
+  ],
+  "further_reading": [
+    {"en": "Jamal Badawi, *Gender Equity in Islam*", "ar": "جمال بدوي، «العدل بين الجنسين في الإسلام»", "source": "badawi-gender"},
+    {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*", "ar": "ابن كثير، *تفسير القرآن العظيم*", "source": "ibn-kathir-tafsir"}
+  ]
+}

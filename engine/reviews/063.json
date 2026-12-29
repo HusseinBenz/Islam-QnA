@@ -1,0 +1,10 @@
+{
+  "id": 63,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "summary", "problem": "'That is unconfirmed and very hard to test' speaks of any suitable multiverse. The evidence (063-e3) says testability is debated and that concrete scenarios such as the string landscape are very hard to test, and pillar 2 reports that some physicists argue such theories are testable in principle.", "fix": "Write 'That is unconfirmed, and whether it can be tested is debated'.", "small": true},
+    {"part": "mirror", "problem": "The mirror only says 'Suppose there are' many universes. Its holders would add that the idea is drawn from physics and was not made up to avoid a designer. The page grants this only later, in pillar 3 and in the critic's voice in the inoculation.", "fix": "Add one sentence to the first paragraph saying that proposals such as inflation with a string landscape come out of physics itself.", "small": true},
+    {"part": "more, 063-o3", "problem": "The reply gives the test for when an improbable result needs a second look but does not say how fine-tuning stands under it, so the reader has to make the link to the claim about luck.", "fix": "Add that a wise Creator is one explanation under which a life-permitting universe would be less surprising, that a suitable multiverse is offered as another, and that this is why it counts as a clue and not a proof.", "small": true}
+  ]
+}

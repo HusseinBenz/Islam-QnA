@@ -1,0 +1,570 @@
+{
+  "id": 108,
+  "question": "Why does Sunni hadith scholarship generally trust Muhammad's Companions?",
+  "question_ar": "لماذا يثق المحدّثون من أهل السنة برواية الصحابة في الأصل؟",
+  "opposing_view": {
+    "claim": "Sunni hadith rests on treating a whole generation as honest without examining them one by one, so whatever a Companion is said to have reported is accepted even where individuals may have held things back, erred badly or served their own side.",
+    "fair_concern": "No one should be asked to trust a source simply because of who he is; claims that shape people's lives ought to be checked.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "108-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says God is pleased with the first Emigrants and Helpers and those who followed them with excellence.",
+      "quote": "And the first forerunners among the Emigrants and the Helpers, and those who followed them with excellence, God is pleased with them and they are pleased with Him.",
+      "quote_ar": "وَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنصَارِ وَالَّذِينَ اتَّبَعُوهُم بِإِحْسَانٍ رَّضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ",
+      "cite": [
+        {
+          "en": "Quran 9:100",
+          "ar": "التوبة: 100",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "It names the first forerunners and those who follow them well, not by itself every person who ever met the Prophet."
+    },
+    {
+      "id": "108-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says God was pleased with the believers who pledged under the tree, and praises those with the Messenger, the expelled Emigrants and the self-denying Helpers.",
+      "quote": "God was certainly pleased with the believers when they pledged allegiance to you under the tree.",
+      "quote_ar": "لَّقَدْ رَضِيَ اللَّهُ عَنِ الْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ",
+      "cite": [
+        {
+          "en": "Quran 48:18",
+          "ar": "الفتح: 18",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 48:29",
+          "ar": "الفتح: 29",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 59:8–9",
+          "ar": "الحشر: 8–9",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The pledge of 48:18 was made by a particular group. Extending the praise to the whole generation is the scholars' reasoning."
+    },
+    {
+      "id": "108-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet called his generation the best and forbade reviling his Companions.",
+      "quote": "The best of people are my generation, then those who follow them, then those who follow them.",
+      "quote_ar": "خير الناس قرني، ثم الذين يلونهم، ثم الذين يلونهم",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2652",
+          "ar": "صحيح البخاري 2652",
+          "url": "https://sunnah.com/bukhari:2652",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3673",
+          "ar": "صحيح البخاري 3673",
+          "url": "https://sunnah.com/bukhari:3673",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2541",
+          "ar": "صحيح مسلم 2541",
+          "url": "https://sunnah.com/muslim:2541",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim 2541 shows the words 'do not revile my Companions' were said when Khalid ibn al-Walid reviled 'Abd al-Rahman ibn 'Awf, so they were first addressed to one Companion about an earlier one.",
+      "checked": "lookup.py, bukhari:2652, bukhari:3673 and muslim:2541"
+    },
+    {
+      "id": "108-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical scholars held the Companions to be honest transmitters: on the praise of God and the Prophet (Ibn 'Abd al-Barr), their role as carriers of the religion (al-Juwayni), their sacrifices (al-Ghazali), and as a settled Sunni position (al-'Ala'i, Ibn Taymiyya).",
+      "cite": [
+        {
+          "en": "Ibn 'Abd al-Barr, *Al-Isti'ab fi Ma'rifat al-Ashab*, 1:7",
+          "ar": "ابن عبد البر، *الاستيعاب في معرفة الأصحاب* 1/7",
+          "url": "",
+          "source": "ibn-abd-al-barr-istiab"
+        },
+        {
+          "en": "Al-Juwayni, *Al-Burhan fi Usul al-Fiqh*, 1:623",
+          "ar": "الجويني، *البرهان في أصول الفقه* 1/623",
+          "url": "",
+          "source": "juwayni-burhan"
+        },
+        {
+          "en": "Al-Ghazali, *Al-Mustasfa*, 1:307",
+          "ar": "الغزالي، *المستصفى* 1/307",
+          "url": "",
+          "source": "ghazali-mustasfa"
+        },
+        {
+          "en": "Al-'Ala'i, *Jami' al-Tahsil*, p. 73",
+          "ar": "العلائي، *جامع التحصيل*، ص 73",
+          "url": "",
+          "source": "alai-jami-tahsil"
+        },
+        {
+          "en": "Ibn Taymiyya, *Majmu' al-Fatawa*, 35:54",
+          "ar": "ابن تيمية، *مجموع الفتاوى* 35/54",
+          "url": "",
+          "source": "ibn-taymiyya-majmu"
+        }
+      ]
+    },
+    {
+      "id": "108-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The presumption concerns honesty, not infallibility: Companions could err, forget, disagree and sin, but the scholars denied that any of them would deliberately lie about the Prophet.",
+      "quote": "What the scholars denied was that any of them would **deliberately lie** about the Prophet.",
+      "quote_ar": "والذي نفوه أن يتعمد أحدهم **الكذب** على النبي ﷺ.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Majmu' al-Fatawa*, 35:54",
+          "ar": "ابن تيمية، *مجموع الفتاوى* 35/54",
+          "url": "",
+          "source": "ibn-taymiyya-majmu"
+        },
+        {
+          "en": "Al-'Ala'i, *Jami' al-Tahsil*, p. 73",
+          "ar": "العلائي، *جامع التحصيل*، ص 73",
+          "url": "",
+          "source": "alai-jami-tahsil"
+        }
+      ]
+    },
+    {
+      "id": "108-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The presumption covers the Companion only; a report said to come from a Companion through a weak or broken chain is still weak.",
+      "cite": []
+    },
+    {
+      "id": "108-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Companions checked one another: 'Umar asked Abu Musa for a witness to a report about asking permission to enter, and another Companion confirmed it.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6245",
+          "ar": "صحيح البخاري 6245",
+          "url": "https://sunnah.com/bukhari:6245",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Care over accuracy, not a charge of dishonesty."
+    },
+    {
+      "id": "108-e8",
+      "kind": "hadith",
+      "strength": "weak",
+      "claim": "Abu Bakr accepted al-Mughira's report on a grandmother's share only after Muhammad ibn Maslama confirmed it.",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2894",
+          "ar": "سنن أبي داود 2894",
+          "url": "https://sunnah.com/abudawud:2894",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Its grading is disputed: al-Albani grades it weak, while Zubair Ali Zai grades it sound and al-Arnaut hasan sahih. Do not make it a pillar; 108-e7 carries the point.",
+      "checked": "lookup.py, abudawud:2894"
+    },
+    {
+      "id": "108-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The first transmitters knew the stakes: the Prophet warned that whoever deliberately lies about him takes his seat in the Fire, and al-Zubayr gave this as his reason for narrating little.",
+      "quote": "And whoever tells a lie against me (intentionally), then (surely) let him occupy his seat in Hell-fire",
+      "quote_ar": "وَمَنْ كَذَبَ عَلَىَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 107",
+          "ar": "صحيح البخاري 107",
+          "url": "https://sunnah.com/bukhari:107",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 110",
+          "ar": "صحيح البخاري 110",
+          "url": "https://sunnah.com/bukhari:110",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 591",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 591 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "checked": "lookup.py, bukhari:107 and bukhari:110"
+    },
+    {
+      "id": "108-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "There are concrete habits of accuracy: 'Umar and a neighbour took turns attending the Prophet and reported to each other, and the Prophet corrected al-Bara' for saying 'messenger' where he had taught 'prophet'.",
+      "quote_ar": "قَالَ ‏\"‏ لاَ، وَنَبِيِّكَ الَّذِي أَرْسَلْتَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 89",
+          "ar": "صحيح البخاري 89",
+          "url": "https://sunnah.com/bukhari:89",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 247",
+          "ar": "صحيح البخاري 247",
+          "url": "https://sunnah.com/bukhari:247",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 592–594",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 592–594 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "The al-Bara' report concerns the wording of a supplication; it shows attention to wording, not that every hadith was passed on word for word.",
+      "checked": "lookup.py, bukhari:89 and bukhari:247"
+    },
+    {
+      "id": "108-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Abu Hurayra explained the number of his reports: the Emigrants were busy in the markets and the Helpers with their property, while he, poor, stayed close to the Prophet; and he said he narrated because the Qur'an condemns concealing guidance.",
+      "quote": "my Muhajir (emigrant) brothers used to be busy in the market",
+      "quote_ar": "إِنَّ إِخْوَانَنَا مِنَ الْمُهَاجِرِينَ كَانَ يَشْغَلُهُمُ الصَّفْقُ بِالأَسْوَاقِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 118",
+          "ar": "صحيح البخاري 118",
+          "url": "https://sunnah.com/bukhari:118",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2047",
+          "ar": "صحيح البخاري 2047",
+          "url": "https://sunnah.com/bukhari:2047",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2492",
+          "ar": "صحيح مسلم 2492",
+          "url": "https://sunnah.com/muslim:2492",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 2:159",
+          "ar": "البقرة: 159",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "He also reports that he spread his garment at the Prophet's word and did not forget afterwards (Bukhari 119, 2047). This is his own account.",
+      "checked": "lookup.py, bukhari:118, bukhari:119, bukhari:2047, muslim:2492, quran 2:159"
+    },
+    {
+      "id": "108-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Others bear out his diligence: Ibn 'Umar told him he had stayed closest to the Prophet and memorised his sayings best, and the Prophet remarked on his eagerness for hadith; Abu Hurayra himself said 'Abd Allah ibn 'Amr had more than he did, because he wrote.",
+      "quote": "You used to stick to the Messenger of Allah (ﷺ) most out of all of us, and you used to best memorize his Ahadith out of us",
+      "quote_ar": "يَا أَبَا هُرَيْرَةَ أَنْتَ كُنْتَ أَلْزَمَنَا لِرَسُولِ اللَّهِ صلى الله عليه وسلم وَأَحْفَظَنَا لِحَدِيثِهِ",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 3836",
+          "ar": "جامع الترمذي 3836",
+          "url": "https://sunnah.com/tirmidhi:3836",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sahih al-Bukhari 99",
+          "ar": "صحيح البخاري 99",
+          "url": "https://sunnah.com/bukhari:99",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 113",
+          "ar": "صحيح البخاري 113",
+          "url": "https://sunnah.com/bukhari:113",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Tirmidhi calls the report hasan; its chain is graded sahih by al-Albani. The Bukhari 99 and 113 reports are narrated by Abu Hurayra himself.",
+      "checked": "lookup.py, tirmidhi:3836, bukhari:99, bukhari:113"
+    },
+    {
+      "id": "108-e13",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The figure of 5,374 is the count of his narrations in the large collection of Baqi ibn Makhlad; it counts routes and repetitions, and one modern study puts the distinct hadith at 1,236.",
+      "cite": [
+        {
+          "en": "MuslimMatters, “Abu Hurayrah: Was He Truly the Largest Single Source for Hadiths?” (2022), citing Ibn al-Jawzi and al-A'zami",
+          "ar": "موقع MuslimMatters، «Abu Hurayrah: Was He Truly the Largest Single Source for Hadiths?» (2022)، نقلًا عن ابن الجوزي والأعظمي",
+          "url": "https://muslimmatters.org/2022/12/19/abu-hurayrah-was-he-truly-the-largest-single-source-for-%E1%B8%A5adiths/",
+          "source": ""
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 586, 594",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 586, 594 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "The figures were read in a secondary article that cites Ibn al-Jawzi's Talqih and M. M. Azami for the first and Diya' al-Rahman al-A'zami's thesis for the second; the works themselves were not opened. Counts differ with the method.",
+      "checked": "https://muslimmatters.org/2022/12/19/abu-hurayrah-was-he-truly-the-largest-single-source-for-%E1%B8%A5adiths/"
+    },
+    {
+      "id": "108-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "'A'isha objected to the speed at which Abu Hurayra once related hadith within her hearing, saying the Prophet did not talk in that rapid way.",
+      "quote_ar": "إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم لَمْ يَكُنْ يَسْرُدُ الْحَدِيثَ كَسَرْدِكُمْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3568",
+          "ar": "صحيح البخاري 3568",
+          "url": "https://sunnah.com/bukhari:3568",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2493",
+          "ar": "صحيح مسلم 2493",
+          "url": "https://sunnah.com/muslim:2493",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "A real criticism, of his manner of relating. The report does not accuse him of making anything up.",
+      "checked": "lookup.py, bukhari:3568 and muslim:2493"
+    },
+    {
+      "id": "108-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Abu Hurayra said he had kept two vessels from the Prophet, spread one, and would have been killed for spreading the other.",
+      "quote": "I have propagated one of them to you and if I propagated the second, then my pharynx (throat) would be cut (i.e. killed)",
+      "quote_ar": "حَفِظْتُ مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم وِعَاءَيْنِ، فَأَمَّا أَحَدُهُمَا فَبَثَثْتُهُ، وَأَمَّا الآخَرُ فَلَوْ بَثَثْتُهُ قُطِعَ هَذَا الْبُلْعُومُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 120",
+          "ar": "صحيح البخاري 120",
+          "url": "https://sunnah.com/bukhari:120",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:120"
+    },
+    {
+      "id": "108-e16",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Hajar says the scholars took the unspread vessel to be reports naming bad rulers and describing their state and time, at which Abu Hurayra only hinted for fear of them; Ibn al-Munayyir argued that had it been legal rulings he could not have hidden it.",
+      "quote_ar": "حمل العلماء الوعاء الذي لم يبثه على الأحاديث",
+      "cite": [
+        {
+          "en": "Ibn Hajar, *Fath al-Bari* (1:216), on hadith 120",
+          "ar": "ابن حجر، *فتح الباري* (1/216)، الحديث 120",
+          "url": "",
+          "source": "ibn-hajar-fath"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 586–587",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 586–587 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "An inference by scholars: Abu Hurayra did not himself say what the second vessel held.",
+      "checked": "https://islamqa.info/ar/answers/139569 (quoting Fath al-Bari 1:216)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "108-o1",
+      "objection": "Abu Hurayra admits he kept back a second 'vessel' of what he learned. Either part of the religion was hidden, or he chose what to pass on and nobody can check it.",
+      "answer": "The report is sound and he did say it. It does not say the hidden part was law or belief. He also said he narrated because of the verse against concealing guidance (2:159), which tells against his hiding guidance. Ibn Hajar records that scholars took the second vessel to be reports about bad rulers, which he feared to name. That identification is their inference, not his words, so what the vessel held cannot be shown with certainty. It does not follow that what he did narrate is false; that is tested report by report.",
+      "evidence": [
+        "108-e15",
+        "108-e16",
+        "108-e11"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 586–587",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 586–587 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Ibn Hajar, *Fath al-Bari* (1:216), on hadith 120",
+          "ar": "ابن حجر، *فتح الباري* (1/216)، الحديث 120",
+          "url": "",
+          "source": "ibn-hajar-fath"
+        }
+      ],
+      "allegations": [
+        "108-a1"
+      ]
+    },
+    {
+      "id": "108-o2",
+      "objection": "He was with the Prophet about three years yet narrates far more than Abu Bakr, 'Umar and others who were there for decades. Even people then said he narrated too much.",
+      "answer": "He did accompany the Prophet for about three years (Bukhari 3591), and people did remark on the volume, as he reports himself. His explanation is that he stayed close while others were at trade or on their land, and Ibn 'Umar, not only he, said he had attended and memorised most. The figure 5,374 counts routes and repeats in one compilation; one study counts 1,236 distinct hadith. 'A'isha criticised his rapid delivery, not his truthfulness. Volume alone proves neither invention nor accuracy; each report still needs a sound chain and can be compared with others.",
+      "evidence": [
+        "108-e11",
+        "108-e12",
+        "108-e13",
+        "108-e14",
+        "108-e6"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 586, 594",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 586, 594 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Sahih al-Bukhari 3591",
+          "ar": "صحيح البخاري 3591",
+          "url": "https://sunnah.com/bukhari:3591",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "108-a2"
+      ]
+    },
+    {
+      "id": "108-o3",
+      "objection": "'Umar himself accused Abu Hurayra of taking public money, and Companions demanded witnesses from one another. They did not trust each other, so why should we?",
+      "answer": "A report graded sound does say that 'Umar accused him, that he denied it, that 'Umar fined him and later asked him to serve again; 'Umar was strict with his governors, and the later offer tells against reading it as a proven theft, though that is an inference. It concerns money, not narration. Asking for a witness checked accuracy, and the presumption never claimed that Companions could not err.",
+      "evidence": [
+        "108-e7",
+        "108-e5"
+      ],
+      "cite": [
+        {
+          "en": "al-Hakim, *al-Mustadrak*, report of Ibn Sirin from Abu Hurayra",
+          "ar": "الحاكم، *المستدرك*، رواية ابن سيرين عن أبي هريرة",
+          "url": "https://en.tohed.com/hadith/mustadrak-hakim/3367/",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "108-o4",
+      "objection": "The case is circular: the evidence that the Companions can be trusted comes largely through the Companions.",
+      "answer": "The Qur'an's praise does not depend on single reports, but it was itself passed on by the same generation, mass-transmitted, which most hadith were not. So the shared-carriers argument defends their honesty as a body; it does not give every report the same certainty. The prophetic sayings cited for them are indeed narrated by Companions, and should not be offered as independent proof.",
+      "evidence": [
+        "108-e1",
+        "108-e2",
+        "108-e3",
+        "108-e4"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 576–577, 582–583",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 576–577, 582–583 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ]
+    },
+    {
+      "id": "108-o5",
+      "objection": "The Qur'an says there were hypocrites around Medina whom the Prophet did not know, and speaks of praise for particular groups only. You cannot extend it to everyone who saw him.",
+      "answer": "The verse about unknown hypocrites is real (9:101), and the praise in 9:100 and 48:18 names particular groups; extending integrity to the whole generation is the scholars' reasoning. The definition of a Companion excludes hypocrites but does not by itself identify them. What protects a given report in practice is the chain and comparison with other reports. The answer on the Companions' mistakes treats this further.",
+      "evidence": [
+        "108-e1",
+        "108-e2",
+        "108-e4",
+        "108-e6"
+      ],
+      "cite": [
+        {
+          "en": "Quran 9:101",
+          "ar": "التوبة: 101",
+          "url": "",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "108-o6",
+      "objection": "The Prophet said some of his companions would be driven from his Pool because of what they did after him. His own words undo the presumption.",
+      "answer": "The reports are in al-Bukhari and must not be waved away: some will be turned away for what they introduced after him, and one wording says they turned back. They name no one. Those who left Islam fall outside the definition of a Companion, but the reports do not let us say the warning covers only them. What the scholars claim is narrower than sinlessness: that they did not forge reports. The answer on the Companions' mistakes treats this further.",
+      "evidence": [
+        "108-e5"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6576",
+          "ar": "صحيح البخاري 6576",
+          "url": "https://sunnah.com/bukhari:6576",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6585",
+          "ar": "صحيح البخاري 6585",
+          "url": "https://sunnah.com/bukhari:6585",
+          "source": "bukhari-sahih"
+        }
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "108-q1",
+      "text": "The presumption concerns honesty in transmission, not infallibility: Companions could make mistakes, misremember, disagree and even sin.",
+      "must_keep": true
+    },
+    {
+      "id": "108-q2",
+      "text": "It applies to the Companion only; a report attributed to a Companion through a weak or broken chain is still weak.",
+      "must_keep": true
+    },
+    {
+      "id": "108-q3",
+      "text": "Other Islamic traditions, notably Shi'i scholarship, have assessed individual Companions differently, especially over the disputes after the Prophet's death; the disagreement is real and long-standing.",
+      "must_keep": true
+    },
+    {
+      "id": "108-q4",
+      "text": "Abu Hurayra did say he withheld one of two vessels; that it concerned rulers and civil strife is the scholars' inference.",
+      "must_keep": true
+    },
+    {
+      "id": "108-q5",
+      "text": "The Qur'anic praise is addressed to particular groups; extending integrity to every Companion is the reasoning of Sunni scholars, not the wording of a single verse.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 109,
+      "why": "the Companions' mistakes, disputes, hypocrites and the Pool reports"
+    },
+    {
+      "article": 49,
+      "why": "checking chains and claims about Islamic texts"
+    }
+  ],
+  "further_reading": []
+}

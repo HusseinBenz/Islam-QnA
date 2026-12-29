@@ -1,0 +1,171 @@
+{
+  "id": 98,
+  "question": "How did hadith scholars assess disputed transmitters?",
+  "question_ar": "كيف تعامل المحدّثون مع الطعن في بعض رواة الحديث؟",
+  "opposing_view": {
+    "claim": "Stories that show a Companion or a transmitter in a bad light prove that the people who passed on the hadith cannot be trusted, and the scholars who vouched for them were judging by loyalty.",
+    "fair_concern": "Nobody should be asked to trust a report without knowing who carried it, and a group that examines only its opponents and spares its own is not examining at all.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "098-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A damaging story often holds separate claims, such as that the Prophet said a thing and why he said it, and each has to be checked on its own evidence.",
+      "cite": [],
+      "note": "The test case is the story that Abu Hurayra's appetite led the Prophet to say 'Visit seldom'. Critics use it to paint the Companion who narrated the most hadith as greedy and unreliable."
+    },
+    {
+      "id": "098-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The saying is recorded by al-Tayalisi and al-Bazzar; al-Bazzar remarked that he knew of no sound chain for it from the Prophet, and al-'Uqayli lists it among the reports of weak transmitters.",
+      "quote": "Visit seldom, and love will grow",
+      "quote_ar": "زُر غِبًّا تزدد حبًّا",
+      "cite": [
+        {"en": "*Musnad al-Tayalisi*, 4:286, no. 2685", "ar": "*مسند الطيالسي* 4/286، رقم 2685", "url": "", "source": "tayalisi-musnad"},
+        {"en": "Al-Haythami, *Kashf al-Astar 'an Zawa'id al-Bazzar*, 2:390", "ar": "الهيثمي، *كشف الأستار عن زوائد البزار* 2/390", "url": "", "source": "bazzar-musnad"},
+        {"en": "Al-'Uqayli, *Al-Du'afa' al-Kabir*, 2:138–139", "ar": "العقيلي، *الضعفاء الكبير* 2/138–139", "url": "", "source": "uqayli-duafa"}
+      ],
+      "note": "Transliteration: zur ghibban tazdad hubban. See 098-e3: other scholars grade the saying itself differently."
+    },
+    {
+      "id": "098-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The grading of the saying itself is disputed: al-Albani judged it sound through supporting routes, while al-Bazzar knew no sound report of it and al-Mu'allimi held all its routes to be ruined.",
+      "cite": [
+        {"en": "Al-Albani, *Sahih al-Targhib wa-l-Tarhib*, no. 2583", "ar": "الألباني، *صحيح الترغيب والترهيب*، رقم 2583", "url": "https://surahquran.com/Hadith-122043.html"},
+        {"en": "Bayan al-Islam, survey of the gradings of 'Visit seldom'", "ar": "موقع بيان الإسلام، عرض أحكام العلماء على حديث «زر غبا»", "url": "https://bayanelislam.net/Suspicion.aspx?id=03-01-0060"}
+      ],
+      "note": "Al-Albani's grade there is 'sahih li-ghayrihi' (sound by support). So do not say the Prophet certainly never said it. What matters for Abu Hurayra is the motive attached to it.",
+      "checked": "https://surahquran.com/Hadith-122043.html; https://bayanelislam.net/Suspicion.aspx?id=03-01-0060"
+    },
+    {
+      "id": "098-e4",
+      "kind": "history",
+      "strength": "background",
+      "claim": "The food explanation is an addition missing from the better-attested versions; in the wording that names Abu Hurayra, the Prophet asks where he was the day before, he answers that he visited family, and nothing is said about food.",
+      "cite": [{"en": "Bayan al-Islam, the wording that names Abu Hurayra", "ar": "موقع بيان الإسلام، رواية الحديث التي فيها ذكر أبي هريرة", "url": "https://bayanelislam.net/Suspicion.aspx?id=03-01-0060"}],
+      "note": "Not every version was checked. The wording is 'أين كنت أمس؟ فقال: زرت أناسا من أهلي'.",
+      "checked": "https://bayanelislam.net/Suspicion.aspx?id=03-01-0060"
+    },
+    {
+      "id": "098-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The discipline of al-jarh wa-l-ta'dil records evidence about each transmitter's integrity ('adala) and accuracy (dabt), with biographical works noting when thousands of them lived, whom they met, who learned from them and what qualified scholars said of them.",
+      "cite": [{"en": "Al-Dhahabi, *Siyar A'lam al-Nubala'*", "ar": "الذهبي، *سير أعلام النبلاء*", "url": "", "source": "dhahabi-siyar"}],
+      "note": "Al-jarh wa-l-ta'dil means 'disparagement and accreditation'."
+    },
+    {
+      "id": "098-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "An accusation against a transmitter has to be well founded, not a grudge or rumour, and it has to touch his honesty or accuracy, not an unrelated error or a disputed opinion.",
+      "cite": [],
+      "note": "These are the two questions the original says critics asked of any accusation. Dishonesty or poor memory bears on reliability."
+    },
+    {
+      "id": "098-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Muslim records in the introduction to his Sahih that scholars openly declared weak those they judged weak, as a religious duty.",
+      "cite": [{"en": "Sahih Muslim, Introduction", "ar": "صحيح مسلم، المقدمة", "url": "", "source": "muslim-sahih"}]
+    },
+    {
+      "id": "098-e8",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "'Ali ibn al-Madini, among the greatest critics, is reported to have been asked about his own father and to have said that he was weak in hadith.",
+      "cite": [{"en": "Al-Dhahabi, *Siyar A'lam al-Nubala'*, biography of 'Ali ibn al-Madini", "ar": "الذهبي، *سير أعلام النبلاء*، ترجمة علي بن المديني", "url": "", "source": "dhahabi-siyar"}],
+      "note": "Keep 'is reported'. An illustration of not sparing one's own family, not proof that every critic was always impartial."
+    },
+    {
+      "id": "098-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The scholars held that truthfulness and accuracy matter for transmission, not agreement with the critic's theology, while many were more cautious about someone who actively promoted his doctrine, especially in reports supporting it.",
+      "cite": [{"en": "Ibn al-Salah, *Ma'rifat Anwa' 'Ulum al-Hadith*, on the reports of those with disputed doctrines", "ar": "ابن الصلاح، *معرفة أنواع علوم الحديث*، في رواية المبتدع", "url": "", "source": "ibn-salah-muqaddima"}],
+      "note": "Actual judgments depended on the person and the report."
+    },
+    {
+      "id": "098-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The two Sahih collections include transmitters with Shi'i leanings, Kharijite sympathies or accusations of Qadarite views; al-Bukhari narrates from 'Imran ibn Hittan.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 5835", "ar": "صحيح البخاري: 5835", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 5952", "ar": "صحيح البخاري: 5952", "source": "bukhari-sahih"}
+      ],
+      "note": "Both reports are from 'Imran: one on silk, one on the Prophet removing crosses from his house. Accepting truthful opponents shows the method was not simply a tool for confirming one's own side.",
+      "checked": "lookup.py, bukhari:5835, bukhari:5952"
+    },
+    {
+      "id": "098-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "'Imran ibn Hittan was more than a sympathiser: he was a Kharijite propagandist who praised the killer of 'Ali, and scholars have differed over how to explain al-Bukhari's use of him; Abu Dawud remarked that no people of deviant views had sounder hadith than the Kharijites.",
+      "quote_ar": "ليس في أهل الأهواء أصح حديثًا من الخوارج",
+      "cite": [{"en": "IslamQA, answer 443513, on al-Bukhari's narration from 'Imran ibn Hittan (quoting Ibn Hajar and Abu Dawud)", "ar": "موقع الإسلام سؤال وجواب، الجواب 443513، عن رواية البخاري لعمران بن حطان (نقلًا عن ابن حجر وأبي داود)", "url": "https://islamqa.info/ar/answers/443513"}],
+      "note": "Ibn Hajar thought the best excuse was that 'Imran later repented, and called the explanation that the reports were heard before he became a Kharijite not strong. Some say al-Bukhari used him only as support; the page's author disputes that.",
+      "checked": "https://islamqa.info/ar/answers/443513"
+    },
+    {
+      "id": "098-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Abu Hurayra explained the number of his reports: while the Emigrants traded and the Helpers worked their property, he, a poor man, stayed with the Prophet with just enough to eat; and Ibn 'Umar acknowledged that he had stayed closest and memorised most.",
+      "quote": "I used to stick to Allah's Messenger (ﷺ) contented with what will fill my stomach",
+      "quote_ar": "يَلْزَمُ رَسُولَ اللَّهِ صلى الله عليه وسلم بِشِبَعِ بَطْنِهِ",
+      "cite": [
+        {"en": "Sahih al-Bukhari 118", "ar": "صحيح البخاري: 118", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 2047", "ar": "صحيح البخاري: 2047", "source": "bukhari-sahih"},
+        {"en": "Jami' al-Tirmidhi 3836", "ar": "جامع الترمذي: 3836", "source": "tirmidhi-jami"}
+      ],
+      "note": "Critics read the phrase about filling his stomach as greed; in context it describes living on little so as not to miss the Prophet's words. Tirmidhi 3836 has a sound chain according to al-Albani.",
+      "checked": "lookup.py, bukhari:118, bukhari:2047, tirmidhi:3836"
+    }
+  ],
+  "objections": [
+    {
+      "id": "098-o1",
+      "objection": "You say the story fails at the first test, but respected hadith scholars have graded 'Visit seldom' sound, so the report stands.",
+      "answer": "The saying's grade is disputed, and that should be said openly. A sound saying is still not a sound story about a person: the charge against Abu Hurayra rests on the motive, and the wording that names him says nothing about food. Each claim needs its own evidence.",
+      "evidence": ["098-e3", "098-e1", "098-e4"]
+    },
+    {
+      "id": "098-o2",
+      "objection": "Abu Hurayra himself said he stayed with the Prophet to fill his stomach, so the picture of a hungry hanger-on comes from his own mouth.",
+      "answer": "He did say he stayed with the Prophet with what filled his stomach, and that he was one of the poor of the Suffa. He says it to explain why he heard what busier men missed, and Ibn 'Umar acknowledged his closeness and memory. Poverty is not dishonesty, and only dishonesty or poor memory would touch his reports.",
+      "evidence": ["098-e12", "098-e6"]
+    },
+    {
+      "id": "098-o3",
+      "objection": "Al-Bukhari narrated from a man who praised the murder of 'Ali. A standard that lets him through is no standard.",
+      "answer": "The fact is true and should not be softened. The critics' reasoning was that a doctrine, even a repugnant one, is a different question from whether a man lies or misremembers, while many were wary of propagandists. Scholars themselves felt the difficulty here and offered different explanations, so this case is better presented as debated than as settled.",
+      "evidence": ["098-e11", "098-e10", "098-e9"]
+    },
+    {
+      "id": "098-o4",
+      "objection": "Declaring someone reliable or weak is only opinion, coloured by rivalry and party loyalty.",
+      "answer": "Critics did disagree, and their judgments are human judgments. But they asked for an accusation to have a basis and to bear on honesty or accuracy, discounted grudges and rumour, spoke against weak narrators openly, and could accept a truthful opponent. That is a method that can be examined and argued with, not a guarantee against every error.",
+      "evidence": ["098-e5", "098-e6", "098-e7", "098-e8", "098-e9"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "098-q1", "text": "The saying 'Visit seldom' is not certainly false: al-Bazzar knew no sound chain for it, but al-Albani graded it sound through its routes. What fails is the story built on it about Abu Hurayra's appetite.", "must_keep": true},
+    {"id": "098-q2", "text": "'Imran ibn Hittan was a Kharijite propagandist who praised 'Ali's killer, and scholars have differed over why al-Bukhari narrated from him.", "must_keep": true},
+    {"id": "098-q3", "text": "Actual judgments depended on the person and the report, and many scholars were more cautious about a transmitter who promoted his doctrine, especially in reports that supported it.", "must_keep": true},
+    {"id": "098-q4", "text": "Ibn al-Madini's verdict on his father is a report ('is reported'), and one example does not show that every critic was always impartial.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 49, "why": "checking a claim about a text"},
+    {"article": 108, "why": "why scholars trust the Companions"},
+    {"article": 101, "why": "how a report is judged sound"}
+  ],
+  "further_reading": [
+    {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 569, 586, 594", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 569, 586, 594 من ملف PDF", "url": "", "source": "surur-atheism"}
+  ]
+}

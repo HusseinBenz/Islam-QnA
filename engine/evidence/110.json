@@ -1,0 +1,220 @@
+{
+  "id": 110,
+  "question": "What does the Quran say about punishment for theft?",
+  "question_ar": "ماذا يقول القرآن عن عقوبة السرقة؟",
+  "opposing_view": {
+    "claim": "Cutting off a thief's hand is a cruel penalty written into the Qur'an, so it cannot be reformed away; and punishment this harsh is unjust in any case, since wrongdoing has causes the offender did not choose.",
+    "fair_concern": "No one should be maimed for life over a small loss, a theft driven by want, or a doubtful verdict, and punishment should be proportionate and aim at some good.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "110-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an names cutting off the hand as the penalty for theft, calls it a recompense and a deterrent, and in the next verse holds out God's forgiveness to whoever repents and reforms.",
+      "quote": "As for the thief, male or female, cut off their hands as a recompense for what they earned, an exemplary punishment from God. And God is Mighty and Wise. But whoever repents after his wrongdoing and reforms, God will turn to him in forgiveness. Indeed, God is Forgiving and Merciful.",
+      "quote_ar": "وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا جَزَاءً بِمَا كَسَبَا نَكَالًا مِّنَ اللَّهِ ۗ وَاللَّهُ عَزِيزٌ حَكِيمٌ ۝ فَمَن تَابَ مِن بَعْدِ ظُلْمِهِ وَأَصْلَحَ فَإِنَّ اللَّهَ يَتُوبُ عَلَيْهِ ۗ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ",
+      "cite": [{"en": "Quran 5:38–39", "ar": "المائدة: 38–39", "url": "https://quran.com/5/38-39", "source": ""}],
+      "note": "The repentance in verse 39 is about standing before God; it is not by itself a way out once a case has been proven in court."
+    },
+    {
+      "id": "110-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Asked to spare a noblewoman of Banu Makhzum, the Prophet refused and said the law must apply to the powerful as to the weak, even to his own daughter.",
+      "quote": "Those before you were destroyed because when a noble among them stole, they let him go, and when a weak one stole, they applied the penalty to him. By God, if Fatima the daughter of Muhammad stole, I would cut off her hand.",
+      "quote_ar": "إنما أهلك الذين قبلكم أنهم كانوا إذا سرق فيهم الشريف تركوه، وإذا سرق فيهم الضعيف أقاموا عليه الحد، وايم الله لو أن فاطمة بنت محمد سرقت لقطعت يدها",
+      "cite": [{"en": "Sahih al-Bukhari 3475", "ar": "صحيح البخاري 3475", "url": "https://sunnah.com/bukhari:3475", "source": "bukhari-sahih"}]
+    },
+    {
+      "id": "110-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The penalty was actually carried out on that woman, and 'A'isha says she repented well, later married, and used to come to her with her needs, which 'A'isha passed on to the Prophet.",
+      "quote_ar": "فحسنت توبتها بعد وتزوجت",
+      "cite": [{"en": "Sahih Muslim 1688", "ar": "صحيح مسلم 1688", "url": "https://sunnah.com/muslim:1688a", "source": "muslim-sahih"}],
+      "note": "This settles that 'cut' was understood and practised literally. Another narration under the same number says the woman used to borrow things and then deny it; scholars differ on how the two relate, and some (Ahmad is usually named) hold that denying a loan also incurs the penalty. Do not use her case to say breach of trust is excluded.",
+      "checked": "lookup.py, muslim:1688"
+    },
+    {
+      "id": "110-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Below a minimum value there is no cutting at all.",
+      "quote": "The hand is cut off for a quarter of a dinar or more",
+      "quote_ar": "تُقطع اليد في ربع دينار فصاعدًا",
+      "cite": [
+        {"en": "Sahih al-Bukhari 6789", "ar": "صحيح البخاري 6789", "url": "https://sunnah.com/bukhari:6789", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 1684", "ar": "صحيح مسلم 1684", "url": "https://sunnah.com/muslim:1684a", "source": "muslim-sahih"}
+      ],
+      "note": "Muslim's wording includes 'the hand of the thief is not cut except for a quarter of a dinar and upwards'. The Qur'an gives no figure; the Sunnah supplies it."
+    },
+    {
+      "id": "110-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari records that early authorities disagreed on who the verse means: thieves of three dirhams or more, of a quarter dinar, of ten dirhams, or of any amount; he judges it means only some thieves, those of a quarter dinar or more, and that it is the right hand.",
+      "quote_ar": "الآية معنيّ بها خاصٌّ من السراق، وهم سُرَّاق ربع دينار فصاعدًا أو قيمته",
+      "cite": [
+        {"en": "al-Tabari, Jami' al-Bayan, on 5:38", "ar": "الطبري، جامع البيان، تفسير المائدة: 38", "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya38.html", "source": "tabari-tafsir"},
+        {"en": "al-Qurtubi, Al-Jami' li-Ahkam al-Qur'an, on 5:38", "ar": "القرطبي، الجامع لأحكام القرآن، تفسير المائدة: 38", "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura5-aya38.html", "source": "qurtubi-tafsir"}
+      ],
+      "note": "Malik held three dirhams, al-Awza'i a quarter dinar, Abu Hanifa ten dirhams; a report from Ibn 'Abbas takes the verse generally. Al-Qurtubi is cited in the original for the same discussion and was not re-read here.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/5:38"
+    },
+    {
+      "id": "110-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The jurists require taking by stealth from a secured place, no share or other real doubt, no genuine need, proof by two upright witnesses or a free confession that may be withdrawn, and an adult of sound mind acting freely; any genuine doubt averts the fixed penalty.",
+      "cite": [{"en": "Ibn Qudama, al-Mughni, the chapter on the penalty for theft", "ar": "ابن قدامة، المغني، باب حد السرقة", "url": "", "source": "ibn-qudama-mughni"}],
+      "note": "Taken from the original. A doubtful or excluded case may still get a lesser discretionary penalty, and the property is returned. Schools differ on details, for example whether taking from public funds counts."
+    },
+    {
+      "id": "110-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Reports exclude from amputation the plunderer and the snatcher, and the taking of fruit or palm pith from the tree.",
+      "quote_ar": "ليس على المنتهب قطع",
+      "cite": [
+        {"en": "Sunan Abi Dawud 4391", "ar": "سنن أبي داود 4391", "url": "https://sunnah.com/abudawud:4391", "source": "abu-dawud-sunan"},
+        {"en": "Sunan Abi Dawud 4393", "ar": "سنن أبي داود 4393", "url": "https://sunnah.com/abudawud:4393", "source": "abu-dawud-sunan"},
+        {"en": "Sunan Abi Dawud 4388", "ar": "سنن أبي داود 4388", "url": "https://sunnah.com/abudawud:4388", "source": "abu-dawud-sunan"}
+      ],
+      "note": "Graded sahih by al-Albani. Abu Dawud himself notes that Ibn Jurayj did not hear 4391 and 4393 directly from Abu al-Zubayr, and gives another route.",
+      "checked": "lookup.py, abudawud:4388, 4391 and 4393"
+    },
+    {
+      "id": "110-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report says hands are not to be cut off on a military expedition, and its narrator, Busr ibn Artah, withheld the penalty from a thief on an expedition for that reason.",
+      "quote_ar": "لا تقطع الأيدي في السفر",
+      "cite": [{"en": "Sunan Abi Dawud 4408", "ar": "سنن أبي داود 4408", "url": "https://sunnah.com/abudawud:4408", "source": "abu-dawud-sunan"}],
+      "note": "Graded sahih by al-Albani. Al-Tirmidhi (1450) says some scholars, al-Awza'i among them, defer the penalty in enemy territory and carry it out on return, so this is postponement, not pardon.",
+      "checked": "lookup.py, abudawud:4408 and tirmidhi:1450"
+    },
+    {
+      "id": "110-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Asked about theft in famine, Ahmad ibn Hanbal said the hand is not cut when need drives a person to it while people are in hunger and hardship, following a saying reported from 'Umar.",
+      "quote_ar": "لا إذا حملته الحاجة على ذلك والناس في مجاعة وشدة",
+      "cite": [{"en": "Ibn al-Qayyim, I'lam al-Muwaqqi'in, on theft in famine", "ar": "ابن القيم، إعلام الموقعين، في السرقة عام المجاعة", "url": "", "source": "ibn-qayyim-ilam"}],
+      "note": "The saying of 'Umar ('no cutting for a date cluster, nor in a year of famine', Musannaf 'Abd al-Razzaq 18371) is quoted through Yahya ibn Abi Kathir, who lived after 'Umar, so that chain is not continuous. Say 'is reported', not that 'Umar certainly suspended the law.",
+      "checked": "https://abuaminaelias.com/dailyhadithonline/2012/09/18/umar-hudud-suspended-famine/"
+    },
+    {
+      "id": "110-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet urged people to pardon these offences among themselves before they reach the judge; when the owner of a stolen cloak tried to waive the penalty afterwards, he was asked why he had not done so before bringing the man.",
+      "quote": "Forgive the fixed penalties among yourselves, for whatever reaches me of a fixed penalty becomes binding",
+      "quote_ar": "تعافوا الحدود فيما بينكم، فما بلغني من حد فقد وجب",
+      "cite": [
+        {"en": "Sunan Abi Dawud 4376", "ar": "سنن أبي داود 4376", "url": "https://sunnah.com/abudawud:4376", "source": "abu-dawud-sunan"},
+        {"en": "Sunan Abi Dawud 4394", "ar": "سنن أبي داود 4394", "url": "https://sunnah.com/abudawud:4394", "source": "abu-dawud-sunan"}
+      ],
+      "note": "Both graded sahih by al-Albani (Zubair Ali Zai grades 4376 weak). The cloak report (Safwan ibn Umayya) also shows the Prophet ordering the penalty over property worth thirty dirhams.",
+      "checked": "lookup.py, abudawud:4376 and 4394"
+    },
+    {
+      "id": "110-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The law does not hold responsible a child before puberty, a person without reason, or a sleeper.",
+      "quote": "There are three (persons) whose actions are not recorded: a sleeper till he awakes, a boy till he reaches puberty, and a lunatic till he comes to reason.",
+      "quote_ar": "رفع القلم عن ثلاثة",
+      "cite": [{"en": "Sunan Abi Dawud 4403", "ar": "سنن أبي داود 4403", "url": "https://sunnah.com/abudawud:4403", "source": "abu-dawud-sunan"}],
+      "note": "Graded sahih by al-Albani; Zubair Ali Zai grades this chain weak.",
+      "checked": "lookup.py, abudawud:4403"
+    },
+    {
+      "id": "110-e12",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "To punish someone for a wrong is to treat them as a responsible person who could have acted otherwise; treating crime only as a malfunction to be managed denies the offender that standing.",
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 15", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 15 من ملف PDF", "url": "", "source": "surur-atheism"}],
+      "note": "The contrast is overdrawn if pressed against all atheists, many of whom defend responsibility and retribution. It justifies no particular penalty.",
+      "checked": "engine brief for 110, lead from the cited book"
+    },
+    {
+      "id": "110-e13",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "If causes beyond anyone's control mean no one can be blamed, then the judge who punishes harshly cannot be blamed either; to say penalties ought to be light or reforming already assumes people can weigh reasons and choose.",
+      "cite": [],
+      "note": "This does not refute a determinist who defends penalties purely for deterrence and protection; it only removes the step from 'behaviour is caused' to 'blaming harshness is unjust'."
+    },
+    {
+      "id": "110-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A sound report speaks of a thief losing his hand over an egg or a rope, and its transmitter al-A'mash said people took these to mean an iron helmet and a rope worth several dirhams.",
+      "quote_ar": "لعن الله السارق، يسرق البيضة فتقطع يده، ويسرق الحبل فتقطع يده",
+      "cite": [{"en": "Sahih al-Bukhari 6783", "ar": "صحيح البخاري 6783", "url": "https://sunnah.com/bukhari:6783", "source": "bukhari-sahih"}],
+      "note": "Al-A'mash's explanation is an interpretation, not the Prophet's words. Do not hide the report if the minimum value is discussed.",
+      "checked": "lookup.py, bukhari:6783"
+    },
+    {
+      "id": "110-e15",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "In 2005 the scholar Tariq Ramadan called for a moratorium on corporal punishments while the conditions for applying them justly are debated, and many Muslim scholars rejected the call.",
+      "cite": [{"en": "AsiaNews, 31 March 2005, report on Tariq Ramadan's call for a moratorium", "ar": "وكالة آسيا نيوز، 31 مارس 2005، خبر دعوة طارق رمضان إلى تعليق الحدود", "url": "https://www.asianews.it/news-en/Tariq-Ramadan-appeals-to-Muslim-countries-to-abolish-death-penalty-and-corporal-punishment-2911.html", "source": ""}],
+      "note": "He did not deny the texts; he challenged their application. It is one position, and a contested one. Do not present it as mainstream.",
+      "checked": "web search result: https://www.asianews.it/news-en/Tariq-Ramadan-appeals-to-Muslim-countries-to-abolish-death-penalty-and-corporal-punishment-2911.html"
+    }
+  ],
+  "objections": [
+    {
+      "id": "110-o1",
+      "objection": "Cutting off a hand is cruel, and it is commanded in the Qur'an itself, so it binds for all time and no reform can remove it.",
+      "answer": "The text is explicit, the Prophet applied it, and mainstream scholarship holds it to be law; an honest reply cannot say otherwise. What the sources do limit is when it applies: a minimum value, stealth, secured property, need, doubt, war, proof, and pardon before the case reaches court. Some modern Muslims argue for suspending it until just conditions exist, a disputed view that does not deny the verse. Whether the penalty is too severe remains a real moral disagreement; the believer's ground is trust in God's wisdom and the verse's stated aim of deterrence.",
+      "evidence": ["110-e1", "110-e3", "110-e6", "110-e9", "110-e10", "110-e15"],
+      "cite": [{"en": "Robert Spencer, *The Truth about Muhammad*, pp. 174–175", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 174–175", "url": "", "source": "spencer-truth"}],
+      "allegations": ["110-a2"]
+    },
+    {
+      "id": "110-o2",
+      "objection": "Wrongdoing comes from biological and natural causes, so harsh religious punishment is unjust; penalties should be as light as possible and aim only at protection and reform.",
+      "answer": "That causes influence people is true, and the law takes incapacity, coercion and need into account. But it does not follow that no one is responsible: that would excuse the harsh judge too, and calls for fairer penalties assume people can choose. The verse itself names recompense and deterrence, and joins them to repentance and reform. A person who holds that punishment may never be retributive still disagrees at the level of moral principle, and that has to be argued there, not settled by pointing to causes.",
+      "evidence": ["110-e1", "110-e6", "110-e11", "110-e12", "110-e13"],
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 15, 24", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 15, 24 من ملف PDF", "url": "", "source": "surur-atheism"}],
+      "allegations": ["110-a1"]
+    },
+    {
+      "id": "110-o3",
+      "objection": "The threshold is trivial: a hadith even has a hand cut off for an egg or a rope.",
+      "answer": "The firm statement of the threshold is a quarter of a dinar, and jurists set it at that or at other figures. The egg and rope report was explained by a transmitter as a helmet and a valuable rope; that is an interpretation and should be called one. The minimum does exclude small takings, but it is not a high sum by the reader's likely standard, and schools disagreed on it.",
+      "evidence": ["110-e4", "110-e5", "110-e14"],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "110-o4",
+      "objection": "The conditions are later jurists' devices for escaping what the Qur'an plainly says.",
+      "answer": "The minimum value, the exclusion of snatching and plunder, postponement on campaign, pardon before the judge and the exemption of those not responsible all rest on reports from the Prophet, and al-Tabari reads the verse as meaning only some thieves. Other details, such as much of what counts as a secured place or a share, are juristic reasoning on which schools differ.",
+      "evidence": ["110-e4", "110-e5", "110-e6", "110-e7", "110-e8", "110-e10", "110-e11"],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "110-q1", "text": "The Qur'an explicitly prescribes cutting off the hand, the Prophet applied it, and mainstream jurists regard it as law; the conditions narrow it but do not repeal it.", "must_keep": true},
+    {"id": "110-q2", "text": "The conditions explain how classical courts understood and limited the rule. They do not remove the question many people ask about the severity of the penalty itself.", "must_keep": true},
+    {"id": "110-q3", "text": "Jurists disagreed on the minimum value and on many other details, so the conditions should not be presented as one agreed code.", "must_keep": true},
+    {"id": "110-q4", "text": "A description of classical conditions is not evidence that any particular state or group applying the penalty today observes them.", "must_keep": false},
+    {"id": "110-q5", "text": "The reply about responsibility shows only that causation does not abolish blame; it does not by itself justify amputation in particular.", "must_keep": true},
+    {"id": "110-q6", "text": "The suspension by 'Umar in a famine year is a report whose quoted chain is not continuous; the principle that real need averts the penalty rests also on the jurists.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 47, "why": "why people disagree about the same rule"}
+  ],
+  "further_reading": [
+    {"en": "Ibn Qudama, *Al-Mughni*, the chapter on the penalty for theft", "ar": "ابن قدامة، *المغني*، باب حد السرقة", "url": "", "source": "ibn-qudama-mughni"}
+  ]
+}

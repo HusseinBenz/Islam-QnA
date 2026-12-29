@@ -1,0 +1,10 @@
+{
+  "id": 155,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "warrant", "problem": "'Abrogation says two rulings cannot both be obeyed' states al-Tabari's test as if it were the meaning of abrogation for everyone. Evidence 155-e2 notes that the early generations used the word more widely.", "fix": "Attribute it, for example: 'On al-Tabari's test, one ruling cancels another only when the two cannot both be obeyed.'", "small": true},
+    {"part": "more, 155-o4", "problem": "The allegation is that 5:48 does not grant equal liberty to all systems. The reply answers 'equally true' and drops the concession in 155-o4 that the passage is not a modern doctrine of equal standing for all systems.", "fix": "End with, for example: 'That allows for living with difference. It is not a modern doctrine of equal standing for all systems, nor does it call all religions equally true.'", "small": true},
+    {"part": "more, 155-o3", "problem": "The 'a separate question' link points to article 133, which the bundle describes as covering the expulsions of Qaynuqa and al-Nadir, while the sentence also covers the killing of the men of Qurayza.", "fix": "Tie the link to the expulsions, for example: 'Whether each political act was just is a separate question ([the expulsions](article.html?id=133)).'", "small": true}
+  ]
+}

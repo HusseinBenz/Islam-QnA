@@ -1,0 +1,303 @@
+{
+ "id": 78,
+ "question": "How do Islam's teachings figure in the case for prophethood?",
+ "question_ar": "كيف تدخل تعاليم الإسلام في الاستدلال على النبوّة؟",
+ "opposing_view": {
+  "claim": "The content of a message cannot show that it came from God: good and coherent teaching is within human reach, and much of this one was already known or is open to moral objection.",
+  "fair_concern": "A person should not be asked to accept a claim of revelation merely because some of its teachings are admirable.",
+  "cite": []
+ },
+ "items": [
+  {
+   "id": "078-e1",
+   "kind": "logic",
+   "strength": "strong",
+   "claim": "A claim to speak for God can be tested in part by what is said: tricks may be performed, but it is much harder to sustain for two decades a body of teaching that is consistent, profound and good.",
+   "quote": "A claim to speak for God can be tested in part by **what is said**. A false prophet might perform tricks, but it is much harder to sustain, over two decades, a body of teaching that is consistent, profound and good.",
+   "quote_ar": "يمكن اختبار دعوى التكلم عن الله جزئيًا بـ**مضمون ما يُقال**. فالمتنبئ الكاذب قد يأتي بالحيل، لكن من الأصعب كثيرًا أن يستمر عقدين في تعليم متسق عميق خيّر.",
+   "cite": [],
+   "note": "A test that counts in favour of a claimant, not a proof on its own. A teaching that failed it would count against him."
+  },
+  {
+   "id": "078-e2",
+   "kind": "scholar",
+   "strength": "strong",
+   "claim": "Classical Muslim scholars, Ibn Taymiyya among them, argued that the content of a prophet's message is one of the strongest proofs of his truthfulness.",
+   "quote": "the content of a prophet's message is one of the strongest proofs of his truthfulness",
+   "quote_ar": "مضمون رسالة النبي من أقوى البراهين على صدقه",
+   "cite": [
+    {
+     "en": "Ibn Taymiyya, *Al-Nubuwwat*",
+     "ar": "ابن تيمية، *النبوات*",
+     "url": "",
+     "source": "ibn-taymiyya-nubuwwat"
+    }
+   ]
+  },
+  {
+   "id": "078-e3",
+   "kind": "quran",
+   "strength": "strong",
+   "claim": "Al-Fatiha, al-Ikhlas and the Throne Verse together present one coherent picture of God: Lord of all worlds, merciful, master of the Day of Judgment, one, alone worshipped and asked for help, utterly transcendent yet near to those who call on Him.",
+   "cite": [
+    {
+     "en": "Quran 1:1–7",
+     "ar": "الفاتحة: 1–7",
+     "url": "",
+     "source": ""
+    },
+    {
+     "en": "Quran 2:255",
+     "ar": "البقرة: 255",
+     "url": "",
+     "source": ""
+    },
+    {
+     "en": "Quran 112:1–4",
+     "ar": "الإخلاص: 1–4",
+     "url": "",
+     "source": ""
+    }
+   ],
+   "note": "The original adds that this picture is free of the crude features of many ancient conceptions of the divine. It names none and cites nothing; do not press the comparison.",
+   "checked": "lookup.py, quran 1:1-7 and 112:1-4"
+  },
+  {
+   "id": "078-e4",
+   "kind": "quran",
+   "strength": "strong",
+   "claim": "The Throne Verse presents God as living, self-sustaining, never overtaken by sleep, whose Throne extends over heaven and earth.",
+   "quote": "God, there is no god but He, the Living, the Self-Sustaining. Neither drowsiness overtakes Him nor sleep... His Throne extends over the heavens and the earth, and preserving them does not tire Him.",
+   "quote_ar": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ... وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا",
+   "cite": [
+    {
+     "en": "Quran 2:255",
+     "ar": "البقرة: 255",
+     "url": "",
+     "source": ""
+    }
+   ],
+   "note": "The original's own English rendering, with a cut marked '...'."
+  },
+  {
+   "id": "078-e5",
+   "kind": "quran",
+   "strength": "strong",
+   "claim": "Surat al-Ikhlas states God's oneness and that nothing is equal to Him.",
+   "quote": "Say: He is God, One. God, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.",
+   "quote_ar": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+   "cite": [
+    {
+     "en": "Quran 112:1–4",
+     "ar": "الإخلاص: 1–4",
+     "url": "",
+     "source": ""
+    }
+   ],
+   "note": "The original's own English rendering.",
+   "checked": "lookup.py, quran 112:1-4"
+  },
+  {
+   "id": "078-e6",
+   "kind": "history",
+   "strength": "background",
+   "claim": "In a mission of about twenty-three years, amid persecution, migration, community building, treaties, war and judging disputes, and while living as a husband, father and neighbour, an unlettered man delivered a complete form of worship, detailed law and an everyday ethics that have guided communities in very different places and centuries.",
+   "cite": [],
+   "note": "The original gives no source for this summary. The argument rests on the quality and coherence of the teaching, not on how many books were written about it."
+  },
+  {
+   "id": "078-e7",
+   "kind": "history",
+   "strength": "strong",
+   "claim": "Ja'far ibn Abi Talib summed up the message to the Christian king of Abyssinia as a turn from idolatry and injustice to worshipping God alone, truthfulness, keeping trusts and family ties, good neighbourliness and an end to bloodshed.",
+   "quote": "O King, we were a people of ignorance. We worshipped idols, ate carrion, committed indecencies, cut off our relatives, mistreated our neighbours, and the strong among us devoured the weak. Then God sent us a messenger from among us, whose lineage, truthfulness, trustworthiness and chastity we knew. He called us to God, to worship Him alone. He commanded us to speak the truth, fulfil trusts, keep ties of kinship, be good to neighbours, and refrain from forbidden things and bloodshed.",
+   "quote_ar": "أيها الملك، كنا قومًا أهل جاهلية، نعبد الأصنام، ونأكل الميتة، ونأتي الفواحش، ونقطع الأرحام، ونسيء الجوار، ويأكل القوي منا الضعيف، فكنا على ذلك حتى بعث الله إلينا رسولًا منا، نعرف نسبه وصدقه وأمانته وعفافه، فدعانا إلى الله لنوحده ونعبده... وأمرنا بصدق الحديث، وأداء الأمانة، وصلة الرحم، وحسن الجوار، والكف عن المحارم والدماء",
+   "cite": [
+    {
+     "en": "Ahmad ibn Hanbal, *Al-Musnad*, no. 1740",
+     "ar": "أحمد بن حنبل، *المسند*، رقم 1740",
+     "url": "",
+     "source": "ahmad-musnad"
+    }
+   ],
+   "note": "Narrated by Umm Salama; al-Arnaut grades the chain hasan. It is Ja'far's account given while asking for protection. The quotation is shortened.",
+   "checked": "dorar.net grading of Musnad Ahmad 1740 (al-Arnaut: isnaduhu hasan), https://dorar.net/h/fwdzGYyg?sims=1"
+  },
+  {
+   "id": "078-e8",
+   "kind": "hadith",
+   "strength": "strong",
+   "claim": "The Prophet said Gabriel urged him so persistently about the neighbour that he thought the neighbour would be made an heir.",
+   "quote": "Gabriel kept urging me to treat the neighbour well until I thought he would make him an heir",
+   "quote_ar": "ما زال جبريل يوصيني بالجار حتى ظننت أنه سيورّثه",
+   "cite": [
+    {
+     "en": "Sahih al-Bukhari 6014",
+     "ar": "صحيح البخاري 6014",
+     "url": "https://sunnah.com/bukhari:6014",
+     "source": "bukhari-sahih"
+    }
+   ],
+   "checked": "lookup.py, bukhari:6014"
+  },
+  {
+   "id": "078-e9",
+   "kind": "hadith",
+   "strength": "strong",
+   "claim": "The Prophet tied wider provision and longer life to keeping family ties.",
+   "quote": "Whoever wishes to have his provision expanded and his life extended, let him maintain ties of kinship",
+   "quote_ar": "من سرّه أن يُبسط له في رزقه، أو يُنسأ له في أثره، فليصل رحمه",
+   "cite": [
+    {
+     "en": "Sahih al-Bukhari 5986",
+     "ar": "صحيح البخاري 5986",
+     "url": "https://sunnah.com/bukhari:5986",
+     "source": "bukhari-sahih"
+    },
+    {
+     "en": "Sahih al-Bukhari 2067",
+     "ar": "صحيح البخاري 2067",
+     "url": "https://sunnah.com/bukhari:2067",
+     "source": "bukhari-sahih"
+    }
+   ],
+   "note": "Bukhari 5986 opens 'من أحب أن'; the Arabic wording quoted here, 'من سرّه', is that of the narration at Bukhari 2067.",
+   "checked": "lookup.py, bukhari:5986 and bukhari:2067"
+  },
+  {
+   "id": "078-e10",
+   "kind": "quran",
+   "strength": "strong",
+   "claim": "One verse joins the worship of God alone to good treatment of parents, relatives, orphans, the needy, neighbours near and far, companions and travellers.",
+   "quote": "Worship God and associate nothing with Him, and be good to parents, relatives, orphans, the needy, the near neighbour and the distant neighbour, the companion at your side, the traveller...",
+   "quote_ar": "وَاعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا ۖ وَبِالْوَالِدَيْنِ إِحْسَانًا وَبِذِي الْقُرْبَىٰ وَالْيَتَامَىٰ وَالْمَسَاكِينِ وَالْجَارِ ذِي الْقُرْبَىٰ وَالْجَارِ الْجُنُبِ وَالصَّاحِبِ بِالْجَنبِ وَابْنِ السَّبِيلِ",
+   "cite": [
+    {
+     "en": "Quran 4:36",
+     "ar": "النساء: 36",
+     "url": "",
+     "source": ""
+    }
+   ],
+   "note": "The original's own English rendering; it breaks off after 'the traveller'."
+  },
+  {
+   "id": "078-e11",
+   "kind": "scholar",
+   "strength": "strong",
+   "claim": "Readers can test the claim: al-Bukhari gathered hundreds of reports on manners and character in al-Adab al-Mufrad, and Draz's study shows that the Qur'an's moral teaching forms a system and not a list of rules.",
+   "cite": [
+    {
+     "en": "Al-Bukhari, *Al-Adab al-Mufrad*",
+     "ar": "البخاري، *الأدب المفرد*",
+     "url": "",
+     "source": "bukhari-adab"
+    },
+    {
+     "en": "Muhammad Abdullah Draz, *Dustur al-Akhlaq fi al-Qur'an*",
+     "ar": "محمد عبد الله دراز، *دستور الأخلاق في القرآن*",
+     "url": "",
+     "source": "draz-dustur"
+    }
+   ]
+  },
+  {
+   "id": "078-e12",
+   "kind": "quran",
+   "strength": "strong",
+   "claim": "The Qur'an does not present the message as without precedent: the Prophet is told to say he is not something new among the messengers, and the Book confirms the scripture before it.",
+   "quote": "I am not something original among the messengers",
+   "quote_ar": "قل ما كنت بدعا من الرسل",
+   "cite": [
+    {
+     "en": "Quran 46:9",
+     "ar": "الأحقاف: 9",
+     "url": "",
+     "source": ""
+    },
+    {
+     "en": "Quran 5:48",
+     "ar": "المائدة: 48",
+     "url": "",
+     "source": ""
+    }
+   ],
+   "note": "5:48 also calls the Qur'an a criterion over the earlier scripture and says each community was given its own law and method.",
+   "checked": "lookup.py, quran 46:9 and 5:48"
+  }
+ ],
+ "objections": [
+  {
+   "id": "078-o1",
+   "objection": "Good teaching proves nothing: a wise, gifted or sincerely mistaken person could teach all of it without any revelation.",
+   "answer": "Granted as far as it goes: good teaching does not by itself prove revelation. It is one strand of a cumulative case, weighed with the man's own conduct and the Qur'an. The question is which account best explains a teaching of this depth, delivered over twenty-three years under pressure.",
+   "evidence": [
+    "078-e1",
+    "078-e6"
+   ]
+  },
+  {
+   "id": "078-o2",
+   "objection": "The monotheism and ethics were already known from Jews, Christians and Arabian custom, so they show borrowing and not revelation.",
+   "answer": "The overlap is real and the Qur'an affirms it: it claims to confirm what came before, not to invent a new morality. So the argument cannot rest on novelty. It rests on the coherence, quality and conduct of the whole, and overlap alone settles neither borrowing nor a common source.",
+   "evidence": [
+    "078-e12",
+    "078-e1"
+   ]
+  },
+  {
+   "id": "078-o3",
+   "objection": "Parts of the teaching, on war, women or punishments, strike many readers as wrong, so judging the message by its content counts against it.",
+   "answer": "A test by content can be failed, so the disputed teachings must be examined one by one; selected passages on God and neighbours do not settle them. Separate answers take up violence and women's rights. Here the claim is only that the teaching can be read and tested directly.",
+   "evidence": [
+    "078-e1",
+    "078-e11"
+   ]
+  },
+  {
+   "id": "078-o4",
+   "objection": "A coherent system can still be false, and calling it good assumes a moral standard taken from somewhere else.",
+   "answer": "Coherence is needed but not sufficient: an incoherent message would count against the claim, while a coherent one only keeps it open and adds some weight. The reader does judge with moral understanding already held, which is why the case is offered as cumulative and not as a demonstration.",
+   "evidence": [
+    "078-e1",
+    "078-e3"
+   ]
+  }
+ ],
+ "qualifiers": [
+  {
+   "id": "078-q1",
+   "text": "Good teaching does not by itself prove revelation. A wise human being could teach good things; the case for prophethood is cumulative.",
+   "must_keep": true
+  },
+  {
+   "id": "078-q2",
+   "text": "The quality and coherence of the teaching is offered as one strand of the case, testing the claim only in part.",
+   "must_keep": true
+  },
+  {
+   "id": "078-q3",
+   "text": "The comparison with ancient conceptions of God and the summary of the teaching's later influence are the original's own judgements, given without sources.",
+   "must_keep": false
+  }
+ ],
+ "links": [
+  {
+   "article": 74,
+   "why": "the Prophet's own conduct"
+  },
+  {
+   "article": 75,
+   "why": "the Qur'an as a text no one could imitate"
+  },
+  {
+   "article": 3,
+   "why": "whether Islam promotes violence"
+  },
+  {
+   "article": 4,
+   "why": "what Islam says about women's rights"
+  }
+ ],
+ "further_reading": []
+}

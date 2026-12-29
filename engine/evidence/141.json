@@ -1,0 +1,385 @@
+{
+  "id": 141,
+  "question": "Does Islamic law make rape impossible to prove?",
+  "question_ar": "هل يجعل الفقه الإسلامي إثبات الاغتصاب مستحيلًا؟",
+  "opposing_view": {
+    "claim": "The four-witness rule, which rests on the Qur'an and the Prophet's example, makes rape almost impossible to prove: the man goes free by denying it, and the woman's complaint can be treated as a confession of illicit sex and get her punished.",
+    "fair_concern": "A woman who has been raped should be heard, protected and given justice, and should never be punished for reporting what was done to her.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 67–68",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 67–68",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "141-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "141-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an lays the demand for four witnesses on people who accuse a chaste woman of unlawful sex, and punishes them when they cannot produce them.",
+      "quote": "And those who accuse chaste women and then do not produce four witnesses - lash them with eighty lashes and do not accept from them testimony ever after.",
+      "quote_ar": "وَالَّذِينَ يَرْمُونَ الْمُحْصَنَاتِ ثُمَّ لَمْ يَأْتُوا بِأَرْبَعَةِ شُهَدَاءَ فَاجْلِدُوهُمْ ثَمَانِينَ جَلْدَةً وَلَا تَقْبَلُوا لَهُمْ شَهَادَةً أَبَدًا",
+      "cite": [
+        {
+          "en": "Quran 24:4",
+          "ar": "النور: 4"
+        }
+      ],
+      "note": "The verse is about accusing someone of consensual unlawful sex (zina). It does not mention rape. Jurists still applied the four-witness standard to the fixed penalty for a rapist (see the qualifiers).",
+      "checked": "lookup.py, quran 24:4"
+    },
+    {
+      "id": "141-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse the critic cites, 24:13, belongs to the passage on the slander against 'A'isha: it calls liars those who spread the charge against her without four witnesses.",
+      "quote": "Why did they [who slandered] not produce for it four witnesses? And when they do not produce the witnesses, then it is they, in the sight of Allāh, who are the liars.",
+      "quote_ar": "لَّوْلَا جَاءُوا عَلَيْهِ بِأَرْبَعَةِ شُهَدَاءَ ۚ فَإِذْ لَمْ يَأْتُوا بِالشُّهَدَاءِ فَأُولَٰئِكَ عِندَ اللَّهِ هُمُ الْكَاذِبُونَ",
+      "cite": [
+        {
+          "en": "Quran 24:11 and 24:13",
+          "ar": "النور: 11 و13"
+        }
+      ],
+      "note": "The case was an accused woman defended against rumour, not a woman bringing a complaint.",
+      "checked": "lookup.py, quran 24:11, 24:13"
+    },
+    {
+      "id": "141-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "What a person is forced into is not counted against them.",
+      "quote": "Allah has forgiven my nation for mistakes and forgetfulness, and what they are forced to do",
+      "quote_ar": "إِنَّ اللَّهَ وَضَعَ عَنْ أُمَّتِي الْخَطَأَ وَالنِّسْيَانَ وَمَا اسْتُكْرِهُوا عَلَيْهِ",
+      "cite": [
+        {
+          "en": "Sunan Ibn Majah 2045",
+          "ar": "سنن ابن ماجه 2045",
+          "url": "https://sunnah.com/ibnmajah:2045",
+          "source": "ibn-majah-sunan"
+        },
+        {
+          "en": "Quran 16:106",
+          "ar": "النحل: 106"
+        }
+      ],
+      "note": "2045 is graded sahih by al-Albani and others. 16:106 excuses one forced to renounce faith.",
+      "checked": "lookup.py, ibnmajah:2045, quran 16:106"
+    },
+    {
+      "id": "141-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tirmidhi records that the scholars among the Prophet's Companions and others acted on the rule that a woman who was forced receives no punishment.",
+      "quote_ar": "أَنْ لَيْسَ عَلَى الْمُسْتَكْرَهَةِ حَدٌّ",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 1453",
+          "ar": "جامع الترمذي 1453",
+          "url": "https://sunnah.com/tirmidhi:1453",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "The hadith under which he says this has a broken chain and is graded weak. Use his report of the scholars' practice, not the hadith.",
+      "checked": "lookup.py, tirmidhi:1453"
+    },
+    {
+      "id": "141-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A woman who reported being attacked on her way to prayer was not asked for four witnesses and was not punished: the Prophet told her to go, for God had forgiven her, and ordered stoning for the man who then owned up.",
+      "quote": "Go away, for Allah has forgiven you",
+      "quote_ar": "اذْهَبِي فَقَدْ غَفَرَ اللَّهُ لَكِ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4379",
+          "ar": "سنن أبي داود 4379",
+          "url": "https://sunnah.com/abudawud:4379",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 1454",
+          "ar": "جامع الترمذي 1454",
+          "url": "https://sunnah.com/tirmidhi:1454",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Graded hasan by al-Albani. Tell the whole story: the woman first identified the wrong man, the Prophet was about to pass sentence on him, and the real attacker then confessed. So the man was sentenced on a confession, and the report does not show that her word alone convicts. Both collections, as lookup.py returns them, include the order 'stone him'. A review asked whether al-Albani's hasan grade excepts those words; his full note could not be read, so do not rest anything on the stoning order.",
+      "checked": "lookup.py, abudawud:4379, tirmidhi:1454"
+    },
+    {
+      "id": "141-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The caliph 'Umar flogged and banished a man who forced a slave girl, and did not punish her because he had forced her.",
+      "quote": "he did not flog the slave-girl because the slave had forced her",
+      "quote_ar": "وَلَمْ يَجْلِدِ الْوَلِيدَةَ لأَنَّهُ اسْتَكْرَهَهَا",
+      "cite": [
+        {
+          "en": "Malik, al-Muwatta, Book of Hudud (41), hadith 15",
+          "ar": "مالك، الموطأ، كتاب الحدود"
+        },
+        {
+          "en": "Sahih al-Bukhari 6949",
+          "ar": "صحيح البخاري 6949",
+          "url": "https://sunnah.com/bukhari:6949",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The report does not say how the force was proved. Al-Bukhari cites it through al-Layth without saying he heard it from him; one editor of the Muwatta grades its chain there weak.",
+      "checked": "lookup.py, malik:1514, bukhari:6949"
+    },
+    {
+      "id": "141-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The caliph 'Abd al-Malik ordered a man who forced a woman to pay her a dower, and Malik held that a rapist owes a free woman the dower of her peers, with the punishment on him and none on her.",
+      "quote_ar": "وَالْعُقُوبَةُ فِي ذَلِكَ عَلَى الْمُغْتَصِبِ وَلاَ عُقُوبَةَ عَلَى الْمُغْتَصَبَةِ فِي ذَلِكَ كُلِّهِ",
+      "cite": [
+        {
+          "en": "Malik, al-Muwatta, Book of Judgments, on the woman taken by force",
+          "ar": "مالك، الموطأ، كتاب الأقضية، القضاء في المستكرهة من النساء"
+        }
+      ],
+      "note": "Money compensation is in addition to the penalty. For an enslaved woman Malik's payment is for her loss of value, which went to her owner. Not all schools require the dower when the fixed penalty is applied; do not say all jurists did.",
+      "checked": "Arabic text of al-Muwatta from the hadith-api edition used by lookup.py (ara-malik, number 1415)"
+    },
+    {
+      "id": "141-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Qudama reports that for Abu Hanifa and al-Shafi'i, as for his own Hanbali view, pregnancy without a husband does not by itself bring punishment: if the woman says she was forced, or does not confess, she is not punished, because doubt removes the penalty.",
+      "quote_ar": "لم يلزمها الحد بذلك، وتسأل فإن ادعت أنها أكرهت، أو وطئت بشبهة، أو لم تعترف بالزنا، لم تحد",
+      "cite": [
+        {
+          "en": "Ibn Qudama, al-Mughni, 9:72–73 (Cairo ed.)",
+          "ar": "ابن قدامة، المغني، 9/72–73 (طبعة مكتبة القاهرة)",
+          "url": "https://www.islamweb.net/ar/library/content/15/6297/",
+          "source": "ibn-qudama-mughni"
+        }
+      ],
+      "note": "Ibn Qudama also reports that 'Umar, told by a pregnant woman that she had been forced, ordered her to be let go (خل سبيلها). There is another report from Ahmad, and Ibn Taymiyya held she is punished unless she raises a doubt.",
+      "checked": "https://www.islamweb.net/ar/library/content/15/6297/ and https://www.islamweb.net/en/printfatwa.php?id=28539"
+    },
+    {
+      "id": "141-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Malik held that an unmarried pregnant woman who says she was forced is punished unless there are signs that bear her out, such as arriving bleeding or having cried for help.",
+      "quote": "it is not accepted from her and the hadd is inflicted on her unless she has a clear proof of what she claims",
+      "cite": [
+        {
+          "en": "Malik, al-Muwatta, Book of Hudud (41), hadith 17",
+          "ar": "مالك، الموطأ، كتاب الحدود"
+        }
+      ],
+      "note": "This is the hardest fact for this answer. The Maliki school is followed in parts of Africa, including northern Nigeria.",
+      "checked": "lookup.py, malik:1516"
+    },
+    {
+      "id": "141-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Some early jurists would flog a woman for slander if she accused a man of forcing her and had no proof; Malik did so only when the man was not known for such things, and otherwise had the man jailed, disciplined and made to pay her dower.",
+      "quote_ar": "إن كان ليس مما يشار إليه بذلك ; جلدت الحد",
+      "cite": [
+        {
+          "en": "Ibn Hazm, al-Muhalla, issue 2245",
+          "ar": "ابن حزم، المحلى، المسألة 2245",
+          "url": "https://islamweb.net/ar/library/index.php?page=bookcontents&idfrom=2395&idto=2395&bk_no=17&ID=2337"
+        }
+      ],
+      "note": "Ibn Hazm attributes the flogging to al-Zuhri and Qatada, and reports that 'Umar ibn 'Abd al-'Aziz flogged a woman who had no one who heard or saw, but spared another when a muezzin testified that he heard her scream. Malik's rule also shows a man being punished on less than four witnesses.",
+      "checked": "https://islamweb.net/ar/library/index.php?page=bookcontents&idfrom=2395&idto=2395&bk_no=17&ID=2337"
+    },
+    {
+      "id": "141-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Hazm (d. 1064) rejected this: a woman who complains of being forced is a claimant, not a slanderer, so she cannot be flogged for it.",
+      "quote_ar": "وهذه ليست قاذفة إنما هي مشتكية مدعية ، وإذ ليست قاذفة فلا حد للقذف عليها",
+      "cite": [
+        {
+          "en": "Ibn Hazm, al-Muhalla, issue 2245",
+          "ar": "ابن حزم، المحلى، المسألة 2245",
+          "url": "https://islamweb.net/ar/library/index.php?page=bookcontents&idfrom=2395&idto=2395&bk_no=17&ID=2337"
+        }
+      ],
+      "note": "He also held that without proof the accused gets no punishment, jail or fine; he only swears that he did not wrong her.",
+      "checked": "https://islamweb.net/ar/library/index.php?page=bookcontents&idfrom=2395&idto=2395&bk_no=17&ID=2337"
+    },
+    {
+      "id": "141-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Qurtubi wrote that using weapons to terrorise people on the road in order to force sex on women is the worst kind of hiraba (armed violence), the crime of Qur'an 5:33.",
+      "quote_ar": "اللهم إلا أن يريد إخافة الطريق بإظهار السلاح قصدا للغلبة على الفروج ، فهذا أفحش المحاربة ، وأقبح من أخذ الأموال",
+      "cite": [
+        {
+          "en": "al-Qurtubi, al-Jami' li-Ahkam al-Qur'an, on 5:33",
+          "ar": "القرطبي، الجامع لأحكام القرآن، تفسير المائدة: 33",
+          "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura5-aya33.html",
+          "source": "qurtubi-tafsir"
+        },
+        {
+          "en": "Quran 5:33",
+          "ar": "المائدة: 33"
+        }
+      ],
+      "note": "He is speaking of armed attackers. The passage does not state the proof required and does not cover every rape, such as one by an acquaintance without a weapon.",
+      "checked": "https://quran.ksu.edu.sa/tafseer/qortobi/sura5-aya33.html"
+    },
+    {
+      "id": "141-e13",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Under Pakistan's 1979 Zina Ordinance, women who alleged rape and could not prove it were in many cases themselves charged with unlawful sex; the Protection of Women Act of 2006 moved rape back into the Penal Code.",
+      "cite": [
+        {
+          "en": "Human Rights Watch, report on Pakistan (1992)",
+          "ar": "هيومن رايتس ووتش، تقرير عن باكستان (1992)",
+          "url": "https://www.hrw.org/legacy/reports/1992/pakistan/"
+        },
+        {
+          "en": "Abbasi, study of Pakistan's zina law (2021), Oxford Brookes repository",
+          "ar": "عباسي، دراسة عن قانون الزنا في باكستان (2021)، مستودع جامعة أكسفورد بروكس",
+          "url": "https://radar.brookes.ac.uk/radar/file/befb65c0-b2a8-4012-93b5-da81aea1c0de/1/Sexualisation%20of%20Sharia%20-%202021%20-%20Abbasi.pdf"
+        }
+      ],
+      "note": "The percentages in circulation (50 to 88) measure the share of women prisoners held under the Hudood laws as a whole. They are not the share who were rape victims, so the critic's figure of up to 75 per cent being rape victims is not supported by what was found.",
+      "checked": "web search results: https://www.hrw.org/legacy/reports/1992/pakistan/ , https://www.dawn.com/news/119077/88pc-women-in-jails-due-to-flaws-in-hudood-ord , and the Brookes paper"
+    },
+    {
+      "id": "141-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In Zamfara, Nigeria, Bariya Magazu, a young unmarried girl who said she had been coerced, was flogged a hundred lashes for pregnancy outside marriage in January 2001, after first also being sentenced to eighty for accusing men without proof.",
+      "cite": [
+        {
+          "en": "Human Rights Watch, Nigeria: Teenage Mother Whipped (23 January 2001)",
+          "ar": "هيومن رايتس ووتش، جلد أم مراهقة في نيجيريا (23 يناير 2001)",
+          "url": "https://www.hrw.org/news/2001/01/23/nigeria-teenage-mother-whipped"
+        }
+      ],
+      "note": "Reports of her age differ, from 13 to 17. The extra eighty lashes were overturned.",
+      "checked": "web search results for https://www.hrw.org/news/2001/01/23/nigeria-teenage-mother-whipped"
+    }
+  ],
+  "objections": [
+    {
+      "id": "141-o1",
+      "objection": "No rape ever has four male eyewitnesses to the act, so the rule is a licence for rapists: the man simply denies it.",
+      "answer": "He is right that for the fixed penalty the classical jurists generally asked for the same proof as for consensual sex, four witnesses or a confession, and that bar is rarely met. It is not the whole law. The verse demanding four witnesses is aimed at those who accuse a woman. Malik made a man known for such conduct face jail, discipline and payment on the woman's complaint, and al-Qurtubi classed armed sexual violence as hiraba, a different crime from zina. Still, none of this secures a conviction in every case, and jurists did not agree on these routes.",
+      "evidence": [
+        "141-e1",
+        "141-e7",
+        "141-e10",
+        "141-e12"
+      ]
+    },
+    {
+      "id": "141-o2",
+      "objection": "A woman who reports rape and cannot prove it has confessed to sex outside marriage, and will be flogged or stoned for it.",
+      "answer": "A report of being forced is not a confession: what is done under force is not counted against a person, and the reported practice was no punishment for the forced woman. Most jurists outside the Maliki school would not punish her even for pregnancy. The critic is right that Malik required signs of force from a pregnant unmarried woman, and that some jurists would flog an accuser without proof for slander; Ibn Hazm rejected the latter outright. Modern laws have in places punished such women.",
+      "evidence": [
+        "141-e3",
+        "141-e4",
+        "141-e8",
+        "141-e9",
+        "141-e10",
+        "141-e11",
+        "141-e13",
+        "141-e14"
+      ]
+    },
+    {
+      "id": "141-o3",
+      "objection": "The rule cannot be reformed, because it rests on the Prophet's own example: he set the four-witness demand to clear his wife, and women have paid ever since.",
+      "answer": "The passage about 'A'isha protects a woman against a charge made without witnesses; it was not a rule made against a complainant. In the reported case where a woman did complain of an attack, the Prophet asked her for no witnesses and did not punish her. Jurists also differed widely on how a rape complaint should be treated, which shows that the harsh positions are juristic readings, and Pakistan changed its law in 2006.",
+      "evidence": [
+        "141-e2",
+        "141-e5",
+        "141-e11",
+        "141-e8",
+        "141-e13"
+      ]
+    },
+    {
+      "id": "141-o4",
+      "objection": "If a woman's word is enough, an innocent man can be destroyed; if it is not enough, she has no justice.",
+      "answer": "The reported case shows the danger: the woman first pointed to the wrong man before the attacker confessed. The law tried to guard the accused from the gravest penalties without punishing the woman, by separating the fixed penalty, which needs very high proof, from compensation and discipline, and from armed violence. The balance is hard in any legal system, and jurists struck it differently.",
+      "evidence": [
+        "141-e5",
+        "141-e7",
+        "141-e10",
+        "141-e11",
+        "141-e12"
+      ]
+    },
+    {
+      "id": "141-o5",
+      "objection": "The result is visible: up to three quarters of women in Pakistan's prisons were rape victims.",
+      "answer": "The real harm is documented: women who could not prove rape were charged under the 1979 ordinance, and Pakistan moved rape out of it in 2006. The figure as stated is not supported by what was found: the percentages reported count women held under the Hudood laws in general, not rape victims.",
+      "evidence": [
+        "141-e13"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "141-q1",
+      "text": "For the fixed penalty against the rapist, classical law generally demanded the same proof as for consensual sex, four witnesses or a confession, which is very hard to meet.",
+      "must_keep": true
+    },
+    {
+      "id": "141-q2",
+      "text": "Some jurists did put the woman at risk: Malik punished an unmarried pregnant woman who could show no sign of force, and Malik, al-Zuhri and Qatada allowed flogging for slander, in Malik's case where the accused man had a good name.",
+      "must_keep": true
+    },
+    {
+      "id": "141-q3",
+      "text": "Women have in fact been punished in modern times after saying they were forced, in Pakistan and northern Nigeria.",
+      "must_keep": true
+    },
+    {
+      "id": "141-q4",
+      "text": "Compensation, discretionary punishment and the hiraba reading do not guarantee a conviction; jurists differed on them, and an unproved complaint could leave the man free.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 106,
+      "why": "the proof rules for unlawful sex and why they were set so high"
+    },
+    {
+      "article": 140,
+      "why": "women's testimony in the Qur'an"
+    },
+    {
+      "article": 27,
+      "why": "the difference between Sharia and the rulings of jurists and states"
+    },
+    {
+      "article": 90,
+      "why": "What does Islamic teaching say about women's rights and duties?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Hazm, *al-Muhalla*, issue 2245",
+      "ar": "ابن حزم، *المحلى*، المسألة 2245"
+    },
+    {
+      "en": "Ibn Qudama, *al-Mughni*, Book of Hudud",
+      "ar": "ابن قدامة، *المغني*، كتاب الحدود",
+      "source": "ibn-qudama-mughni"
+    }
+  ]
+}

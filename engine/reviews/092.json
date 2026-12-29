@@ -1,0 +1,11 @@
+{
+  "id": 92,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more 092-o2", "problem": "'a further report that he prayed is graded weak' suggests by contrast that the first report, the head brought to the Prophet, is sound. The note on 092-e17 records that Ibn Ishaq gives it from unnamed men of Banu Makhzum, with no full chain.", "fix": "Write: 'Ibn Ishaq has Abu Jahl's head brought to the Prophet, who praised God, though without a full chain; a further report that he prayed is graded weak.'", "small": true},
+    {"part": "qualifier", "problem": "'Captive women and children were taken, and classical law allowed enslaving them. The ban on killing them is a ban on targeting them.' Here 'them' reads as the captive women and children, but the ban meant is the general one on women and children in fighting.", "fix": "Write: 'The ban on killing women and children is a ban on targeting them.'", "small": true},
+    {"part": "qualifier", "problem": "092-q2 names Banu Qurayza for the taking of women and children. The paragraph mentions only the execution of their men; the captivity of their women and children appears further down, in the reply to 092-o4.", "fix": "Write 'Captive women and children were taken, including those of Banu Qurayza, and classical law allowed enslaving them.'", "small": true},
+    {"part": "more 092-o4", "problem": "''Umar later expelled the Jews of Khaybar' arrives without saying that they had first been left on the land, so a reader cannot tell why it is being admitted.", "fix": "Write 'the Jews left on the land at Khaybar were later expelled by 'Umar'.", "small": true}
+  ]
+}

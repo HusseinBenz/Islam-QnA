@@ -1,0 +1,10 @@
+{
+  "id": 140,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1, first paragraph", "problem": "'two men, or a man and two women' presents the two as equal alternatives. The verse quoted in 140-e1 brings in a man and two women 'if there are not two men [available]', and a critic checking 2:282 could say the page trimmed the condition.", "fix": "Write 'two men, or, if two men are not there, a man and two women'.", "small": true},
+    {"part": "inoculation, third and fourth paragraphs", "problem": "'Muslims differ on how far they reach' refers to the words 'deficiency in intelligence', but the next paragraph says the account of Ibn Taymiyya and Ibn al-Qayyim does not show how they read the hadith. The difference the bundle does record is over how far the rule reaches (140-q3).", "fix": "Write 'Muslims differ on how far the rule reaches.'", "small": true},
+    {"part": "more, 140-o4", "problem": "The claim is about everything outside property cases, but the reply admits only the fixed punishments and retaliation. Marriage and divorce, which 140-o4's answer and 140-q4 record, appear in the core but not here.", "fix": "Write 'Most classical schools shut women out of the fixed punishments and retaliation, and some out of marriage and divorce.'", "small": true}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": 168,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "warrant, paragraph 1", "problem": "'What is reserved covers ... the lifespan and final happiness or misery an angel is told' sits awkwardly with pillar 2, where an angel being told shows that a thing can be known by others, and where Ibn Kathir names 'wretched or blessed' among what the angels know.", "fix": "Write 'and the lifespan and final happiness or misery that no scan reads (Sahih Muslim 2644)'. If the angel is mentioned, say it knows only because God tells it.", "small": true},
+    {"part": "qualifier, paragraph 3", "problem": "168-q2 speaks of early and classical Muslims; this paragraph opens with 'Some early Muslims' only, though it goes on to the scholars al-Qurtubi quotes. The summary has it right.", "fix": "Write 'Some early and classical Muslims included the child's sex'.", "small": true},
+    {"part": "more, 168-o4", "problem": "The critic's charge is that only God sends the rain; the claim as printed drops 'only'.", "fix": "Write 'The same verse gives the sending of rain to God, yet scientists can now produce rain artificially', or keep the critic's 'only He sends rain'.", "small": true}
+  ]
+}

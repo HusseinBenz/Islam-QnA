@@ -1,0 +1,602 @@
+{
+  "id": 137,
+  "question": "What did jizya and dhimmi status mean for non-Muslims?",
+  "question_ar": "ماذا كانت تعني الجزية وعقد الذمة لغير المسلمين؟",
+  "opposing_view": {
+    "claim": "Sharia made Jews and Christians second-class subjects who kept their lives by paying the jizya in a state of subjection, under humiliating limits on worship, church building, dress, riding and arms, and lost protection if they broke them.",
+    "fair_concern": "People should have equal dignity and equal rights whatever they believe, and nobody should live as a merely tolerated inferior in his own land.",
+    "cite": [
+      {
+        "en": "Quran 9:29",
+        "ar": "التوبة: 29"
+      },
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 180–182",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 180–182",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "137-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "137-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The jizya verse commands fighting those of the People of the Book it describes until they pay the jizya while humbled; al-Tabari and Ibn Kathir gloss 'humbled' as lowly and subdued.",
+      "quote": "[fight] until they give the jizyah willingly while they are humbled.",
+      "quote_ar": "حَتَّىٰ يُعْطُوا الْجِزْيَةَ عَن يَدٍ وَهُمْ صَاغِرُونَ",
+      "cite": [
+        {
+          "en": "Quran 9:29",
+          "ar": "التوبة: 29"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 9:29",
+          "ar": "الطبري، جامع البيان، تفسير التوبة: 29",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/9:29",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir, on 9:29",
+          "ar": "ابن كثير، تفسير القرآن العظيم، التوبة: 29",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/9:29",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Uncomfortable and must not be softened: Ibn Kathir says dhimmis may not be honoured or raised above Muslims, and then quotes the Pact of Umar. Both commentators connect the verse with the campaign to Tabuk against the Byzantines.",
+      "checked": "lookup.py, quran 9:29; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/9:29; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/9:29"
+    },
+    {
+      "id": "137-e2",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Shafi'i reports from a number of scholars that being 'humbled' means that the law of Islam applies to those who pay, not that they are to be degraded.",
+      "quote_ar": "الصغار أن يجري عليهم حكم الإسلام",
+      "cite": [
+        {
+          "en": "al-Shafi'i, al-Umm, Book of the Jizya",
+          "ar": "الشافعي، الأم، كتاب الجزية",
+          "url": "https://ar.wikisource.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%85/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%A9/%D8%A7%D9%84%D8%B5%D8%BA%D8%A7%D8%B1_%D9%85%D8%B9_%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%A9"
+        }
+      ],
+      "note": "Being placed under another community's public law is still a form of subordination.",
+      "checked": "https://ar.wikisource.org/wiki/كتاب_الأم/كتاب_الجزية/الصغار_مع_الجزية"
+    },
+    {
+      "id": "137-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Nawawi and Ibn al-Qayyim rejected humiliating ways of collecting the jizya as baseless, with no precedent from the Prophet or his Companions.",
+      "quote_ar": "فالصواب الجزم بأن هذه الهيئة باطلة مردودة على من اخترعها، ولم ينقل أن النبي صلى الله عليه وسلم ولا أحد من الخلفاء الراشدين فعل شيئا منها",
+      "cite": [
+        {
+          "en": "al-Nawawi, Rawdat al-Talibin 10:315–316",
+          "ar": "النووي، روضة الطالبين 10/315–316",
+          "url": "https://www.harmoon.org/researches/%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%81%D9%82%D9%87-%D9%88%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%B5-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%A9-%D9%86%D9%85%D9%88%D8%B0%D8%AC/"
+        },
+        {
+          "en": "Ibn al-Qayyim, Ahkam Ahl al-Dhimma, on 9:29",
+          "ar": "ابن القيم، أحكام أهل الذمة، تفسير آية الجزية",
+          "source": "ibn-qayyim-ahkam-dhimma"
+        }
+      ],
+      "note": "Ibn al-Qayyim's words on rough collection: وهذا كله مما لا دليل عليه. He reads 'humbled' as accepting the law and paying. The same passage records other jurists who did want payers made to feel low, and his book defends the Pact of Umar, so do not present him as a champion of equality.",
+      "checked": "https://www.harmoon.org/researches/ (quoting Rawdat al-Talibin 10:315-316); https://raw.githubusercontent.com/OpenITI/0775AH/master/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.AhkamAhlDhimma/0751IbnQayyimJawziyya.AhkamAhlDhimma.ShamAY0034409-ara1"
+    },
+    {
+      "id": "137-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When the Companion Hisham ibn Hakim saw farmers in Syria made to stand in the sun over unpaid jizya, he cited the Prophet's warning against tormenting people, and the governor released them.",
+      "quote": "Allah would torment those who torment people in the world",
+      "quote_ar": "إِنَّ اللَّهَ يُعَذِّبُ الَّذِينَ يُعَذِّبُونَ النَّاسَ فِي الدُّنْيَا",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2613",
+          "ar": "صحيح مسلم 2613",
+          "url": "https://sunnah.com/muslim:2613",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The same report shows that such abuse did occur, within the first generations.",
+      "checked": "lookup.py, muslim:2613"
+    },
+    {
+      "id": "137-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet warned that whoever kills a person under treaty will not smell the scent of Paradise.",
+      "quote": "Whoever killed a person having a treaty with the Muslims, shall not smell the smell of Paradise",
+      "quote_ar": "مَنْ قَتَلَ مُعَاهَدًا لَمْ يَرَحْ رَائِحَةَ الْجَنَّةِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3166",
+          "ar": "صحيح البخاري 3166",
+          "url": "https://sunnah.com/bukhari:3166",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 3052",
+          "ar": "سنن أبي داود 3052",
+          "url": "https://sunnah.com/abudawud:3052",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Abu Dawud 3052 adds that the Prophet will himself plead against anyone who wrongs a person under treaty, overburdens him or takes from him without consent. Al-Albani grades it sahih; Zubair Ali Zai grades it weak. Rest the point on Bukhari.",
+      "checked": "lookup.py, bukhari:3166 and abudawud:3052"
+    },
+    {
+      "id": "137-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The dying caliph Umar charged his successor to honour the covenant with the protected peoples, to fight to defend them and not to burden them beyond their capacity.",
+      "quote": "to fulfill their contracts completely and fight for them and not to tax (overburden) them beyond their capabilities",
+      "quote_ar": "أَنْ يُوفَى لَهُمْ بِعَهْدِهِمْ، وَأَنْ يُقَاتَلَ مِنْ وَرَائِهِمْ، وَأَنْ لاَ يُكَلَّفُوا فَوْقَ طَاقَتِهِمْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1392",
+          "ar": "صحيح البخاري 1392",
+          "url": "https://sunnah.com/bukhari:1392",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The same report (Bukhari 1392) carries the phrase 'the covenant of God and His Messenger' (ذِمَّة اللَّهِ وَذِمَّة رَسُولِهِ). In another report (Bukhari 3162) Umar also calls the covenant the source of the Muslims' families' livelihood, which the critic can fairly point to: the duty and the revenue went together.",
+      "checked": "lookup.py, bukhari:1392 and bukhari:3162"
+    },
+    {
+      "id": "137-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet's standing order to commanders was to offer enemies Islam, then jizya, and to leave them alone if they accepted either; if they refused both, to fight.",
+      "quote": "If they refuse demand jizyah (poll tax) from them, if they agree accept it from them and refrain from them.",
+      "quote_ar": "فَإِنْ هُمْ أَبَوْا فَادْعُهُمْ إِلَى إِعْطَاءِ الْجِزْيَةِ فَإِنْ أَجَابُوا فَاقْبَلْ مِنْهُمْ وَكُفَّ عَنْهُمْ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2612",
+          "ar": "سنن أبي داود 2612",
+          "url": "https://sunnah.com/abudawud:2612",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih Muslim 1731",
+          "ar": "صحيح مسلم 1731",
+          "url": "https://sunnah.com/muslim:1731",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The wording speaks of enemy polytheists. The three options are offered to a hostile party at war; the report does show that the offer was backed by force.",
+      "checked": "lookup.py, abudawud:2612 (graded sahih) and muslim:1731"
+    },
+    {
+      "id": "137-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an permits and commends kindness and justice toward those of other faiths who have not fought the Muslims or driven them out.",
+      "quote": "Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them.",
+      "quote_ar": "لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَارِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ",
+      "cite": [
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        },
+        {
+          "en": "Quran 2:256",
+          "ar": "البقرة: 256"
+        }
+      ],
+      "note": "2:256 rules out compulsion in religion. Payment of jizya was the alternative to conversion, so a payer kept his faith.",
+      "checked": "lookup.py, quran 60:8 and 2:256"
+    },
+    {
+      "id": "137-e9",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The surrender terms Muslim historians record for Jerusalem guaranteed lives, property, churches and crosses, and ruled out constraint in religion, in return for tribute.",
+      "quote": "Their churches shall not be changed into dwelling places, nor destroyed",
+      "cite": [
+        {
+          "en": "Thomas Arnold, *The Preaching of Islam*, ch. 3",
+          "ar": "توماس أرنولد، *الدعوة إلى الإسلام*، الفصل الثالث",
+          "url": "https://gutenberg.org/ebooks/66960",
+          "source": "arnold-preaching"
+        },
+        {
+          "en": "Quran 22:40",
+          "ar": "الحج: 40"
+        }
+      ],
+      "note": "Arnold says the exact details of such early agreements cannot easily be separated from later additions. Quran 22:40 names monasteries, churches and synagogues among the places of worship that would be destroyed if God did not check some people by others.",
+      "checked": "https://gutenberg.org/cache/epub/66960/pg66960-images.html (chapter 3); lookup.py, quran 22:40"
+    },
+    {
+      "id": "137-e10",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The jizya fell on able adult men and was graded by means: women, children and the insane were exempt, and most jurists exempted the poor who could not pay.",
+      "quote_ar": "ولا جزية على صبي ولا امرأة ولا مجنون: هذا مذهب الأئمة الأربعة وأتباعهم",
+      "cite": [
+        {
+          "en": "Ibn al-Qayyim, Ahkam Ahl al-Dhimma, on who is exempt",
+          "ar": "ابن القيم، أحكام أهل الذمة، فصل من لا تجب عليهم الجزية",
+          "source": "ibn-qayyim-ahkam-dhimma"
+        },
+        {
+          "en": "Thomas Arnold, *The Preaching of Islam*, ch. 3",
+          "ar": "توماس أرنولد، *الدعوة إلى الإسلام*، الفصل الثالث",
+          "url": "https://gutenberg.org/ebooks/66960",
+          "source": "arnold-preaching"
+        }
+      ],
+      "note": "Arnold, from Abu Yusuf's Kitab al-Kharaj: 48 dirhams a year for the rich, 24 for the middle, 12 for labourers and artisans; the blind, the incapable aged, and monks living on alms exempt; no corporal punishment for non-payment. Not every jurist exempted the poor. Non-Muslims did not pay the zakat that Muslims owed; a convert stopped owing jizya in law and began owing zakat.",
+      "checked": "https://raw.githubusercontent.com/OpenITI/0775AH/master/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.AhkamAhlDhimma/0751IbnQayyimJawziyya.AhkamAhlDhimma.ShamAY0034409-ara1; https://gutenberg.org/cache/epub/66960/pg66960-images.html (chapter 3)"
+    },
+    {
+      "id": "137-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Jizya was tied to protection: Khalid's treaty made it due only if the Muslims protected the payers, and in Syria Abu Ubayda returned what had been collected when he could not defend the cities.",
+      "quote": "If we protect you, then jizyah is due to us; but if we do not, then it is not due.",
+      "cite": [
+        {
+          "en": "Thomas Arnold, *The Preaching of Islam*, ch. 3",
+          "ar": "توماس أرنولد، *الدعوة إلى الإسلام*، الفصل الثالث",
+          "url": "https://gutenberg.org/ebooks/66960",
+          "source": "arnold-preaching"
+        }
+      ],
+      "note": "Arnold draws these from early Muslim historians and Abu Yusuf. The Syrian return was made as the army faced Heraclius's counter-offensive.",
+      "checked": "https://gutenberg.org/cache/epub/66960/pg66960-images.html (chapter 3)"
+    },
+    {
+      "id": "137-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Non-Muslims were normally outside the duty of military service, and some who did serve, such as the Christian Jurajima near Antioch, were excused the jizya.",
+      "cite": [
+        {
+          "en": "Thomas Arnold, *The Preaching of Islam*, ch. 3",
+          "ar": "توماس أرنولد، *الدعوة إلى الإسلام*، الفصل الثالث",
+          "url": "https://gutenberg.org/ebooks/66960",
+          "source": "arnold-preaching"
+        }
+      ],
+      "note": "Arnold gives further Ottoman cases. Exemption for service is attested, but not every jurist explained the jizya as a substitute for service; many also saw it as a mark of subjection. Arnold's view that it was too moderate to be a burden is his own judgement.",
+      "checked": "https://gutenberg.org/cache/epub/66960/pg66960-images.html (chapter 3)"
+    },
+    {
+      "id": "137-e13",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The restrictive 'Pact of Umar' (no new churches, distinctive dress, no saddles or arms, muted worship) is attributed to Umar, but historians hold it took shape later than his time; many jurists nevertheless accepted it.",
+      "cite": [
+        {
+          "en": "Thomas Arnold, *The Preaching of Islam*, ch. 3",
+          "ar": "توماس أرنولد، *الدعوة إلى الإسلام*، الفصل الثالث",
+          "url": "https://gutenberg.org/ebooks/66960",
+          "source": "arnold-preaching"
+        },
+        {
+          "en": "Ibn al-Qayyim, Ahkam Ahl al-Dhimma, on the conditions of Umar",
+          "ar": "ابن القيم، أحكام أهل الذمة، الشروط العمرية",
+          "source": "ibn-qayyim-ahkam-dhimma"
+        },
+        {
+          "en": "Milka Levy-Rubin, *Non-Muslims in the Early Islamic Empire*",
+          "ar": "ميلكا ليفي-روبين، Non-Muslims in the Early Islamic Empire",
+          "url": "https://www.cambridge.org/core/books/nonmuslims-in-the-early-islamic-empire/AAB2A91A496B0C2BBB028E7A47B7FDE8"
+        }
+      ],
+      "note": "Arnold cites De Goeje and Caetani for its being a later invention and says it was enforced irregularly. Levy-Rubin traces the rules from the first surrender agreements to the final document, so do not call it a simple forgery. Ibn al-Qayyim says its fame makes a chain of transmission unnecessary: وشهرة هذه الشروط تغني عن إسنادها.",
+      "checked": "https://gutenberg.org/cache/epub/66960/pg66960-images.html (chapter 3); the OpenITI text of Ahkam Ahl al-Dhimma; web search summary of the Cambridge page for Levy-Rubin"
+    },
+    {
+      "id": "137-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Dhimmi communities usually kept their own leaders, courts and religious and family law.",
+      "cite": [
+        {
+          "en": "Quran 5:43 and 5:47",
+          "ar": "المائدة: 43 و47"
+        },
+        {
+          "en": "Wikipedia, 'Dhimmi'",
+          "ar": "ويكيبيديا الإنجليزية، مادة Dhimmi",
+          "url": "https://en.wikipedia.org/wiki/Dhimmi"
+        }
+      ],
+      "note": "These courts did not cover capital offences or cases involving other communities.",
+      "checked": "https://en.wikipedia.org/wiki/Dhimmi; lookup.py, quran 5:43 and 5:47"
+    },
+    {
+      "id": "137-e15",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Treatment varied sharply by ruler: there were real persecutions, such as under al-Mutawakkil and the Almohads, and the Almohads' worst measure came with rejecting dhimmi status itself and forcing many Jews and Christians to convert.",
+      "cite": [
+        {
+          "en": "Thomas Arnold, *The Preaching of Islam*, ch. 3",
+          "ar": "توماس أرنولد، *الدعوة إلى الإسلام*، الفصل الثالث",
+          "url": "https://gutenberg.org/ebooks/66960",
+          "source": "arnold-preaching"
+        },
+        {
+          "en": "Wikipedia, 'Almohad Caliphate'",
+          "ar": "ويكيبيديا الإنجليزية، مادة Almohad Caliphate",
+          "url": "https://en.wikipedia.org/wiki/Almohad_Caliphate"
+        }
+      ],
+      "note": "Al-Mutawakkil (847–861) enforced distinctive dress, barred Christians from public office and doubled the poll tax. The Fatimid al-Hakim destroyed churches, including the Church of the Holy Sepulchre in 1009. Arnold also notes that the earlier decrees barring dhimmis from office had to be repeated, which suggests patchy enforcement.",
+      "checked": "https://gutenberg.org/cache/epub/66960/pg66960-images.html (chapter 3); https://en.wikipedia.org/wiki/Almohad_Caliphate; search results for https://en.wikipedia.org/wiki/Destruction_of_the_Church_of_the_Holy_Sepulchre"
+    },
+    {
+      "id": "137-e16",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Historians of medieval Jewry such as Mark Cohen find that dhimmis were subordinate, yet that Jews generally fared better under Islam than in Christendom; he rejects both the picture of a paradise of equality and that of unbroken persecution.",
+      "cite": [
+        {
+          "en": "Mark R. Cohen, *Under Crescent and Cross: The Jews in the Middle Ages*",
+          "ar": "مارك كوهين، Under Crescent and Cross",
+          "url": "https://press.princeton.edu/books/ebook/9781400844333/under-crescent-and-cross-0"
+        },
+        {
+          "en": "Wikipedia, 'Dhimmi'",
+          "ar": "ويكيبيديا الإنجليزية، مادة Dhimmi",
+          "url": "https://en.wikipedia.org/wiki/Dhimmi"
+        }
+      ],
+      "note": "The comparison is about Jews in the medieval period. It does not make the status acceptable by modern standards of citizenship.",
+      "checked": "https://en.wikipedia.org/wiki/Dhimmi (Cohen quoted); web search summaries of Under Crescent and Cross"
+    },
+    {
+      "id": "137-e17",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Mawardi lists, among conditions that bind dhimmis even when unwritten, not to attack or distort the Qur'an, not to call the Prophet a liar or speak of him with contempt, and not to disparage Islam; once stipulated, breaking them voids the covenant.",
+      "cite": [
+        {
+          "en": "al-Mawardi, al-Ahkam al-Sultaniyya, ch. 13, pp. 225–226",
+          "ar": "الماوردي، الأحكام السلطانية، الباب 13، ص 225–226",
+          "url": "https://shamela.ws/book/22881/221"
+        }
+      ],
+      "note": "Al-Mawardi (d. 450 AH) is a Shafi'i jurist; this is not a survey of all the schools. He lists separately, as binding only if stipulated, distinctive dress, buildings no higher than Muslims', no audible bells or scripture readings, no open wine, crosses or pigs, quiet burials and no riding of horses.",
+      "checked": "https://shamela.ws/book/22881/221 and https://shamela.ws/book/22881/222"
+    }
+  ],
+  "objections": [
+    {
+      "id": "137-o1",
+      "objection": "The jizya verse requires non-Muslims to pay in humiliation, so their inferiority is built into the law and meant to remind them that they rejected Muhammad; even the word 'dhimmi' is said to carry blame.",
+      "answer": "The verse does say 'humbled', and leading commentators read it as subjection. Al-Shafi'i reports the reading that it means being under Islamic law, and al-Nawawi and Ibn al-Qayyim rejected degrading rituals. 'Dhimmi' comes from dhimma, the covenant or guarantee, as in Umar's 'covenant of God and His Messenger'; the critic gives no source for a second meaning.",
+      "evidence": [
+        "137-e1",
+        "137-e2",
+        "137-e3",
+        "137-e6"
+      ],
+      "cite": [
+        {
+          "en": "Quran 9:29",
+          "ar": "التوبة: 29"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 153–154",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 153–154",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "137-a2"
+      ]
+    },
+    {
+      "id": "137-o2",
+      "objection": "Unbelievers had only three choices, convert, submit as inferiors or be killed in war, and the line drawn between believer and unbeliever fixed their unequal treatment.",
+      "answer": "Classical war law did offer these three to a hostile party, and it did treat believer and unbeliever unequally. The offer of jizya ended fighting and left the payer his religion; 60:8 commends justice to those who do not fight. Classical jurists differed over which non-Muslims could pay jizya: some limited it to Jews, Christians and Magians, Malik allowed it from all.",
+      "evidence": [
+        "137-e1",
+        "137-e7",
+        "137-e8"
+      ],
+      "cite": [
+        {
+          "en": "Quran 2:193",
+          "ar": "البقرة: 193"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir, on 9:29",
+          "ar": "ابن كثير، تفسير القرآن العظيم، التوبة: 29",
+          "source": "ibn-kathir-tafsir"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 78, 91",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 78, 91",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "137-a4"
+      ]
+    },
+    {
+      "id": "137-o3",
+      "objection": "All the law schools gave non-Muslims an inferior status, restricting their churches, dress and speech, and forbidding them to dispute the Qur'an and Sunna or to criticise Muhammad.",
+      "answer": "Broadly true of the inferior status: the schools agreed dhimmis were not equals, and the conditions they accepted limited public worship and new churches. The limit on speech was real too: al-Mawardi forbids attacking the Qur'an, calling the Prophet a liar or scorning him, and disparaging Islam. The schools differed in detail, the best known list is a later text, and enforcement was uneven. The same law also required their protection and left them their own religious law.",
+      "evidence": [
+        "137-e13",
+        "137-e14",
+        "137-e15",
+        "137-e5",
+        "137-e17"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “How the Media Defends Sharia: From Doctrine to Personal Stories”",
+          "ar": "موقع cspii.org، صفحة “How the Media Defends Sharia: From Doctrine to Personal Stories”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/how-the-media-defends-sharia-from-doctrine-to-personal-stories/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "137-a3"
+      ]
+    },
+    {
+      "id": "137-o4",
+      "objection": "The jizya was a heavy levy that made non-Muslims' lives conditional on payment; it was the Muslims' main income and financed their conquests.",
+      "answer": "Protection did depend on the covenant, payment included, and the revenue mattered greatly: Umar himself calls it his people's livelihood. But the law exempted women, children and usually those unable to pay, graded rates by means, forbade overburdening, and tied the tax to protection, returning it when protection failed. How heavy it was in practice varied, and it could be oppressive.",
+      "evidence": [
+        "137-e6",
+        "137-e10",
+        "137-e11",
+        "137-e12",
+        "137-e4"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3162",
+          "ar": "صحيح البخاري 3162",
+          "url": "https://sunnah.com/bukhari:3162",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 159–160",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 159–160",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "137-a5"
+      ]
+    },
+    {
+      "id": "137-o5",
+      "objection": "Dhimmis were humiliated semi-slaves: the Jews of Khaybar, the first of them, lost their land and had to give half their harvest.",
+      "answer": "The Khaybar terms are authentic: after conquest in war the Jews stayed and worked the land for half the produce, for as long as the Muslims wished, and Umar later moved them out. That is a harsh settlement of a defeated enemy, preceding the jizya verse. Dhimmis in general were not slaves: they were free people who held property and lived under their own religious law.",
+      "evidence": [
+        "137-e14",
+        "137-e10",
+        "137-e16"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2338",
+          "ar": "صحيح البخاري 2338",
+          "url": "https://sunnah.com/bukhari:2338",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2916",
+          "ar": "صحيح البخاري 2916",
+          "url": "https://sunnah.com/bukhari:2916",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "cspii.org, “Dhimmi”",
+          "ar": "موقع cspii.org، صفحة “Dhimmi”",
+          "url": "https://www.cspii.org/learn-political-islam/articles/dhimmi/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "137-a6"
+      ]
+    },
+    {
+      "id": "137-o6",
+      "objection": "Conquest followed by the pressure of dhimmi status destroyed Christianity in the Middle East, North Africa and Turkey.",
+      "answer": "Christianity did shrink, and tax, social disadvantage and bouts of persecution were among the causes; in North Africa it eventually disappeared. But the decline took centuries, ancient churches survive in the Middle East, and Arnold finds no organised attempt to stamp them out. He doubts that persecution chiefly explains North Africa, where Christians lasted for centuries. The modern collapse of Christianity in Turkey belongs to twentieth-century events that this answer does not examine and should not deny.",
+      "evidence": [
+        "137-e15",
+        "137-e9",
+        "137-e16"
+      ],
+      "cite": [
+        {
+          "en": "Thomas Arnold, *The Preaching of Islam*, chs. 3 and 4",
+          "ar": "توماس أرنولد، *الدعوة إلى الإسلام*، الفصلان الثالث والرابع",
+          "url": "https://gutenberg.org/ebooks/66960",
+          "source": "arnold-preaching"
+        },
+        {
+          "en": "cspii.org, “Jihad”",
+          "ar": "موقع cspii.org، صفحة “Jihad”",
+          "url": "https://www.cspii.org/learn-political-islam/articles/jihad/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "137-a7"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "137-q1",
+      "text": "Dhimmis were protected but not equals: they paid a tax Muslims did not, held a subordinate legal status and faced restrictions, for instance on new places of worship and public display. It was not equal citizenship.",
+      "must_keep": true
+    },
+    {
+      "id": "137-q2",
+      "text": "The offer of jizya was made in the setting of war: a party that refused both Islam and the tax was to be fought.",
+      "must_keep": true
+    },
+    {
+      "id": "137-q3",
+      "text": "Major commentators such as al-Tabari and Ibn Kathir read 'humbled' as real subjection, and some jurists prescribed humiliating treatment, though others rejected it.",
+      "must_keep": true
+    },
+    {
+      "id": "137-q4",
+      "text": "The restrictive Pact of Umar is doubtful as Umar's own, but many jurists treated it as binding and some rulers enforced it.",
+      "must_keep": true
+    },
+    {
+      "id": "137-q5",
+      "text": "Practice sometimes fell far below the protective texts: harsh collection, extra taxation, converts at times still made to pay under the Umayyads, destroyed churches and persecution.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 25,
+      "why": "whether Islam was spread by force"
+    },
+    {
+      "article": 163,
+      "why": "why non-Muslims were told to leave Arabia"
+    },
+    {
+      "article": 144,
+      "why": "Islam and the Jews"
+    },
+    {
+      "article": 24,
+      "why": "How does Islam view people of other faiths?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Thomas Arnold, *The Preaching of Islam*",
+      "ar": "توماس أرنولد، *الدعوة إلى الإسلام*",
+      "url": "https://gutenberg.org/ebooks/66960",
+      "source": "arnold-preaching"
+    },
+    {
+      "en": "Ibn al-Qayyim, *Ahkam Ahl al-Dhimma*",
+      "ar": "ابن القيم، *أحكام أهل الذمة*",
+      "source": "ibn-qayyim-ahkam-dhimma"
+    },
+    {
+      "en": "Mark R. Cohen, *Under Crescent and Cross*",
+      "ar": "مارك كوهين، *Under Crescent and Cross*",
+      "url": "https://press.princeton.edu/books/ebook/9781400844333/under-crescent-and-cross-0"
+    }
+  ]
+}
