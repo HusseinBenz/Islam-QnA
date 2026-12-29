@@ -1,0 +1,31 @@
+{
+  "id": 121,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {
+      "part": "core qualifier, first paragraph",
+      "problem": "The page rightly says the modest naturalist does not refute himself, then leaves it there. The reader is not told what still follows against him (objection 121-o2), so the first pillar can look as if it has missed the serious opponent.",
+      "fix": "Add one sentence: once logic and mathematics count as sources, an argument about why anything exists or what is right cannot be dismissed just for not being an experiment; it has to be judged as an argument.",
+      "small": true
+    },
+    {
+      "part": "pillar 1, second paragraph",
+      "problem": "The examples of the outer world, other minds and the future are given without the limit in the note on 121-e11. A sceptic may suspect they are being used to let any unproven belief in.",
+      "fix": "Add: 'This does not make every unproven belief reasonable. It shows only that laboratory proof is the wrong test for some things we are right to hold.'",
+      "small": true
+    },
+    {
+      "part": "pillar 3, second paragraph",
+      "problem": "'Larger questions are like this' joins the moral question to the mountain example, which is about mechanism and purpose. Whether cruelty is wrong is not an instance of that pair.",
+      "fix": "Write 'Some larger questions also go beyond mechanism, such as...'.",
+      "small": true
+    },
+    {
+      "part": "mirror, second paragraph",
+      "problem": "'Perhaps there is no answer anyone can know' is more hesitant than the view as its holders put it, and drops their point that what religion offers in its place is not knowledge.",
+      "fix": "State it firmly: 'there is no answer anyone can know, and what religion offers in its place is not knowledge.'",
+      "small": true
+    }
+  ]
+}

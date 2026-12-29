@@ -1,0 +1,11 @@
+{
+  "id": 159,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier, last paragraph, with pillar 2 (19:33)", "problem": "The page says Jesus speaks of the day he will die and that most commentators hold he was raised alive and will return, but leaves the reader to join the two.", "fix": "Add that on this majority view the death spoken of in 19:33 comes after his return.", "small": true},
+    {"part": "pillar 2, first paragraph", "problem": "'It tells the Israelites of messengers that \"another party you killed\"' is hard to parse ('the Israelites of messengers').", "fix": "Write 'Addressing the Israelites about their messengers, it says \"another party you killed\" (Quran 2:87).'", "small": true},
+    {"part": "pillar 3, second paragraph", "problem": "'So forgiveness requires no atoning death' can be read as the page's own assertion, when the evidence states it of the Qur'an's teaching.", "fix": "Write 'So in Islam forgiveness requires no atoning death', keeping the link.", "small": true},
+    {"part": "qualifier, last paragraph", "problem": "Gabriel Said Reynolds is not identified, so a reader may not know that this is a modern academic's view outside the Muslim consensus.", "fix": "Write 'the modern academic Gabriel Said Reynolds argues'.", "small": true}
+  ]
+}

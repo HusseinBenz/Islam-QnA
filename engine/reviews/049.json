@@ -1,0 +1,10 @@
+{
+  "id": 49,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1 (Abu Hurayra)", "problem": "The report as recorded in the evidence has Abu Hurayra deny the charge and explain where the money came from. The page keeps only the denial, so the fine can look as if it followed an accusation he could not account for.", "fix": "'Abu Hurayra denied it and explained where the money came from, 'Umar fined him, and later asked him to serve again, which he declined.'", "small": true},
+    {"part": "pillar 2 (Quran 6:38)", "problem": "The page says the verse is about animals and birds but quotes only the line about the Book, in a section that tells the reader to read what comes before.", "fix": "Quote the opening as well: 'There is no creature on earth, nor bird that flies with its wings, but they are communities like you.'", "small": true},
+    {"part": "pillar 3 (permission to write)", "problem": "'Other sound reports record permission' is plural, but only the Abu Shah report is shown.", "fix": "Add that Abu Hurayra says Abdullah ibn Amr used to write hadith (Sahih al-Bukhari 113).", "small": true}
+  ]
+}

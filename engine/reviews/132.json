@@ -1,0 +1,10 @@
+{
+  "id": 132,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier", "problem": "132-o2 is listed as handled and says the booty was promised to disappointed followers. The page admits that the Qur'an promised much booty and that gain was part of the event, but does not say that the promise was made to those who had pledged at Hudaybiya (132-e6).", "fix": "Write that the Qur'an had promised much booty to those who pledged at Hudaybiya (Quran 48:19-20).", "small": true},
+    {"part": "mirror", "problem": "The critic's view is of a raid on a Jewish settlement whose men were killed. The page does not say the people of Khaybar were Jews until 'They remained Jews' in the third pillar.", "fix": "In the mirror, call it a Jewish farming settlement and include that its men were killed.", "small": true},
+    {"part": "pillar 1", "problem": "'Two others were dead before the assault' follows a paragraph that names only Kinana, so the reader cannot tell that Huyayy and Abu Rafi' were among the leaders who went to Mecca.", "fix": "Say 'Two of the other leaders named, Huyayy ibn Akhtab and Sallam (Abu Rafi'), were dead before the assault'.", "small": true}
+  ]
+}

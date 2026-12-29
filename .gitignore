@@ -2,3 +2,10 @@ __pycache__/
 *.py[cod]
 
 graphify-out/
+
+# Raw sources and cached lookups: rebuilt by engine/ingest.py and lookup.py
+engine/chunks/
+engine/.cache/
+
+# Working list for the agents
+engine/questions-index.txt

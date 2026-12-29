@@ -1,0 +1,461 @@
+{
+  "id": 175,
+  "question": "Can there be morality without God?",
+  "question_ar": "هل تقوم الأخلاق دون الإيمان بالله؟",
+  "opposing_view": {
+    "claim": "People can know good from evil and live by moral principles without God or religion; an independent conscience is enough, and goodness does not depend on commands, threats or rewards.",
+    "fair_concern": "Decency should be sincere, not bought by fear or reward, and no one should be called immoral for not sharing a faith.",
+    "cite": [
+      {
+        "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 104, 108–110",
+        "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 104، 108–110 من ملف PDF",
+        "source": "surur-atheism"
+      },
+      {
+        "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 21",
+        "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 21 من ملف PDF",
+        "source": "surur-atheism"
+      }
+    ],
+    "allegations": [
+      "175-a1",
+      "175-a6"
+    ]
+  },
+  "items": [
+    {
+      "id": "175-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Qur'an every human soul is given discernment of wickedness and righteousness, so moral awareness is not reserved for believers.",
+      "quote": "And inspired it [with discernment of] its wickedness and its righteousness,",
+      "quote_ar": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَاهَا",
+      "cite": [
+        {
+          "en": "Quran 91:7-10",
+          "ar": "الشمس: 7-10",
+          "url": "https://quran.com/91/7-10"
+        }
+      ],
+      "note": "The passage goes on: one succeeds who purifies the soul and fails who corrupts it, so the inborn sense can be cultivated or buried. 30:30 speaks of the fitrah, the nature on which God created people.",
+      "checked": "lookup.py, quran 91:7-10, 30:30"
+    },
+    {
+      "id": "175-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet pointed a questioner to an inner sense: wrongdoing troubles the heart and one does not want people to see it.",
+      "quote": "Virtue is a kind disposition and vice is what rankles in your heart and that you disapprove that people should come to know of it",
+      "quote_ar": "الْبِرُّ حُسْنُ الْخُلُقِ وَالإِثْمُ مَا حَاكَ فِي صَدْرِكَ وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2553",
+          "ar": "صحيح مسلم 2553",
+          "url": "https://sunnah.com/muslim:2553a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Said to a Companion. It is not a licence to treat any private feeling as law.",
+      "checked": "lookup.py, muslim:2553"
+    },
+    {
+      "id": "175-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an rejects 'our fathers did it and God ordered it' as a defence of an indecent act, which assumes that indecency can be recognised and that neither custom nor a claim of divine command makes it right.",
+      "quote": "Indeed, Allāh does not order immorality.",
+      "quote_ar": "إِنَّ اللَّهَ لَا يَأْمُرُ بِالْفَحْشَاءِ",
+      "cite": [
+        {
+          "en": "Quran 7:28",
+          "ar": "الأعراف: 28",
+          "url": "https://quran.com/7/28"
+        }
+      ],
+      "note": "16:90 similarly says God orders justice and good conduct and forbids immorality, bad conduct and oppression.",
+      "checked": "lookup.py, quran 7:28, 16:90"
+    },
+    {
+      "id": "175-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Justice binds against one's own interest, one's own family and even people one hates, a duty that self-interest and group loyalty cannot account for by themselves.",
+      "quote": "do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness.",
+      "quote_ar": "وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ۚ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ",
+      "cite": [
+        {
+          "en": "Quran 5:8",
+          "ar": "المائدة: 8",
+          "url": "https://quran.com/5/8"
+        },
+        {
+          "en": "Quran 4:135",
+          "ar": "النساء: 135",
+          "url": "https://quran.com/4/135"
+        }
+      ],
+      "checked": "lookup.py, quran 5:8, 4:135"
+    },
+    {
+      "id": "175-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In a divine saying reported by the Prophet, God forbids oppression to Himself as well as to people, so the moral law flows from His character and is not an arbitrary order.",
+      "quote": "O My servants, I have forbidden oppression for Myself and have made it forbidden amongst you, so do not oppress one another.",
+      "quote_ar": "يَا عِبَادِي إِنِّي حَرَّمْتُ الظُّلْمَ عَلَى نَفْسِي وَجَعَلْتُهُ بَيْنَكُمْ مُحَرَّمًا فَلاَ تَظَالَمُوا",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2577",
+          "ar": "صحيح مسلم 2577",
+          "url": "https://sunnah.com/muslim:2577a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "checked": "lookup.py, muslim:2577"
+    },
+    {
+      "id": "175-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet counted as good the charity, freeing of slaves and care for relatives that Hakim ibn Hizam had done before becoming Muslim.",
+      "quote": "You became Muslim with all those good deeds",
+      "quote_ar": "أَسْلَمْتَ عَلَى مَا سَلَفَ مِنْ خَيْرٍ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1436",
+          "ar": "صحيح البخاري 1436",
+          "url": "https://sunnah.com/bukhari:1436",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 123",
+          "ar": "صحيح مسلم 123",
+          "url": "https://sunnah.com/muslim:123a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Shows the deeds were good when done. About their reward, the case is of someone who later became Muslim; see qualifier 175-q2.",
+      "checked": "lookup.py, bukhari:1436, muslim:123"
+    },
+    {
+      "id": "175-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an credits some outside the Muslim community with scrupulous honesty: some People of the Scripture return even a great sum entrusted to them.",
+      "quote": "And among the People of the Scripture is he who, if you entrust him with a great amount [of wealth], he will return it to you.",
+      "quote_ar": "وَمِنْ أَهْلِ الْكِتَابِ مَنْ إِن تَأْمَنْهُ بِقِنطَارٍ يُؤَدِّهِ إِلَيْكَ",
+      "cite": [
+        {
+          "en": "Quran 3:75",
+          "ar": "آل عمران: 75",
+          "url": "https://quran.com/3/75"
+        }
+      ],
+      "note": "The verse speaks of Jews and Christians, not atheists, and also mentions some who do not return a single coin.",
+      "checked": "lookup.py, quran 3:75"
+    },
+    {
+      "id": "175-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya held that some acts, such as justice and oppression, carry benefit or harm that reason can know even without revelation, but that no one is punished in the next life before a messenger has come.",
+      "quote_ar": "كما يعلم أن العدل مشتمل على مصلحة العالم، والظلم يشتمل على فسادهم، فهذا النوع هو حسن أو قبيح، وقد يعلم بالعقل والشرع قبح ذلك",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Majmu' al-Fatawa*, 8:434–436",
+          "ar": "ابن تيمية، *مجموع الفتاوى*، 8/434–436",
+          "url": "https://shamela.ws/book/32150/577",
+          "source": "ibn-taymiyya-majmu"
+        },
+        {
+          "en": "Quran 17:15",
+          "ar": "الإسراء: 15",
+          "url": "https://quran.com/17/15"
+        }
+      ],
+      "note": "His other two kinds: acts that become good or bad because God commands or forbids them, and commands given as a test.",
+      "checked": "https://shamela.ws/book/32150/577 and https://shamela.ws/book/32150/578 (Mawsu'at al-Firaq 2:76-77, quoting Majmu' al-Fatawa 8/434-436); lookup.py, quran 17:15"
+    },
+    {
+      "id": "175-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Muslim theologians disagreed: the Mu'tazila said reason knows good and evil and that wrongdoers deserve punishment even without a messenger; the Ash'aris said nothing is good or ugly in the sense that earns praise or punishment before revelation; a third position said wrongs are ugly before revelation but punishment waits for it.",
+      "cite": [
+        {
+          "en": "*Mawsu'at al-Firaq al-Muntasiba lil-Islam* (group of authors), 2:76–77",
+          "ar": "مجموعة من المؤلفين، *موسوعة الفرق المنتسبة للإسلام*، 2/76–77",
+          "url": "https://shamela.ws/book/32150/578"
+        }
+      ],
+      "note": "The source writes from the third position and calls it that of most Sunnis; report that as its view. All sides agreed reason can know what benefits or harms the doer.",
+      "checked": "https://shamela.ws/book/32150/577 and https://shamela.ws/book/32150/578"
+    },
+    {
+      "id": "175-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The question is not whether unbelievers behave well but what makes a duty binding: feeling, habit, agreement and survival can describe what people do or want, but do not by themselves show that anyone ought to do it when it costs them everything.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 8, 10",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 8، 10 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "An argument for the best explanation, not a proof. Non-theist moral realists answer it; see objection 175-o4.",
+      "checked": "self-contained argument; lead from the brief (Surur, PDF pp. 8, 10)"
+    },
+    {
+      "id": "175-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Self-sacrifice that brings the doer nothing and may even fail is admired as right: kinship and reciprocity may explain why such behaviour arose, but not why it is admirable or owed.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 7–8, 292–293",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 7–8، 292–293 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "The line of thought is taken there from Alija Izetbegovic, Islam between East and West.",
+      "checked": "self-contained argument; lead from the brief (Surur, PDF pp. 7–8, 292–293)"
+    },
+    {
+      "id": "175-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "If basic wrongs such as murdering the innocent or betrayal were only a society's convention, a society that approved them would thereby make them right, and no reformer could be correct against his own people.",
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 86",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 86 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "The author states that core values are stable across time; the reformer argument is the added logical step. Customs and applications do differ.",
+      "checked": "self-contained argument; lead from the brief (Mahmoud, p. 86)"
+    },
+    {
+      "id": "175-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Modern philosophy debates this openly: there are arguments from moral obligation and moral knowledge to God; J. L. Mackie found objective values too strange to exist, which theists turn into support for their case; Erik Wielenberg defends objective morality without God; Sharon Street argues that evolution creates a dilemma for belief in objective values.",
+      "cite": [
+        {
+          "en": "Stanford Encyclopedia of Philosophy, \"Moral Arguments for the Existence of God\", sections 2–4",
+          "ar": "موسوعة ستانفورد للفلسفة، «الحجج الأخلاقية على وجود الله»، الأقسام 2–4",
+          "url": "https://plato.stanford.edu/entries/moral-arguments-god/"
+        }
+      ],
+      "note": "Mackie was an error theorist: he denied that objective values exist, so he drew no theistic conclusion; theists borrow his point. Do not present any of these writers as settling the matter.",
+      "checked": "https://plato.stanford.edu/entries/moral-arguments-god/"
+    },
+    {
+      "id": "175-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an's model of the righteous gives food they love to the poor, the orphan and the captive and asks neither payment nor thanks, only God's approval.",
+      "quote": "We wish not from you reward or gratitude.",
+      "quote_ar": "لَا نُرِيدُ مِنكُمْ جَزَاءً وَلَا شُكُورًا",
+      "cite": [
+        {
+          "en": "Quran 76:8-9",
+          "ar": "الإنسان: 8-9",
+          "url": "https://quran.com/76/8-9"
+        },
+        {
+          "en": "Quran 9:72",
+          "ar": "التوبة: 72",
+          "url": "https://quran.com/9/72"
+        }
+      ],
+      "note": "They ask no reward from the recipient; the Qur'an does promise them reward from God. 9:72 says God's approval is greater than the gardens.",
+      "checked": "lookup.py, quran 76:8-9, 9:72"
+    },
+    {
+      "id": "175-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an grounds human dignity in God's honouring of all the children of Adam, not in their strength, talent or usefulness.",
+      "quote": "And We have certainly honored the children of Adam",
+      "quote_ar": "وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ",
+      "cite": [
+        {
+          "en": "Quran 17:70",
+          "ar": "الإسراء: 70",
+          "url": "https://quran.com/17/70"
+        }
+      ],
+      "checked": "lookup.py, quran 17:70"
+    }
+  ],
+  "objections": [
+    {
+      "id": "175-o1",
+      "objection": "Atheists are often decent people, and a wholly godless society could keep and teach its own ethics, so God is not needed.",
+      "answer": "Much of this is true and Islam expects it: every person has a moral sense, and goodness is found outside the faith. A godless society can certainly teach rules. The open question is whether those rules are true duties or only what that society happens to teach. One need not argue that today's atheists merely live on religious inheritance; that is hard to test.",
+      "evidence": [
+        "175-e1",
+        "175-e6",
+        "175-e7",
+        "175-e10"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 339",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 339 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "175-a5"
+      ]
+    },
+    {
+      "id": "175-o2",
+      "objection": "Values are relative human conventions, born of psychology, habit and tradition; they differ between peoples and change with time, so no religion has an absolute standard and calling something evil needs nothing beyond us.",
+      "answer": "Customs, manners and applications really do differ, and rules have exceptions. Difference in practice does not show that no act is ever truly wrong. If morality is only convention, then oppression approved by a society is right there, and the critic's moral complaint against religion becomes only a report of his own group's taste. A claim that all truths are relative, stated as true for everyone, undoes itself.",
+      "evidence": [
+        "175-e12",
+        "175-e3",
+        "175-e4"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 18, 37, 43",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 18، 37، 43 من ملف PDF",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 339–340",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 339–340 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "175-a2",
+        "175-a4"
+      ]
+    },
+    {
+      "id": "175-o3",
+      "objection": "Humanity itself can take God's place: the human person or society is the highest value and the source of law and rights.",
+      "answer": "Humanists can sincerely affirm human dignity and rights. The difficulty is why every human has equal worth when people differ greatly in strength, mind and usefulness, and why a right would survive if the society that is said to grant it withdraws it. Belief that God honoured every child of Adam answers both.",
+      "evidence": [
+        "175-e15",
+        "175-e10"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 13–14, 17",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 13–14، 17 من ملف PDF",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 177, 258–260",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 177، 258–260 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "175-a3"
+      ]
+    },
+    {
+      "id": "175-o4",
+      "objection": "Objective moral facts can simply exist without God: it is just a basic truth that cruelty is wrong, as philosophers such as Wielenberg argue.",
+      "answer": "This is a serious position and not to be caricatured. It agrees that some things are really wrong. The theist's reply is that taking moral duties as bare facts leaves unexplained why they exist, why they bind us and why we can know them, while a wise and just Creator who gave people a moral sense explains all three. That is a comparison of explanations, not a proof.",
+      "evidence": [
+        "175-e13",
+        "175-e1",
+        "175-e10"
+      ]
+    },
+    {
+      "id": "175-o5",
+      "objection": "Is a thing good because God commands it, or does God command it because it is good? Either morality is arbitrary or it does not need God.",
+      "answer": "Ash'ari theologians largely accepted that moral status in the sense of praise and punishment comes from revelation. Others, including Ibn Taymiyya, held that acts such as justice and oppression are really good or bad and knowable by reason. On that view a command of God is not arbitrary, because He is wise and just and forbids oppression to Himself, and goodness is not a rule standing above Him.",
+      "evidence": [
+        "175-e3",
+        "175-e5",
+        "175-e8",
+        "175-e9"
+      ]
+    },
+    {
+      "id": "175-o6",
+      "objection": "Someone who does good out of fear of Hell or hope of Paradise is only serving himself; the unbeliever who does good for nothing is morally better.",
+      "answer": "Hope and fear are part of Islamic teaching and should not be denied. But the Qur'an also praises those who feed others wanting neither payment nor thanks, seeking God's approval, which it ranks above the gardens themselves. The claim about grounding is not that rewards make an act right, but that God's justice means right and wrong finally matter.",
+      "evidence": [
+        "175-e14"
+      ]
+    },
+    {
+      "id": "175-o7",
+      "objection": "Evolution explains our morality: cooperation, care for kin and returning favours helped our ancestors survive.",
+      "answer": "Such accounts may well describe how some dispositions arose, and a believer can accept that God works through causes. They explain why we feel obliged, not whether we are. Some philosophers argue that if evolution alone shaped our moral beliefs, there is no reason to expect them to track truth.",
+      "evidence": [
+        "175-e11",
+        "175-e13"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "175-q1",
+      "text": "This does not say that atheists are immoral or that believers behave better. Many non-believers live decent and generous lives, and many believers do grave wrong. The point is about what grounds moral duty.",
+      "must_keep": true
+    },
+    {
+      "id": "175-q2",
+      "text": "Islam does not teach that good conduct alone is enough before God: the Prophet said that Ibn Jud'an's kindness to relatives and feeding the poor would not avail him, since he never asked God's forgiveness for the Day of Judgment (Sahih Muslim 214). This concerns reward in the next life, not whether the deeds were good.",
+      "must_keep": true
+    },
+    {
+      "id": "175-q3",
+      "text": "The moral argument is an argument for the better explanation, not a proof. Serious philosophers defend objective morality without God, and on its own it does not show that Islam is true.",
+      "must_keep": true
+    },
+    {
+      "id": "175-q4",
+      "text": "Muslim theologians disagreed on how far reason knows good and evil without revelation (Mu'tazila, Ash'aris and others).",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 12,
+      "why": "the case for God's existence, which the moral argument adds to"
+    },
+    {
+      "article": 59,
+      "why": "trusting God's wisdom when the reason for a command is not visible"
+    },
+    {
+      "article": 57,
+      "why": "What do Muslims mean by fitrah?"
+    },
+    {
+      "article": 121,
+      "why": "Can science answer every question about reality?"
+    },
+    {
+      "article": 52,
+      "why": "How can I compare two worldviews fairly?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*",
+      "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*",
+      "source": "surur-atheism"
+    },
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*",
+      "source": "mahmoud-dialogue"
+    }
+  ]
+}

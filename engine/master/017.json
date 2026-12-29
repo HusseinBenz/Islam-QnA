@@ -1,0 +1,97 @@
+{
+  "id": 17,
+  "question": "Has the Quran been changed over time?",
+  "summary": "The standard text has been very stable since about 650, when it was copied from a collection rooted in the Prophet's lifetime. The record is not spotless: other copies were burnt, and sound reports mention passages once recited that are not in it, which Muslims hold were withdrawn during revelation.",
+  "mirror": [
+    "Texts handed down over many centuries tend to change, and the people who love a book are not well placed to notice. Muslims say theirs is the exception. A claim that large should be tested like any other claim about the past.",
+    "The test can start inside Muslim books. They report passages once recited that are not in the Quran, a leading reciter who resisted the official copies, and a caliph who had other writings burnt. Robert Spencer presses the point in *The Truth about Muhammad* (pp. 30–31), and some historians argue the text kept taking shape long after Muhammad ﷺ."
+  ],
+  "pivot": "Two things need testing. Can the printed text be traced back to what was written and recited around Muhammad ﷺ? And where something once recited is missing, was it lost or removed by later hands, or withdrawn while revelation was still going on?",
+  "core": {
+    "heading": "Tracing the text to its first generation",
+    "claim": "**The standard text Muslims read was in place by about 650, drawn from what had been written and memorised while the Prophet ﷺ was alive.**",
+    "pillars": [
+      {
+        "lead": "From the scribe to the provinces",
+        "body": [
+          "When a verse arrived, the Prophet ﷺ could call for Zayd ibn Thabit with board and ink and dictate it (Sahih al-Bukhari 4990). He reviewed the Quran with Gabriel yearly, twice in his final year (Sahih al-Bukhari 4998).",
+          "After many reciters died at Yamama, Umar urged Abu Bakr to act. Zayd gathered the text from written pieces and from memories, finding the end of Sura 9 written with only one man (Sahih al-Bukhari 4986).",
+          "About 650 Uthman, facing disputes over recitation, had that collection copied for the provinces and **ordered all other Quranic writings burnt** (Sahih al-Bukhari 4987).",
+          "But Ibn Mas'ud, a leading reciter whom the Prophet had named among four to learn the Quran from (Sahih al-Bukhari 4999), objected to giving up his own reading and told people to keep back their copies (Sahih Muslim 2462)."
+        ],
+        "evidence": [
+          "017-e1",
+          "017-e2",
+          "017-e3",
+          "017-e13"
+        ]
+      },
+      {
+        "lead": "Leaves that can be dated",
+        "body": [
+          "Leaves at the University of Birmingham were radiocarbon dated to between 568 and 645 CE, within or near the Prophet's lifetime, and their text matches the Quran read today (University of Birmingham, 2015).",
+          "A Sana'a manuscript, erased and written over, is less tidy. Its upper writing is standard, but the erased text, on parchment radiocarbon dated to between 578 and 669 CE, differs in sura order, and words are added, left out or replaced, though verse order within suras is mostly the standard one.",
+          "Its editors take it as direct evidence that text types other than Uthman's existed (Sadeghi and Goudarzi, *Der Islam* 87, 2012)."
+        ],
+        "evidence": [
+          "017-e5",
+          "017-e15"
+        ]
+      },
+      {
+        "lead": "A historian tests the late date",
+        "body": [
+          "John Wansbrough and others have argued for a late text. Nicolai Sinai, an academic and no Muslim apologist, weighed that case.",
+          "He concluded that *\"the traditional dating of the standard rasm (excepting certain orthographical features) to 650 or earlier\"* should remain the default view (*Bulletin of SOAS* 77, 2014). If he is right, later social pressures did not produce the Quran's consonant text, the *rasm*."
+        ],
+        "evidence": [
+          "017-e14"
+        ]
+      }
+    ],
+    "warrant": {
+      "lead": "Why the pieces fit",
+      "body": [
+        "Reports and parchment reach us by different routes, and both point to an early text. Someone inventing a flawless history had little reason to report burning, objections or missing lines."
+      ]
+    },
+    "qualifier": {
+      "lead": "Where the case stops",
+      "body": [
+        "Sound Muslim reports record passages once recited as revelation that are not in the Quran today. So word-for-word preservation can only mean the text the Prophet left as Quran, and the account that the rest was withdrawn is a Muslim one that manuscripts cannot test.",
+        "Nor was Uthman's order to burn other copies free of dispute: Ibn Mas'ud objected, so it is too much to say nobody did. Recitation is not single either: several canonical readings differ in pronunciation and occasionally a word. The Prophet spoke of seven ways (Sahih al-Bukhari 4992), though their link to today's readings is debated.",
+        "Not every early manuscript matches, as Sana'a shows, and spelling and vowel marking developed later. The oldest are partial, radiocarbon dates the parchment and not the ink, and burnt copies cannot be compared. An early, stable text does not by itself prove a divine source."
+      ],
+      "keeps": [
+        "017-q1",
+        "017-q2",
+        "017-q3",
+        "017-q4",
+        "017-q5"
+      ]
+    }
+  },
+  "inoculation": {
+    "heading": "The verses that are not there",
+    "objection": "Your own books say verses are gone. Umar says a stoning verse was sent down, and it is missing. Yet you call its penalty law, and block reform with Umar's warning that dropping it would lead people astray. Aisha says words were still recited as Quran when the Prophet died. Abrogation is your name for whatever disappeared.",
+    "response": [
+      "The reports are sound. Umar had recited the stoning verse (Sahih Muslim 1691), yet would not write it in, fearing people would say he had added to God's Book (Sunan Abi Dawud 4418). Its absence was no oversight.",
+      "Classical scholars hold that its wording was withdrawn and its ruling kept. Some modern scholars differ on the penalty, so Umar's warning has not closed the question of how the law stands ([more on stoning](article.html?id=106)).",
+      "Muslims call such gaps withdrawal during revelation, which the Quran speaks of (2:106, 87:6–7), though outsiders cannot verify a given case. Thus a line once recited about the men killed at Bi'r Ma'una was later lifted, the report says (Sahih al-Bukhari 4095).",
+      "The first generation did not agree on every case. Umar said they left some of what Ubayy recited, but Ubayy would not give up what he had heard from the Prophet (Sahih al-Bukhari 5005).",
+      "Aisha's report is the hardest: she reports a rule on the number of sucklings, in which five replaced ten, with the words on five still recited as Quran when the Prophet died (Sahih Muslim 1452). Those words are missing today. Perhaps they were withdrawn so late that some had not heard. The difficulty is real."
+    ],
+    "evidence": [
+      "017-e9",
+      "017-e10",
+      "017-e11",
+      "017-e12"
+    ]
+  },
+  "close": "Asking for evidence before accepting that a book is unchanged is right. The awkward reports are part of that evidence, and they deserve to be read with the rest.",
+  "handled": [
+    "017-o1",
+    "017-o2",
+    "017-o3"
+  ]
+}

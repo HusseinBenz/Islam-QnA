@@ -1,0 +1,416 @@
+{
+  "id": 167,
+  "question": "Did jihad kill 270 million people?",
+  "question_ar": "هل قتل الجهاد 270 مليون إنسان؟",
+  "opposing_view": {
+    "claim": "Over 1400 years jihad has killed about 270 million non-Muslims, including roughly 80 million Hindus and 60 million Christians and some 120 million Africans through the slave trade, for no other reason than that they did not accept Muhammad.",
+    "fair_concern": "The victims of war, massacre and slavery should be counted and remembered, and not forgotten because remembering them is awkward for a religion.",
+    "cite": [
+      {
+        "en": "cspii.org, “Tears of Jihad”",
+        "ar": "موقع cspii.org، صفحة “Tears of Jihad”",
+        "url": "https://www.cspii.org/methodology/statistical-analysis-extra-information/tears-of-jihad/",
+        "source": "cspii"
+      },
+      {
+        "en": "cspii.org, “Jihad”",
+        "ar": "موقع cspii.org، صفحة “Jihad”",
+        "url": "https://www.cspii.org/learn-political-islam/articles/jihad/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "167-a3"
+    ]
+  },
+  "items": [
+    {
+      "id": "167-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The 270 million is not a count of people killed: as the critic's own basis shows, it adds together an estimate about India's population, a count of Christian martyrs with a figure for war dead, and multipliers applied to the slave trade, across many centuries, states and causes.",
+      "cite": [
+        {
+          "en": "cspii.org, “Tears of Jihad”",
+          "ar": "موقع cspii.org، صفحة “Tears of Jihad”",
+          "url": "https://www.cspii.org/methodology/statistical-analysis-extra-information/tears-of-jihad/",
+          "source": "cspii"
+        }
+      ],
+      "note": "The components are those listed as the critic's basis in the brief. The critic's page was not reopened.",
+      "checked": "engine brief for 167 (the critic's stated basis, allegations a3 and a4)"
+    },
+    {
+      "id": "167-e2",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The large figure for Hindus goes back to K. S. Lal's reconstruction of medieval India's population, which put the loss between 1000 and 1525 at about 60 to 80 million; Lal himself claimed no finality, and historians including Simon Digby and Irfan Habib rejected the basis of the estimate.",
+      "quote": "a figment of the imagination of one scholar resting on nothing more tangible than the imagination of another",
+      "cite": [
+        {
+          "en": "K. S. Lal, Growth of Muslim Population in Medieval India (1973), with criticisms by Simon Digby and Irfan Habib",
+          "ar": "ك. س. لال، Growth of Muslim Population in Medieval India (1973)، مع نقد سايمون ديغبي وعرفان حبيب",
+          "url": "https://en.wikipedia.org/wiki/Growth_of_Muslim_Population_in_Medieval_India"
+        }
+      ],
+      "note": "The quoted words are Habib's, on Lal's starting population figure. Lal wrote that any study of population before censuses 'can be based only on estimates'. The page read states his figure as deaths from the invasions; do not call it a body count. The brief gives Koenraad Elst as the critic's source for 80 million; a search result says Elst took it from Lal. Some readers, Elst among them, defend Lal's work.",
+      "checked": "https://en.wikipedia.org/wiki/Growth_of_Muslim_Population_in_Medieval_India"
+    },
+    {
+      "id": "167-e3",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Five standard demographic estimates all have the population of India rising, not falling, between 1000 and 1500; Maddison's goes from 75 million to 110 million and McEvedy's from 77 million to 100 million.",
+      "cite": [
+        {
+          "en": "Estimates by Maddison, McEvedy, Clark, Biraben and Durand, tabulated in “Demographics of India”",
+          "ar": "تقديرات ماديسون وماكيفيدي وكلارك وبيرابان ودوران، مجموعة في صفحة “Demographics of India”",
+          "url": "https://en.wikipedia.org/wiki/Demographics_of_India"
+        }
+      ],
+      "note": "Table values for 1000 and 1500 in millions: Maddison 75 and 110; McEvedy 77 and 100; Clark 70 and 79; Biraben 40 and 95; Durand 75 and 112.5. All are rough. Growth over five centuries does not rule out large massacres or regional collapses; it does count against a net loss of 60 to 80 million.",
+      "checked": "https://en.wikipedia.org/wiki/Demographics_of_India"
+    },
+    {
+      "id": "167-e4",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Barrett and Johnson, the academic source named for the Christian figure, count 9,121,000 Christian martyrs at Muslim hands from AD 33 to 2000, under a sixth of the 60 million claimed; in the same table they attribute 55,871,000 to state ruling power.",
+      "cite": [
+        {
+          "en": "David Barrett and Todd Johnson, World Christian Trends, Table 4-2",
+          "ar": "ديفيد باريت وتود جونسون، World Christian Trends، الجدول 4-2",
+          "url": "https://mcgrath.nd.edu/assets/84232/WCT32.pdf"
+        }
+      ],
+      "note": "Total martyrs in the table: 69,420,000. These are the authors' estimates of 'martyrs' as they define them, not all Christians who died in wars, and 9 million is still a very large number. The brief shows the rest of the critic's figure draws on a separate total of 50 million war dead.",
+      "checked": "https://mcgrath.nd.edu/assets/84232/WCT32.pdf (page 5 of the file, Table 4-2)"
+    },
+    {
+      "id": "167-e5",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The African figure does not follow from its stated parts: five deaths for each of 14 million slaves sent to Muslim lands would be 70 million, not 120 million, and a ratio taken from a nineteenth-century observer cannot simply be spread over some fourteen centuries.",
+      "cite": [
+        {
+          "en": "cspii.org, “Tears of Jihad”",
+          "ar": "موقع cspii.org، صفحة “Tears of Jihad”",
+          "url": "https://www.cspii.org/methodology/statistical-analysis-extra-information/tears-of-jihad/",
+          "source": "cspii"
+        }
+      ],
+      "note": "Reaching 120 million at five to one needs about 24 million captives. The brief does not show where the other 10 million come from, so do not say which captives were added. 70 million is only what the critic's own two numbers give; it is not an accepted estimate.",
+      "checked": "engine brief for 167, allegation a4; arithmetic"
+    },
+    {
+      "id": "167-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The slave trade from Africa into Muslim lands was real, lasted some twelve centuries and took millions of people, many of whom died; rough estimates of the number enslaved include a range of six to ten million, and some historians go higher.",
+      "quote": "between six million to ten million",
+      "cite": [
+        {
+          "en": "“History of slavery in the Muslim world”, summary of estimates",
+          "ar": "صفحة “History of slavery in the Muslim world”، خلاصة التقديرات",
+          "url": "https://en.wikipedia.org/wiki/History_of_slavery_in_the_Muslim_world"
+        }
+      ],
+      "note": "The page names no historian for the range and gives no death rate. Search results, not read directly, attribute 11.5 to 14 million to Ronald Segal, so the critic's 14 million is at the upper end rather than invented. Do not use six to ten million to make the trade sound small.",
+      "checked": "https://en.wikipedia.org/wiki/History_of_slavery_in_the_Muslim_world"
+    },
+    {
+      "id": "167-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The conquest of Sind did involve killing and enslavement: at Debal no quarter was given to residents or priests and the great temple was destroyed, and after battles fighting men were executed and their wives and children enslaved in considerable numbers.",
+      "quote": "exacted retribution on Debal by giving no quarter to its residents or priests and destroying its great temple.",
+      "cite": [
+        {
+          "en": "Muhammad ibn al-Qasim, citing André Wink and Yohanan Friedmann",
+          "ar": "صفحة “Muhammad ibn al-Qasim”، نقلًا عن أندريه وينك ويوحنان فريدمان",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_al-Qasim"
+        }
+      ],
+      "note": "Early eighth century. The orders came from the governor al-Hajjaj.",
+      "checked": "https://en.wikipedia.org/wiki/Muhammad_ibn_al-Qasim"
+    },
+    {
+      "id": "167-e8",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In the same conquest Hindus and Buddhists were then treated as protected people who paid jizya: they could run their villages under their own laws, some served in the administration, and temples were allowed to continue.",
+      "quote": "Hindus were allowed to rule their villages and settle their disputes according to their own laws.",
+      "cite": [
+        {
+          "en": "Muhammad ibn al-Qasim, sections on administration and religion",
+          "ar": "صفحة “Muhammad ibn al-Qasim”، قسما الإدارة والدين",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_al-Qasim"
+        }
+      ],
+      "note": "Protected status was not equality. Historians disagree about how far coercion went: the page reports some who record forced conversions and slaughter and others (Arnold, Habib, Qureshi) who see conversion as voluntary.",
+      "checked": "https://en.wikipedia.org/wiki/Muhammad_ibn_al-Qasim"
+    },
+    {
+      "id": "167-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet's standing instruction to commanders offered polytheist enemies the choice of paying jizya and being left alone, and he took jizya from the Magians of Hajar, who were not Jews or Christians.",
+      "quote": "If they refuse demand jizyah (poll tax) from them, if they agree accept it from them and refrain from them.",
+      "quote_ar": "فإن هم أبوا فادعهم إلى إعطاء الجزية فإن أجابوا فاقبل منهم وكف عنهم",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2612 (also in Sahih Muslim 1731)",
+          "ar": "سنن أبي داود 2612 (وهو في صحيح مسلم 1731)",
+          "url": "https://sunnah.com/abudawud:2612",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 3156–3157",
+          "ar": "صحيح البخاري 3156-3157",
+          "url": "https://sunnah.com/bukhari:3156",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The same instruction puts the invitation to Islam first and fighting last if both offers are refused. Jurists differed over which groups could pay jizya.",
+      "checked": "lookup.py, abudawud:2612, bukhari:3156, bukhari:3157"
+    },
+    {
+      "id": "167-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When a woman was found killed on a campaign, the Prophet forbade killing women and children, and he sent word to his commander not to kill a woman or a hired servant.",
+      "quote": "Allah's Messenger (ﷺ) forbade the killing of women and children",
+      "quote_ar": "فنهى رسول الله صلى الله عليه وسلم عن قتل النساء والصبيان",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3015",
+          "ar": "صحيح البخاري 3015",
+          "url": "https://sunnah.com/bukhari:3015",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2669",
+          "ar": "سنن أبي داود 2669",
+          "url": "https://sunnah.com/abudawud:2669",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Abu Dawud 2669 is graded hasan sahih by al-Albani.",
+      "checked": "lookup.py, bukhari:3015, abudawud:2669"
+    },
+    {
+      "id": "167-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Another authentic report shows the rule was not absolute in practice: asked about night attacks in which women and children of the polytheists might be hit, the Prophet said they are of them.",
+      "quote": "They (i.e. women and children) are from them (i.e. pagans).",
+      "quote_ar": "هم منهم",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3012",
+          "ar": "صحيح البخاري 3012",
+          "url": "https://sunnah.com/bukhari:3012",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Read with Bukhari 3015, this concerns harm in a night attack where they could not be told apart, not choosing them as targets. That reconciliation is a reading of the two reports together.",
+      "checked": "lookup.py, bukhari:3012"
+    },
+    {
+      "id": "167-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Khalid ibn al-Walid killed captives from a tribe that had tried to declare its submission, one of his own men refused to obey the order and the Prophet publicly disowned what Khalid had done.",
+      "quote": "O Allah! I am free from what Khalid has done",
+      "quote_ar": "اللهم إني أبرأ إليك مما صنع خالد",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4339",
+          "ar": "صحيح البخاري 4339",
+          "url": "https://sunnah.com/bukhari:4339",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The report records the disowning; it does not say Khalid was removed or punished.",
+      "checked": "lookup.py, bukhari:4339"
+    },
+    {
+      "id": "167-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an limits fighting to those who fight and forbids transgression, which gives Muslims a standard by which massacres by Muslims can be condemned.",
+      "quote": "Fight in the way of Allāh those who fight against you but do not transgress. Indeed, Allāh does not like transgressors.",
+      "quote_ar": "وقاتلوا في سبيل الله الذين يقاتلونكم ولا تعتدوا إن الله لا يحب المعتدين",
+      "cite": [
+        {
+          "en": "Quran 2:190",
+          "ar": "البقرة: 190"
+        }
+      ],
+      "note": "A rule is not proof that it was kept. Critics hold that later verses widened the warfare; that is answered elsewhere.",
+      "checked": "lookup.py, quran 2:190"
+    },
+    {
+      "id": "167-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Selling a free person as a slave is condemned in an authentic report as something God Himself will contest on the Day of Resurrection.",
+      "quote": "One who sells a free person (as a slave) and eats the price",
+      "quote_ar": "ورجل باع حرا فأكل ثمنه",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2227",
+          "ar": "صحيح البخاري 2227",
+          "url": "https://sunnah.com/bukhari:2227",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Islamic law still allowed the enslavement of war captives and the trade in people already enslaved. The report does not make the historical trade lawful or unlawful as a whole.",
+      "checked": "lookup.py, bukhari:2227"
+    }
+  ],
+  "objections": [
+    {
+      "id": "167-o1",
+      "objection": "The record is one of sustained aggression: hundreds of offensive battles turned the Christian Middle East, Anatolia, North Africa and parts of Europe into Muslim lands by force.",
+      "answer": "Muslim states did fight offensive wars and take these lands, and that should be said plainly. But a list of battles from 632 to 1922 covers many different states and causes, and a number of battles is not a number of deaths. It does not supply 270 million, and a change of ruler is not the same as a forced change of faith.",
+      "evidence": [
+        "167-e1",
+        "167-e13"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Jihad Battles Against Classical Civilization”",
+          "ar": "موقع cspii.org، صفحة “Jihad Battles Against Classical Civilization”",
+          "url": "https://www.cspii.org/methodology/statistical-analysis-extra-information/jihad-battles-against-classical-civilization/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "167-a1"
+      ]
+    },
+    {
+      "id": "167-o2",
+      "objection": "In India the conquerors massacred non-combatants, destroyed temples and monasteries and enslaved captives in obedience to the Prophet's example, and pagans had no option of protected status.",
+      "answer": "Massacre, enslavement and temple destruction did happen, as at Debal. The last part is not right: in that same conquest Hindus and Buddhists were given protected status, and the Prophet's own instruction offered polytheists jizya. Nor does his example license killing non-combatants: he forbade killing women and children and disowned Khalid's killing of captives, though a report on night attacks shows incidental harm was tolerated.",
+      "evidence": [
+        "167-e7",
+        "167-e8",
+        "167-e9",
+        "167-e10",
+        "167-e11",
+        "167-e12"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 161–162",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 161–162",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "167-a2"
+      ]
+    },
+    {
+      "id": "167-o3",
+      "objection": "Islam ran the African slave trade on a vast scale, sending some 14 million people to Muslim lands, and the raids and marches cost around 120 million African lives.",
+      "answer": "The trade was large, long and deadly, and Muslim societies and law permitted slavery; 14 million is within reach of the higher estimates. The 120 million is another matter: it does not follow from 14 million and five deaths each, and the multiplier is one nineteenth-century observation applied far beyond its time. Selling a free person is condemned in the Sunna, which did not stop the trade.",
+      "evidence": [
+        "167-e5",
+        "167-e6",
+        "167-e14"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Tears of Jihad”",
+          "ar": "موقع cspii.org، صفحة “Tears of Jihad”",
+          "url": "https://www.cspii.org/methodology/statistical-analysis-extra-information/tears-of-jihad/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "167-a4"
+      ]
+    },
+    {
+      "id": "167-o4",
+      "objection": "The Hindu and Christian figures come from scholars, so the total rests on research.",
+      "answer": "The names behind them do not carry the totals. Lal's figure is a disputed reconstruction of population that he himself did not treat as final, and standard estimates show India's population rising over the period. Barrett and Johnson give about 9 million Christian martyrs at Muslim hands, not 60 million.",
+      "evidence": [
+        "167-e2",
+        "167-e3",
+        "167-e4"
+      ]
+    },
+    {
+      "id": "167-o5",
+      "objection": "Even if 270 million is too high, the true toll is still enormous, so arguing about the number is a way of dodging the guilt.",
+      "answer": "The dead are not made fewer by correcting a number, and many died in conquests, massacres and the slave trade. No reliable total is known, and these sources do not supply one to put in its place. Correcting the figure matters because it is used to say that the killing was the religion itself, for unbelief alone; the sources also record limits on killing that Muslims were bound by and sometimes broke.",
+      "evidence": [
+        "167-e1",
+        "167-e10",
+        "167-e12",
+        "167-e13"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "167-q1",
+      "text": "Muslim rulers and armies waged offensive wars of conquest and killed many people, civilians among them; rejecting the figure of 270 million does not deny that.",
+      "must_keep": true
+    },
+    {
+      "id": "167-q2",
+      "text": "In India, conquest brought massacre, enslavement and the destruction of temples, as at Debal.",
+      "must_keep": true
+    },
+    {
+      "id": "167-q3",
+      "text": "Muslim societies ran a slave trade out of Africa for many centuries, taking millions of people, with many deaths; Islamic law permitted slavery.",
+      "must_keep": true
+    },
+    {
+      "id": "167-q4",
+      "text": "There is no reliable total of those killed. The population, martyr and slave figures used here are themselves rough estimates.",
+      "must_keep": true
+    },
+    {
+      "id": "167-q5",
+      "text": "The ban on killing women and children was not read as covering every incidental death: an authentic report allows for harm to them in night attacks.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 25,
+      "why": "whether Islam was spread by force"
+    },
+    {
+      "article": 136,
+      "why": "whether Islam commands war until the whole world submits"
+    },
+    {
+      "article": 137,
+      "why": "what jizya and protected status meant"
+    },
+    {
+      "article": 28,
+      "why": "Did Islam approve of slavery?"
+    },
+    {
+      "article": 92,
+      "why": "What limits does Islamic law place on fighting?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "David Barrett and Todd Johnson, *World Christian Trends*, part on martyrdom",
+      "ar": "ديفيد باريت وتود جونسون، *World Christian Trends*، القسم الخاص بالشهادة",
+      "url": "https://mcgrath.nd.edu/assets/84232/WCT32.pdf"
+    }
+  ]
+}

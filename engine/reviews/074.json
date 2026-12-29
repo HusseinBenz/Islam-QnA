@@ -1,0 +1,10 @@
+{
+  "id": 74,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "core claim", "problem": "The bold claim is tangled: 'deliberate fraud, which the case for his prophethood must answer but which is far from the whole of that case' reads as if fraud were part of the case.", "fix": "'Taken together, his conduct weighs seriously against deliberate fraud. Answering that charge is necessary to the case for his prophethood, but far from the whole of it.'", "small": true},
+    {"part": "pillar 3", "problem": "The 33:37 quotation is not identified as the Zaynab verse, so the reader learns only in the inoculation that the rebuke and the contested permission are in the same verse.", "fix": "Introduce the quotation as coming from the verse about his marriage to Zaynab.", "small": true},
+    {"part": "mirror", "problem": "'The kind stories' is unclear; the point is that the favourable stories came from believers.", "fix": "Write 'The favourable stories'.", "small": true}
+  ]
+}

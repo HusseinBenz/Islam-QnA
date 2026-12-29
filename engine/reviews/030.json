@@ -1,0 +1,31 @@
+{
+  "id": 30,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {
+      "part": "inoculation response, last paragraph",
+      "problem": "A space is missing in 'On rank,the Qur'an', and it will show on the page.",
+      "fix": "Write 'On rank, the Qur'an'.",
+      "small": true
+    },
+    {
+      "part": "summary",
+      "problem": "'A woman forced into it is being wronged' stands without the limit the qualifier gives it: many jurists have allowed authorities or guardians to require the dress (030-e13). The body says this plainly, but a reader of the search card does not see it.",
+      "fix": "Add a short clause, for example 'though many jurists have allowed authorities or guardians to require it', and keep within 55 words.",
+      "small": true
+    },
+    {
+      "part": "core claim",
+      "problem": "'A Muslim woman covers in obedience to God' reads as true of every covered woman, while the qualifier says some are forced.",
+      "fix": "State it as the reason the religion gives, for example 'Islam asks a Muslim woman to cover as an act of obedience to God, within a code of modesty that...'.",
+      "small": true
+    },
+    {
+      "part": "inoculation response, second paragraph",
+      "problem": "'Some outside that line had protection of their own' sounds as if the rest had none, and the response does not repeat the point that meets 'left to the men in the street' most directly: the command to men to lower their gaze carries no condition about the woman (030-e1). It appears only in the first pillar.",
+      "fix": "Add one sentence: the command to men in Quran 24:30 makes no exception for a woman who is uncovered or a slave.",
+      "small": true
+    }
+  ]
+}

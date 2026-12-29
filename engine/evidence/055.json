@@ -1,0 +1,216 @@
+{
+  "id": 55,
+  "question": "What is a Muslim's responsibility when explaining Islam?",
+  "question_ar": "ما مسؤولية المسلم عندما يشرح الإسلام للآخرين؟",
+  "opposing_view": {
+    "claim": "A Muslim who speaks about Islam is out to win: he must defeat every objection and bring the listener round, or else stay silent, and talk of leaving people free is only a courtesy that the later commands to strive and fight set aside.",
+    "fair_concern": "No one wants to be pressured, spoken to harshly or told confident things that are not true, especially about what they are to believe."
+  },
+  "items": [
+    {
+      "id": "055-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does not avoid objections: it quotes the challenge about why it was not revealed all at once, answers it, and adds that no argument is brought without a better explanation in reply.",
+      "quote": "Thus [it is], that We may strengthen your heart thereby, and We have recited it in distinct stages … They do not bring you any argument except that We bring you the truth and the best explanation",
+      "quote_ar": "كَذَٰلِكَ لِنُثَبِّتَ بِهِ فُؤَادَكَ ۖ وَرَتَّلْنَاهُ تَرْتِيلًا … وَلَا يَأْتُونَكَ بِمَثَلٍ إِلَّا جِئْنَاكَ بِالْحَقِّ وَأَحْسَنَ تَفْسِيرًا",
+      "cite": [{"en": "Quran 25:32–33", "ar": "الفرقان: 32-33"}],
+      "note": "The promise is made about the Qur'an's answers to the Prophet's opponents; it does not say that every Muslim will have the best answer."
+    },
+    {
+      "id": "055-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an states disagreement plainly, as on the claim that God has a son, and then gives the reason why it is unfitting.",
+      "quote": "They say, 'The Most Merciful has taken a son.' You have done an atrocious thing",
+      "quote_ar": "وَقَالُوا اتَّخَذَ الرَّحْمَٰنُ وَلَدًا ۝ لَّقَدْ جِئْتُمْ شَيْئًا إِدًّا",
+      "cite": [{"en": "Quran 19:88–95", "ar": "مريم: 88-95"}],
+      "note": "The explanation is in 19:92–93: everyone in the heavens and earth comes to God as a servant. So plain speaking is allowed, joined to reasons."
+    },
+    {
+      "id": "055-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A Meccan verse, before any fighting was permitted, commands a 'great striving' with the Qur'an, which Ibn Abbas explained as argument through the Qur'an; answering questions well is part of that effort.",
+      "quote": "So do not obey the disbelievers, and strive against them with it a great striving.",
+      "quote_ar": "فَلَا تُطِعِ الْكَافِرِينَ وَجَاهِدْهُم بِهِ جِهَادًا كَبِيرًا",
+      "cite": [
+        {"en": "Quran 25:52", "ar": "الفرقان: 52"},
+        {"en": "al-Tabari, Jami' al-Bayan, on 25:52", "ar": "الطبري، جامع البيان، تفسير الفرقان: 52", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/25:52", "source": "tabari-tafsir"},
+        {"en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, on 25:52", "ar": "ابن كثير، تفسير القرآن العظيم، الفرقان: 52", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/25:52", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "Al-Tabari also records that Ibn Zayd explained 'with it' as Islam and linked it to verses commanding firmness; Ibn Kathir, who follows Ibn Abbas, likewise quotes 9:73, which commands harshness toward unbelievers and hypocrites. The chain to Ibn Abbas in al-Tabari passes through Ibn Jurayj, who is generally held not to have met him.",
+      "checked": "lookup.py, quran 25:52; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/25:52; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/25:52"
+    },
+    {
+      "id": "055-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya counts answering religious innovators as a form of striving, and says that one who defends Islam and the Sunna in this way with a good intention is to be thanked for it.",
+      "quote_ar": "فالراد على أهل البدع مجاهد",
+      "cite": [{"en": "Ibn Taymiyya, Majmu' al-Fatawa, 4:13–14", "ar": "ابن تيمية، مجموع الفتاوى 4/13-14", "url": "https://shamela.ws/book/7289/1336", "source": "ibn-taymiyya-majmu"}],
+      "note": "The passage is about theological disputes among Muslims, not conversations with non-Muslims. He adds on the same pages that someone who strives may or may not be just in how he conducts himself.",
+      "checked": "https://shamela.ws/book/7289/1335; https://shamela.ws/book/7289/1336"
+    },
+    {
+      "id": "055-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Accuracy comes first: the Prophet warned gravely against lying about him, so it is better to say 'I don't know, but I'll find out' than to invent an answer.",
+      "quote": "Whoever lies about me deliberately, let him take his seat in the Fire",
+      "quote_ar": "من كذب عليّ متعمدًا فليتبوأ مقعده من النار",
+      "cite": [{"en": "Sahih al-Bukhari 110", "ar": "صحيح البخاري 110", "url": "https://sunnah.com/bukhari:110", "source": "bukhari-sahih"}],
+      "note": "The warning is about deliberate lying; the duty not to guess is the sensible step the original draws from it.",
+      "checked": "lookup.py, bukhari:110"
+    },
+    {
+      "id": "055-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "One need not be a scholar to pass on what one knows accurately: the Prophet asked that even a single verse be conveyed from him.",
+      "quote": "Convey from me, even if it is one verse",
+      "quote_ar": "بلّغوا عني ولو آية",
+      "cite": [{"en": "Sahih al-Bukhari 3461", "ar": "صحيح البخاري 3461", "url": "https://sunnah.com/bukhari:3461", "source": "bukhari-sahih"}],
+      "note": "The same report ends with the warning against lying about him, so the two go together.",
+      "checked": "lookup.py, bukhari:3461"
+    },
+    {
+      "id": "055-e7",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A listener can only weigh what he is told if he knows its standing: start with the main point, and say whether something is agreed by Muslim scholars, one school's position, or your own understanding.",
+      "cite": []
+    },
+    {
+      "id": "055-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Gentleness matters: the Qur'an says that had the Prophet been harsh, those around him would have scattered.",
+      "quote": "It was by mercy from God that you were gentle with them. Had you been harsh and hard-hearted, they would have scattered from around you.",
+      "quote_ar": "فَبِمَا رَحْمَةٍ مِّنَ اللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ الْقَلْبِ لَانفَضُّوا مِنْ حَوْلِكَ",
+      "cite": [{"en": "Quran 3:159", "ar": "آل عمران: 159"}],
+      "note": "The verse is about the Prophet's dealings with his own companions; applying it to conversations with others is an extension. Use 16:125 for those.",
+      "checked": "lookup.py, quran 3:159"
+    },
+    {
+      "id": "055-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Calling others to God is to be done with wisdom and good counsel, and argument with them in the best way.",
+      "quote": "Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best.",
+      "quote_ar": "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ ۖ وَجَادِلْهُم بِالَّتِي هِيَ أَحْسَنُ",
+      "cite": [{"en": "Quran 16:125", "ar": "النحل: 125"}],
+      "note": "Not quoted in the original; added because it speaks directly of how to argue with others.",
+      "checked": "lookup.py, quran 16:125"
+    },
+    {
+      "id": "055-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that God loves gentleness, and told people, including those he sent out, to make things easy and not drive others away.",
+      "quote": "God is gentle and loves gentleness, and He gives for gentleness what He does not give for harshness",
+      "quote_ar": "إن الله رفيق يحب الرفق، ويعطي على الرفق ما لا يعطي على العنف",
+      "cite": [
+        {"en": "Sahih Muslim 2593", "ar": "صحيح مسلم 2593", "url": "https://sunnah.com/muslim:2593", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 69", "ar": "صحيح البخاري 69", "url": "https://sunnah.com/bukhari:69", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 1732", "ar": "صحيح مسلم 1732", "url": "https://sunnah.com/muslim:1732", "source": "muslim-sahih"}
+      ],
+      "note": "Bukhari 69 reads 'Make things easy and do not make them difficult; give good news and do not drive people away' (يسّروا ولا تعسّروا، وبشّروا ولا تنفّروا). The original says he told this to those he sent out to teach; Bukhari 69 gives no setting, and the sending-out context is in Muslim 1732.",
+      "checked": "lookup.py, muslim:2593, bukhari:69 and muslim:1732"
+    },
+    {
+      "id": "055-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Messenger's duty is to convey and remind, not to control people, and guidance belongs to God; so a Muslim answers for effort, accuracy and conduct, not for the other person's response.",
+      "quote": "The Messenger's duty is only to convey. … So remind, for you are only a reminder. You are not a controller over them. … You do not guide whom you love, but God guides whom He wills.",
+      "quote_ar": "مَّا عَلَى الرَّسُولِ إِلَّا الْبَلَاغُ … فَذَكِّرْ إِنَّمَا أَنتَ مُذَكِّرٌ ۝ لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ … إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ",
+      "cite": [
+        {"en": "Quran 5:99", "ar": "المائدة: 99"},
+        {"en": "Quran 88:21–22", "ar": "الغاشية: 21-22"},
+        {"en": "Quran 28:56", "ar": "القصص: 56"}
+      ],
+      "note": "Al-Ma'ida, where 5:99 stands, is a late Medinan sura. The application from the Messenger to ordinary Muslims is by analogy: if he had no power to force belief, neither do they.",
+      "checked": "lookup.py, quran 5:99, 88:21-22 and 28:56"
+    },
+    {
+      "id": "055-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The other person is left free: there is no compulsion in religion, so one can listen, admit what one does not know, and part on good terms without agreement.",
+      "quote": "there is no compulsion in religion",
+      "quote_ar": "لَا إِكْرَاهَ فِي الدِّينِ",
+      "cite": [{"en": "Quran 2:256", "ar": "البقرة: 256"}],
+      "note": "Answer 25 deals with the classical discussion of this verse's scope."
+    },
+    {
+      "id": "055-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari records Qatada's view that the command to argue with Jews and Christians only in the best way (29:46) was abrogated by the command to fight, and rejects it because no report or reasoning establishes it; he reads the verse's exception as those who refuse the jizya and make war.",
+      "quote": "do not argue with the People of the Scripture except in a way that is best, except for those who commit injustice among them",
+      "quote_ar": "وَلَا تُجَادِلُوا أَهْلَ الْكِتَابِ إِلَّا بِالَّتِي هِيَ أَحْسَنُ إِلَّا الَّذِينَ ظَلَمُوا مِنْهُمْ",
+      "cite": [
+        {"en": "Quran 29:46", "ar": "العنكبوت: 46"},
+        {"en": "al-Tabari, Jami' al-Bayan, on 29:46", "ar": "الطبري، جامع البيان، تفسير العنكبوت: 46", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/29:46", "source": "tabari-tafsir"},
+        {"en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, on 16:125", "ar": "ابن كثير، تفسير القرآن العظيم، النحل: 125", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/16:125", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "Ibn Kathir explains 'argue with them in a way that is best' in 16:125 as gentleness, mildness and good address, and cites 29:46 beside it.",
+      "checked": "lookup.py, quran 29:46; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/29:46; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/16:125"
+    },
+    {
+      "id": "055-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Qurtubi says 16:125 was revealed in Mecca during a time of truce, that it remains in force toward sinful Muslims but is abrogated by fighting as regards unbelievers, and records another view that it remains in force for any unbeliever who may hope to believe through such speech without fighting.",
+      "quote_ar": "فهي محكمة في جهة العصاة من الموحدين ، ومنسوخة بالقتال في حق الكافرين",
+      "cite": [{"en": "al-Qurtubi, al-Jami' li-Ahkam al-Qur'an, on 16:125", "ar": "القرطبي، الجامع لأحكام القرآن، تفسير النحل: 125", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/16:125", "source": "qurtubi-tafsir"}],
+      "note": "This supports part of the critic's claim and must not be hidden.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/16:125"
+    },
+    {
+      "id": "055-e15",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari explains the harshness commanded in 9:73 as pressing them with striving and fighting; he also records a report from Ibn Abbas that the hypocrites were to be met with harsh words.",
+      "quote_ar": "واشدد عليهم بالجهاد والقتال",
+      "cite": [
+        {"en": "Quran 9:73", "ar": "التوبة: 73"},
+        {"en": "al-Tabari, Jami' al-Bayan, on 9:73", "ar": "الطبري، جامع البيان، تفسير التوبة: 73", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/9:73", "source": "tabari-tafsir"}
+      ],
+      "note": "Al-Tabari prefers Ibn Mas'ud's view that the hypocrites were to be striven against as the polytheists were, by hand, tongue or a stern face.",
+      "checked": "lookup.py, quran 9:73; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/9:73"
+    }
+  ],
+  "objections": [
+    {
+      "id": "055-o1",
+      "objection": "'Your duty is only to convey' was for the weak years in Mecca; the commands to fight abrogated it, so leaving people free is not Islam's last word.",
+      "answer": "Some early authorities did say so: al-Tabari quotes Ibn Zayd that 'you are not a controller over them' was superseded by the command to fight, while the duty to remind remained. But 'only to convey' also stands in a late Medinan sura, al-Tabari explains 88:22 as 'you are not set over them to force what you want', and nothing in these texts gives a person explaining Islam any power to compel. The wider question of war and jizya is treated in answer 25.",
+      "evidence": ["055-e11", "055-e12"],
+      "cite": [{"en": "al-Tabari, Jami' al-Bayan, on 88:22", "ar": "الطبري، جامع البيان، تفسير الغاشية: 22", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/88:22", "source": "tabari-tafsir"}]
+    },
+    {
+      "id": "055-o2",
+      "objection": "The 'great striving' and the verses on harshness show that the aim is to overcome the other side, not to converse with it.",
+      "answer": "The striving of 25:52 is with the Qur'an, at a time when no fighting was permitted, and the Qur'an does state its disagreements bluntly. Some commentators did connect it with verses on firmness. For how to speak to people, the instruction is wisdom, good counsel and the best manner of argument, with gentleness as the Prophet's rule. Al-Qurtubi held that 16:125 is abrogated by fighting as regards unbelievers; al-Tabari rejected the matching claim about 29:46, and explains the harshness of 9:73 in terms of fighting.",
+      "evidence": ["055-e3", "055-e2", "055-e9", "055-e10", "055-e13", "055-e14", "055-e15"]
+    },
+    {
+      "id": "055-o3",
+      "objection": "If I am no scholar and might get it wrong, the safe course is to say nothing.",
+      "answer": "The warning against lying about the Prophet is serious, but it sits beside the request to convey even one verse. The way to honour both is to share what you accurately know, mark your own opinion as yours, and say 'I don't know' for the rest.",
+      "evidence": ["055-e5", "055-e6", "055-e7"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "055-q1", "text": "Conveying is not a licence to speak beyond one's knowledge: distinguish teaching from your own opinion, and admit what you do not know instead of inventing an answer.", "must_keep": true},
+    {"id": "055-q2", "text": "Guidance belongs to God: a conversation may end without agreement, and the other person's response is not the speaker's responsibility.", "must_keep": true},
+    {"id": "055-q3", "text": "Some early authorities held that the 'only a reminder' verse was superseded as regards fighting; this gives no individual any right to force belief.", "must_keep": false},
+    {"id": "055-q4", "text": "Al-Qurtubi held that the command to argue in the best way (16:125) was abrogated by fighting as regards unbelievers, while recording another view; the claim that gentle speech was set aside has had scholarly support, though it is disputed.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 25, "why": "no compulsion, and whether later commands set it aside"}
+  ],
+  "further_reading": []
+}

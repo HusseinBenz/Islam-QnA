@@ -1,0 +1,314 @@
+{
+  "id": 68,
+  "question": "How does Islam understand lasting punishment for rejecting God?",
+  "question_ar": "كيف يُفهم الوعيد بعذاب دائم لمن يرفض الإيمان بالله؟",
+  "opposing_view": {
+    "claim": "Punishment without end for disbelief during a short life, a sin committed in finite time, is out of all proportion; it cannot be squared with a God who is just, still less with one who is merciful.",
+    "fair_concern": "Punishment should fit the wrong, and nobody who is good takes pleasure in suffering that achieves nothing and never stops.",
+    "cite": [
+      {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 37", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 37 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"},
+      {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 132–133", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 132–133 من ملف PDF", "url": "", "source": "surur-atheism"}
+    ],
+    "allegations": ["068-a2", "068-a5"]
+  },
+  "items": [
+    {
+      "id": "068-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an plainly warns of enduring punishment for those who persist in rejecting God and doing wrong.",
+      "quote": "Those who disbelieved and did wrong, God will not forgive them, nor guide them to any path except the path of Hell, abiding in it forever.",
+      "quote_ar": "إِنَّ الَّذِينَ كَفَرُوا وَظَلَمُوا لَمْ يَكُنِ اللَّهُ لِيَغْفِرَ لَهُمْ وَلَا لِيَهْدِيَهُمْ طَرِيقًا ۝ إِلَّا طَرِيقَ جَهَنَّمَ خَالِدِينَ فِيهَا أَبَدًا",
+      "cite": [
+        {"en": "Quran 4:168–169", "ar": "النساء: 168–169"},
+        {"en": "Quran 2:167", "ar": "البقرة: 167"}
+      ],
+      "note": "2:167 says of those in view there: 'And they are never to emerge from the Fire.' The original says the Qur'an does not soften the warning, but never presents it in isolation. 4:48 adds that God does not forgive association with Him (for one who dies on it, as the verses on repentance show).",
+      "checked": "lookup.py, quran 4:168-169, 2:167, 4:48"
+    },
+    {
+      "id": "068-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God does not punish before a messenger has come, so what a person was given to understand, and what they did with it, matter to their judgment.",
+      "quote": "We would never punish until We had sent a messenger.",
+      "quote_ar": "وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا",
+      "cite": [
+        {"en": "Quran 17:15", "ar": "الإسراء: 15"},
+        {"en": "Quran 4:165", "ar": "النساء: 165"},
+        {"en": "al-Ghazali, Faysal al-Tafriqa", "ar": "الغزالي، فيصل التفرقة", "url": "https://dhspriory.org/kenny/views/views32.htm", "source": "ghazali-faysal"}
+      ],
+      "note": "4:165 (the original's wording): 'Messengers bringing good news and warnings, so that people would have no argument against God after the messengers.' (Arabic: رُّسُلًا مُّبَشِّرِينَ وَمُنذِرِينَ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَى اللَّهِ حُجَّةٌ بَعْدَ الرُّسُلِ.) The original adds that someone who never received the message, or only a distorted version, is not in the position of one who saw the truth and turned away. Al-Ghazali excused those who never heard of the Prophet or heard of him only as an impostor; whether belief in God itself is required by reason alone is disputed between schools. See answer 23.",
+      "checked": "lookup.py, quran 17:15 and 4:165; al-Ghazali as verified in engine/evidence/174.json (174-e14)"
+    },
+    {
+      "id": "068-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "God's mercy prevails over His wrath and is far greater than all the compassion creatures show one another.",
+      "quote": "My mercy prevails over My wrath",
+      "quote_ar": "إن رحمتي غلبت غضبي",
+      "cite": [
+        {"en": "Sahih al-Bukhari 7404", "ar": "صحيح البخاري 7404", "url": "https://sunnah.com/bukhari:7404", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 6000", "ar": "صحيح البخاري 6000", "url": "https://sunnah.com/bukhari:6000", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 2752", "ar": "صحيح مسلم 2752", "url": "https://sunnah.com/muslim:2752a", "source": "muslim-sahih"},
+        {"en": "Quran 7:156", "ar": "الأعراف: 156"},
+        {"en": "Quran 4:40", "ar": "النساء: 40"}
+      ],
+      "note": "Bukhari 6000 and Muslim 2752: mercy made in a hundred parts, ninety-nine kept with God and one sent into the world. 7:156: \"My mercy encompasses all things\" (﴿وَرَحْمَتِي وَسِعَتْ كُلَّ شَيْءٍ﴾), but the same verse goes on to say God will decree it especially for those who are mindful of Him, give zakah and believe in His signs, so do not quote it as a promise that all are saved. 4:40: \"God does not wrong even an atom's weight\" (﴿إِنَّ اللَّهَ لَا يَظْلِمُ مِثْقَالَ ذَرَّةٍ﴾).",
+      "checked": "lookup.py, bukhari:7404, bukhari:6000, muslim:2752, quran 7:156 and 4:40"
+    },
+    {
+      "id": "068-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Repentance stays open to anyone while they are alive; no one is told it is too late.",
+      "quote": "Say: O My servants who have transgressed against themselves, do not despair of the mercy of God. Indeed, God forgives all sins. He is the Forgiving, the Merciful. And turn back to your Lord.",
+      "quote_ar": "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ ۝ وَأَنِيبُوا إِلَىٰ رَبِّكُمْ",
+      "cite": [
+        {"en": "Quran 39:53–54", "ar": "الزمر: 53–54"},
+        {"en": "Quran 4:17–18", "ar": "النساء: 17–18"}
+      ],
+      "note": "39:54 continues: turn back before the punishment comes upon you. 4:18 excludes repentance offered only when death has arrived, and those who die as disbelievers. See answer 34.",
+      "checked": "lookup.py, quran 39:53-54 and 4:17-18"
+    },
+    {
+      "id": "068-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an presents the rejection being punished as a settled disposition: those who plead to be sent back would return to what they were forbidden.",
+      "quote": "Even if they were sent back, they would return to what they were forbidden",
+      "quote_ar": "وَلَوْ رُدُّوا لَعَادُوا لِمَا نُهُوا عَنْهُ",
+      "cite": [
+        {"en": "Quran 6:27–28", "ar": "الأنعام: 27–28"},
+        {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 6:28", "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير الأنعام 28", "url": "https://quran.com/6:28/tafsirs/en-tafisr-ibn-kathir", "source": "ibn-kathir-tafsir"},
+        {"en": "Quran 58:18", "ar": "المجادلة: 18"},
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 38–39", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 38–39 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"},
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 132–133", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 132–133 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ],
+      "note": "Ibn Kathir: they ask to return out of fear of the punishment they now see, not from a real wish to believe. The original: many scholars drew from the verse that the punishment answers a settled disposition of the soul, not a passing act, and that the rejection would continue as long as the person did. That last step is an interpretation; the verse itself speaks of what they would do if returned. 58:18: they will even swear to God at the resurrection as they swore to people.",
+      "checked": "lookup.py, quran 6:27-28 and 58:18; https://quran.com/6:28/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "id": "068-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an describes a rejection made knowingly, against inner conviction, out of injustice and arrogance.",
+      "quote": "denied the signs, though their own souls were convinced of them, out of injustice and arrogance",
+      "quote_ar": "وَجَحَدُوا بِهَا وَاسْتَيْقَنَتْهَا أَنفُسُهُمْ ظُلْمًا وَعُلُوًّا",
+      "cite": [
+        {"en": "Quran 27:14", "ar": "النمل: 14"},
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 171", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 171 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "note": "The verse is about Pharaoh's people and the signs of Moses; it is not a description of every unbeliever. The original: rejecting the Creator, the source of every good one has received, after clear evidence, is not one wrong among others but a rejection of the relationship from which all moral obligation flows. Mahmoud adds that the denier credits his good to himself and refuses its true source. Both assume the denial is knowing.",
+      "checked": "lookup.py, quran 27:14"
+    },
+    {
+      "id": "068-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Punishment is not one flat penalty: it has degrees according to what each person did, and an evil deed is repaid only with its like.",
+      "quote": "And for all there are degrees [of reward and punishment] for what they have done, and [it is] so that He may fully compensate them for their deeds, and they will not be wronged.",
+      "cite": [
+        {"en": "Quran 46:19", "ar": "الأحقاف: 19"},
+        {"en": "Quran 6:160", "ar": "الأنعام: 160"},
+        {"en": "Quran 78:26", "ar": "النبأ: 26"},
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 44", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 44 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "note": "78:26 calls the recompense 'an appropriate' one (جَزَاءً وِفَاقًا). Degrees concern how severe, not by themselves how long; a critic will say any endless amount is still endless. Mahmoud's related point: justice needs a difference between murderer and victim, and a God who received both alike would not be more just.",
+      "checked": "lookup.py, quran 46:19, 6:160 and 78:26"
+    },
+    {
+      "id": "068-e8",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "How long an act took is not the measure of how grave it is: a killing can take a moment, and no court sets the sentence by the seconds it lasted.",
+      "cite": [],
+      "note": "This shows only that 'a finite act' is not by itself enough to fix the penalty. It does not show that an endless penalty is proportionate; human courts do not impose one that lasts beyond death. The original's further argument, that endless reward for a few decades of faith mirrors endless consequence for rejection, is weak: a critic replies that reward beyond desert wrongs no one, while punishment beyond desert does. Do not lean on it."
+    },
+    {
+      "id": "068-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Qur'an human beings are not negligible to God: He honoured the children of Adam, breathed into the human being of His spirit and had the angels bow, so human choices carry real weight.",
+      "quote": "And We have certainly honored the children of Adam",
+      "quote_ar": "وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ",
+      "cite": [
+        {"en": "Quran 17:70", "ar": "الإسراء: 70"},
+        {"en": "Quran 38:72", "ar": "ص: 72"},
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 37–38", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 37–38 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "note": "Answers only a critic who grants, at least for argument, the Qur'an's account of the human being.",
+      "checked": "lookup.py, quran 17:70 and 38:72"
+    },
+    {
+      "id": "068-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Recompense is not revenge for harm done to God: nothing anyone does can harm or benefit Him, and people are repaid for their own deeds.",
+      "quote": "O My servants, it is but your deeds that I record for you and then recompense you for.",
+      "quote_ar": "يَا عِبَادِي إِنَّمَا هِيَ أَعْمَالُكُمْ أُحْصِيهَا لَكُمْ ثُمَّ أُوَفِّيكُمْ إِيَّاهَا",
+      "cite": [
+        {"en": "Sahih Muslim 2577", "ar": "صحيح مسلم 2577", "url": "https://sunnah.com/muslim:2577a", "source": "muslim-sahih"},
+        {"en": "Quran 4:147", "ar": "النساء: 147"},
+        {"en": "Quran 14:8", "ar": "إبراهيم: 8"},
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 42–43", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 42–43 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "note": "In the same report God says He has forbidden injustice to Himself, that His servants cannot reach Him with harm or benefit, and that whoever finds otherwise than good should blame only himself. 4:147: 'What would Allah do with your punishment if you are grateful and believe?' 32:21 speaks of nearer, lighter punishment sent so that people may turn back.",
+      "checked": "lookup.py, muslim:2577, quran 4:147, 14:8 and 32:21"
+    },
+    {
+      "id": "068-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A disbeliever's good deeds are not ignored, but they are repaid in this world; if he dies in disbelief he finds no reward for them in the Hereafter.",
+      "quote": "When a non-believer does good he is made to taste Its reward in this world. And so far as the believer is concerned, Allah stores (the reward) of his virtues for the Hereafter",
+      "quote_ar": "إِنَّ الْكَافِرَ إِذَا عَمِلَ حَسَنَةً أُطْعِمَ بِهَا طُعْمَةً مِنَ الدُّنْيَا وَأَمَّا الْمُؤْمِنُ فَإِنَّ اللَّهَ يَدَّخِرُ لَهُ حَسَنَاتِهِ فِي الآخِرَةِ",
+      "cite": [
+        {"en": "Sahih Muslim 2808", "ar": "صحيح مسلم 2808", "url": "https://sunnah.com/muslim:2808b", "source": "muslim-sahih"},
+        {"en": "Quran 11:15–16", "ar": "هود: 15–16"},
+        {"en": "Sahih Muslim 214", "ar": "صحيح مسلم 214", "url": "https://sunnah.com/muslim:214", "source": "muslim-sahih"}
+      ],
+      "note": "Muslim 214: asked about a man before Islam who fed the poor and kept family ties, the Prophet said it would not benefit him, for he never once asked his Lord to forgive him on the Day of Judgment. 11:15–16 speaks of those who want this world: repaid in full here, their works void in the Hereafter. The explanation published with Muslim 2808 at hadeethenc.com reports scholars' agreement that one who dies in disbelief has no reward in the Hereafter. This concedes the critic's main fact.",
+      "checked": "lookup.py, muslim:2808, muslim:214, quran 11:15-16; https://hadeethenc.com/ar/browse/hadith/10105"
+    },
+    {
+      "id": "068-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Good done before faith counts for one who goes on to accept Islam.",
+      "quote": "You became Muslim with all those good deeds",
+      "quote_ar": "أَسْلَمْتَ عَلَى مَا سَلَفَ مِنْ خَيْرٍ",
+      "cite": [
+        {"en": "Sahih al-Bukhari 1436", "ar": "صحيح البخاري 1436", "url": "https://sunnah.com/bukhari:1436", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 123", "ar": "صحيح مسلم 123", "url": "https://sunnah.com/muslim:123a", "source": "muslim-sahih"}
+      ],
+      "note": "Said to Hakim ibn Hizam about his charity, freeing of slaves and care for relatives. It does not say anything about one who dies without faith.",
+      "checked": "as verified in engine/evidence/175.json (175-e6): lookup.py, bukhari:1436, muslim:123"
+    },
+    {
+      "id": "068-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Muslims who enter Hell for their sins are taken out; lasting punishment is not the fate of every wrongdoer.",
+      "quote": "Whoever says there is no god but God and has in his heart faith the weight of a barley grain will come out of the Fire",
+      "quote_ar": "يخرج من النار من قال لا إله إلا الله وفي قلبه وزن شعيرة من خير",
+      "cite": [
+        {"en": "Sahih al-Bukhari 44", "ar": "صحيح البخاري 44", "url": "https://sunnah.com/bukhari:44", "source": "bukhari-sahih"}
+      ],
+      "note": "The Arabic has 'good' (خير); al-Bukhari records a variant with 'faith' (إيمان). The same hadith goes on to the weight of a wheat grain and of an atom.",
+      "checked": "lookup.py, bukhari:44"
+    },
+    {
+      "id": "068-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "No person's final end is ours to assign: even the Prophet was told the decision was not his, about men he was praying against who later became Muslims.",
+      "quote": "Not for you is the decision at all, whether He forgives them or punishes them",
+      "quote_ar": "لَيْسَ لَكَ مِنَ الْأَمْرِ شَيْءٌ أَوْ يَتُوبَ عَلَيْهِمْ أَوْ يُعَذِّبَهُمْ",
+      "cite": [
+        {"en": "Quran 3:128", "ar": "آل عمران: 128"},
+        {"en": "Sahih al-Bukhari 4069–4070", "ar": "صحيح البخاري 4069–4070", "url": "https://sunnah.com/bukhari:4069", "source": "bukhari-sahih"},
+        {"en": "Jami' al-Tirmidhi 3004", "ar": "جامع الترمذي 3004", "url": "https://sunnah.com/tirmidhi:3004", "source": "tirmidhi-jami"}
+      ],
+      "note": "Bukhari 4070 names Safwan ibn Umayya, Suhayl ibn 'Amr and al-Harith ibn Hisham as those prayed against; Tirmidhi 3004 (graded sahih or hasan) adds that God turned to them in mercy and they became good Muslims. The original: assigning an outcome to a particular person needs knowledge of their heart, of what reached them and of their last moments.",
+      "checked": "lookup.py, quran 3:128, bukhari:4069, bukhari:4070, tirmidhi:3004"
+    },
+    {
+      "id": "068-e15",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The great majority of Sunni scholars held that the punishment is lasting for those who die rejecting God after the truth was clear to them, though whether Hell itself would ever end was discussed.",
+      "quote_ar": "والجنة والنار مخلوقتان لا تفنيان أبدا ولا تبيدان",
+      "cite": [
+        {"en": "al-Tahawi's creed, with Ibn Abi al-'Izz's commentary", "ar": "العقيدة الطحاوية، بشرح ابن أبي العز", "url": "https://ar.wikisource.org/wiki/%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9_%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9/%D9%88%D9%82%D9%88%D9%84%D9%87_%D9%88%D8%A7%D9%84%D8%AC%D9%86%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%B1_%D9%85%D8%AE%D9%84%D9%88%D9%82%D8%AA%D8%A7%D9%86_%D9%84%D8%A7_%D8%AA%D9%81%D9%86%D9%8A%D8%A7%D9%86_%D8%A3%D8%A8%D8%AF%D8%A7%D9%8B_%D9%88%D9%84%D8%A7_%D8%AA%D8%A8%D9%8A%D8%AF%D8%A7%D9%86", "source": "ibn-abi-al-izz-tahawiyya"},
+        {"en": "Ibn al-Qayyim, *Shifa' al-'Alil*, the chapter on the duration of Hell", "ar": "ابن القيم، *شفاء العليل*، فصل في أبدية النار", "url": "https://ar.wikisource.org/wiki/%D8%B4%D9%81%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%84/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB_%D9%88%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%88%D9%86", "source": "ibn-qayyim-shifa"},
+        {"en": "Quran 11:106–108", "ar": "هود: 106–108"}
+      ],
+      "note": "The Arabic is the creed's sentence: Paradise and the Fire are created and will never perish or cease. Ibn al-Qayyim sets out the arguments of those who held that the punishment might end. In that chapter he keeps the general sense of the verses that the disbelievers do not leave while the Fire exists, but says he knows no text proving the Fire itself lasts as long as God does, and leaves what comes after to God's will; so do not count him simply with the majority, and do not present an end to Hell as an open choice. 11:107 makes an exception, 'except what your Lord should will', which scholars read in different ways. The Surur book's reports that Hell will one day be empty have disputed chains: leave them out.",
+      "checked": "lookup.py, quran 11:106-108; the two Wikisource pages cited"
+    },
+    {
+      "id": "068-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Islam does hold that a Jew or Christian who hears of Muhammad's message, does not believe in it and dies so is among the people of the Fire.",
+      "quote": "he who amongst the community of Jews or Christians hears about me, but does not affirm his belief in that with which I have been sent and dies in this state (of disbelief), he shall be but one of the denizens of Hell-Fire",
+      "quote_ar": "لاَ يَسْمَعُ بِي أَحَدٌ مِنْ هَذِهِ الأُمَّةِ يَهُودِيٌّ وَلاَ نَصْرَانِيٌّ ثُمَّ يَمُوتُ وَلَمْ يُؤْمِنْ بِالَّذِي أُرْسِلْتُ بِهِ إِلاَّ كَانَ مِنْ أَصْحَابِ النَّارِ",
+      "cite": [
+        {"en": "Sahih Muslim 153", "ar": "صحيح مسلم 153", "url": "https://sunnah.com/muslim:153", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 4581", "ar": "صحيح البخاري 4581", "url": "https://sunnah.com/bukhari:4581", "source": "bukhari-sahih"},
+        {"en": "Quran 3:85", "ar": "آل عمران: 85"},
+        {"en": "Quran 2:62", "ar": "البقرة: 62"},
+        {"en": "Quran 3:113–115", "ar": "آل عمران: 113–115"}
+      ],
+      "note": "Bukhari 4581 says what the critic reports: on the Day of Resurrection Jews who say they worshipped Ezra as God's son, and Christians who say they worshipped Jesus as God's son, are told they lied and fall into the Fire. 2:62 promises reward to Jews, Christians and Sabians who believed in God and the Last Day and did right (the Saheeh rendering adds 'before Prophet Muhammad', an interpretation). 3:113–115 says the People of the Scripture are not all the same and that whatever good the upright among them do will not be denied them; commentators dispute whom it describes, so do not present it as saving those who knowingly reject Muhammad. 'Hears' is read with e2: al-Ghazali excused those who heard only a distorted account.",
+      "checked": "lookup.py, muslim:153, bukhari:4581, quran 3:85, 2:62, 3:113-115"
+    }
+  ],
+  "objections": [
+    {
+      "id": "068-o1",
+      "objection": "If God's mercy really outweighs His wrath and encompasses all things, a punishment that never ends is exactly what mercy would not allow: it can no longer reform anyone and serves no purpose.",
+      "answer": "This is the hardest form of the question, and Muslim scholars felt it: some argued that the punishment might finally cease, and Ibn al-Qayyim set out their case. The great majority held that it is lasting for those who die rejecting God after the truth was clear. Their answer is that mercy is offered first and at length (no punishment before a messenger, repentance open all life long, sinners with any faith brought out), and that what remains answers a settled refusal. That is a theological explanation; it does not remove the difficulty for everyone.",
+      "evidence": ["068-e2", "068-e3", "068-e4", "068-e5", "068-e13", "068-e15"]
+    },
+    {
+      "id": "068-o2",
+      "objection": "It would be unjust for God to throw away all the good a kind atheist has done, merely because he did not believe.",
+      "answer": "The critic is right that in mainstream Islamic teaching good deeds earn no reward in the Hereafter for someone who dies rejecting faith. It is not right that they are simply thrown away: a sound hadith says they are repaid in this world, and good done earlier counts for one who comes to believe. The hadith about a generous man of pre-Islamic times ties this to his never having turned to God for forgiveness (Muslim 214), and punishment itself has degrees according to what people did. The charge also assumes a case the texts treat separately: someone the message never properly reached. No one can say which kind a particular kind atheist is.",
+      "evidence": ["068-e2", "068-e6", "068-e7", "068-e11", "068-e12", "068-e14"],
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 171", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 171 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "allegations": ["068-a4"]
+    },
+    {
+      "id": "068-o3",
+      "objection": "Human beings are less than specks of dust beside God's greatness; it makes no sense for so great a being to take such vengeance on them.",
+      "answer": "The picture of vengeance is not the Islamic one: God is neither harmed by disbelief nor enriched by obedience, and people are repaid for their own deeds. Nor are human beings specks in the Qur'an's account: they are honoured, given of His spirit and made responsible, which is why their choices matter. A God who treated what people do as beneath notice would also be treating their victims as beneath notice.",
+      "evidence": ["068-e7", "068-e9", "068-e10"],
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 37–38", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 37–38 (الترجمة الإنجليزية)", "url": "", "source": "mahmoud-dialogue"}
+      ],
+      "allegations": ["068-a3"]
+    },
+    {
+      "id": "068-o4",
+      "objection": "Islam strips Judaism and Christianity of any legitimacy: its most trusted collection says that on the Day of Resurrection Jews and Christians will be told they lied about Ezra and Jesus being God's sons, and will fall into the Fire.",
+      "answer": "The report is sound and says this. It is addressed to those whose worship was of a son of God, which Islam rejects as association with God, and Islam does teach that one who properly hears Muhammad's message and rejects it is not saved. That does not mean Moses, Jesus or their scriptures' origin are denied: Islam affirms those prophets and revelations, and the Qur'an promises reward to earlier followers who believed and did right and says the People of the Scripture are not all alike. God alone knows what reached any particular Jew or Christian.",
+      "evidence": ["068-e2", "068-e14", "068-e16"],
+      "cite": [
+        {"en": "Robert Spencer, *The Truth about Muhammad*, pp. 178–179", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 178–179", "url": "", "source": "spencer-truth"}
+      ],
+      "allegations": ["068-a1"]
+    },
+    {
+      "id": "068-o5",
+      "objection": "Saying they would do it again punishes people for what they would have done, not for what they did.",
+      "answer": "The verse is given as a reply to the plea to be sent back: the plea comes from fear of what is now visible, not from a change of heart. The punishment itself is described as recompense for what people did. Reading 6:28 as the reason the punishment lasts is an interpretation, strongest as an account of a refusal that has not changed, not as a charge for acts never committed.",
+      "evidence": ["068-e5", "068-e7", "068-e10"]
+    },
+    {
+      "id": "068-o6",
+      "objection": "Many people reject belief honestly: they looked and were not convinced. Calling that arrogance is unfair to them.",
+      "answer": "The Qur'an's harshest descriptions are of people who were inwardly convinced and refused out of injustice and pride, and it says God does not punish without a messenger first. Al-Ghazali excused those who had only a distorted account of the Prophet. The sources do not license saying that any particular doubter is insincere; that judgment is God's, who does not wrong anyone by an atom's weight. Where exactly honest non-belief falls is something scholars have discussed rather than settled in one voice.",
+      "evidence": ["068-e2", "068-e3", "068-e6", "068-e14"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "068-q1", "text": "The Qur'an does warn of lasting punishment for those who reject God after the truth has reached them; this answer does not soften or explain that away.", "must_keep": true},
+    {"id": "068-q2", "text": "Assigning a final outcome to any particular person belongs to God alone; Muslims affirm the warning as a principle and leave individuals to God.", "must_keep": true},
+    {"id": "068-q3", "text": "The reasons scholars give for the permanence are theological explanations, not proofs; the difficulty of proportion remains serious, and 'eternity cuts both ways' in particular does not settle it.", "must_keep": true},
+    {"id": "068-q4", "text": "In mainstream teaching, a person's good deeds earn no reward in the Hereafter if he dies rejecting faith after the truth reached him; they are repaid in this world.", "must_keep": true},
+    {"id": "068-q5", "text": "Islam does not hold that all religions save equally: a Jew, Christian or anyone else who properly hears Muhammad's message and rejects it is not, on the mainstream view, saved.", "must_keep": true},
+    {"id": "068-q6", "text": "The open door of repentance closes at death; repentance offered only when death has arrived is not accepted.", "must_keep": true},
+    {"id": "068-q7", "text": "Whether Hell itself will ever end was discussed among Muslim scholars; the great majority of Sunni scholars held that the punishment is lasting.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 23, "why": "people who never heard of Islam"},
+    {"article": 67, "why": "decree and responsibility: a punishment is only just if the choice was real"},
+    {"article": 34, "why": "whether God forgives any sin"}
+  ],
+  "further_reading": []
+}

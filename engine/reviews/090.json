@@ -1,0 +1,11 @@
+{
+  "id": 90,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, second response paragraph", "problem": "'The charge belongs to marriage' reads as 'the accusation belongs to marriage', just after the reply has been dealing with the critic's accusation. The meaning is the husband's being in charge.", "fix": "Write 'The husband's authority belongs to marriage and rests partly on what he spends.'", "small": true},
+    {"part": "core, warrant, first paragraph", "problem": "'Someone ranked as worth less would hardly be rewarded by the same measure' can be met with the page's own later admission that Ibn Kathir read male superiority into 4:34 while the reward verses stand.", "fix": "Limit the inference to standing before God, for example: 'Before God, then, her work counts as his does; on earth she is a party with rights, though not a party like him.'", "small": true},
+    {"part": "core, pillar 2, leaving the marriage", "problem": "'She can also leave by returning the gift' is stated flatly under 'Claims that can be enforced', and the next sentence says most classical jurists required his consent or a judge.", "fix": "Write 'She can also ask to leave by returning the gift'.", "small": true},
+    {"part": "more: 090-o3", "problem": "'The words are there' also appears to confirm 'no control over their own persons', which the cited evidence does not record. It records only the word glossed as captives and the lawfulness by God's word.", "fix": "Write 'Much of this wording is there', then keep the two examples.", "small": true}
+  ]
+}

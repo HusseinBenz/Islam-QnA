@@ -1,0 +1,10 @@
+{
+  "id": 20,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier, Banu Qurayza", "problem": "'Fighting men' is given with no word on who counted. The evidence note says it was judged by physical puberty, and a critic will say the term sounds narrower than it was. The next sentence does admit these were a tribe's men and links to the full account.", "fix": "Add that 'fighting men' meant the males who had reached puberty.", "small": true},
+    {"part": "more, 020-o2", "problem": "'Fighting in only eight of nineteen expeditions' follows 'lead and send many expeditions', so it can be read as covering the ones he sent as well. The allegation's own count is of those he took part in personally.", "fix": "Write 'of nineteen expeditions he went on himself' and drop 'only'.", "small": true},
+    {"part": "more, 020-o2", "problem": "The armour pledged for barley answers the booty charge, but it sits in a list about the limits of war and the reader is not told what it answers.", "fix": "Make it its own sentence saying that booty did not make him rich.", "small": true}
+  ]
+}

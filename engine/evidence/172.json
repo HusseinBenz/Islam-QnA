@@ -1,0 +1,409 @@
+{
+  "id": 172,
+  "question": "Did belief in one God evolve from belief in many?",
+  "question_ar": "هل تطور الإيمان بإله واحد من عبادة آلهة كثيرة؟",
+  "opposing_view": {
+    "claim": "Religion began with spirits and many gods, and belief in one God came late as societies and ideas developed, so monotheism is a human invention that evolved rather than something humanity knew from the start.",
+    "fair_concern": "A claim about the past should answer to the evidence, and should not be protected by a story about the beginning that no one can check.",
+    "cite": [
+      {
+        "en": "David Hume, *The Natural History of Religion*, section 1",
+        "ar": "ديفيد هيوم، *التاريخ الطبيعي للدين*، القسم 1",
+        "url": "https://davidhume.org/texts/n/1",
+        "source": ""
+      },
+      {
+        "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 164, 166, 179",
+        "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 164, 166, 179 من ملف PDF",
+        "url": "",
+        "source": "surur-atheism"
+      }
+    ],
+    "allegations": [
+      "172-a2"
+    ]
+  },
+  "items": [
+    {
+      "id": "172-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Qur'an's account humanity started as one community and divided afterwards, and prophets came to judge the dispute; a report from Ibn Abbas, preferred by Ibn Kathir, says ten generations between Adam and Noah all followed the truth.",
+      "quote": "And mankind was not but one community [united in religion], but [then] they differed.",
+      "quote_ar": "وما كان الناس إلا أمة واحدة فاختلفوا",
+      "cite": [
+        {
+          "en": "Quran 10:19",
+          "ar": "يونس: 19"
+        },
+        {
+          "en": "Quran 2:213",
+          "ar": "البقرة: 213"
+        },
+        {
+          "en": "Tafsir Ibn Kathir on 2:213",
+          "ar": "تفسير ابن كثير، البقرة: 213",
+          "url": "https://quran.com/2:213/tafsirs/ar-tafsir-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The words 'united in religion' are the translator's gloss, not the Arabic text. The ten-generations report ('كان بين نوح وآدم عشرة قرون') is a Companion's statement, narrated by al-Tabari and al-Hakim, who graded it sound; it is not in Bukhari or Muslim. Another report from Ibn Abbas, through al-'Awfi, says the opposite: people were unbelievers before the prophets were sent. Ibn Kathir judges the first sounder in chain and meaning. This is what revelation teaches, not an archaeological finding.",
+      "checked": "lookup.py, quran 10:19 and 2:213; https://quran.com/2:213/tafsirs/ar-tafsir-ibn-kathir"
+    },
+    {
+      "id": "172-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says every nation received a warner or messenger, and that each messenger taught the worship of God alone, so it presents monotheism as recurring from the beginning and not as a late arrival.",
+      "quote": "And We sent not before you any messenger except We revealed to him that, \"There is no deity except Me, so worship Me.\"",
+      "quote_ar": "وما أرسلنا من قبلك من رسول إلا نوحي إليه أنه لا إله إلا أنا فاعبدون",
+      "cite": [
+        {
+          "en": "Quran 21:25",
+          "ar": "الأنبياء: 25"
+        },
+        {
+          "en": "Quran 16:36",
+          "ar": "النحل: 36"
+        },
+        {
+          "en": "Quran 35:24",
+          "ar": "فاطر: 24"
+        }
+      ],
+      "note": "This also allows for traces of one high God surviving inside other religions, but the Qur'an does not say which traces in which culture come from a prophet. Do not assign them.",
+      "checked": "lookup.py, quran 21:25, 16:36, 35:24"
+    },
+    {
+      "id": "172-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A hadith qudsi in Muslim says God created His servants inclined to the worship of Him alone, and that devils then turned them away and told them to set partners beside Him.",
+      "quote": "I have created My servants as one having a natural inclination to the worship of Allah but it is Satan who turns them away from the right religion",
+      "quote_ar": "وإني خلقت عبادي حنفاء كلهم وإنهم أتتهم الشياطين فاجتالتهم عن دينهم",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2865",
+          "ar": "صحيح مسلم 2865",
+          "url": "https://sunnah.com/muslim:2865",
+          "source": "muslim-sahih"
+        }
+      ],
+      "checked": "lookup.py, muslim:2865"
+    },
+    {
+      "id": "172-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Islam teaches an inborn disposition toward God (fitrah) that upbringing can redirect; this is a claim about human nature in every age, not only about the first people.",
+      "quote": "[Adhere to] the fiṭrah of Allāh upon which He has created [all] people.",
+      "quote_ar": "فطرة الله التي فطر الناس عليها",
+      "cite": [
+        {
+          "en": "Quran 30:30",
+          "ar": "الروم: 30"
+        },
+        {
+          "en": "Sahih al-Bukhari 1385",
+          "ar": "صحيح البخاري 1385",
+          "url": "https://sunnah.com/bukhari:1385",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 1385: every child is born on the fitrah, and his parents make him a Jew, a Christian or a Magian. Answer 57 deals with fitrah in full.",
+      "checked": "lookup.py, quran 30:30 and bukhari:1385"
+    },
+    {
+      "id": "172-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ibn Abbas explains that the idols of Noah's people bore the names of righteous men, whose memorials were set up and only later worshipped once knowledge had faded: idolatry is described as a decline from an earlier worship.",
+      "quote": "The people did so, but the idols were not worshiped till those people (who initiated them) had died and the origin of the idols had become obscure, whereupon people began worshiping them",
+      "quote_ar": "فلم تعبد حتى إذا هلك أولئك وتنسخ العلم عبدت",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4920",
+          "ar": "صحيح البخاري 4920",
+          "url": "https://sunnah.com/bukhari:4920",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "A statement of the Companion Ibn Abbas, not of the Prophet. It comments on Quran 71:23, which names Wadd, Suwa', Yaghuth, Ya'uq and Nasr. It is the tradition's explanation, not independent historical evidence.",
+      "checked": "lookup.py, bukhari:4920 and quran 71:23"
+    },
+    {
+      "id": "172-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Arabian idol worshippers the Qur'an addresses still named Allah as creator of the heavens and earth, and justified their other objects of worship as intercessors who brought them nearer to Him.",
+      "quote": "And if you asked them, \"Who created the heavens and earth?\" they would surely say, \"Allāh.\"",
+      "quote_ar": "ولئن سألتهم من خلق السماوات والأرض ليقولن الله",
+      "cite": [
+        {
+          "en": "Quran 31:25",
+          "ar": "لقمان: 25"
+        },
+        {
+          "en": "Quran 39:3",
+          "ar": "الزمر: 3"
+        },
+        {
+          "en": "Quran 10:18",
+          "ar": "يونس: 18"
+        }
+      ],
+      "note": "39:3 reports them saying: 'We only worship them that they may bring us nearer to Allāh in position.' Many objects of worship therefore did not mean no idea of one supreme creator.",
+      "checked": "lookup.py, quran 31:25, 39:3, 10:18, 29:61"
+    },
+    {
+      "id": "172-e7",
+      "kind": "history",
+      "strength": "background",
+      "claim": "The historian Patricia Crone concluded from the Qur'an and earlier evidence that the pagans it argues with worshipped the same God as the Prophet, alongside lesser beings called gods or angels that worked much like saints.",
+      "cite": [
+        {
+          "en": "Patricia Crone, 'The Religion of the Qur'ānic Pagans: God and the Lesser Deities', *Arabica* 57 (2010), pp. 151-200",
+          "ar": "باتريشيا كرون، «دين مشركي القرآن: الله والآلهة الأدنى»، مجلة *Arabica* العدد 57 (2010)، ص 151-200",
+          "url": "https://doi.org/10.1163/157005810X502637",
+          "source": ""
+        }
+      ],
+      "note": "Checked only through a search result reporting the abstract, not the full article. It concerns Arabia at the Prophet's time and says nothing about the origin of religion.",
+      "checked": "web search result for the abstract: https://relbib.de/Record/1562088424/Description"
+    },
+    {
+      "id": "172-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Polytheism at the Prophet's time was real and visible: there were 360 idols around the Ka'ba when he entered Mecca, and he struck them down.",
+      "quote": "When the Prophet (ﷺ) entered Mecca on the day of the Conquest, there were 360 idols around the Ka`ba.",
+      "quote_ar": "دخل النبي صلى الله عليه وسلم مكة يوم الفتح وحول البيت ستون وثلاثمائة نصب",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4287",
+          "ar": "صحيح البخاري 4287",
+          "url": "https://sunnah.com/bukhari:4287",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "This is the fact the critic relies on, and it is correct.",
+      "checked": "lookup.py, bukhari:4287"
+    },
+    {
+      "id": "172-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "David Hume put a classic form of the critic's view: polytheism was, and had to be, the first and most ancient religion of mankind.",
+      "quote": "polytheism or idolatry was, and necessarily must have been, the first and most ancient religion of mankind.",
+      "cite": [
+        {
+          "en": "David Hume, *The Natural History of Religion* (1757), section 1",
+          "ar": "ديفيد هيوم، *التاريخ الطبيعي للدين* (1757)، القسم 1",
+          "url": "https://davidhume.org/texts/n/1",
+          "source": ""
+        }
+      ],
+      "note": "Hume wrote in the eighteenth century, before modern archaeology and anthropology. His words 'necessarily must have been' claim more than an observation could show.",
+      "checked": "https://davidhume.org/texts/n/1"
+    },
+    {
+      "id": "172-e10",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "A 2016 study that reconstructed the history of hunter-gatherer religion found animism to be the deepest trait, and did not find belief in high (creator) gods among the oldest reconstructed characteristics.",
+      "cite": [
+        {
+          "en": "Hervey Peoples, Pavel Duda and Frank Marlowe, 'Hunter-Gatherers and the Origins of Religion', *Human Nature* 27 (2016), pp. 261-282",
+          "ar": "هيرفي بيبلز وبافل دودا وفرانك مارلو، «الصيادون وجامعو الثمار وأصول الدين»، مجلة *Human Nature* العدد 27 (2016)، ص 261-282",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4958132",
+          "source": ""
+        }
+      ],
+      "note": "This counts against using anthropology to show original monotheism. Its limits: it is a statistical reconstruction from societies recorded in recent times, not an observation of the first humans. The authors also report that high gods stood apart from the other traits, so belief in a creator can arise whatever the rest of a society's religion is.",
+      "checked": "https://hraf.yale.edu/ehc/documents/1037; web search result citing https://pubmed.ncbi.nlm.nih.gov/27154194/"
+    },
+    {
+      "id": "172-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Mark S. Smith, a historian of ancient Israel, argues that Israel's religion included other deities and that explicit monotheism emerged in the seventh and sixth centuries BCE, around the Assyrian and Babylonian conquests.",
+      "cite": [
+        {
+          "en": "Mark S. Smith, *The Early History of God* (2nd ed. 2002) and *The Origins of Biblical Monotheism* (2001)",
+          "ar": "مارك سميث، *التاريخ المبكر لله* (الطبعة الثانية 2002) و*أصول التوحيد الكتابي* (2001)",
+          "url": "https://bibleinterp.arizona.edu/articles/MSmith_BiblicalMonotheism",
+          "source": ""
+        }
+      ],
+      "note": "This is a widely held academic view and the critic's strongest historical case. Smith himself notes that the field is contested: some scholars hold that exclusive worship of Israel's God is very early. It traces one people's texts and worship, not the religion of the first humans. In the Qur'an's account, prophets taught one God and their people repeatedly fell away.",
+      "checked": "https://bibleinterp.arizona.edu/articles/MSmith_BiblicalMonotheism"
+    },
+    {
+      "id": "172-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Andrew Lang pointed to belief in a Supreme Being among Australian Aborigines and other peoples, against E. B. Tylor's theory that animism was the origin of all religion, so the simple one-way ladder was challenged by ethnographic evidence early on.",
+      "cite": [
+        {
+          "en": "Andrew Lang, *The Making of Religion* (1898)",
+          "ar": "أندرو لانغ، *صناعة الدين* (1898)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/schmidt-wilhelm",
+          "source": ""
+        }
+      ],
+      "note": "The link is an encyclopedia article on Wilhelm Schmidt that reports Lang's argument. It shows that high gods occur in small-scale societies, not that they came first. Critics raised the possibility that missionary or outside influence shaped some reports.",
+      "checked": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/schmidt-wilhelm"
+    },
+    {
+      "id": "172-e13",
+      "kind": "scholar",
+      "strength": "weak",
+      "claim": "Wilhelm Schmidt concluded that monotheism was the religion of the surviving hunter-gatherer peoples and the oldest human religion.",
+      "cite": [
+        {
+          "en": "Wilhelm Schmidt, *Der Ursprung der Gottesidee*",
+          "ar": "فيلهلم شميت، *أصل فكرة الإله*",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/schmidt-wilhelm",
+          "source": ""
+        }
+      ],
+      "note": "Weak: his theory of original monotheism is not accepted by most later scholars. Critics questioned his reading of the field reports (for example on Andaman religion), his loose definitions of 'Supreme Being' and 'monotheism', and his theological motive as a Catholic priest. Do not present it as proof. It may be mentioned only as a position once argued.",
+      "checked": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/schmidt-wilhelm; https://en.wikipedia.org/wiki/Urmonotheismus (search result)"
+    },
+    {
+      "id": "172-e14",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "When a belief appeared, or how it spread, does not by itself show whether it is true; and the oldest surviving evidence of religion need not be the oldest religion, since most of the human past left no record of what people believed.",
+      "cite": [],
+      "note": "This cuts both ways: it also means a Muslim cannot prove original monotheism from silence in the record. The truth of belief in one God has to be argued on its own grounds (see answer 12).",
+      "checked": "self-contained argument"
+    }
+  ],
+  "objections": [
+    {
+      "id": "172-o1",
+      "objection": "Ancient peoples, including the Arabs of the Prophet's own time, worshipped a great many gods, with 360 idols around the Ka'ba alone, so belief in one God looks late and unnatural.",
+      "answer": "The fact is right: idols were many, and Muslim sources say so themselves. But the Qur'an records that these same Arabs named Allah as creator and treated the others as intermediaries, and Crone reached a similar reading from outside the tradition. Islam's account is that the fitrah can be covered over and that idolatry crept in after an earlier worship of God. Widespread practice shows what people did, not what came first or what is true.",
+      "evidence": [
+        "172-e8",
+        "172-e6",
+        "172-e7",
+        "172-e5",
+        "172-e4"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 125",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 125 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "172-a1"
+      ]
+    },
+    {
+      "id": "172-o2",
+      "objection": "The anthropological evidence points to animism first and creator gods later, so the religious story of a monotheist beginning is contradicted by research.",
+      "answer": "The 2016 study does find animism deepest and does not place high gods among the oldest reconstructed traits; this should be admitted. It is an inference about the ancestors of recorded hunter-gatherers, not a record of the first humans, and it does not test whether God exists. Lang's evidence shows that belief in a supreme being is found in small-scale societies too. Science has not established original monotheism, and the Muslim claim rests on revelation.",
+      "evidence": [
+        "172-e10",
+        "172-e12",
+        "172-e14",
+        "172-e1"
+      ]
+    },
+    {
+      "id": "172-o3",
+      "objection": "Even the biblical God emerged out of Canaanite polytheism, so Abrahamic monotheism is itself the end product of an evolution.",
+      "answer": "Many historians, Smith among them, hold that explicit monotheism in Israel emerged late from a setting with other deities, and the point is debated in its details. That is evidence about what Israelites wrote and worshipped. The Qur'an itself describes prophets teaching one God to people who repeatedly turned to others, so popular polytheism is expected on that account; but the historical data alone do not show that an earlier prophetic monotheism existed.",
+      "evidence": [
+        "172-e11",
+        "172-e2",
+        "172-e14"
+      ]
+    },
+    {
+      "id": "172-o4",
+      "objection": "The story that humanity began with one God comes only from scripture, so offering it as an answer to historians assumes what has to be proved.",
+      "answer": "Granted that it cannot be checked by excavation. It is a teaching that follows from accepting the Qur'an, whose truth must be argued separately. The limited claim the evidence supports is that the opposite story, a necessary rise from many gods to one, has not been established either: Hume's version claimed that it had to be so, which is more than observation can show.",
+      "evidence": [
+        "172-e1",
+        "172-e9",
+        "172-e14"
+      ]
+    },
+    {
+      "id": "172-o5",
+      "objection": "The scholars quoted for original monotheism, above all Wilhelm Schmidt, have been rejected, and Schmidt had a religious agenda.",
+      "answer": "Schmidt's conclusion is not accepted by most scholars and should not be leaned on. Lang's narrower point, that high gods appear among peoples who were expected to lack them, does not depend on Schmidt's theory, though it does not show which belief came first.",
+      "evidence": [
+        "172-e13",
+        "172-e12"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "172-q1",
+      "text": "History and archaeology cannot observe the first human religion. That humanity began with one God is what the Qur'an teaches; it has not been demonstrated by research.",
+      "must_keep": true
+    },
+    {
+      "id": "172-q2",
+      "text": "Some research, including a 2016 study of hunter-gatherers, reconstructs animism as older than belief in creator gods, and this should be stated plainly.",
+      "must_keep": true
+    },
+    {
+      "id": "172-q3",
+      "text": "Many historians of ancient Israel hold that explicit monotheism there emerged from a polytheistic setting, around the seventh and sixth centuries BCE.",
+      "must_keep": true
+    },
+    {
+      "id": "172-q4",
+      "text": "Polytheism was real and widespread, including in Arabia at the Prophet's time, where 360 idols stood around the Ka'ba.",
+      "must_keep": true
+    },
+    {
+      "id": "172-q5",
+      "text": "Wilhelm Schmidt's theory of original monotheism is largely rejected and is not proof.",
+      "must_keep": true
+    },
+    {
+      "id": "172-q6",
+      "text": "Early Muslim exegetes did not speak with one voice on 2:213: a second report from Ibn Abbas says people were unbelievers before the prophets were sent, though Ibn Kathir prefers the report that they were upon the truth.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 57,
+      "why": "what fitrah means"
+    },
+    {
+      "article": 12,
+      "why": "the case for God's existence, which does not depend on which belief came first"
+    },
+    {
+      "article": 146,
+      "why": "Was Allah originally a pagan god?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "E. E. Evans-Pritchard, *Theories of Primitive Religion* (1965)",
+      "ar": "إ. إ. إيفانز بريتشارد، *نظريات الديانة البدائية* (1965)",
+      "url": "",
+      "source": ""
+    },
+    {
+      "en": "Andrew Lang, *The Making of Religion* (1898)",
+      "ar": "أندرو لانغ، *صناعة الدين* (1898)",
+      "url": "",
+      "source": ""
+    }
+  ]
+}

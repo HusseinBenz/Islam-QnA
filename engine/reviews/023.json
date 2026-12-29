@@ -1,0 +1,10 @@
+{
+  "id": 23,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "core qualifier, paragraphs 2 and 3 (Sahih Muslim 203 and al-Nawawi)", "problem": "The link between al-Nawawi's view and 17:15 is left for the reader to make: the report that the two fathers are in the Fire sits one paragraph above the explanation that a call had reached such people.", "fix": "Add to the al-Nawawi sentence that on his reading this is therefore not punishment before a messenger's call arrived.", "small": true},
+    {"part": "core qualifier, paragraph 2 (Sahih Muslim 214)", "problem": "In 'would benefit from it', the word 'it' has no clear antecedent.", "fix": "Say whether these good deeds would benefit him.", "small": true},
+    {"part": "pillar 2, second paragraph", "problem": "'He held to account' can be read as al-Ghazali himself calling people to account, and the sentence on the sincere searcher reads as the page's own ruling rather than his.", "fix": "Say that in his view those who knew the truth of the message and rejected it are accountable, and that he held the sincere searcher who dies still searching to be pardoned.", "small": true}
+  ]
+}

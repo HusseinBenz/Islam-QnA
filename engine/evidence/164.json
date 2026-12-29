@@ -1,0 +1,507 @@
+{
+  "id": 164,
+  "question": "Did Muhammad ﷺ say he was \"made victorious through terror\"?",
+  "question_ar": "ما معنى قول النبي ﷺ «نُصرت بالرعب»؟",
+  "opposing_view": {
+    "claim": "Muhammad himself said he was made victorious through terror; although he meant fear cast by God, it could not be separated from the fear his warriors struck into opponents, and it went together with winning the world's treasures.",
+    "fair_concern": "No religion should bless the terrorising of human beings, least of all civilians, or let anyone present fear and conquest as a sign of God's favour without limits.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 165–166",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 165–166",
+        "source": "spencer-truth"
+      },
+      {
+        "en": "cspii.org, “Violent Jihad”",
+        "ar": "موقع cspii.org، صفحة “Violent Jihad”",
+        "url": "https://www.cspii.org/methodology/research-reports/violent-jihad/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "164-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "164-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Yes: the Prophet said he was given victory by 'ru'b' (awe, fear or terror), in an authentic report that also mentions concise speech and the keys of the earth's treasures brought to him in a dream.",
+      "quote": "I have been sent with the shortest expressions bearing the widest meanings, and I have been made victorious with awe (cast in the hearts of the enemy), and while I was sleeping, the keys of the treasures of the world were brought to me and put in my hand.",
+      "quote_ar": "بُعِثْتُ بِجَوَامِعِ الْكَلِمِ، وَنُصِرْتُ بِالرُّعْبِ، فَبَيْنَا أَنَا نَائِمٌ أُتِيتُ بِمَفَاتِيحِ خَزَائِنِ الأَرْضِ، فَوُضِعَتْ فِي يَدِي",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2977",
+          "ar": "صحيح البخاري 2977",
+          "url": "https://sunnah.com/bukhari:2977",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 523",
+          "ar": "صحيح مسلم 523",
+          "url": "https://sunnah.com/muslim:523",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The words in brackets are the translator's, not the Arabic. 'Terror' is a possible rendering of ru'b and Muslim's English uses it. Abu Hurayra adds in the same report that the Prophet has gone and 'you are now' bringing those treasures out, so the narrator did connect them with what the community gained later.",
+      "checked": "lookup.py, bukhari:2977 and muslim:523"
+    },
+    {
+      "id": "164-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In the fuller wording the fear is one of the things given to him and to no prophet before; it is aimed at 'the enemy' and reaches them from a month's journey away, before any contact.",
+      "quote": "Allah made me victorious by awe, (by His frightening my enemies) for a distance of one month's journey.",
+      "quote_ar": "نُصِرْتُ بِالرُّعْبِ مَسِيرَةَ شَهْرٍ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 335",
+          "ar": "صحيح البخاري 335",
+          "url": "https://sunnah.com/bukhari:335",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 521 and 523",
+          "ar": "صحيح مسلم 521 و523",
+          "url": "https://sunnah.com/muslim:521",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "One wording in Muslim 523 reads 'نُصِرْتُ بِالرُّعْبِ عَلَى الْعَدُوِّ', helped by terror against the enemy.",
+      "checked": "lookup.py, bukhari:335, muslim:521 and muslim:523"
+    },
+    {
+      "id": "164-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Hajar explains that a month was named because no enemy of his was farther off than that, that the gift was his even if he had been alone with no army, and that whether his community shares it is left open.",
+      "quote_ar": "وهذه الخصوصية حاصلة له على الإطلاق ولو كان وحده بغير عسكر، وهل هي حاصلة لأمته من بعده ؟ فيه احتمال",
+      "cite": [
+        {
+          "en": "Ibn Hajar, Fath al-Bari, on hadith 335",
+          "ar": "ابن حجر، فتح الباري، شرح الحديث 335",
+          "url": "https://kalemtayeb.com/ahadeeth/item/108997",
+          "source": "ibn-hajar-fath"
+        }
+      ],
+      "note": "Read in a published selection of benefits from Fath al-Bari, not in a printed edition. It is a classical commentator's reading: the fear is something God puts in enemies, not a tactic he tells his followers to use.",
+      "checked": "https://kalemtayeb.com/ahadeeth/item/108997"
+    },
+    {
+      "id": "164-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an speaks of this fear as something God casts into hearts, here in the setting of the battle of Uhud against those who had marched on the Muslims.",
+      "quote": "We will cast terror into the hearts of those who disbelieve for what they have associated with Allāh of which He had not sent down [any] authority.",
+      "quote_ar": "سَنُلْقِي فِي قُلُوبِ الَّذِينَ كَفَرُوا الرُّعْبَ بِمَا أَشْرَكُوا بِاللَّهِ",
+      "cite": [
+        {
+          "en": "Quran 3:151",
+          "ar": "آل عمران: 151"
+        }
+      ],
+      "note": "The verse gives the enemy's polytheism as the reason. It sits in the passage on Uhud, where the Muslims then broke ranks and were turned back (3:152), so the promise was not a guarantee of winning.",
+      "checked": "lookup.py, quran 3:151-152"
+    },
+    {
+      "id": "164-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "At Badr the casting of fear is joined to a command to strike in combat, and the reason given is that the enemy had opposed God and His Messenger.",
+      "quote": "I will cast terror into the hearts of those who disbelieved, so strike [them] upon the necks and strike from them every fingertip.",
+      "quote_ar": "سَأُلْقِي فِي قُلُوبِ الَّذِينَ كَفَرُوا الرُّعْبَ فَاضْرِبُوا فَوْقَ الْأَعْنَاقِ وَاضْرِبُوا مِنْهُمْ كُلَّ بَنَانٍ",
+      "cite": [
+        {
+          "en": "Quran 8:12–13",
+          "ar": "الأنفال: 12-13"
+        }
+      ],
+      "note": "The words are inspired to the angels and concern a pitched battle. This is violent language and should not be softened; it is about fighting armed opponents on the field.",
+      "checked": "lookup.py, quran 8:12-14"
+    },
+    {
+      "id": "164-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse on frightening the enemy asks for military preparation that deters, and the next verse orders the Muslims to accept peace if the other side inclines to it; al-Tabari reads it as preparation against people under treaty whose betrayal is feared, who are frightened by that preparation.",
+      "quote": "And prepare against them whatever you are able of power and of steeds of war by which you may terrify the enemy of Allāh and your enemy … And if they incline to peace, then incline to it [also] and rely upon Allāh.",
+      "quote_ar": "تُرْهِبُونَ بِهِ عَدُوَّ اللَّهِ وَعَدُوَّكُمْ … وَإِن جَنَحُوا لِلسَّلْمِ فَاجْنَحْ لَهَا",
+      "cite": [
+        {
+          "en": "Quran 8:60–61",
+          "ar": "الأنفال: 60-61"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 8:60",
+          "ar": "الطبري، جامع البيان، تفسير الأنفال: 60",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/8:60",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "The surrounding verses deal with those who repeatedly broke treaties (8:56) and with ending a treaty openly, not by surprise, when betrayal is feared (8:58). The Arabic root of 'terrify' here (r-h-b) is the one modern Arabic uses for 'terrorism'; say so if the point is raised.",
+      "checked": "lookup.py, quran 8:55-62; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/8:60"
+    },
+    {
+      "id": "164-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Elsewhere the fear cast into opponents is followed by their surrender: Banu al-Nadir were expelled, and among Banu Qurayza, who had backed the besiegers of Medina, a party was killed and a party taken captive.",
+      "quote": "cast terror into their hearts [so that] a party [i.e., their men] you killed, and you took captive a party",
+      "quote_ar": "وَقَذَفَ فِي قُلُوبِهِمُ الرُّعْبَ فَرِيقًا تَقْتُلُونَ وَتَأْسِرُونَ فَرِيقًا",
+      "cite": [
+        {
+          "en": "Quran 33:26",
+          "ar": "الأحزاب: 26"
+        },
+        {
+          "en": "Quran 59:2",
+          "ar": "الحشر: 2"
+        },
+        {
+          "en": "Sahih al-Bukhari 4122",
+          "ar": "صحيح البخاري 4122",
+          "url": "https://sunnah.com/bukhari:4122",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The Banu Qurayza judgement, given by Sa'd ibn Mu'adh, was that the fighting men be killed and the women and children taken captive. Answer 84 deals with it; do not argue it again here, and do not hide it.",
+      "checked": "lookup.py, quran 33:25-27, quran 59:2 and bukhari:4122"
+    },
+    {
+      "id": "164-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet forbade killing women and children in war, and ordered those he sent out not to betray, not to mutilate and not to kill a child.",
+      "quote": "Allah's Messenger (ﷺ) forbade the killing of women and children",
+      "quote_ar": "اغْزُوا وَلاَ تَغْدِرُوا وَلاَ تَغُلُّوا وَلاَ تُمَثِّلُوا وَلاَ تَقْتُلُوا وَلِيدًا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3015",
+          "ar": "صحيح البخاري 3015",
+          "url": "https://sunnah.com/bukhari:3015",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2613",
+          "ar": "سنن أبي داود 2613",
+          "url": "https://sunnah.com/abudawud:2613",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "The English quotation is from Bukhari 3015, the Arabic from Abu Dawud 2613, graded sahih.",
+      "checked": "lookup.py, bukhari:3015 and abudawud:2613"
+    },
+    {
+      "id": "164-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Addressing his own troops facing an enemy, the Prophet told them not to wish for battle and to ask God for safety, while standing firm if it came.",
+      "quote": "O people! Do not wish to face the enemy (in a battle) and ask Allah to save you (from calamities) but if you should face the enemy, then be patient",
+      "quote_ar": "أَيُّهَا النَّاسُ، لاَ تَتَمَنَّوْا لِقَاءَ الْعَدُوِّ، وَسَلُوا اللَّهَ الْعَافِيَةَ، فَإِذَا لَقِيتُمُوهُمْ فَاصْبِرُوا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2966",
+          "ar": "صحيح البخاري 2966",
+          "url": "https://sunnah.com/bukhari:2966",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The same speech goes on to say Paradise is under the shade of swords, so it is not a pacifist text.",
+      "checked": "lookup.py, bukhari:2966"
+    },
+    {
+      "id": "164-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Islamic law treats spreading fear among the public as a grave crime: the verse on waging war and spreading corruption in the land covers, on Ibn Kathir's reading, highway robbery and terrorising travellers, along with unbelief.",
+      "quote_ar": "المحاربة : هي المضادة والمخالفة ، وهي صادقة على الكفر ، وعلى قطع الطريق وإخافة السبيل",
+      "cite": [
+        {
+          "en": "Quran 5:33",
+          "ar": "المائدة: 33"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir, on 5:33",
+          "ar": "ابن كثير، تفسير القرآن العظيم، المائدة: 33",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/5:33",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir includes unbelief in the word as well, so do not say the verse is only about robbers.",
+      "checked": "lookup.py, quran 5:33; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/5:33"
+    },
+    {
+      "id": "164-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The words 'I have brought you slaughter' are in a sound report: in Mecca, leading men of Quraysh jeered at him three times as he circled the Ka'ba, he said this, they fell silent and tried to calm him, and the next day they set upon him.",
+      "quote": "Do you hear, people of Quraysh? By Him in whose hand is Muhammad's soul, I have brought you slaughter.",
+      "quote_ar": "تسمعون يا معشر قريش أما والذي نفس محمد بيده لقد جئتكم بالذبح",
+      "cite": [
+        {
+          "en": "Musnad Ahmad 7036",
+          "ar": "مسند أحمد 7036",
+          "url": "https://islamqa.info/ar/answers/135590",
+          "source": "ahmad-musnad"
+        },
+        {
+          "en": "Sahih al-Bukhari 3856",
+          "ar": "صحيح البخاري 3856",
+          "url": "https://sunnah.com/bukhari:3856",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Graded hasan by the editors of the Risala edition and by al-Albani; the critic's own source says Ahmad Shakir authenticated it. The English is our translation. The narrator is Abdullah ibn Amr, through Ibn Ishaq, who states that he heard it. The slaughter sentence is in Ahmad, not in Bukhari; Bukhari 3856 has the attack in which Abu Bakr defended him.",
+      "checked": "lookup.py, bukhari:3856; https://ar.wikisource.org/wiki/مسند_أحمد_بن_حنبل/مسند_عبد_الله_بن_عمرو_بن_العاص/9; https://islamqa.info/ar/answers/135590; https://salafcenter.org/8930/"
+    },
+    {
+      "id": "164-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Another version, from Amr ibn al-As, places the words just after Uqba ibn Abi Mu'ayt had tried to strangle him, and says he pointed to his throat; when Abu Jahl protested that he had never been a reckless man, he answered that Abu Jahl was one of those meant.",
+      "quote_ar": "يا معشر قريش أما والذي نفسي بيده ما أرسلت إليكم إلا بالذبح وأشار بيده إلى حلقه",
+      "cite": [
+        {
+          "en": "Musnad Abi Ya'la 7339",
+          "ar": "مسند أبي يعلى 7339",
+          "url": "https://www.islamicbook.ws/hadeth/msnd-abi-iala-010.html"
+        }
+      ],
+      "note": "The editor, Husayn Salim Asad, calls the chain hasan. In English: by Him in whose hand is my soul, I have been sent to you with nothing but slaughter. The gesture that the critic mentions is therefore in a report accepted as sound.",
+      "checked": "https://www.islamicbook.ws/hadeth/msnd-abi-iala-010.html"
+    },
+    {
+      "id": "164-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The threat had particular persecutors in view: after leading Meccans had camel entrails dumped on him at prayer, he called on God against them by name, and Ibn Mas'ud says he saw those named dead at Badr.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 240",
+          "ar": "صحيح البخاري 240",
+          "url": "https://sunnah.com/bukhari:240",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1794",
+          "ar": "صحيح مسلم 1794",
+          "url": "https://sunnah.com/muslim:1794",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2686",
+          "ar": "سنن أبي داود 2686",
+          "url": "https://sunnah.com/abudawud:2686"
+        }
+      ],
+      "note": "This is a separate incident from the slaughter report; it shows whom he held answerable. Not all died in combat: Uqba ibn Abi Mu'ayt was executed as a prisoner after Badr (Abu Dawud 2686).",
+      "checked": "lookup.py, bukhari:240, muslim:1794 and abudawud:2686"
+    },
+    {
+      "id": "164-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In Mecca, when companions complained of humiliation and wanted to fight, he refused and said he had been ordered to pardon; permission to fight came later, given to people who had been wronged.",
+      "quote": "I have been commanded to pardon, so do not fight.",
+      "quote_ar": "إِنِّي أُمِرْتُ بِالْعَفْوِ فَلاَ تُقَاتِلُوا",
+      "cite": [
+        {
+          "en": "Sunan al-Nasa'i 3086",
+          "ar": "سنن النسائي 3086",
+          "url": "https://sunnah.com/nasai:3086"
+        },
+        {
+          "en": "Quran 4:77",
+          "ar": "النساء: 77"
+        },
+        {
+          "en": "Quran 22:39",
+          "ar": "الحج: 39"
+        }
+      ],
+      "note": "The chain is graded sahih.",
+      "checked": "lookup.py, nasai:3086, quran 4:77 and quran 22:39"
+    },
+    {
+      "id": "164-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Recalling his rejection at al-Ta'if, he said the angel of the mountains offered to crush his opponents and he declined, hoping their descendants would worship God.",
+      "quote": "No but I hope that Allah will let them beget children who will worship Allah Alone, and will worship None besides Him",
+      "quote_ar": "بَلْ أَرْجُو أَنْ يُخْرِجَ اللَّهُ مِنْ أَصْلاَبِهِمْ مَنْ يَعْبُدُ اللَّهَ وَحْدَهُ لاَ يُشْرِكُ بِهِ شَيْئًا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3231",
+          "ar": "صحيح البخاري 3231",
+          "url": "https://sunnah.com/bukhari:3231",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:3231"
+    },
+    {
+      "id": "164-e16",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an's rule after battle is that captives are bound and then either freed as a favour or ransomed; most classical scholars held the verse still in force, while differing on whether the ruler may also execute.",
+      "quote": "then secure [their] bonds, and either [confer] favor afterwards or ransom [them] until the war lays down its burdens.",
+      "quote_ar": "فَشُدُّوا الْوَثَاقَ فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً حَتَّىٰ تَضَعَ الْحَرْبُ أَوْزَارَهَا",
+      "cite": [
+        {
+          "en": "Quran 47:4",
+          "ar": "محمد: 4"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir, on 47:4",
+          "ar": "ابن كثير، تفسير القرآن العظيم، محمد: 4",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/47:4",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The same verse opens with 'strike [their] necks' in battle. Ibn Kathir reports that some said the captive verse was abrogated, that some allowed only release or ransom, that others allowed execution, and that al-Shafi'i gave the ruler the choice of execution, release, ransom or enslavement.",
+      "checked": "lookup.py, quran 47:4; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/47:4"
+    }
+  ],
+  "objections": [
+    {
+      "id": "164-o1",
+      "objection": "Call the fear 'from God' if you like: in practice it was the fear his fighters caused, and he names it in the same breath as the treasures it brought.",
+      "answer": "Part of this is right: the fear concerns enemies in war, the Qur'an links it to fighting, and Abu Hurayra connects the treasures with what the community later gained. But the wording is that he was helped by it, not told to produce it; it reached enemies a month's journey away; and Ibn Hajar holds it was his even without an army. Nothing in the report permits frightening people who are not fighting, and whether his followers share the gift is left open.",
+      "evidence": [
+        "164-e1",
+        "164-e2",
+        "164-e3",
+        "164-e8"
+      ]
+    },
+    {
+      "id": "164-o2",
+      "objection": "The Qur'an orders Muslims to strike terror into God's enemies and presents terror in opponents' hearts as divine help, so intimidation is an approved method of war.",
+      "answer": "Deterrence and fear of an armed enemy are approved; that should be admitted. 8:60 asks for strength that makes an enemy afraid to attack or betray, and 8:61 orders acceptance of peace. 8:12 and 33:26 belong to battle and siege, with killing that followed. This is not a licence for terror against the public: non-combatants are protected, and terrorising travellers is treated as a serious crime.",
+      "evidence": [
+        "164-e5",
+        "164-e6",
+        "164-e7",
+        "164-e8",
+        "164-e10"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 109, 111, 121–122",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 109, 111, 121–122",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "164-a3"
+      ]
+    },
+    {
+      "id": "164-o3",
+      "objection": "While still powerless in Mecca he told Quraysh 'I bring you slaughter', so violence was his intention before he had the means.",
+      "answer": "The report is sound and the words are his. They were said to leading men who were mocking and, the next day or just before, physically attacking him. They read as a warning of what awaited those persecutors, several of whom died at Badr years later. They were not followed by any attack in Mecca: he told followers not to fight and declined the offer to destroy his opponents. A critic may still see in them an early sign that he expected a violent reckoning.",
+      "evidence": [
+        "164-e11",
+        "164-e12",
+        "164-e13",
+        "164-e14",
+        "164-e15"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 76",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 76",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "164-a2"
+      ]
+    },
+    {
+      "id": "164-o4",
+      "objection": "He made a throat-cutting gesture and said he had brought slaughter, and militants quote exactly this to justify beheadings.",
+      "answer": "Militants do quote it, and one sound version has the gesture. But it is a statement to named persecutors, not a command to anyone: it gives no rule about who may be killed, by whom or how, and nobody was slaughtered at the time. Rules about captives and combat come from other texts: release or ransom in the Qur'an, and bans on mutilation and on killing women and children. Classical law did allow a ruler, on the view of many jurists, to execute some captive fighters.",
+      "evidence": [
+        "164-e11",
+        "164-e12",
+        "164-e8",
+        "164-e16"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 190",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 190",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Salaf Center, on the hadith 'I have brought you slaughter'",
+          "ar": "مركز سلف للبحوث والدراسات، حديث «جئتكم بالذبح» بين تشنيع الملاحدة واستغلال المتطرفين",
+          "url": "https://salafcenter.org/8930/"
+        }
+      ],
+      "allegations": [
+        "164-a4"
+      ]
+    },
+    {
+      "id": "164-o5",
+      "objection": "If victory by fear is a divine gift, why is today's terrorism not simply following him?",
+      "answer": "The report describes what God put into the hearts of an opposing side in a state of war. Terrorism deliberately targets people who are not fighting in order to frighten a population, which runs against the ban on killing women and children and against the law on terrorising the public. The shared Arabic root between 8:60 and the modern word for terrorism does not make the two acts the same.",
+      "evidence": [
+        "164-e2",
+        "164-e6",
+        "164-e8",
+        "164-e10"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "164-q1",
+      "text": "He did say it, in authentic reports, and ru'b means fear or terror. It refers to fear in enemies in war, and fear did play a part in those wars.",
+      "must_keep": true
+    },
+    {
+      "id": "164-q2",
+      "text": "Some verses that speak of cast terror go on to killing and captivity; in the case of Banu Qurayza the fighting men were killed and the women and children taken captive.",
+      "must_keep": true
+    },
+    {
+      "id": "164-q3",
+      "text": "The 'I have brought you slaughter' report is sound, and one sound version says he pointed to his throat. It should not be denied or explained as weak.",
+      "must_keep": true
+    },
+    {
+      "id": "164-q4",
+      "text": "Prisoners were not always spared: Uqba ibn Abi Mu'ayt was executed after Badr, and many classical jurists allowed the ruler to execute captive fighters.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 84,
+      "why": "Banu Qurayza"
+    },
+    {
+      "article": 92,
+      "why": "the limits on fighting"
+    },
+    {
+      "article": 26,
+      "why": "the meaning of jihad and the sword verse"
+    },
+    {
+      "article": 20,
+      "why": "How did the Prophet ﷺ treat his enemies?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Hajar, *Fath al-Bari*",
+      "ar": "ابن حجر، *فتح الباري*",
+      "source": "ibn-hajar-fath"
+    }
+  ]
+}

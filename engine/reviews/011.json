@@ -1,0 +1,19 @@
+{
+  "id": 11,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {
+      "part": "inoculation response, first paragraph",
+      "problem": "'Whatever governed it, fitness and the absence of harm, is part of what must be followed' reads as a statement that these two conditions are recorded as governing Aisha's case. The evidence (011-e12) offers them as examples of conditions.",
+      "fix": "Write 'whatever conditions governed it, such as fitness and the absence of harm, are part of what must be followed'.",
+      "small": true
+    },
+    {
+      "part": "core pillar 1 (puberty) and qualifier (Ahmad and Abu Ubayd)",
+      "problem": "Ibn Hajar's caution on puberty is given without naming the work, and the report about Ahmad and Abu Ubayd does not say that al-Nawawi is the one who reports it.",
+      "fix": "Add *Fath al-Bari* after Ibn Hajar's remark, and write 'al-Nawawi reports that Ahmad and Abu Ubayd would let a girl of that age be compelled to begin married life'.",
+      "small": true
+    }
+  ]
+}

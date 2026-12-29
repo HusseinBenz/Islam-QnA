@@ -1,0 +1,263 @@
+{
+  "id": 21,
+  "question": "Is Muhammad ﷺ mentioned in the Bible?",
+  "question_ar": "هل ذُكر محمد ﷺ في الكتاب المقدس؟",
+  "opposing_view": {
+    "claim": "Muhammad is not in the Bible: the passages Muslims point to speak of an Israelite, of Jesus or of the Holy Spirit, and no Jewish or Christian community was waiting for an Arabian prophet.",
+    "fair_concern": "A scripture should be read in its own words and context, and people who read it differently should not be assumed to be dishonest.",
+    "cite": [
+      {"en": "Robert Spencer, *The Truth about Muhammad*, pp. 36–39", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 36–39", "url": "", "source": "spencer-truth"}
+    ]
+  },
+  "items": [
+    {
+      "id": "021-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an states that the final Prophet is found written in the Torah and the Gospel, and that Jesus gave good news of a messenger to come after him.",
+      "quote": "Those who follow the Messenger, the unlettered Prophet, whom they find written in what they have of the Torah and the Gospel.",
+      "quote_ar": "الذين يتبعون الرسول النبي الأمي الذي يجدونه مكتوبا عندهم في التوراة والإنجيل",
+      "cite": [
+        {"en": "Quran 7:157", "ar": "الأعراف: 157", "url": "", "source": ""},
+        {"en": "Quran 61:6", "ar": "الصف: 6", "url": "", "source": ""}
+      ],
+      "note": "This is the Qur'an's claim, which a Muslim accepts on its authority. It names no biblical chapter or verse; which passages are meant is the work of Muslim scholars. 61:6 gives the name Ahmad.",
+      "checked": "lookup.py, quran 7:157 61:6"
+    },
+    {
+      "id": "021-e2",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Deuteronomy promises a prophet like Moses with God's words in his mouth, and Muslims point out that Muhammad, like Moses, was born naturally, married, led his people out of persecution, brought a complete law, governed a community and died a natural death, and recited revelation word for word though unlettered.",
+      "quote": "I will raise up for them a prophet like you from among their brothers. I will put my words in his mouth, and he will tell them everything I command him.",
+      "quote_ar": "أقيم لهم نبيًّا من وسط إخوتهم مثلك، وأجعل كلامي في فمه، فيكلمهم بكل ما أوصيه به.",
+      "cite": [{"en": "Deuteronomy 18:18", "ar": "التثنية 18: 18", "url": "https://bible-api.com/deuteronomy+18:9-22?translation=web", "source": ""}],
+      "note": "The English wording follows common translations, as the original answer says. The likeness is a Muslim reading; other readers choose other points of likeness to Moses, and putting God's words in a mouth can describe prophecy in general."
+    },
+    {
+      "id": "021-e3",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "In Deuteronomy 'from among your brothers' normally means fellow Israelites, as in the rule that the king must not be a foreigner, though the Bible also calls the Edomite a brother, which is why Muslims argue the word can reach the sons of Ishmael.",
+      "quote": "You shall set as king over you one from among your brothers. You may not put a foreigner over you, who is not your brother.",
+      "cite": [
+        {"en": "Deuteronomy 17:15", "ar": "التثنية 17: 15", "url": "https://bible-api.com/deuteronomy+17:15?translation=web", "source": ""},
+        {"en": "Deuteronomy 18:15", "ar": "التثنية 18: 15", "url": "https://bible-api.com/deuteronomy+18:9-22?translation=web", "source": ""},
+        {"en": "Deuteronomy 23:7", "ar": "التثنية 23: 7", "url": "https://bible-api.com/deuteronomy+23:7?translation=web", "source": ""},
+        {"en": "Genesis 25:18", "ar": "التكوين 25: 18", "url": "https://bible-api.com/genesis+25:18?translation=web", "source": ""}
+      ],
+      "note": "World English Bible. 18:15 reads 'a prophet from among you, of your brothers, like me'. Genesis 25:18 says of Ishmael and his sons that he lived opposite all his relatives. The Israelite reading is the more natural one within Deuteronomy.",
+      "checked": "https://bible-api.com/deuteronomy+17:15?translation=web; https://bible-api.com/deuteronomy+18:9-22?translation=web; https://bible-api.com/deuteronomy+23:7?translation=web; https://bible-api.com/genesis+25:18?translation=web"
+    },
+    {
+      "id": "021-e4",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The promise stands in a passage that tells Israel to hear prophets instead of diviners; the Book of Deuteronomy later says no prophet like Moses had arisen in Israel, and the New Testament applies the promise to Jesus.",
+      "quote": "Since then, there has not arisen a prophet in Israel like Moses",
+      "cite": [
+        {"en": "Deuteronomy 18:9-22", "ar": "التثنية 18: 9-22", "url": "https://bible-api.com/deuteronomy+18:9-22?translation=web", "source": ""},
+        {"en": "Deuteronomy 34:10", "ar": "التثنية 34: 10", "url": "https://bible-api.com/deuteronomy+34:10?translation=web", "source": ""},
+        {"en": "Acts 3:22", "ar": "أعمال الرسل 3: 22", "url": "https://bible-api.com/acts+3:22?translation=web", "source": ""}
+      ],
+      "note": "Muslims read 34:10 as showing the like of Moses was not to be found within Israel; others read it as written before that prophet came, or take the promise to mean a line of prophets.",
+      "checked": "https://bible-api.com/deuteronomy+18:9-22?translation=web; https://bible-api.com/deuteronomy+34:10?translation=web; https://bible-api.com/acts+3:22?translation=web"
+    },
+    {
+      "id": "021-e5",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Isaiah 42 describes a chosen servant who brings justice to the nations and whose law the distant lands await, and the song that follows calls on the settlements of Kedar, a son of Ishmael whose descendants lived in Arabia, to rejoice.",
+      "quote": "Let the wilderness and its towns raise their voices; let the settlements where Kedar lives rejoice.",
+      "cite": [
+        {"en": "Isaiah 42:1-4", "ar": "إشعياء 42: 1-4", "url": "https://bible-api.com/isaiah+42:1-13?translation=web", "source": ""},
+        {"en": "Isaiah 42:11", "ar": "إشعياء 42: 11", "url": "https://bible-api.com/isaiah+42:1-13?translation=web", "source": ""},
+        {"en": "Genesis 25:13", "ar": "التكوين 25: 13", "url": "", "source": ""}
+      ],
+      "note": "Kedar is named in verse 11, not in the description of the servant in verses 1-4.",
+      "checked": "https://bible-api.com/isaiah+42:1-13?translation=web"
+    },
+    {
+      "id": "021-e6",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Other readers have solid textual grounds too: Matthew applies the servant of Isaiah 42 to Jesus, and verses 10-13, where Kedar appears, are a song calling the whole earth to praise the LORD.",
+      "cite": [
+        {"en": "Matthew 12:17-21", "ar": "متى 12: 17-21", "url": "https://bible-api.com/matthew+12:17-21?translation=web", "source": ""},
+        {"en": "Isaiah 42:10-13", "ar": "إشعياء 42: 10-13", "url": "https://bible-api.com/isaiah+42:1-13?translation=web", "source": ""}
+      ],
+      "note": "Jews and Christians read Isaiah in their own ways, as the original answer's honest note says.",
+      "checked": "https://bible-api.com/matthew+12:17-21?translation=web; https://bible-api.com/isaiah+42:1-13?translation=web"
+    },
+    {
+      "id": "021-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report in Sahih al-Bukhari has the Companion Abdullah ibn Amr describe the Prophet as he is described in the Torah in words that closely echo Isaiah 42: not harsh, not shouting in the markets, opening blind eyes.",
+      "quote_ar": "ليس بفظ ولا غليظ ولا سخاب في الأسواق",
+      "cite": [{"en": "Sahih al-Bukhari 2125", "ar": "صحيح البخاري 2125", "url": "", "source": "bukhari-sahih"}],
+      "note": "Rendering: 'neither harsh, nor coarse, nor shouting in the markets'. Compare Isaiah 42:2 and 42:7. It is a Companion's statement, not the Prophet's, and it shows how early Muslims made the connection, not what the Hebrew text intends.",
+      "checked": "lookup.py, bukhari:2125; https://bible-api.com/isaiah+42:1-13?translation=web"
+    },
+    {
+      "id": "021-e8",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "When John the Baptist appeared he was asked separately whether he was the Messiah, Elijah or the Prophet, which shows that some Jews then expected a figure called the Prophet distinct from the Messiah.",
+      "quote": "Are you the Prophet?",
+      "quote_ar": "أأنت النبي؟",
+      "cite": [
+        {"en": "John 1:19-21", "ar": "يوحنا 1: 19-21", "url": "", "source": ""},
+        {"en": "John 7:40-41", "ar": "يوحنا 7: 40-41", "url": "https://bible-api.com/john+7:40-41?translation=web", "source": ""}
+      ],
+      "note": "John 7:40-41 keeps the same two figures apart. It shows an expectation of a prophet, not of an Arabian one, and Christian preaching identified Jesus as that prophet (Acts 3:22).",
+      "checked": "https://bible-api.com/john+7:40-41?translation=web; https://bible-api.com/acts+3:22?translation=web"
+    },
+    {
+      "id": "021-e9",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Jesus speaks of one still to come who will not speak on his own but only what he hears, which Muslims observe matches the way the Qur'an was delivered.",
+      "quote": "I have much more to say to you, more than you can now bear. But when he, the Spirit of truth, comes, he will guide you into all the truth. He will not speak on his own; he will speak only what he hears.",
+      "cite": [{"en": "John 16:12-13", "ar": "يوحنا 16: 12-13", "url": "", "source": ""}],
+      "note": "The same verse calls him 'the Spirit of truth', and John 14:26 identifies the Advocate as the holy Spirit. Answer 80 deals with this passage in full."
+    },
+    {
+      "id": "021-e10",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Ibn Ishaq reports from men of Medina that before Islam their Jewish neighbours used to warn them that the time of a prophet was near, and that this is why they accepted him quickly; he links it to Qur'an 2:89.",
+      "quote_ar": "إنه تقارب زمان نبي يبعث الآن نقتلكم معه قتل عاد وإرم",
+      "cite": [
+        {"en": "Ibn Hisham, al-Sira al-Nabawiyya, the Jews' warning of the Messenger of God (from Ibn Ishaq)", "ar": "ابن هشام، السيرة النبوية، إنذار يهود برسول الله ﷺ", "url": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.JK000797-ara1", "source": "ibn-hisham-sira"},
+        {"en": "Quran 2:89", "ar": "البقرة: 89", "url": "", "source": ""}
+      ],
+      "note": "Ibn Ishaq narrates it from Asim ibn Umar ibn Qatada from unnamed men of his people. It is a Muslim source written down later, and it speaks of the Jews of Medina only.",
+      "checked": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.JK000797-ara1; lookup.py, quran 2:89"
+    },
+    {
+      "id": "021-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Sahih reports record Christians who took his claim seriously in the light of what they knew: Waraqa said the angel was the one sent to Moses, and Heraclius is reported to have said he knew a prophet was to appear but had not thought he would be an Arab.",
+      "quote_ar": "وقد كنت أعلم أنه خارج، لم أكن أظن أنه منكم",
+      "cite": [
+        {"en": "Sahih al-Bukhari 3", "ar": "صحيح البخاري 3", "url": "", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 7", "ar": "صحيح البخاري 7", "url": "", "source": "bukhari-sahih"}
+      ],
+      "note": "Both spoke after he had claimed prophethood, so neither is a record of an earlier expectation of an Arabian prophet; Heraclius' words say he did not expect one from the Arabs. The same report in Bukhari 7 also has Heraclius reading the stars.",
+      "checked": "lookup.py, bukhari:3 bukhari:7"
+    },
+    {
+      "id": "021-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Abdullah ibn Salam, whom the Jews of Medina themselves praised as their best and their chief, questioned the Prophet and accepted him, after which they spoke against him.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 4480", "ar": "صحيح البخاري 4480", "url": "", "source": "bukhari-sahih"},
+        {"en": "Quran 46:10", "ar": "الأحقاف: 10", "url": "", "source": ""}
+      ],
+      "note": "The test in the report was three questions only a prophet would answer, not a biblical passage. It shows that one leading Jew was persuaded, not that Jews in general recognised him.",
+      "checked": "lookup.py, bukhari:4480; lookup.py, quran 46:10"
+    },
+    {
+      "id": "021-e13",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "The story of the monk Bahira recognising Muhammad as a boy is not a sound basis for this argument.",
+      "quote_ar": "فيما يزعمون",
+      "cite": [
+        {"en": "Ibn Hisham, al-Sira al-Nabawiyya, the story of Bahira (from Ibn Ishaq)", "ar": "ابن هشام، السيرة النبوية، قصة بحيرى", "url": "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.JK000797-ara1", "source": "ibn-hisham-sira"},
+        {"en": "Jami' al-Tirmidhi 3620", "ar": "جامع الترمذي 3620", "url": "", "source": "tirmidhi-jami"}
+      ],
+      "note": "Ibn Ishaq gives no chain for it and repeatedly adds 'as they claim'. The version in al-Tirmidhi is graded munkar by al-Albani and Ahmad Shakir and weak by Zubair Ali Zai, according to the grading data returned by lookup. Do not use it as evidence.",
+      "checked": "lookup.py, tirmidhi:3620; https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.JK000797-ara1"
+    },
+    {
+      "id": "021-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does charge some of the People of the Scripture with concealing what they knew, distorting words and passing off their own writing as God's.",
+      "quote": "a party of them conceal the truth while they know [it]",
+      "cite": [
+        {"en": "Quran 2:146", "ar": "البقرة: 146", "url": "", "source": ""},
+        {"en": "Quran 2:79", "ar": "البقرة: 79", "url": "", "source": ""},
+        {"en": "Quran 5:13", "ar": "المائدة: 13", "url": "", "source": ""}
+      ],
+      "note": "The charge is real and serious. 2:146 says 'a party of them'. 5:13 ends by telling the Prophet to pardon them and overlook, and says a few are excepted.",
+      "checked": "lookup.py, quran 2:146 2:79 5:13"
+    },
+    {
+      "id": "021-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an also says the People of the Scripture are not all alike, praises the upright among them, and invites them to common ground in the worship of God alone.",
+      "quote": "Say: O People of the Scripture, come to a word that is equitable between us and you: that we will worship none but Allah.",
+      "quote_ar": "قل يا أهل الكتاب تعالوا إلى كلمة سواء بيننا وبينكم ألا نعبد إلا الله",
+      "cite": [
+        {"en": "Quran 3:64", "ar": "آل عمران: 64", "url": "", "source": ""},
+        {"en": "Quran 3:113–115", "ar": "آل عمران: 113–115", "url": "", "source": ""},
+        {"en": "Quran 3:199", "ar": "آل عمران: 199", "url": "", "source": ""}
+      ],
+      "note": "3:113: 'They are not [all] the same; among the People of the Scripture is a community standing [in obedience], reciting the verses of Allāh'.",
+      "checked": "lookup.py, quran 3:64 3:113-115 3:199"
+    }
+  ],
+  "objections": [
+    {
+      "id": "021-o1",
+      "objection": "No Christian book, sect or record was waiting for an Arabian prophet. The tales of Bahira, Waraqa and others who recognised him are pious legend, built to fit the Qur'an's claim that he was foretold.",
+      "answer": "On Bahira he has a strong point: the story has no sound basis and should be dropped. The reports of expectation and recognition come from Muslim sources, and no independent record of Christians awaiting an Arabian prophet is offered here. But not all the stories are of one kind: Waraqa's meeting and Abdullah ibn Salam's acceptance are in Sahih al-Bukhari, though they are recognitions after the event. Some Jews did expect a prophet (John 1:21, and Ibn Ishaq's report from Medina), without any of this showing they expected an Arab.",
+      "evidence": ["021-e13", "021-e11", "021-e12", "021-e10", "021-e8"],
+      "cite": [
+        {"en": "Robert Spencer, *The Truth about Muhammad*, pp. 36–39", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 36–39", "url": "", "source": "spencer-truth"}
+      ],
+      "allegations": ["021-a1"]
+    },
+    {
+      "id": "021-o2",
+      "objection": "He is not actually in their scriptures, so Islam has to say that Jews and Christians are jealous, hide the truth and have altered their books, which paints them as sinful renegades.",
+      "answer": "The Qur'an does accuse some of concealing and distorting, and this should not be denied. It does not say this of all of them: it says they are not alike and praises the upright, and some did accept the Prophet. The claim that he is foretold also points to passages that can be read in the Bibles people hold today. Since those passages can honestly be read in other ways, a different reading is not by itself proof of bad faith.",
+      "evidence": ["021-e14", "021-e15", "021-e12", "021-e2", "021-e5"],
+      "cite": [
+        {"en": "Robert Spencer, *The Truth about Muhammad*, pp. 93–95, 101–102", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 93–95, 101–102", "url": "", "source": "spencer-truth"}
+      ],
+      "allegations": ["021-a2"]
+    },
+    {
+      "id": "021-o3",
+      "objection": "'From among their brothers' means from among the Israelites. Deuteronomy uses the phrase to exclude a foreigner from being king.",
+      "answer": "That is the usual sense in Deuteronomy and the strongest point against the Muslim reading. The reply is that 'brother' can reach a kindred people, as with the Edomite, and that no Israelite prophet is said there to have matched Moses. A reader has to weigh this; it is not settled by the word alone.",
+      "evidence": ["021-e3", "021-e4", "021-e2"]
+    },
+    {
+      "id": "021-o4",
+      "objection": "The servant of Isaiah 42 is Israel or Jesus, and the line about Kedar belongs to a hymn praising God, not to a description of the servant.",
+      "answer": "Matthew does apply the servant to Jesus, and verse 11 is part of the song of praise. The Muslim case is that the song answers to the servant's coming, that his law is awaited by the nations, and that Arabian settlements are named. It is an interpretation, supported by early Muslim memory of similar wording, not a statement the text makes outright.",
+      "evidence": ["021-e5", "021-e6", "021-e7"]
+    },
+    {
+      "id": "021-o5",
+      "objection": "John's Gospel itself says that the one Jesus promised is the Holy Spirit.",
+      "answer": "John 14:26 does say so, and Christians read John 16 in that light. Muslims point to the features of one who speaks only what he hears and comes after Jesus. Answer 80 weighs both readings.",
+      "evidence": ["021-e9", "021-e1"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "021-q1", "text": "Christians generally understand the passage in John as referring to the Holy Spirit, and Jews and Christians read Deuteronomy and Isaiah in their own ways; the New Testament applies both Deuteronomy 18 and Isaiah 42 to Jesus.", "must_keep": true},
+    {"id": "021-q2", "text": "Muslims do not rest their faith on these readings. The evidence for Muhammad's prophethood stands on his life and on the Quran itself.", "must_keep": true},
+    {"id": "021-q3", "text": "In Deuteronomy, 'brothers' usually means fellow Israelites (17:15).", "must_keep": true},
+    {"id": "021-q4", "text": "The story of Bahira has no sound basis and should not be offered as proof.", "must_keep": true},
+    {"id": "021-q5", "text": "The reports that Jews or Christians expected or recognised him come from Muslim sources; this answer offers no independent record from before Islam of an expected Arabian prophet.", "must_keep": true},
+    {"id": "021-q6", "text": "The Qur'an does accuse some Jews and Christians of concealing or distorting, while saying they are not all alike.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 80, "why": "the Advocate in John's Gospel in detail"},
+    {"article": 19, "why": "the evidence for Muhammad's prophethood itself"}
+  ],
+  "further_reading": [
+    {"en": "Rahmatullah Kairanawi, *Izhar al-Haqq*", "ar": "رحمة الله الهندي، «إظهار الحق»", "url": "", "source": "kairanawi-izhar"},
+    {"en": "Ibn Taymiyya, *al-Jawab al-Sahih*", "ar": "ابن تيمية، «الجواب الصحيح»", "url": "", "source": "ibn-taymiyya-jawab"},
+    {"en": "Ahmed Deedat, *What the Bible Says About Muhammad*", "ar": "أحمد ديدات، «ماذا يقول الكتاب المقدس عن محمد ﷺ»", "url": "", "source": "deedat-bible"}
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "id": 91,
+  "question": "Does a woman always inherit half a man's share?",
+  "question_ar": "هل ترث المرأة دائمًا نصف نصيب الرجل؟",
+  "opposing_view": {
+    "claim": "Islam gives a woman half of what it gives a man, so it counts her as worth half: in the ordinary family a daughter gets half her brother's share and a wife half of what a husband would get in her place.",
+    "fair_concern": "A daughter's or a widow's needs and dignity should not count for less than a man's because of her sex.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "091-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "When sons and daughters inherit together, a son receives twice a daughter's share.",
+      "quote": "God instructs you concerning your children: for the male, the like of the share of two females.",
+      "quote_ar": "يُوصِيكُمُ اللَّهُ فِي أَوْلَادِكُمْ ۖ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنثَيَيْنِ",
+      "cite": [
+        {
+          "en": "Quran 4:11",
+          "ar": "النساء: 11"
+        }
+      ]
+    },
+    {
+      "id": "091-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The same two-to-one ratio applies to full or paternal brothers and sisters who inherit together.",
+      "cite": [
+        {
+          "en": "Quran 4:176",
+          "ar": "النساء: 176"
+        }
+      ]
+    },
+    {
+      "id": "091-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Spouses are also two-to-one: a husband takes half from a childless wife where a wife takes a quarter from a childless husband, and a quarter where she takes an eighth if there are children.",
+      "quote": "And for you is half of what your wives leave if they have no child.",
+      "quote_ar": "ولكم نصف ما ترك أزواجكم إن لم يكن لهن ولد",
+      "cite": [
+        {
+          "en": "Quran 4:12",
+          "ar": "النساء: 12"
+        }
+      ],
+      "note": "The original answer does not mention this case. It is one of the commonest, so the answer should not list only daughters and sisters. Several wives share the quarter or eighth between them.",
+      "checked": "lookup.py, quran 4:12"
+    },
+    {
+      "id": "091-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Parents who have no child of the deceased to reckon with are not equal: when the parents alone inherit, the mother takes a third and the father the remaining two thirds.",
+      "quote": "But if he had no children and the parents [alone] inherit from him, then for his mother is one third.",
+      "quote_ar": "فإن لم يكن له ولد وورثه أبواه فلأمه الثلث",
+      "cite": [
+        {
+          "en": "Quran 4:11",
+          "ar": "النساء: 11"
+        },
+        {
+          "en": "al-Qurtubi, al-Jami', on 4:11",
+          "ar": "القرطبي، الجامع لأحكام القرآن، تفسير النساء: 11",
+          "url": "https://quran.com/4:11/tafsirs/ar-tafseer-al-qurtubi",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "al-Qurtubi draws from the verse that the rest, two thirds, goes to the father. A further two-to-one case.",
+      "checked": "lookup.py, quran 4:11; https://quran.com/4:11/tafsirs/ar-tafseer-al-qurtubi"
+    },
+    {
+      "id": "091-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "If the deceased leaves children, mother and father each receive one sixth.",
+      "cite": [
+        {
+          "en": "Quran 4:11",
+          "ar": "النساء: 11"
+        }
+      ],
+      "note": "With only a daughter, the father takes a remainder on top of his sixth; with a son, the two sixths are all the parents get."
+    },
+    {
+      "id": "091-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Half-siblings through the mother share equally, male and female: one alone takes a sixth whether brother or sister, and more than one share a third.",
+      "cite": [
+        {
+          "en": "Quran 4:12",
+          "ar": "النساء: 12"
+        }
+      ],
+      "note": "Applies when the deceased leaves neither ascendants nor descendants who inherit (kalala)."
+    },
+    {
+      "id": "091-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A woman can receive more than a man: a lone daughter takes half; beside her mother's husband, who takes a quarter, the daughter takes half.",
+      "cite": [
+        {
+          "en": "Quran 4:11–12",
+          "ar": "النساء: 11–12"
+        }
+      ],
+      "note": "The husband and daughter stand in different relations to the deceased, so this compares a woman with a man, not a female and male in the same position."
+    },
+    {
+      "id": "091-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "If a man leaves a daughter, his mother and his father, the daughter receives half, the mother a sixth, and the father a sixth plus what is left over: the granddaughter's half exceeds her grandfather's third.",
+      "cite": [
+        {
+          "en": "Quran 4:11",
+          "ar": "النساء: 11"
+        },
+        {
+          "en": "al-Qurtubi, al-Jami', on 4:11",
+          "ar": "القرطبي، الجامع لأحكام القرآن، تفسير النساء: 11",
+          "url": "https://quran.com/4:11/tafsirs/ar-tafseer-al-qurtubi",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "The father's total is one third (a sixth fixed, a sixth as remainder). 'The daughter' and 'her grandfather' are relative to each other: she is the deceased's daughter, he the deceased's father.",
+      "checked": "https://quran.com/4:11/tafsirs/ar-tafseer-al-qurtubi"
+    },
+    {
+      "id": "091-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "If a man leaves a daughter, a full sister and a paternal half-brother, the daughter takes half, the full sister takes the rest, and the half-brother receives nothing, on the majority view.",
+      "cite": [
+        {
+          "en": "Ibn Qudama, al-Mughni, the book of inheritance",
+          "ar": "ابن قدامة، المغني، كتاب الفرائض",
+          "source": "ibn-qudama-mughni"
+        },
+        {
+          "en": "Sahih al-Bukhari 6736",
+          "ar": "صحيح البخاري 6736",
+          "url": "https://sunnah.com/bukhari:6736",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 6736 (Ibn Mas'ud) shows the Prophet giving what remained to a sister after a daughter and a son's daughter. The sister wins here through closer kinship (she shares both parents), so this shows that sex does not decide every case, not that women are preferred. It is the majority Sunni view; say 'majority'.",
+      "checked": "lookup.py, bukhari:6736"
+    },
+    {
+      "id": "091-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an gives women, as well as men, a fixed share in what parents and relatives leave.",
+      "quote": "For men is a share of what the parents and close relatives leave, and for women is a share of what the parents and close relatives leave, be it little or much - an obligatory share.",
+      "quote_ar": "للرجال نصيب مما ترك الوالدان والأقربون وللنساء نصيب مما ترك الوالدان والأقربون مما قل منه أو كثر نصيبا مفروضا",
+      "cite": [
+        {
+          "en": "Quran 4:7",
+          "ar": "النساء: 7"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir, on 4:11",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير النساء: 11",
+          "url": "https://quran.com/4:11/tafsirs/ar-tafsir-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir says the people of the pre-Islamic age gave the whole estate to males and none to females (كانوا يجعلون جميع الميراث للذكور دون الإناث).",
+      "checked": "lookup.py, quran 4:7; https://quran.com/4:11/tafsirs/ar-tafsir-ibn-kathir"
+    },
+    {
+      "id": "091-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The bridal gift is the wife's own, the husband must spend on his household according to his means, and what a woman earns is hers.",
+      "quote": "according to his means",
+      "quote_ar": "لِيُنفِقْ ذُو سَعَةٍ مِّن سَعَتِهِ",
+      "cite": [
+        {
+          "en": "Quran 4:4",
+          "ar": "النساء: 4"
+        },
+        {
+          "en": "Quran 65:7",
+          "ar": "الطلاق: 7"
+        },
+        {
+          "en": "Quran 4:32",
+          "ar": "النساء: 32"
+        }
+      ],
+      "note": "4:4 lets the husband accept part of the gift only if she gives it up willingly. 65:7 is set in the context of divorced and nursing mothers. The original adds that the wife is supported even if she is wealthy and need not spend her own property on the household.",
+      "checked": "lookup.py, quran 4:4, 4:32, 65:7"
+    },
+    {
+      "id": "091-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical commentators explain the male's double share by the financial burdens placed on men: Ibn Kathir by the man's need to meet maintenance and expenses and to earn, al-Qurtubi by his duty to pay the bridal gift and to spend.",
+      "quote_ar": "وذلك لاحتياج الرجل إلى مؤنة النفقة والكلفة",
+      "cite": [
+        {
+          "en": "Ibn Kathir, Tafsir, on 4:11",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير النساء: 11",
+          "url": "https://quran.com/4:11/tafsirs/ar-tafsir-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        },
+        {
+          "en": "al-Qurtubi, al-Jami', on 4:34",
+          "ar": "القرطبي، الجامع لأحكام القرآن، تفسير النساء: 34",
+          "url": "https://quran.com/4:34/tafsirs/ar-tafseer-al-qurtubi",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "Cite al-Qurtubi at 4:34, where he says men's preference in inheritance is because of the bridal gift and maintenance they owe. In the same passage he also reports reasons about men's superiority in intellect and temperament; the financial reason is the one this answer rests on.",
+      "checked": "https://quran.com/4:11/tafsirs/ar-tafsir-ibn-kathir; https://quran.com/4:34/tafsirs/ar-tafseer-al-qurtubi"
+    },
+    {
+      "id": "091-e13",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Shares turn on the degree of relationship, the generation and the set of surviving heirs as well as on sex, so one two-to-one rule cannot be read as a general valuation of women at half.",
+      "cite": [],
+      "note": "The original adds that descendants who are starting families generally receive more than ascendants, and that the financial responsibilities of each relative matter. 'Sex is often not decisive' is fair; 'sex does not matter' is not."
+    },
+    {
+      "id": "091-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A person may give away property in life and may bequeath up to a third of the estate, but not to an heir.",
+      "quote_ar": "فالثلث، والثلث كثير",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2742",
+          "ar": "صحيح البخاري 2742",
+          "url": "https://sunnah.com/bukhari:2742",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2870",
+          "ar": "سنن أبي داود 2870",
+          "url": "https://sunnah.com/abudawud:2870",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Abu Dawud 2870, graded hasan sahih by al-Albani: no bequest to an heir. So a bequest cannot be used to top up a daughter's share; it can help non-heirs. Lifetime gifts are a separate matter, and the hadith cited here do not speak of them.",
+      "checked": "lookup.py, bukhari:2742 and abudawud:2870"
+    },
+    {
+      "id": "091-e15",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "There are also relatives where the man inherits and the woman in the matching place is not on the list of heirs: al-Qurtubi counts the uncle and the brother's son among ten male heirs, and no aunt or brother's daughter among seven female ones; and what remains after the fixed shares goes to the nearest male relative.",
+      "cite": [
+        {
+          "en": "al-Qurtubi, al-Jami', on 4:11",
+          "ar": "القرطبي، الجامع لأحكام القرآن، تفسير النساء: 11",
+          "url": "https://quran.com/4:11/tafsirs/ar-tafseer-al-qurtubi",
+          "source": "qurtubi-tafsir"
+        },
+        {
+          "en": "Sahih al-Bukhari 6732",
+          "ar": "صحيح البخاري 6732",
+          "url": "https://sunnah.com/bukhari:6732",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 6732: give the fixed shares to those entitled, and what is left to the nearest male. e9 shows that a sister beside a daughter can take the remainder, so the rule is not without exceptions.",
+      "checked": "https://quran.com/4:11/tafsirs/ar-tafseer-al-qurtubi; lookup.py, bukhari:6732"
+    }
+  ],
+  "objections": [
+    {
+      "id": "091-o1",
+      "objection": "The equal and reversed cases are side cases. In the ordinary family it is son against daughter and husband against wife, and there the woman gets half.",
+      "answer": "For those pairs this is right, and it should be said plainly: sons with daughters, full or paternal brothers with sisters, spouses, and parents who inherit alone are all two-to-one. What is wrong is the general sentence that a woman always gets half: parents beside children each get a sixth, maternal half-siblings share equally, a lone daughter gets half the estate, and in some combinations a woman takes more than a man or a woman inherits and a man does not.",
+      "evidence": [
+        "091-e1",
+        "091-e3",
+        "091-e4",
+        "091-e5",
+        "091-e6",
+        "091-e8",
+        "091-e9"
+      ]
+    },
+    {
+      "id": "091-o2",
+      "objection": "Men also inherit where women do not, and leftovers go to male relatives, so the list of exceptions cuts both ways.",
+      "answer": "It does cut both ways: an uncle can inherit where an aunt is not listed as an heir, and the remainder normally goes to the nearest male. The answer's point is narrower: the outcome depends on who survives and how they are related, so 'half' is not a single rule that applies to every woman.",
+      "evidence": [
+        "091-e15",
+        "091-e13",
+        "091-e9"
+      ]
+    },
+    {
+      "id": "091-o3",
+      "objection": "The reason given, that men must pay for the household, does not fit a home where both spouses earn.",
+      "answer": "The texts put the bridal gift and maintenance on the man and leave the woman's property and earnings hers, and commentators tie the double share to that. Whether it fits a household where both earn is a fair question, and it should be asked of the whole system of duties and shares, not of one share. Lifetime gifts and a bequest of up to a third to non-heirs give some room, though not for adding to an heir's share by will.",
+      "evidence": [
+        "091-e11",
+        "091-e12",
+        "091-e14"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "091-q1",
+      "text": "In the most familiar pairs (son and daughter, full or paternal brother and sister, husband and wife, and father and mother inheriting alone) the male does receive twice the female.",
+      "must_keep": true
+    },
+    {
+      "id": "091-q2",
+      "text": "Whether the financial rationale still fits a modern household where both spouses earn is a fair question, to be asked of the whole system and not of one share.",
+      "must_keep": true
+    },
+    {
+      "id": "091-q3",
+      "text": "There are also heirs, such as uncles, where the man inherits and the matching woman does not.",
+      "must_keep": true
+    },
+    {
+      "id": "091-q4",
+      "text": "Some classical commentators also gave reasons about men's superiority alongside the financial one; this answer does not rest on those.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 32,
+      "why": "why a daughter inherits half a son's share"
+    },
+    {
+      "article": 140,
+      "why": "Why does the Qur'an ask for two women witnesses in place of one man?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 68",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 68 (الترجمة الإنجليزية)",
+      "url": "",
+      "source": "mahmoud-dialogue"
+    }
+  ]
+}

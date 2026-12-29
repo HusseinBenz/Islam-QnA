@@ -1,0 +1,455 @@
+{
+  "id": 86,
+  "question": "How do Islamic sources explain Muhammad's multiple marriages?",
+  "question_ar": "كيف تفسّر المصادر الإسلامية تعدد زيجات محمد؟",
+  "opposing_view": {
+    "claim": "Muhammad took far more wives than he allowed any other man, along with slave women, by a permission he himself announced, and his own tradition speaks of his sexual strength; the talk of widows and alliances is a cover for desire.",
+    "fair_concern": "A religious leader who is exempted from a limit binding everyone else, in a matter touching sex and women's lives, deserves hard scrutiny."
+  },
+  "items": [
+    {
+      "id": "086-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an limits ordinary men to four wives, on condition of fairness, and tells a man who fears he cannot be fair to marry only one.",
+      "quote": "Marry those that please you of women, two or three or four. But if you fear that you will not be just, then only one.",
+      "quote_ar": "فَانكِحُوا مَا طَابَ لَكُم مِّنَ النِّسَاءِ مَثْنَىٰ وَثُلَاثَ وَرُبَاعَ ۖ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا فَوَاحِدَةً",
+      "cite": [
+        {
+          "en": "Quran 4:3",
+          "ar": "النساء: 3"
+        }
+      ],
+      "note": "The same verse goes on: 'or those your right hands possess', so relations with slave women were allowed to Muslim men generally and were not a privilege of the Prophet alone. The privilege was in the number of wives and the terms in 33:50.",
+      "checked": "lookup.py, quran 4:3"
+    },
+    {
+      "id": "086-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an openly gives the Prophet a ruling of his own, naming the categories of women lawful to him and saying that marriage by a woman's offering herself is for him alone.",
+      "quote": "[this is] only for you, excluding the [other] believers",
+      "quote_ar": "خَالِصَةً لَّكَ مِن دُونِ الْمُؤْمِنِينَ",
+      "cite": [
+        {
+          "en": "Quran 33:50",
+          "ar": "الأحزاب: 50"
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 33:50–52",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، عند الأحزاب: 50–52",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The categories include wives given their dowry, women his right hand possesses from captives, and cousins who emigrated with him. The original says Islamic legal tradition treats these as rulings specific to him, not a model for other men.",
+      "checked": "lookup.py, quran 33:50"
+    },
+    {
+      "id": "086-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The same passage later forbade the Prophet to take further wives or exchange those he had, and forbade his wives ever to marry after him.",
+      "quote": "Not lawful to you are women after this, nor to exchange them for other wives, even if their beauty pleases you",
+      "quote_ar": "لَّا يَحِلُّ لَكَ النِّسَاءُ مِن بَعْدُ وَلَا أَن تَبَدَّلَ بِهِنَّ مِنْ أَزْوَاجٍ وَلَوْ أَعْجَبَكَ حُسْنُهُنَّ",
+      "cite": [
+        {
+          "en": "Quran 33:52",
+          "ar": "الأحزاب: 52"
+        },
+        {
+          "en": "Quran 33:53",
+          "ar": "الأحزاب: 53"
+        }
+      ],
+      "note": "33:52 excepts 'what your right hand possesses'. Many classical scholars hold that the ban was later lifted: see 086-e4. Do not present it as a permanent limit without saying so.",
+      "checked": "lookup.py, quran 33:52-53"
+    },
+    {
+      "id": "086-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir reports that many scholars saw 33:52 as a reward to the wives for choosing to stay, and holds that the ban was later lifted, though the Prophet married no one after it.",
+      "quote_ar": "ثم إنه تعالى رفع عنه الحجر في ذلك ونسخ حكم هذه الآية ، وأباح له التزوج",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on 33:52",
+          "ar": "ابن كثير، *التفسير*، عند الأحزاب: 52",
+          "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya52.html",
+          "source": "ibn-kathir-tafsir"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3216",
+          "ar": "جامع الترمذي 3216",
+          "url": "https://sunnah.com/tirmidhi:3216",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Tirmidhi 3216 is Aisha: 'The Messenger of Allah did not die until the women had been made lawful for him', graded sahih. Not all read 33:52 the same way; al-Tabari took it as covering the kinds of women named.",
+      "checked": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya52.html; lookup.py, tirmidhi:3216"
+    },
+    {
+      "id": "086-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Prophet was married to Khadija, a widow older than he, for about twenty-five years without taking another wife, and remembered her so often afterwards that Aisha was jealous of her.",
+      "quote": "I did not feel jealous of any of the wives of the Prophet (ﷺ) as much as I did of Khadija",
+      "quote_ar": "مَا غِرْتُ عَلَى أَحَدٍ مِنْ نِسَاءِ النَّبِيِّ صلى الله عليه وسلم مَا غِرْتُ عَلَى خَدِيجَةَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3818",
+          "ar": "صحيح البخاري 3818",
+          "url": "https://sunnah.com/bukhari:3818",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "3818 supports the remembrance and Aisha's jealousy. The ages (he about twenty-five, she about forty) and the length of the marriage come from the biography; the original gives no separate source for them. His other marriages came in the last ten years or so of his life, mostly after he was fifty.",
+      "checked": "lookup.py, bukhari:3818"
+    },
+    {
+      "id": "086-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Several wives were widows: Sawda, Hafsa, whose husband had died after Badr and whom Umar had first offered to Uthman and Abu Bakr, and Umm Salama, who had young children; Aisha was the only one not previously married.",
+      "quote_ar": "اللهم أجرني في مصيبتي واخلف لي خيرًا منها",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4005",
+          "ar": "صحيح البخاري 4005",
+          "url": "https://sunnah.com/bukhari:4005",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 918",
+          "ar": "صحيح مسلم 918",
+          "url": "https://sunnah.com/muslim:918b",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Sawda had emigrated to Abyssinia. The Arabic is the prayer the Prophet taught for calamity, after which Umm Salama received his proposal. Umm Habiba, daughter of Abu Sufyan, then leader of Mecca's opposition, had stayed Muslim in Abyssinia after her husband left Islam; the original gives no source for this.",
+      "checked": "lookup.py, bukhari:4005, muslim:918"
+    },
+    {
+      "id": "086-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an presents the marriage to Zaynab, Zayd's former wife, as ending the custom of treating an adopted son as a son by blood.",
+      "quote": "so that there be no difficulty for the believers concerning the wives of their adopted sons",
+      "quote_ar": "لِكَيْ لَا يَكُونَ عَلَى الْمُؤْمِنِينَ حَرَجٌ فِي أَزْوَاجِ أَدْعِيَائِهِمْ",
+      "cite": [
+        {
+          "en": "Quran 33:37",
+          "ar": "الأحزاب: 37"
+        },
+        {
+          "en": "Quran 33:4-5",
+          "ar": "الأحزاب: 4–5"
+        },
+        {
+          "en": "Quran 33:40",
+          "ar": "الأحزاب: 40"
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir*, on 33:37",
+          "ar": "ابن كثير، *التفسير*، عند الأحزاب: 37",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The charge that desire drove this marriage, and the verse's words about what the Prophet concealed, are dealt with in answer 129. Do not reargue them here."
+    },
+    {
+      "id": "086-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Juwayriya, a chief's daughter captured in battle, sought help to buy her freedom; the Prophet offered to pay it and marry her, and the Companions then freed her people's captives as his in-laws.",
+      "quote_ar": "أُؤَدِّي عَنْكِ كِتَابَتَكِ وَأَتَزَوَّجُكِ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 3931",
+          "ar": "سنن أبي داود 3931",
+          "url": "https://sunnah.com/abudawud:3931",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded hasan. Aisha said she knew of no woman who was a greater blessing to her people. The same report says Juwayriya was very beautiful and that Aisha expected the Prophet would notice it; do not leave that out if attraction is being discussed. Safiyya was likewise freed after Khaybar and married (see answer 85).",
+      "checked": "lookup.py, abudawud:3931"
+    },
+    {
+      "id": "086-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Sound reports say the Prophet would visit all his wives in one round of a day and night, eleven of them in one narration and nine in another, and that the Companions used to say he had been given the strength of thirty men.",
+      "quote": "We used to say that the Prophet (ﷺ) was given the strength of thirty (men).",
+      "quote_ar": "كُنَّا نَتَحَدَّثُ أَنَّهُ أُعْطِيَ قُوَّةَ ثَلاَثِينَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 268",
+          "ar": "صحيح البخاري 268",
+          "url": "https://sunnah.com/bukhari:268",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 5067",
+          "ar": "صحيح البخاري 5067",
+          "url": "https://sunnah.com/bukhari:5067",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "This is the sound form of the critic's point. The 'thirty' is what Anas says people used to say, not a statement of the Prophet. 5067: at his death there were nine wives. The 'forty men' version from Ibn Sa'd, with a pot brought by Gabriel, is reported with a broken (mursal) chain, and related versions are judged very weak or fabricated.",
+      "checked": "lookup.py, bukhari:268, bukhari:5067; web search summary of https://hadithunlocked.com/suyuti:266a and https://dorar.net/h/036UPPqp/osoul"
+    },
+    {
+      "id": "086-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The tradition does not claim the Prophet was without attraction to women: he said women and perfume had been made dear to him and his comfort was in prayer.",
+      "quote": "In this world, women and perfume have been made dear to me, and my comfort has been provided in prayer",
+      "quote_ar": "حُبِّبَ إِلَىَّ مِنَ الدُّنْيَا النِّسَاءُ وَالطِّيبُ وَجُعِلَ قُرَّةُ عَيْنِي فِي الصَّلاَةِ",
+      "cite": [
+        {
+          "en": "Sunan al-Nasa'i 3939",
+          "ar": "سنن النسائي 3939",
+          "url": "https://sunnah.com/nasai:3939"
+        }
+      ],
+      "note": "Graded hasan sahih. Aisha also said he had more control over his desire than any of those she was addressing (Bukhari 1927, about kissing while fasting). Desire within marriage is not treated as shameful in Islam; that is a point of view a reader may or may not share.",
+      "checked": "lookup.py, nasai:3939, bukhari:1927"
+    },
+    {
+      "id": "086-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Prophet was told to offer his wives a free choice between staying in a life without its adornments and leaving him with provision and a gracious release, and Aisha and then the others chose to stay.",
+      "quote": "O Prophet, say to your wives, \"If you should desire the worldly life and its adornment, then come, I will provide for you and give you a gracious release.",
+      "quote_ar": "يَا أَيُّهَا النَّبِيُّ قُل لِّأَزْوَاجِكَ إِن كُنتُنَّ تُرِدْنَ الْحَيَاةَ الدُّنْيَا وَزِينَتَهَا فَتَعَالَيْنَ أُمَتِّعْكُنَّ وَأُسَرِّحْكُنَّ سَرَاحًا جَمِيلًا",
+      "cite": [
+        {
+          "en": "Quran 33:28-29",
+          "ar": "الأحزاب: 28–29"
+        },
+        {
+          "en": "Sahih al-Bukhari 4786",
+          "ar": "صحيح البخاري 4786",
+          "url": "https://sunnah.com/bukhari:4786",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "In 4786 he begins with Aisha and tells her not to hurry but to consult her parents. This speaks to the wives he already had, not to how each marriage began.",
+      "checked": "lookup.py, quran 33:28-29, bukhari:4786"
+    },
+    {
+      "id": "086-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "He divided his time among his wives without preferring one in the share of nights; when Sawda grew old and feared he would divorce her, she gave her day to Aisha and he accepted.",
+      "quote_ar": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم لاَ يُفَضِّلُ بَعْضَنَا عَلَى بَعْضٍ فِي الْقَسْمِ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2135",
+          "ar": "سنن أبي داود 2135",
+          "url": "https://sunnah.com/abudawud:2135",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih Muslim 1463",
+          "ar": "صحيح مسلم 1463",
+          "url": "https://sunnah.com/muslim:1463",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Sawda's fear is part of the same report and should not be hidden. The marriages were real ones, with affection, disagreement and family life: the Qur'an itself records tensions in the household (Quran 66:1-5).",
+      "checked": "lookup.py, abudawud:2135, muslim:1463, quran 66:1-5"
+    },
+    {
+      "id": "086-e13",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Non-Muslim historians do not reduce the marriages to one motive: W. M. Watt saw a political side to all of them, and F. E. Peters writes that many were political, some compassionate and some perhaps affairs of the heart.",
+      "quote": "many of them were political, some compassionate, and some perhaps affairs of the heart",
+      "cite": [
+        {
+          "en": "W. Montgomery Watt, *Muhammad at Medina* (1956), p. 287",
+          "ar": "و. مونتغمري وات، *محمد في المدينة* (1956)، ص 287 (بالإنجليزية)",
+          "url": "https://en.wikipedia.org/wiki/Wives_of_Muhammad"
+        },
+        {
+          "en": "F. E. Peters, *Islam: A Guide for Jews and Christians* (2003), p. 84",
+          "ar": "ف. إ. بيترز، *Islam: A Guide for Jews and Christians* (2003)، ص 84",
+          "url": "https://en.wikipedia.org/wiki/Wives_of_Muhammad"
+        }
+      ],
+      "note": "Both were read through the encyclopedia article, not the books. Peters allows for personal attraction; quote him whole. New material, not in the original.",
+      "checked": "https://en.wikipedia.org/wiki/Wives_of_Muhammad"
+    },
+    {
+      "id": "086-e14",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Because the Prophet's wives could not marry anyone after him, divorcing all but four of them would have left the others with no prospect of another husband, unlike the wives a convert with more than four was told to release.",
+      "cite": [
+        {
+          "en": "Quran 33:53",
+          "ar": "الأحزاب: 53"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 1128",
+          "ar": "جامع الترمذي 1128",
+          "url": "https://sunnah.com/tirmidhi:1128",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Tirmidhi 1128: Ghaylan embraced Islam with ten wives and was told to choose four. al-Tirmidhi records that al-Bukhari judged this connected chain unsound; others grade it sahih, and al-Tirmidhi says scholars act on it. The argument explains only why existing wives were not divorced. It does not explain marriages contracted after the limit of four was revealed, if the limit came before them.",
+      "checked": "lookup.py, quran 33:53, tirmidhi:1128"
+    }
+  ],
+  "objections": [
+    {
+      "id": "086-o1",
+      "objection": "He had eleven to thirteen women, and his own tradition credits him with the sexual strength of many men, so it is not believable that these marriages were about alliances and widows and had nothing to do with desire.",
+      "answer": "The sources do not say desire played no part, and an answer should not say it either. Bukhari reports the rounds of his wives and that Companions spoke of the strength of thirty; the 'forty men' wording the critic cites from Ibn Sa'd is weakly transmitted, but the sound report makes much the same point. The Prophet himself said women were made dear to him. What the record does tell against is the picture of a man ruled by appetite: one wife older than himself for about twenty-five years through his youth, later wives who were mostly widows or previously married, a household offered release if it wanted comfort, and reasons of kinship, law and captivity in particular cases. Desire and other reasons can both be present.",
+      "evidence": [
+        "086-e9",
+        "086-e10",
+        "086-e5",
+        "086-e6",
+        "086-e11",
+        "086-e13"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 172–173",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 172–173",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "086-a1"
+      ]
+    },
+    {
+      "id": "086-o2",
+      "objection": "Muhammad gave himself what he denied to other Muslim men: marriages to eleven women, and slave women besides, while everyone else is held to four wives.",
+      "answer": "On the number of wives this is correct, and the Qur'an says so openly: 33:50 gives him a ruling of his own. On slave women it is not an exception, since 4:3 allows them to other men too. The same passage also placed burdens and limits on the household: a ban on further marriages (which many classical scholars say was later lifted, though he did not use the permission), no remarriage for his wives after him, and an offer to them to leave. The last of these is also why cutting down to four was not like a convert's divorce: a released wife of the Prophet could not marry again. That does not explain every marriage made after the general limit, and a reader who doubts that the permission came from God will not be persuaded by the permission itself.",
+      "evidence": [
+        "086-e2",
+        "086-e1",
+        "086-e3",
+        "086-e4",
+        "086-e11",
+        "086-e14"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Sexual Behavior”",
+          "ar": "موقع cspii.org، صفحة “Sexual Behavior”",
+          "url": "https://www.cspii.org/methodology/research-reports/sexual-behaviour/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "086-a2"
+      ]
+    },
+    {
+      "id": "086-o3",
+      "objection": "The revelations arrive just when they suit him; even Aisha remarked that his Lord hastened to fulfil his wishes.",
+      "answer": "Aisha did say it, about the verse letting him put off or take back a wife's turn (Bukhari 4788). It is a wife's candid, jealous remark, and it was preserved by the community itself. The same passage also restricts him (33:52), other verses rebuke him (66:1), and in practice Aisha reports that he did not prefer one wife to another in the share of time. These weigh against simple self-service; they do not prove the verses are from God.",
+      "evidence": [
+        "086-e3",
+        "086-e12",
+        "086-e4"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4788",
+          "ar": "صحيح البخاري 4788",
+          "url": "https://sunnah.com/bukhari:4788",
+          "source": "bukhari-sahih"
+        }
+      ]
+    },
+    {
+      "id": "086-o4",
+      "objection": "Some of these women were war captives, such as Juwayriya and Safiyya, who had just seen their people defeated; talk of alliance and freedom hides that they had little real choice.",
+      "answer": "Both came to him through war. The reports say he freed them and married them as wives, and in Juwayriya's case she agreed to his offer and her people's captives were freed as a result. A modern reader may still ask how free a captive's yes can be. Safiyya's case is treated in answer 85 and captivity in answer 142.",
+      "evidence": [
+        "086-e8"
+      ]
+    },
+    {
+      "id": "086-o5",
+      "objection": "Marrying Zaynab, the former wife of his adopted son, shows desire dressed up as legal reform.",
+      "answer": "The Qur'an gives the legal reason in the verse itself. The reports about an attraction, and the classical disagreement over what he concealed, are weighed in answer 129.",
+      "evidence": [
+        "086-e7"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "086-q1",
+      "text": "Sound reports do say he visited all his wives in one round and that Companions spoke of his being given the strength of thirty men; the sources do not present these marriages as free of attraction or desire.",
+      "must_keep": true
+    },
+    {
+      "id": "086-q2",
+      "text": "He was permitted more wives than other Muslim men. This is a ruling special to him, stated in the Qur'an, and no explanation of particular marriages turns it into the same rule for everyone.",
+      "must_keep": true
+    },
+    {
+      "id": "086-q3",
+      "text": "No single explanation fits every marriage: calling them all purely political or purely charitable goes beyond the sources, as calling them self-indulgent does.",
+      "must_keep": true
+    },
+    {
+      "id": "086-q4",
+      "text": "Some wives came to him as war captives, and a modern reader may still ask how free their choice was.",
+      "must_keep": true
+    },
+    {
+      "id": "086-q5",
+      "text": "The ban on further marriages in 33:52 is held by many classical scholars to have been lifted later, though he did not marry again.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 31,
+      "why": "why Islam allows polygamy"
+    },
+    {
+      "article": 85,
+      "why": "the marriage to Safiyya"
+    },
+    {
+      "article": 11,
+      "why": "what the sources say about Aisha"
+    },
+    {
+      "article": 129,
+      "why": "the marriage to Zaynab"
+    },
+    {
+      "article": 142,
+      "why": "female captives and concubines"
+    },
+    {
+      "article": 128,
+      "why": "Did revelations come to suit Muhammad's personal wishes?"
+    },
+    {
+      "article": 139,
+      "why": "Does the Qur'an allow a man to hit his wife?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 33:37 and 33:50–52",
+      "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير الأحزاب 37 و50–52",
+      "url": "",
+      "source": "ibn-kathir-tafsir"
+    }
+  ]
+}

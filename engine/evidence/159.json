@@ -1,0 +1,421 @@
+{
+  "id": 159,
+  "question": "Why does the Qur'an say Jesus was not crucified?",
+  "question_ar": "لماذا ينفي القرآن صلب المسيح؟",
+  "opposing_view": {
+    "claim": "That Jesus was crucified under Pontius Pilate is about as well established as any fact of ancient history, and a book written some six centuries later denies it, in terms that look like older Christian heresies.",
+    "fair_concern": "A claim about what happened in the past should answer to the evidence, and nobody should be asked to set aside early testimony just because a later text says otherwise.",
+    "cite": [
+      {
+        "en": "Quran 4:157",
+        "ar": "النساء: 157"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "159-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an denies that Jesus was killed or crucified, says it was made to appear so to those concerned, and names no substitute and no method.",
+      "quote": "And they did not kill him, nor did they crucify him; but [another] was made to resemble him to them. And indeed, those who differ over it are in doubt about it. They have no knowledge of it except the following of assumption. And they did not kill him, for certain.",
+      "quote_ar": "وما قتلوه وما صلبوه ولكن شبه لهم ۚ وإن الذين اختلفوا فيه لفي شك منه ۚ ما لهم به من علم إلا اتباع الظن ۚ وما قتلوه يقينا",
+      "cite": [
+        {
+          "en": "Quran 4:157",
+          "ar": "النساء: 157"
+        }
+      ],
+      "note": "The words '[another] was made to resemble him' are the translator's reading of shubbiha lahum. The Arabic is more open: 'it was made to seem so to them'. The verse itself mentions no other person.",
+      "checked": "lookup.py, quran 4:157"
+    },
+    {
+      "id": "159-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The denial answers a boast: it comes in a list of charges against some of the Israelites, which includes killing prophets, slandering Mary and claiming to have killed the Messiah.",
+      "quote": "Indeed, we have killed the Messiah, Jesus the son of Mary, the messenger of Allāh.",
+      "quote_ar": "إنا قتلنا المسيح عيسى ابن مريم رسول الله",
+      "cite": [
+        {
+          "en": "Quran 4:155–157",
+          "ar": "النساء: 155–157"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim on Quran 4:157",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير النساء: 157",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir reads the title 'messenger of God' in their mouths as mockery. This is the setting of the charge, not a licence to blame Jews of any later time.",
+      "checked": "lookup.py, quran 4:153-159; Ibn Kathir read at https://api.quran.com/api/v4/tafsirs/14/by_ayah/4:157"
+    },
+    {
+      "id": "159-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In place of death at his enemies' hands the Qur'an puts rescue: God raised Jesus to Himself and freed him from those who plotted against him.",
+      "quote": "O Jesus, indeed I will take you and raise you to Myself and purify [i.e., free] you from those who disbelieve",
+      "quote_ar": "يا عيسى إني متوفيك ورافعك إلي ومطهرك من الذين كفروا",
+      "cite": [
+        {
+          "en": "Quran 3:54–55",
+          "ar": "آل عمران: 54–55"
+        },
+        {
+          "en": "Quran 4:158",
+          "ar": "النساء: 158"
+        }
+      ],
+      "note": "3:54 says they planned and God planned. That the point is God's defence of His messenger is a reading of these passages taken together.",
+      "checked": "lookup.py, quran 3:54-55 and 4:158"
+    },
+    {
+      "id": "159-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does not deny the crucifixion on the ground that God's prophets cannot be killed: it says repeatedly that some were, including in the same passage.",
+      "quote": "And a party [of messengers] you denied and another party you killed.",
+      "quote_ar": "ففريقا كذبتم وفريقا تقتلون",
+      "cite": [
+        {
+          "en": "Quran 2:87",
+          "ar": "البقرة: 87"
+        },
+        {
+          "en": "Quran 3:183",
+          "ar": "آل عمران: 183"
+        },
+        {
+          "en": "Quran 4:155",
+          "ar": "النساء: 155"
+        }
+      ],
+      "note": "So the denial is a claim about what happened to Jesus in particular.",
+      "checked": "lookup.py, quran 2:87, 3:183 and 4:155"
+    },
+    {
+      "id": "159-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Qur'an forgiveness does not depend on anyone's death in another's place: no one bears another's burden, and God forgives those who turn to Him.",
+      "quote": "no bearer of burdens will bear the burden of another",
+      "quote_ar": "ولا تزر وازرة وزر أخرى",
+      "cite": [
+        {
+          "en": "Quran 6:164",
+          "ar": "الأنعام: 164"
+        },
+        {
+          "en": "Quran 39:53",
+          "ar": "الزمر: 53"
+        },
+        {
+          "en": "Quran 42:25",
+          "ar": "الشورى: 25"
+        }
+      ],
+      "note": "These verses are not offered in the Qur'an as a comment on 4:157. They show why Islam has no need of an atoning death; they do not by themselves show what happened.",
+      "checked": "lookup.py, quran 6:164, 39:53 and 42:25"
+    },
+    {
+      "id": "159-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an insists that Jesus was a real human being who ate food and would die, not a divine being who only seemed to have a body.",
+      "quote": "The Messiah, son of Mary, was not but a messenger; [other] messengers have passed on before him. And his mother was a supporter of truth. They both used to eat food.",
+      "quote_ar": "ما المسيح ابن مريم إلا رسول قد خلت من قبله الرسل وأمه صديقة ۖ كانا يأكلان الطعام",
+      "cite": [
+        {
+          "en": "Quran 5:75",
+          "ar": "المائدة: 75"
+        },
+        {
+          "en": "Quran 19:33",
+          "ar": "مريم: 33"
+        }
+      ],
+      "note": "19:33 has the infant Jesus speak of the day he will die.",
+      "checked": "lookup.py, quran 5:75 and 19:33"
+    },
+    {
+      "id": "159-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "A substitution story existed centuries before Islam: Irenaeus reports that the Gnostic teacher Basilides had Simon of Cyrene crucified in Jesus' place, within a system that made the God of the Jews one of the lower powers and held that whoever confesses the crucified is still a slave.",
+      "quote": "If any one, therefore, he declares, confesses the crucified, that man is still a slave",
+      "cite": [
+        {
+          "en": "Irenaeus, Against Heresies 1.24.4",
+          "ar": "إيريناوس، ضد الهرطقات 1.24.4"
+        }
+      ],
+      "note": "Irenaeus was writing against Basilides, and some modern scholars think he misreported him. The substitute there is Simon, not Judas.",
+      "checked": "https://bkv.unifr.ch/works/cpg-1306/versions/against-heresies/divisions/138/ ; doubt about Irenaeus's accuracy: https://ehrmanblog.org/?p=3228 (search summary)"
+    },
+    {
+      "id": "159-e8",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Historians almost universally accept that Jesus was crucified under Pontius Pilate; the Roman historian Tacitus records his execution, and the Jewish historian Josephus has a passage about it that most scholars think was authentic at its core but later added to.",
+      "cite": [
+        {
+          "en": "Tacitus, Annals 15.44",
+          "ar": "تاكيتوس، الحوليات 15.44",
+          "url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus"
+        },
+        {
+          "en": "Josephus, Antiquities of the Jews 18.63–64",
+          "ar": "يوسيفوس، عاديات اليهود 18.63–64"
+        }
+      ],
+      "note": "This counts against the Muslim position and must not be played down.",
+      "checked": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus"
+    },
+    {
+      "id": "159-e9",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Paul reports as something he received that Christ died for sins and was raised, and says Christian faith is empty if he was not raised, so the disagreement goes to the centre of Christianity.",
+      "quote": "If Christ has not been raised, then our preaching is in vain, and your faith also is in vain.",
+      "cite": [
+        {
+          "en": "1 Corinthians 15:3–4, 14",
+          "ar": "1 كورنثوس 15: 3–4، 14"
+        }
+      ],
+      "note": "World English Bible wording.",
+      "checked": "https://bible-api.com/1+corinthians+15:3-4,14?translation=web"
+    },
+    {
+      "id": "159-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari records differing accounts of how the likeness fell, prefers two versions from Wahb ibn Munabbih (in one, everyone in the house was made to look like Jesus; in the other, one companion after the rest had left), and says the disciples who reported the crucifixion were not liars, since they reported what appeared to them to be true.",
+      "quote_ar": "فلم يستحق الذين حكوا ذلك من حواريّيه أن يكونوا كذبة، إذ حكوا ما كان حقًّا عندهم في الظاهر",
+      "cite": [
+        {
+          "en": "Al-Tabari, Jami' al-Bayan on Quran 4:157",
+          "ar": "الطبري، جامع البيان، تفسير النساء: 157",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "The accounts he prefers come from Wahb ibn Munabbih, a transmitter of Jewish and Christian lore, not from the Prophet. He also sees in the event a trial for those God wished to try.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/4:157"
+    },
+    {
+      "id": "159-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The familiar story of a young disciple volunteering to take Jesus' likeness is a report from Ibn Abbas, a Companion, whose chain Ibn Kathir judges sound back to him; it is not a saying of the Prophet, and Ibn Kathir calls one of Wahb's versions very strange.",
+      "quote_ar": "وهذا إسناد صحيح إلى ابن عباس",
+      "cite": [
+        {
+          "en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim on Quran 4:157–158",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير النساء: 157–158",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Ishaq, quoted in the same place, takes part of his version from a Christian who became Muslim and names the substitute Sergius; he also notes that some Christians said it was Judas. The verse names no one.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/4:158"
+    },
+    {
+      "id": "159-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Razi notes that the substitution accounts conflict with one another, and also reports an explanation from many theologians that needs no change of appearance: the Jewish leaders executed another man and told people, who hardly knew Jesus by sight, that it was him.",
+      "quote_ar": "وهذه الوجوه متعارضة متدافعة والله أعلم بحقائق الأمور",
+      "cite": [
+        {
+          "en": "Al-Razi, Mafatih al-Ghayb on Quran 4:157",
+          "ar": "الرازي، مفاتيح الغيب، تفسير النساء: 157",
+          "source": "razi-tafsir"
+        }
+      ],
+      "note": "Grammatically, he says, shubbiha lahum can mean simply 'the confusion occurred to them'. The theologians' explanation has no independent historical support.",
+      "checked": "https://tafsir.app/get.php?src=alrazi&s=4&a=157&ver=1"
+    },
+    {
+      "id": "159-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "An authentic hadith says the son of Mary will descend and break the cross, and Abu Huraira connects this with the verse saying that there is none of the People of the Scripture but will believe in him before his death.",
+      "quote_ar": "لَيُوشِكَنَّ أَنْ يَنْزِلَ فِيكُمُ ابْنُ مَرْيَمَ حَكَمًا عَدْلاً، فَيَكْسِرَ الصَّلِيبَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3448",
+          "ar": "صحيح البخاري 3448",
+          "url": "https://sunnah.com/bukhari:3448",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 4:159",
+          "ar": "النساء: 159"
+        }
+      ],
+      "note": "The link with 4:159 is Abu Huraira's own comment; commentators differ on whose death the verse means.",
+      "checked": "lookup.py, bukhari:3448 and quran 4:159"
+    },
+    {
+      "id": "159-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A modern academic, Gabriel Said Reynolds, argues that the Qur'an itself accepts that Jesus died and states explicitly only that the Jews did not kill him, against the reading of most classical commentators.",
+      "cite": [
+        {
+          "en": "Gabriel Said Reynolds, \"The Muslim Jesus: Dead or Alive?\", Bulletin of the School of Oriental and African Studies (2009)",
+          "ar": "جبرييل سعيد رينولدز، \"The Muslim Jesus: Dead or Alive?\"، مجلة مدرسة الدراسات الشرقية والأفريقية (2009)",
+          "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/muslim-jesus-dead-or-alive/527849E7101E74FC672FB8B4F8AC5B07"
+        }
+      ],
+      "note": "A minority view outside the Muslim consensus. Report it as a view; do not adopt it.",
+      "checked": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/muslim-jesus-dead-or-alive/527849E7101E74FC672FB8B4F8AC5B07"
+    },
+    {
+      "id": "159-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verb used of God 'taking' Jesus (tawaffa) is also used in the Qur'an for taking souls in sleep, so by itself it need not mean death.",
+      "quote": "And it is He who takes your souls by night",
+      "quote_ar": "وهو الذي يتوفاكم بالليل",
+      "cite": [
+        {
+          "en": "Quran 6:60",
+          "ar": "الأنعام: 60"
+        },
+        {
+          "en": "Quran 39:42",
+          "ar": "الزمر: 42"
+        }
+      ],
+      "note": "The same verb very often does mean death. The point is only that it can mean otherwise.",
+      "checked": "lookup.py, quran 6:60 and 39:42"
+    }
+  ],
+  "objections": [
+    {
+      "id": "159-o1",
+      "objection": "The denial repeats a Gnostic heresy in which Jesus only seemed to die, or someone else such as Judas took his place; Muhammad probably picked it up from quarrelling Christian sects in Arabia.",
+      "answer": "It is true that a substitution story is much older than Islam: Irenaeus reports one in Basilides, with Simon of Cyrene, not Judas. The resemblance is real and it cannot be ruled out that such ideas were heard in Arabia. But resemblance does not show borrowing, and the frameworks are opposed. In the Gnostic system the God of the Jews is a lower power and confessing the crucified is slavery; the Qur'an affirms the God of Abraham and Moses as the only God, and a Jesus who ate, was truly human and would die. The verse tells no story of a substitute at all; the names come from later reports.",
+      "evidence": [
+        "159-e7",
+        "159-e6",
+        "159-e1",
+        "159-e11"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 55–56",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 55–56",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "159-a1"
+      ]
+    },
+    {
+      "id": "159-o2",
+      "objection": "The crucifixion is one of the surest facts about Jesus, recorded by Christians and non-Christians. A text from seven centuries after his birth cannot overturn it.",
+      "answer": "The historians' judgement should be stated plainly: they are nearly unanimous. The Qur'an does not say that nobody saw a crucifixion or believed in it; it says that it was made to appear so. Records of what people saw and passed on cannot by themselves decide whether God made things other than they appeared. But neither can history confirm that He did. A Muslim holds this because he has other reasons to trust the Qur'an as revelation, and the argument has to be had there.",
+      "evidence": [
+        "159-e8",
+        "159-e1",
+        "159-e10"
+      ]
+    },
+    {
+      "id": "159-o3",
+      "objection": "If God made someone else look like Jesus, He deceived his own disciples and led billions into error. And if appearances can be swapped like that, no eyewitness report about anything can be trusted.",
+      "answer": "Muslim scholars raised this themselves; al-Razi states it at full strength. Al-Tabari answers that the disciples who reported the crucifixion were not liars, since they told what they saw, and that the event saved Jesus and was also a trial. Al-Razi records an explanation from many theologians in which no appearance changed and the deception was the work of those who announced the death. An exceptional act of God to rescue a prophet is not a rule that senses fail. The question of why the error was left to spread until the Qur'an is not fully removed by any of these.",
+      "evidence": [
+        "159-e10",
+        "159-e12",
+        "159-e1"
+      ]
+    },
+    {
+      "id": "159-o4",
+      "objection": "The Qur'an contradicts itself: it has God tell Jesus 'I will take you', using the word for death, and has Jesus speak of the day he will die.",
+      "answer": "19:33 says he will die but not when, and the classical majority holds that this comes after his return. The verb tawaffa is used for sleep as well as death. Some, including a modern scholar, read the Qur'an as accepting that Jesus died; even on that reading 4:157 still denies that those who boasted of it killed him. So there is a difference of interpretation, not a plain contradiction.",
+      "evidence": [
+        "159-e6",
+        "159-e15",
+        "159-e3",
+        "159-e13",
+        "159-e14"
+      ]
+    },
+    {
+      "id": "159-o5",
+      "objection": "Muslims cannot even say what happened: the substitute is a volunteer, a guard, a traitor or Judas, depending on who tells it.",
+      "answer": "The accounts do conflict, and al-Razi says so. None of them is in the Qur'an or given here as a saying of the Prophet; they are reports from Companions and later transmitters, some drawing on Christians and Jews. A Muslim is bound by what the verse states, that Jesus was not killed or crucified and that God raised him, and may leave the mechanism unknown.",
+      "evidence": [
+        "159-e11",
+        "159-e12",
+        "159-e10",
+        "159-e1"
+      ]
+    },
+    {
+      "id": "159-o6",
+      "objection": "Take away the cross and there is no atonement: the Qur'an removes the means by which sins are forgiven and the heart of the earliest Christian preaching.",
+      "answer": "The stakes for Christianity are as high as Paul says, and Islam does not pretend to agree. Its teaching is that each person bears their own burden and that God forgives the one who turns to Him, without a death in his place. This explains why nothing in Islam requires the crucifixion; it is a theological disagreement, not historical proof for either side.",
+      "evidence": [
+        "159-e9",
+        "159-e5"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "159-q1",
+      "text": "Historians, including those who are not Christians, almost universally accept that Jesus was crucified under Pilate. The Qur'an's denial goes against that judgement, and historical method cannot confirm the Muslim account; it rests on accepting the Qur'an as revelation.",
+      "must_keep": true
+    },
+    {
+      "id": "159-q2",
+      "text": "The Qur'an does not say who, if anyone, took Jesus' place or how. The detailed substitution stories come from Companions and later transmitters, and they conflict.",
+      "must_keep": true
+    },
+    {
+      "id": "159-q3",
+      "text": "A substitution idea is found in Gnostic teaching long before Islam. The frameworks differ sharply, but the resemblance is real and contact cannot be ruled out.",
+      "must_keep": true
+    },
+    {
+      "id": "159-q4",
+      "text": "Most classical commentators hold that Jesus did not die but was raised and will return; some readers, classical and modern, interpret the verses about his death differently.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 22,
+      "why": "what Islam says about Jesus"
+    },
+    {
+      "article": 34,
+      "why": "forgiveness without atonement"
+    },
+    {
+      "article": 77,
+      "why": "Why does the Qur'an share stories with earlier scriptures?"
+    },
+    {
+      "article": 158,
+      "why": "Does the Qur'an misunderstand the Trinity?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Gabriel Said Reynolds, \"The Muslim Jesus: Dead or Alive?\", BSOAS (2009)",
+      "ar": "جبرييل سعيد رينولدز، \"The Muslim Jesus: Dead or Alive?\"، مجلة BSOAS (2009)",
+      "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/muslim-jesus-dead-or-alive/527849E7101E74FC672FB8B4F8AC5B07"
+    },
+    {
+      "en": "Todd Lawson, *The Crucifixion and the Qur'an* (2009)",
+      "ar": "تود لوسون، *The Crucifixion and the Qur'an* (2009)"
+    }
+  ]
+}

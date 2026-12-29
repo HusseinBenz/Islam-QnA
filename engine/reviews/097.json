@@ -1,0 +1,10 @@
+{
+  "id": 97,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation response, second paragraph", "problem": "The argument from the command to obey the Messenger shows that later people need reports. It does not by itself show that reports from one or a few narrators are enough, and the stated limit ('not that a particular one is sound') does not say so. The witnesses of pillar 2, which also rest on no hadith and bear directly on testimony short of mass transmission, are not recalled.", "fix": "Add that the Qur'an's use of a few just witnesses also rests on no hadith and is what bears on small numbers, while the command to obey shows only that sound reports must be used.", "small": true},
+    {"part": "pillar 3, third paragraph", "problem": "The majority's reply stops one step early: it separates certainty about who spoke a verse from certainty about its coverage, but does not say that the report touches only the second.", "fix": "Add 'and the report bears only on the second'.", "small": true},
+    {"part": "mirror, first paragraph", "problem": "The opposing view's concern includes invented reports, but the mirror speaks only of mishearing, shortening and misremembering.", "fix": "Add that a report may also have been made up.", "small": true}
+  ]
+}

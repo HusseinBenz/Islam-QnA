@@ -1,0 +1,10 @@
+{
+  "id": 25,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 025-o7", "problem": "In 'He was unharmed and later believed, but had not consented', the last man named is the Prophet ('before the Prophet reached Medina'), so 'He' first reads as him. The elder is meant.", "fix": "Write 'The elder was unharmed and later believed, but had not consented'.", "small": true},
+    {"part": "more, 025-o7", "problem": "'Assurances to Jews and Christians are a different matter' refers to assurances the page never states. The evidence (025-e15) has them: a Jew or Christian who keeps his religion is not to be turned from it and owes jizya.", "fix": "Write, for example: 'Jews and Christians are a different matter: letters in Ibn Ishaq say one who keeps his religion is not to be turned from it, and owes jizya (Ibn Hisham, vol. 2, pp. 588-589 and 596).'", "small": true},
+    {"part": "qualifier, apostasy", "problem": "'modern scholars disagree' has no object and can be read as saying modern scholars reject the classical rule. The evidence says some argue against it and others keep it.", "fix": "Write 'some modern scholars reject it and others keep it', or 'modern scholars disagree about it'.", "small": true}
+  ]
+}

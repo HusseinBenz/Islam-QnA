@@ -1,0 +1,390 @@
+{
+  "id": 97,
+  "question": "Can a hadith with limited transmission be reliable?",
+  "question_ar": "هل يمكن الاعتماد على حديث الآحاد؟",
+  "opposing_view": {
+    "claim": "A report carried by one or a few narrators gives only probability, so it cannot ground a belief or qualify the Qur'an, which is certain.",
+    "fair_concern": "Nobody should be asked to stake belief, or set aside the plain wording of scripture, on something that may have been misheard, misremembered or invented.",
+    "cite": [
+      {
+        "en": "Haitham Talaat Ali Surur, Encyclopedia of Responses to Arab Atheists, PDF pp. 568–575",
+        "ar": "هيثم طلعت علي سرور، موسوعة الرد على الملحدين العرب، ص 568–575 من ملف PDF",
+        "source": "surur-atheism"
+      }
+    ],
+    "allegations": [
+      "097-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "097-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet sent single envoys such as Mu'adh to teach binding duties, and the people of Quba turned to the Ka'ba in the middle of their dawn prayer on one man's word.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1395",
+          "ar": "صحيح البخاري 1395",
+          "url": "https://sunnah.com/bukhari:1395",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 403",
+          "ar": "صحيح البخاري 403",
+          "url": "https://sunnah.com/bukhari:403",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Mu'adh was to teach the testimony of faith first, then prayer and alms, so the single envoy carried belief as well as practice. The original also says the Prophet sent individual letters to rulers, without a citation. These are contemporaries who could check back with the Prophet; a report passed down generations also needs its chain examined.",
+      "checked": "lookup.py, bukhari:1395 and bukhari:403"
+    },
+    {
+      "id": "097-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an orders verification of a wrongdoer's news, builds judgments on the testimony of a few just witnesses, and has a group from each community learn the religion and warn the rest.",
+      "quote": "If a wrongdoer brings you news, verify it",
+      "quote_ar": "إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا",
+      "cite": [
+        {
+          "en": "Quran 49:6",
+          "ar": "الحجرات: 6"
+        },
+        {
+          "en": "Quran 2:282",
+          "ar": "البقرة: 282"
+        },
+        {
+          "en": "Quran 65:2",
+          "ar": "الطلاق: 2"
+        },
+        {
+          "en": "Quran 9:122",
+          "ar": "التوبة: 122"
+        }
+      ],
+      "note": "That a trustworthy person's news need not be treated with the same suspicion is an inference from the condition in 49:6, not a statement in the verse."
+    },
+    {
+      "id": "097-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The conjecture condemned in 53:28 is belief with no knowledge behind it, the pagans' naming of angels as female.",
+      "quote": "They follow nothing but conjecture (zann), and conjecture avails nothing against the truth",
+      "quote_ar": "إِن يَتَّبِعُونَ إِلَّا الظَّنَّ ۖ وَإِنَّ الظَّنَّ لَا يُغْنِي مِنَ الْحَقِّ شَيْئًا",
+      "cite": [
+        {
+          "en": "Quran 53:27-28",
+          "ar": "النجم: 27-28"
+        }
+      ],
+      "note": "The verse itself begins: they have no knowledge of it.",
+      "checked": "lookup.py, quran 53:27-28"
+    },
+    {
+      "id": "097-e4",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "The Qur'an also uses the verb zanna for firm conviction, as in the humble who are certain they will meet their Lord and the saved believer who was certain he would meet his account.",
+      "quote": "who are certain (yazunnun) that they will meet their Lord.",
+      "quote_ar": "الَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَاقُو رَبِّهِمْ",
+      "cite": [
+        {
+          "en": "Quran 2:45-46",
+          "ar": "البقرة: 45-46"
+        },
+        {
+          "en": "Quran 69:20",
+          "ar": "الحاقة: 20"
+        },
+        {
+          "en": "Quran 18:53",
+          "ar": "الكهف: 53"
+        },
+        {
+          "en": "al-Qurtubi, al-Jami' li-Ahkam al-Qur'an, 2:72 (al-Risala ed.), on 2:46",
+          "ar": "القرطبي، الجامع لأحكام القرآن 2/72 (طبعة الرسالة)، تفسير البقرة: 46",
+          "source": "qurtubi-tafsir"
+        },
+        {
+          "en": "al-Shinqiti, Adwa' al-Bayan, 4:141–142",
+          "ar": "الشنقيطي، أضواء البيان 4/141–142",
+          "source": "shinqiti-adwa"
+        }
+      ],
+      "note": "This shows the word has a range. It does not show that a single report gives certainty."
+    },
+    {
+      "id": "097-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Companions acted on one person's report: jars of drink were smashed on one announcement, Umar took the poll tax from Magians once Abd al-Rahman ibn Awf testified that the Prophet had, and he welcomed the same man's report on plague as confirming a disputed decision to turn back.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7253",
+          "ar": "صحيح البخاري 7253",
+          "url": "https://sunnah.com/bukhari:7253",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3157",
+          "ar": "صحيح البخاري 3157",
+          "url": "https://sunnah.com/bukhari:3157",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 5729",
+          "ar": "صحيح البخاري 5729",
+          "url": "https://sunnah.com/bukhari:5729",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "These examples are themselves individual reports; their force comes from their number and agreement, and the writer should say so. In the plague case Umar had already announced, after consultation, that he would return; do not say the report alone turned him back.",
+      "checked": "lookup.py, bukhari:7253, bukhari:3157, bukhari:5729"
+    },
+    {
+      "id": "097-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Probable evidence is already allowed to act on what is certain in principle: a person's life and property are inviolable, yet the testimony of two witnesses, who may be mistaken, can override that protection, so letting a well-checked report qualify a general rule is no stranger.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, Encyclopedia of Responses to Arab Atheists, PDF p. 568",
+          "ar": "هيثم طلعت علي سرور، موسوعة الرد على الملحدين العرب، ص 568 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "Surur gives this as al-Shafi'i's argument. It is an analogy about acting on evidence; it does not give certainty.",
+      "checked": "lead in the brief for answer 97 (Surur, PDF p. 568); the PDF itself was not opened. The argument stands as logic."
+    },
+    {
+      "id": "097-e7",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The command to obey the Messenger reaches people who never saw him, and they can only carry it out through reports, so accepting soundly established reports is part of obeying it.",
+      "cite": [
+        {
+          "en": "Quran 4:59",
+          "ar": "النساء: 59"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, Encyclopedia of Responses to Arab Atheists, PDF p. 568",
+          "ar": "هيثم طلعت علي سرور، موسوعة الرد على الملحدين العرب، ص 568 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "Surur gives this as al-Shafi'i's argument. It establishes that sound reports must be used, not that any particular report is sound.",
+      "checked": "lookup.py, quran 4:59"
+    },
+    {
+      "id": "097-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Abd al-Barr held that a single upright narrator's report requires action but not certain knowledge, that most jurists and hadith scholars held this, and that all of them nonetheless held to such reports in matters of belief.",
+      "quote_ar": "إنه يوجب العمل دون العلم، كشهادة الشاهدين والأربعة سواء. وعلى ذلك أكثر أهل الفقه والأثر، وكلهم يدين بخبر الواحد العدل في الاعتقادات",
+      "cite": [
+        {
+          "en": "Ibn Abd al-Barr, al-Tamhid, 1:8",
+          "ar": "ابن عبد البر، التمهيد 1/8",
+          "source": "ibn-abd-al-barr-tamhid"
+        }
+      ],
+      "note": "In the quoted sentence 'it' is the single report. Theologians of several schools held that matters of creed need certainty, so this is one side of a disagreement. Read as quoted in Hatim al-'Awni, al-Manhaj al-Muqtarah, not in an edition of al-Tamhid.",
+      "checked": "https://usul.ai/t/the-proposed-methodology-for-understanding-the-term/135 (quoting al-Tamhid 1:8)"
+    },
+    {
+      "id": "097-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Hazm argued at length that the report of a single upright narrator, connected to the Prophet, gives knowledge as well as obliging action.",
+      "cite": [
+        {
+          "en": "Ibn Hazm, al-Ihkam fi Usul al-Ahkam, 1:113–114",
+          "ar": "ابن حزم، الإحكام في أصول الأحكام 1/113–114",
+          "source": "ibn-hazm-ihkam"
+        }
+      ],
+      "note": "A strong position, not the majority one."
+    },
+    {
+      "id": "097-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Nawawi states that, according to the exacting scholars and the majority, even the reports of al-Bukhari and Muslim that are not mass-transmitted give only probability; their acceptance by the community makes acting on them obligatory without proving certainly that the Prophet said them.",
+      "quote_ar": "أحاديث الصحيحين التي ليست بمتواترة انما تفيد الظن فإنها آحاد",
+      "cite": [
+        {
+          "en": "al-Nawawi, Sharh Sahih Muslim, introduction, 1:20",
+          "ar": "النووي، شرح صحيح مسلم، المقدمة 1/20",
+          "url": "https://shamela.ws/book/1711/20",
+          "source": "nawawi-sharh-muslim"
+        }
+      ],
+      "note": "He says this against Ibn al-Salah, who held that what the two Sahihs agree on gives certain knowledge. So the critic is right about what most scholars held on certainty, on al-Nawawi's account.",
+      "checked": "https://shamela.ws/book/1711/20"
+    },
+    {
+      "id": "097-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Most legal theorists allow a sound single report to narrow a general Qur'anic wording, as with the ban on marrying a woman together with her aunt and the bar on inheritance between Muslim and non-Muslim; Hanafi jurists, as a rule, do not allow a single report to do this.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5109",
+          "ar": "صحيح البخاري 5109",
+          "url": "https://sunnah.com/bukhari:5109",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6764",
+          "ar": "صحيح البخاري 6764",
+          "url": "https://sunnah.com/bukhari:6764",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 4:24 and 4:11",
+          "ar": "النساء: 24 و11"
+        },
+        {
+          "en": "al-Jassas, al-Fusul fi al-Usul, vol. 1",
+          "ar": "الجصاص، الفصول في الأصول، الجزء 1",
+          "url": "https://ar.wikisource.org/wiki/%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B5%D8%A7%D8%B5_-_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84",
+          "source": ""
+        }
+      ],
+      "note": "4:24 declares lawful the women beyond those listed, and 4:11 gives children their shares without mentioning religion. The dispute among theorists is real; the Hanafi view rests on treating a clear general wording as stronger than a single report. Hanafis do NOT permit the aunt marriage: the Hanafi al-Jassas holds that the report 'a woman is not married on top of her aunt' was accepted by the early Muslims and so counts like a mass-transmitted report (في معنى الخبر المتواتر), which may narrow, and even abrogate, the Qur'an. He also argues that the wording of 4:24 is in any case not a clear general one. So for Hanafis this ban is not an instance of one unsupported report narrowing the Qur'an.",
+      "checked": "lookup.py, bukhari:5109, bukhari:6764, quran 4:24, 4:11; web search summary of https://jfga.journals.ekb.eg/article_28124.html for the Hanafi position; al-Jassas on the aunt report read at the Wikisource address in cite"
+    },
+    {
+      "id": "097-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A single report was not always taken as it stood: Umar asked Abu Musa for a witness, the Prophet asked the others whether Dhu al-Yadayn was right, and Aisha rejected a wording reported from Umar, citing the Qur'an.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6245",
+          "ar": "صحيح البخاري 6245",
+          "url": "https://sunnah.com/bukhari:6245",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1228",
+          "ar": "صحيح البخاري 1228",
+          "url": "https://sunnah.com/bukhari:1228",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1288",
+          "ar": "صحيح البخاري 1288",
+          "url": "https://sunnah.com/bukhari:1288",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Cuts both ways: it shows checking, which the critic is right to want, and it shows that once checked the report was acted on. In the permission case one confirming witness sufficed, far short of mass transmission.",
+      "checked": "lookup.py, bukhari:6245, bukhari:1228, bukhari:1288"
+    }
+  ],
+  "objections": [
+    {
+      "id": "097-o1",
+      "objection": "A single report gives only probability, so no belief can be built on it.",
+      "answer": "The first half is what most scholars held, on the account of al-Nawawi and Ibn Abd al-Barr, and should be granted. The conclusion does not follow without a further premise, that every belief needs certainty. Scholars divide here: many theologians held that it does; Ibn Abd al-Barr reports that the jurists and hadith scholars of the Sunni community held to single upright reports in belief; Ibn Hazm held that such reports give knowledge. A careful answer says that central doctrines rest on the Qur'an and mass transmission, while the status of other points resting on single reports is disputed.",
+      "evidence": [
+        "097-e8",
+        "097-e10",
+        "097-e9",
+        "097-e1"
+      ],
+      "allegations": [
+        "097-a1"
+      ]
+    },
+    {
+      "id": "097-o2",
+      "objection": "The Qur'an is certain and a single report is not, so a report cannot qualify the Qur'an.",
+      "answer": "This is a real school: Hanafi jurists largely held it. Most others answered that certainty that the words are God's is one thing and certainty that a general wording covers every case is another; the report bears on the second. Probable evidence already acts on certain protections through witnesses.",
+      "evidence": [
+        "097-e11",
+        "097-e6"
+      ],
+      "allegations": [
+        "097-a1"
+      ]
+    },
+    {
+      "id": "097-o3",
+      "objection": "The Qur'an itself says that conjecture avails nothing against the truth.",
+      "answer": "Read in place, 53:28 condemns claims held with no knowledge at all. The same word describes the conviction of believers elsewhere, and the Qur'an itself has judges act on witnesses who could be mistaken. Weighed evidence is not the guessing the verse condemns.",
+      "evidence": [
+        "097-e3",
+        "097-e4",
+        "097-e2"
+      ],
+      "allegations": [
+        "097-a1"
+      ]
+    },
+    {
+      "id": "097-o4",
+      "objection": "The Companions themselves refused single reports and demanded a second witness.",
+      "answer": "Sometimes they did check, and that is part of the method. The same sources show them acting on one person's word in weighty matters. The cases show that a report is examined, not that it is useless until mass-transmitted.",
+      "evidence": [
+        "097-e12",
+        "097-e5"
+      ]
+    },
+    {
+      "id": "097-o5",
+      "objection": "Your examples of single reports being accepted are themselves single reports, so the argument is circular.",
+      "answer": "Each example alone is a single report; together many different ones point the same way, which is a stronger kind of evidence than any one of them. The argument from the Qur'an's command to obey the Messenger, and the legal use of witnesses, do not depend on any one hadith.",
+      "evidence": [
+        "097-e5",
+        "097-e7",
+        "097-e6"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "097-q1",
+      "text": "On al-Nawawi's account most scholars held that a sound single report, even in al-Bukhari and Muslim, gives strong probability and not certainty; others held that with supporting evidence, such as its acceptance by the scholars or presence in the two Sahihs, it can give certainty, and others reserved certainty for mass transmission.",
+      "must_keep": true
+    },
+    {
+      "id": "097-q2",
+      "text": "Scholars differ on whether a single report can ground a point of belief or narrow a general wording of the Qur'an.",
+      "must_keep": true
+    },
+    {
+      "id": "097-q3",
+      "text": "That single reports can be relied on does not make any given report sound: each has to be assessed on its transmitters, chain, wording and relation to other evidence.",
+      "must_keep": true
+    },
+    {
+      "id": "097-q4",
+      "text": "Envoys and announcements among the Prophet's contemporaries could be checked with him; a report handed down over generations needs its chain examined as well.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 101,
+      "why": "how a report is judged sound"
+    },
+    {
+      "article": 96,
+      "why": "the case for the Sunnah as a source"
+    },
+    {
+      "article": 147,
+      "why": "Can historians know anything about Muhammad ﷺ?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Muhammad ibn 'Uthaymin, *Liqa' al-Bab al-Maftuh*, no. 71",
+      "ar": "محمد بن عثيمين، *لقاء الباب المفتوح*، اللقاء 71"
+    }
+  ]
+}

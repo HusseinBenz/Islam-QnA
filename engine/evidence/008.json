@@ -1,0 +1,411 @@
+{
+  "id": 8,
+  "question": "What happens after death in Islam?",
+  "question_ar": "ماذا يحدث بعد الموت في الإسلام؟",
+  "opposing_view": {
+    "claim": "Death is the end of the person; talk of a grave, a judgment, a garden and a fire is wishful thinking or a means of control that nobody can check.",
+    "fair_concern": "People should not be asked to order their lives, or be frightened, by claims about a world no one can observe without being given reasons."
+  },
+  "items": [
+    {
+      "id": "008-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Every person will die, and the full recompense comes on the Day of Resurrection.",
+      "quote": "Every soul will taste death. And you will only be given your full compensation on the Day of Resurrection.",
+      "quote_ar": "كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ",
+      "cite": [
+        {
+          "en": "Quran 3:185",
+          "ar": "آل عمران: 185",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The verse goes on: whoever is drawn away from the Fire and admitted to Paradise has succeeded.",
+      "checked": "lookup.py, quran 3:185"
+    },
+    {
+      "id": "008-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "This life is presented as a test of who acts best.",
+      "quote": "[He] who created death and life to test you [as to] which of you is best in deed",
+      "cite": [
+        {
+          "en": "Quran 67:2",
+          "ar": "الملك: 2",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, quran 67:2"
+    },
+    {
+      "id": "008-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Death is not annihilation: an angel entrusted with it takes the person, who is then returned to God.",
+      "quote": "The angel of death who has been entrusted with you will take you. Then to your Lord you will be returned.",
+      "quote_ar": "يَتَوَفَّاكُم مَّلَكُ الْمَوْتِ الَّذِي وُكِّلَ بِكُمْ ثُمَّ إِلَىٰ رَبِّكُمْ تُرْجَعُونَ",
+      "cite": [
+        {
+          "en": "Quran 32:11",
+          "ar": "السجدة: 11",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, quran 32:11"
+    },
+    {
+      "id": "008-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Between death and resurrection lies a barrier (barzakh) from which there is no return to make up for what was left undone.",
+      "quote": "and behind them is a barrier until the Day they are resurrected.",
+      "quote_ar": "وَمِن وَرَائِهِم بَرْزَخٌ إِلَىٰ يَوْمِ يُبْعَثُونَ",
+      "cite": [
+        {
+          "en": "Quran 23:99-100",
+          "ar": "المؤمنون: 99-100",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 40:46",
+          "ar": "غافر: 46",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "40:46 speaks of Pharaoh's people being exposed to the Fire morning and evening before the Hour.",
+      "checked": "lookup.py, quran 23:99-100 40:46"
+    },
+    {
+      "id": "008-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In that interval the dead are shown, morning and evening, the place that awaits them; in the grave they are also questioned about what they said of the Prophet.",
+      "quote": "When anyone of you dies, he is shown his place both in the morning and in the evening.",
+      "quote_ar": "إِنَّ أَحَدَكُمْ إِذَا مَاتَ عُرِضَ عَلَيْهِ مَقْعَدُهُ بِالْغَدَاةِ وَالْعَشِيِّ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1379",
+          "ar": "صحيح البخاري 1379",
+          "url": "https://sunnah.com/bukhari:1379",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1374",
+          "ar": "صحيح البخاري 1374",
+          "url": "https://sunnah.com/bukhari:1374",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:1379 bukhari:1374"
+    },
+    {
+      "id": "008-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "On the Day of Judgment deeds down to an atom's weight are shown, nobody is wronged, and what was hidden within is also taken into account.",
+      "quote": "So whoever does an atom's weight of good will see it, And whoever does an atom's weight of evil will see it.",
+      "quote_ar": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ",
+      "cite": [
+        {
+          "en": "Quran 99:6-8",
+          "ar": "الزلزلة: 6-8",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 21:47",
+          "ar": "الأنبياء: 47",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 2:284",
+          "ar": "البقرة: 284",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 1",
+          "ar": "صحيح البخاري 1",
+          "url": "https://sunnah.com/bukhari:1",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 1 is the hadith that deeds are judged by intentions. 2:284 continues: God forgives whom He wills and punishes whom He wills; being brought to account for what is within does not mean being punished for every passing thought.",
+      "checked": "lookup.py, quran 99:6-8 21:47 2:284, bukhari:1"
+    },
+    {
+      "id": "008-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Paradise is beyond what people can picture: its joys have been seen by no eye, heard by no ear and imagined by no human being.",
+      "quote": "things which have never been seen by an eye, or heard by an ear, or imagined by a human being",
+      "quote_ar": "مَا لاَ عَيْنَ رَأَتْ، وَلاَ أُذُنَ سَمِعَتْ، وَلاَ خَطَرَ عَلَى قَلْبِ بَشَرٍ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3244",
+          "ar": "صحيح البخاري 3244",
+          "url": "https://sunnah.com/bukhari:3244",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 32:17",
+          "ar": "السجدة: 17",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, bukhari:3244, quran 32:17"
+    },
+    {
+      "id": "008-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Hell is the punishment of those who reject the truth, who abide in it forever; a sound hadith says that someone who professed God's oneness and had even an atom's weight of good in his heart will be brought out of it.",
+      "quote": "will be taken out of Hell",
+      "cite": [
+        {
+          "en": "Quran 98:6",
+          "ar": "البينة: 6",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 44",
+          "ar": "صحيح البخاري 44",
+          "url": "https://sunnah.com/bukhari:44",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "So not every entry into the Fire is permanent: sinful believers may be punished and then leave. 98:6 names disbelievers among the People of the Scripture and the polytheists, and reads that they are 'abiding eternally therein'.",
+      "checked": "lookup.py, quran 98:6, bukhari:44"
+    },
+    {
+      "id": "008-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God tells sinners not to despair, for He forgives all sins to those who turn back; associating partners with Him is not forgiven for one who dies unrepentant, while lesser sins He forgives for whom He wills.",
+      "quote": "do not despair of the mercy of Allāh. Indeed, Allāh forgives all sins.",
+      "quote_ar": "لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا",
+      "cite": [
+        {
+          "en": "Quran 39:53-54",
+          "ar": "الزمر: 53-54",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 4:48",
+          "ar": "النساء: 48",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir*, on Quran 39:53",
+          "ar": "تفسير ابن كثير، عند الزمر: 53",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir: 39:53 is a call to repentance addressed to all sinners, unbelievers included, and cannot be read as applying without repentance, because association is not forgiven to one who does not repent of it. The original answer's wording is that God's mercy is vast and He forgives all sins for those who sincerely repent.",
+      "checked": "lookup.py, quran 39:53 39:54 4:48; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/39:53"
+    },
+    {
+      "id": "008-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Against the doubt that scattered bones cannot live again, the Qur'an answers that the One who made them the first time can give them life.",
+      "quote": "He will give them life who produced them the first time",
+      "quote_ar": "يُحْيِيهَا الَّذِي أَنشَأَهَا أَوَّلَ مَرَّةٍ",
+      "cite": [
+        {
+          "en": "Quran 36:78-79",
+          "ar": "يس: 78-79",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, quran 36:78-79"
+    },
+    {
+      "id": "008-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an argues from justice: it would be a bad judgment to suppose that wrongdoers and the righteous end up equal, in life and in death.",
+      "quote": "so that every soul may be recompensed for what it has earned, and they will not be wronged.",
+      "quote_ar": "وَلِتُجْزَىٰ كُلُّ نَفْسٍ بِمَا كَسَبَتْ وَهُمْ لَا يُظْلَمُونَ",
+      "cite": [
+        {
+          "en": "Quran 45:21-22",
+          "ar": "الجاثية: 21-22",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 38:28",
+          "ar": "ص: 28",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, quran 45:21-22 38:28"
+    },
+    {
+      "id": "008-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Many wrongdoers die unpunished and many of the wronged die unrepaid. If God is just and able, there must be a further life in which accounts are settled.",
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 77–78",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 77–78 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 240, 244",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 240, 244 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "It argues for an afterlife only for someone who grants a just and able God, and it shows nothing about what that life is like. A critic may also reply that the world need not be just at all.",
+      "checked": "brief 008, leads from Mostafa Mahmoud and Surur"
+    }
+  ],
+  "objections": [
+    {
+      "id": "008-o1",
+      "objection": "No one has come back to report. A body that has decayed cannot live again, so the whole account is hope or fear dressed up as fact.",
+      "answer": "It is true that this cannot be checked by observation. The case is made in two steps: that resurrection is possible for whoever created life the first time, and that justice, left unfinished here, calls for it. Both presuppose God, and the details are accepted on the strength of the revelation that reports them.",
+      "evidence": [
+        "008-e10",
+        "008-e11",
+        "008-e12"
+      ]
+    },
+    {
+      "id": "008-o2",
+      "objection": "Rivers, fruit and fire are crude earthly images, the product of desert imagination.",
+      "answer": "The texts themselves say the reality surpasses what anyone has seen, heard or imagined. Familiar words point to things whose true nature is not known now; Muslims affirm them as real without claiming they are like their earthly namesakes.",
+      "evidence": [
+        "008-e7"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 40–42",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 40–42 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ]
+    },
+    {
+      "id": "008-o3",
+      "objection": "Unending punishment for the sins of one short life, or for not believing, cannot be just.",
+      "answer": "The Qur'an does speak of unbelievers abiding in the Fire forever, and many find this the hardest part; it should not be softened. Two texts limit whom the warning concerns: no people is punished before a messenger has been sent, and believers who sinned are not kept in the Fire forever. The same Qur'an also claims that the recompense is just and proportionate: God wrongs no one by so much as an atom's weight, and an evil deed is repaid only with its like. How unending punishment meets that standard is the difficulty that remains.",
+      "evidence": [
+        "008-e8",
+        "008-e6"
+      ],
+      "cite": [
+        {
+          "en": "Quran 4:40",
+          "ar": "النساء: 40",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 17:15",
+          "ar": "الإسراء: 15",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 6:160",
+          "ar": "الأنعام: 160",
+          "url": "",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "008-o4",
+      "objection": "If God forgives all sins, why is anyone punished, and why does another verse say there is a sin He does not forgive?",
+      "answer": "The verse of forgiving all sins is an invitation to repent, and the next verse says to return to God before the punishment comes. The sin not forgiven is association with God when a person dies without repenting of it.",
+      "evidence": [
+        "008-e9"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "008-q1",
+      "text": "Forgiveness of all sins is for those who sincerely repent. Whoever dies associating partners with God is not forgiven for it (4:48), and repentance has to come before it is too late.",
+      "must_keep": true
+    },
+    {
+      "id": "008-q2",
+      "text": "The afterlife belongs to the unseen. Reason can argue that it is possible and fitting, but not observe it or describe it; the account of the grave, the Judgment, Paradise and Hell rests on revelation.",
+      "must_keep": true
+    },
+    {
+      "id": "008-q3",
+      "text": "Where any particular person ends up is God's judgment alone, and those whom the message never reached are a separate case.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 23,
+      "why": "those who never heard of Islam"
+    },
+    {
+      "article": 65,
+      "why": "how the afterlife bears on suffering"
+    },
+    {
+      "article": 171,
+      "why": "whether the pleasures of Paradise are too physical"
+    },
+    {
+      "article": 169,
+      "why": "the questioning on Judgment Day"
+    },
+    {
+      "article": 150,
+      "why": "Is there any reason to believe we have a soul?"
+    },
+    {
+      "article": 157,
+      "why": "Does Islam promise martyrs 72 virgins?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 40–42",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 40–42 (الترجمة الإنجليزية)",
+      "url": "",
+      "source": "mahmoud-dialogue"
+    },
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 77–78",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 77–78 (الترجمة الإنجليزية)",
+      "url": "",
+      "source": "mahmoud-dialogue"
+    },
+    {
+      "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 240, 244",
+      "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 240, 244 من ملف PDF",
+      "url": "",
+      "source": "surur-atheism"
+    }
+  ]
+}

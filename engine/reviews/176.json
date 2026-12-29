@@ -1,0 +1,8 @@
+{
+  "id": 176,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation response, second paragraph", "problem": "The objection names the missing corporation, but the reply speaks only of partnership and endowment rules. It also says these 'have since changed' and leaves out Kuran's point, recorded in the note on 176-e5, that the past still weighs on the region.", "fix": "Write that partnership and endowment rules and the lack of the corporation were largely juristic matters that have since changed, though Kuran says the past still weighs on the region's private sectors and civil societies.", "small": true}
+  ]
+}

@@ -2267,5 +2267,80 @@
       "en": "The Bible & Muhammad",
       "ar": "البشارات"
     }
+  },
+  "spencer-truth": {
+    "kind": "critic",
+    "year": "2006",
+    "author": {
+      "en": "Robert Spencer",
+      "ar": "روبرت سبنسر"
+    },
+    "title": {
+      "en": "The Truth about Muhammad: Founder of the World's Most Intolerant Religion",
+      "ar": "الحقيقة حول محمد"
+    },
+    "short": {
+      "en": "The Truth about Muhammad",
+      "ar": "الحقيقة حول محمد"
+    },
+    "note": {
+      "en": "A hostile biography. The answers here state its allegations with page numbers and respond to them.",
+      "ar": "سيرة نقدية معادية. تعرض الأجوبة هنا دعاواها بأرقام صفحاتها وتجيب عنها."
+    }
+  },
+  "cspii": {
+    "kind": "critic",
+    "year": "2026",
+    "author": {
+      "en": "Center for the Study of Political Islam International",
+      "ar": "المركز الدولي لدراسة الإسلام السياسي"
+    },
+    "title": {
+      "en": "cspii.org",
+      "ar": "موقع cspii.org"
+    },
+    "note": {
+      "en": "A campaigning website founded on Bill Warner's work. The answers here link to its claims and respond to them.",
+      "ar": "موقع حملات قائم على كتابات بيل وارنر. تحيل الأجوبة هنا إلى دعاواه وتجيب عنها."
+    }
+  },
+  "mahmoud-dialogue": {
+    "kind": "modern",
+    "year": {
+      "en": "English edition 1994",
+      "ar": "الترجمة الإنجليزية 1994م"
+    },
+    "author": {
+      "en": "Mostafa Mahmoud",
+      "ar": "مصطفى محمود"
+    },
+    "title": {
+      "en": "Dialogue with an Atheist",
+      "ar": "حوار مع صديقي الملحد"
+    },
+    "note": {
+      "en": "An Egyptian physician who had himself doubted answers an unbelieving friend, question by question.",
+      "ar": "طبيب مصري مرّ بالشك يجيب صديقًا ملحدًا سؤالًا سؤالًا."
+    }
+  },
+  "surur-atheism": {
+    "kind": "modern",
+    "year": "2014",
+    "author": {
+      "en": "Haitham Talaat Ali Surur",
+      "ar": "هيثم طلعت علي سرور"
+    },
+    "title": {
+      "en": "Encyclopedia of Responses to Arab Atheists (Mawsu'at al-Radd 'ala al-Mulhidin al-'Arab)",
+      "ar": "موسوعة الرد على الملحدين العرب"
+    },
+    "short": {
+      "en": "Responses to Arab Atheists",
+      "ar": "الرد على الملحدين العرب"
+    },
+    "note": {
+      "en": "Three volumes on materialism, evolution, morality and the arguments of modern atheism.",
+      "ar": "ثلاثة مجلدات في المادية والتطور والأخلاق وحجج الإلحاد المعاصر."
+    }
   }
 }

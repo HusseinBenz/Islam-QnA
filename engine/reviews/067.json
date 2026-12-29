@@ -1,0 +1,9 @@
+{
+  "id": 67,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "core, warrant, second paragraph", "problem": "'The stronger charge needs no force' is hard to read on first pass; 'needs no force' can be taken to mean something other than 'does not depend on compulsion'.", "fix": "Write: 'The stronger charge does not depend on compulsion.'", "small": true},
+    {"part": "more, claims for 067-o1, 067-o3, 067-o4, 067-o6", "problem": "The page puts each claim in quotation marks, so narration such as 'Haitham Surur's book of replies to atheists takes up this argument:' appears inside a quotation, and the same work is then named again in the 'discussed in' note after it. The attribution is accurate but reads awkwardly. The 'discussed in' note already keeps the claim from being read as the author's own.", "fix": "Optionally let each claim be the objection alone, for example 'Every decision is fixed by the earlier state of matter, as in Laplace's picture, so nobody chooses freely and judgement makes no sense.', leaving the attribution to the 'discussed in' note.", "small": true}
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "id": 65,
+  "question": "How can there be suffering if God is good?",
+  "question_ar": "كيف توجد المعاناة إذا كان الله رحيمًا؟",
+  "opposing_view": {
+    "claim": "A God who is good and able to do all things would not let children die, earthquakes bury the innocent and the cruel prosper; the scale and blindness of suffering count heavily against such a God.",
+    "fair_concern": "Suffering is really bad, and no one who cares about its victims should explain it away or ask them to call it good.",
+    "cite": [
+      {"en": "Stanford Encyclopedia of Philosophy, \"The Problem of Evil\"", "ar": "موسوعة ستانفورد للفلسفة، «مشكلة الشر»", "url": "https://plato.stanford.edu/entries/evil/"}
+    ],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "065-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an attributes much of the corruption in the world to what people's own hands have done, so that they taste part of its consequence and may return.",
+      "quote": "Corruption has appeared on land and sea because of what people's hands have earned",
+      "quote_ar": "ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ",
+      "cite": [{"en": "Quran 30:41", "ar": "الروم: 41"}],
+      "note": "The verse speaks of people collectively. It does not say that each victim earned what befell him: 8:25 warns of a trial that does not strike only the wrongdoers.",
+      "checked": "lookup.py, quran 30:41, 8:25"
+    },
+    {
+      "id": "065-e2",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Real moral choice includes the possibility of choosing to harm: responsibility, and courage, generosity and justice as we know them, need a world where what people do can make a real difference for good or ill.",
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 23–24", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 23–24 (الترجمة الإنجليزية)", "source": "mahmoud-dialogue"}
+      ],
+      "note": "Explains moral evil, not illness or earthquakes. Do not say it proves God could never intervene: a critic replies that valuing freedom does not forbid stopping a murder. The original's 'not the One who gave freedom' is about moral responsibility; Sunni belief also holds that God creates and decrees all things (answer 67).",
+      "checked": "brief for 065, lead with page citation"
+    },
+    {
+      "id": "065-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet commanded believers to resist wrong according to their ability, and taught that for every disease God sent down there is a treatment.",
+      "quote": "Whoever among you sees a wrong, let him change it with his hand; if he cannot, then with his tongue; if he cannot, then with his heart",
+      "quote_ar": "من رأى منكم منكرًا فليغيره بيده، فإن لم يستطع فبلسانه، فإن لم يستطع فبقلبه",
+      "cite": [
+        {"en": "Sahih Muslim 49", "ar": "صحيح مسلم 49", "url": "https://sunnah.com/muslim:49", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 5678", "ar": "صحيح البخاري 5678", "url": "https://sunnah.com/bukhari:5678", "source": "bukhari-sahih"}
+      ],
+      "checked": "lookup.py, muslim:49, bukhari:5678"
+    },
+    {
+      "id": "065-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet ruled out both causing harm and repaying harm with harm.",
+      "quote": "There should be neither harm nor reciprocating harm",
+      "quote_ar": "لا ضرر ولا ضرار",
+      "cite": [{"en": "Sunan Ibn Majah 2341", "ar": "سنن ابن ماجه 2341", "url": "https://sunnah.com/ibnmajah:2341", "source": "ibn-majah-sunan"}],
+      "note": "The chain printed at this number is faulted (one grader calls it weak); al-Albani and others accept the report as sound through supporting routes, and it is a standing legal maxim.",
+      "checked": "lookup.py, ibnmajah:2341"
+    },
+    {
+      "id": "065-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says that both hardship and ease are tests, so neither is by itself a sign of God's favour or rejection.",
+      "quote": "Every soul will taste death. And We test you with evil and with good as a trial, and to Us you will be returned.",
+      "quote_ar": "كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ۗ وَنَبْلُوكُم بِالشَّرِّ وَالْخَيْرِ فِتْنَةً ۖ وَإِلَيْنَا تُرْجَعُونَ",
+      "cite": [{"en": "Quran 21:35", "ar": "الأنبياء: 35"}]
+    },
+    {
+      "id": "065-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Life and death were created as a test of who acts best, and believers are told plainly that they too will face fear, hunger and loss.",
+      "quote": "He who created death and life to test you, which of you is best in deed.",
+      "quote_ar": "الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا",
+      "cite": [
+        {"en": "Quran 67:2", "ar": "الملك: 2"},
+        {"en": "Quran 2:155–157", "ar": "البقرة: 155–157"},
+        {"en": "Quran 2:214", "ar": "البقرة: 214"}
+      ],
+      "note": "2:214 asks whether believers expect to enter Paradise without being tried as those before them were; 2:155–157 gives good news to the patient.",
+      "checked": "lookup.py, quran 67:2, 2:155-157, 2:214"
+    },
+    {
+      "id": "065-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Even small pains and worries that befall a believer expiate some of his sins.",
+      "quote": "No fatigue, illness, worry, grief, harm or distress befalls a Muslim, not even a thorn that pricks him, but God expiates some of his sins by it",
+      "quote_ar": "ما يصيب المسلم من نصب ولا وصب ولا هم ولا حزن ولا أذى ولا غم، حتى الشوكة يشاكها، إلا كفّر الله بها من خطاياه",
+      "cite": [
+        {"en": "Sahih al-Bukhari 5641", "ar": "صحيح البخاري 5641", "url": "https://sunnah.com/bukhari:5641", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 2573", "ar": "صحيح مسلم 2573", "url": "https://sunnah.com/muslim:2573", "source": "muslim-sahih"}
+      ],
+      "note": "The promise is addressed to believers. Muslim 2999 adds that gratitude in ease and patience in harm are both good for the believer.",
+      "checked": "lookup.py, bukhari:5641, muslim:2573, muslim:2999"
+    },
+    {
+      "id": "065-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The prophets are tested most severely, so heavy affliction is not evidence that God has abandoned or is punishing someone.",
+      "quote": "The prophets, then those most like them, then those most like them",
+      "quote_ar": "الأنبياء، ثم الأمثل فالأمثل",
+      "cite": [{"en": "Jami' al-Tirmidhi 2398", "ar": "جامع الترمذي 2398", "url": "https://sunnah.com/tirmidhi:2398", "source": "tirmidhi-jami"}],
+      "note": "Graded hasan sahih. The same report says a person is tried according to the firmness of his religion and that trial may leave him without sin. Do not reverse this into saying that whoever suffers little has weak faith.",
+      "checked": "lookup.py, tirmidhi:2398"
+    },
+    {
+      "id": "065-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Every deed, however small, will be seen, and no one will be wronged in the final judgement.",
+      "quote": "Whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it.",
+      "quote_ar": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ",
+      "cite": [{"en": "Quran 99:7–8", "ar": "الزلزلة: 7–8"}, {"en": "Quran 21:47", "ar": "الأنبياء: 47"}],
+      "checked": "lookup.py, quran 99:7-8, 21:47"
+    },
+    {
+      "id": "065-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet said that the most wretched in this world among the people of Paradise, dipped once into it, will say he never knew hardship.",
+      "quote": "Did you ever see any hardship? … No, my Lord. I never experienced hardship",
+      "quote_ar": "هل رأيت بؤسًا قط؟ … لا والله يا رب، ما مر بي بؤس قط",
+      "cite": [{"en": "Sahih Muslim 2807", "ar": "صحيح مسلم 2807", "url": "https://sunnah.com/muslim:2807", "source": "muslim-sahih"}],
+      "note": "The hadith says 'from among the people of Paradise', which the original leaves out. It is not a promise about every sufferer. The same report describes the most comfortable among the people of the Fire forgetting all comfort.",
+      "checked": "lookup.py, muslim:2807"
+    },
+    {
+      "id": "065-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the story of Moses and al-Khidr, an act that looked like pure harm, damaging poor people's boat, protected it from a king who was seizing sound boats; even a prophet could not see this until told.",
+      "quote": "As for the ship, it belonged to poor people working at sea. So I intended to cause defect in it as there was after them a king who seized every [good] ship by force.",
+      "quote_ar": "أَمَّا السَّفِينَةُ فَكَانَتْ لِمَسَاكِينَ يَعْمَلُونَ فِي الْبَحْرِ فَأَرَدتُّ أَنْ أَعِيبَهَا وَكَانَ وَرَاءَهُم مَّلِكٌ يَأْخُذُ كُلَّ سَفِينَةٍ غَصْبًا",
+      "cite": [
+        {"en": "Quran 18:65–82", "ar": "الكهف: 65–82"},
+        {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 18:80", "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير الكهف: 80", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/18:80", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "Later in the same story al-Khidr kills a boy (18:74) and gives his reason (18:80–81): 'And as for the boy, his parents were believers, and we feared that he would overburden them by transgression and disbelief. So we intended that their Lord should substitute for them one better than him in purity and nearer to mercy.' A page about the death of a child should not tell the boat and leave this out. On the boy, Ibn Kathir cites Qatada: let a person accept God's decree, for His decree for the believer in what he dislikes is better for him than in what he loves; and he cites 2:216. Al-Khidr says he did not act on his own judgement (18:82), so the story gives no one licence to harm for a supposed hidden good.",
+      "checked": "lookup.py, quran 18:74, 18:79-82, 18:80-81; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/18:80"
+    },
+    {
+      "id": "065-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim argued that evil is found in some of what God creates, not in God's act of creating it, and distinguished what would be evil in every respect from what is evil in one respect and not in another.",
+      "quote_ar": "فالشر في بعض مخلوقاته لا في خلقه وفعله",
+      "cite": [
+        {"en": "Ibn al-Qayyim, *Shifa' al-'Alil*, chapter 21, on clearing the divine decree of evil", "ar": "ابن القيم، *شفاء العليل*، الباب الحادي والعشرون", "url": "https://ar.wikisource.org/wiki/%D8%B4%D9%81%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%84/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A_%D9%88%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%88%D9%86", "source": "ibn-qayyim-shifa"},
+        {"en": "Sahih Muslim 771", "ar": "صحيح مسلم 771", "url": "https://sunnah.com/muslim:771", "source": "muslim-sahih"}
+      ],
+      "note": "The Prophet's night prayer includes 'والشر ليس إليك' (evil is not to You). Ibn al-Qayyim's chapter itself raises the question of what good there is in the pain of those not accountable, such as children. He affirms wisdom in God's acts against the Jahmiyya and Jabriyya, who denied it; theologians disagree on this. Do not say no suffering is really bad. The original's word 'permitted' is softer than the classical view that God creates and wills all that happens, for a wisdom.",
+      "checked": "lookup.py, muslim:771; https://ar.wikisource.org/wiki/%D8%B4%D9%81%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%84/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A_%D9%88%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%88%D9%86"
+    },
+    {
+      "id": "065-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet wept as his infant son Ibrahim died, called it mercy, and said the heart grieves while one says only what pleases God.",
+      "cite": [{"en": "Sahih al-Bukhari 1303", "ar": "صحيح البخاري 1303", "url": "https://sunnah.com/bukhari:1303", "source": "bukhari-sahih"}],
+      "note": "Grief is not a failure of faith.",
+      "checked": "lookup.py, bukhari:1303"
+    },
+    {
+      "id": "065-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The sources speak of recompense for those whose suffering no choice of their own explains: victims of plague, drowning and collapsing buildings are counted as martyrs, the Prophet's dead infant has a nurse in Paradise, and even animals will have wrongs between them made good.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 2829", "ar": "صحيح البخاري 2829", "url": "https://sunnah.com/bukhari:2829", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 5734", "ar": "صحيح البخاري 5734", "url": "https://sunnah.com/bukhari:5734", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 1382", "ar": "صحيح البخاري 1382", "url": "https://sunnah.com/bukhari:1382", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 2582", "ar": "صحيح مسلم 2582", "url": "https://sunnah.com/muslim:2582", "source": "muslim-sahih"}
+      ],
+      "note": "These are promises within the faith, mostly spoken of believers. 5734 says plague was a punishment God sent on whom He willed and that He made it a mercy for believers, who if they stay patient where it breaks out receive a martyr's reward; quote it whole or not at all. 2582 is about rights between creatures, not payment for every animal pain.",
+      "checked": "lookup.py, bukhari:2829, bukhari:5734, bukhari:1382, muslim:2582"
+    }
+  ],
+  "objections": [
+    {
+      "id": "065-o1",
+      "objection": "Punishing unbelief with suffering might make sense, but why are believers afflicted too, and why could an all-powerful God not give them strong character without the ordeal?",
+      "answer": "Affliction is not mainly presented as punishment: the prophets are tested most, believers are told in advance that they will be tried, and their pain expiates sins and is rewarded. God could have made people otherwise. But patience under loss, courage before danger and trust when nothing is clear are responses to something; a virtue handed over ready-made would not be the same as one chosen. This does not show that every degree of pain is needed for it.",
+      "evidence": ["065-e6", "065-e7", "065-e8"],
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 131–132", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 131–132 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ],
+      "allegations": ["065-a1"]
+    },
+    {
+      "id": "065-o2",
+      "objection": "Earthquakes, floods, famine and disease strike the good and the bad, adults and infants, without distinction. A just and merciful God would not do that.",
+      "answer": "It is true that they strike without distinction, and the Islamic sources say so: nobody may read a victim's guilt from his misfortune. Justice in this view is not completed at the moment of the disaster but in the final account, where no one is wronged and patient believers are promised recompense; meanwhile survivors are tested in how they help. Why this place and these people is not something the texts claim to tell us.",
+      "evidence": ["065-e5", "065-e14", "065-e9", "065-e3"],
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 130–131", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 130–131 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ],
+      "allegations": ["065-a2"]
+    },
+    {
+      "id": "065-o3",
+      "objection": "Free will does not excuse God: a good person who could stop a massacre would stop it, and free will explains nothing about an earthquake.",
+      "answer": "The second point is right, and free choice is offered only for harm people do. On the first, a world in which every serious harm were blocked would leave little that anyone's choice decided, but this does not explain why a particular atrocity was not prevented. That rests on the wider answers: justice after death and wisdom not fully seen.",
+      "evidence": ["065-e1", "065-e2", "065-e9", "065-e12"]
+    },
+    {
+      "id": "065-o4",
+      "objection": "The test explains nothing for infants and animals, who cannot grow through it, or for people whom suffering simply crushes.",
+      "answer": "This is the weakest point of the test explanation taken alone, and it should be admitted. A child's suffering may test others without that being enough to explain it for the child. The sources add that a believer's dead child is cared for and that wrongs even among animals are made good, and Ibn al-Qayyim, who raises the question of children's pain, holds that God's acts have a wisdom that is not limited to testing.",
+      "evidence": ["065-e14", "065-e12"]
+    },
+    {
+      "id": "065-o5",
+      "objection": "Appealing to hidden wisdom can excuse anything, so it is no answer at all.",
+      "answer": "It would be empty if it were the only reason to believe God is good. It is a reply to the claim that no good reason could exist: our not seeing one does not show there is none, if there are independent grounds for trusting a wise God. It explains no particular event and licenses no one to cause or ignore harm.",
+      "evidence": ["065-e11", "065-e12", "065-e3"]
+    },
+    {
+      "id": "065-o6",
+      "objection": "Perhaps no one example disproves God, but the sheer amount of seemingly pointless suffering makes His goodness unlikely.",
+      "answer": "This evidential form of the argument is the one with real weight, and philosophers still dispute it. A Muslim answers that suffering has to be weighed with all the other evidence, and that the prospect of a life after death changes whether a loss is final. Someone who finds no other reason to believe in God or a hereafter will not be moved by this alone.",
+      "evidence": ["065-e9", "065-e10", "065-e11"],
+      "cite": [
+        {"en": "Stanford Encyclopedia of Philosophy, \"The Problem of Evil\"", "ar": "موسوعة ستانفورد للفلسفة، «مشكلة الشر»", "url": "https://plato.stanford.edu/entries/evil/"}
+      ]
+    },
+    {
+      "id": "065-o7",
+      "objection": "A reward later does not make suffering right now, and it encourages people to put up with it.",
+      "answer": "Recompense does not turn an injustice into a good act: the wrongdoer still answers for it. And the same sources that promise reward command the believer to change wrongs, seek treatment and not cause harm, so patience is for what cannot be removed.",
+      "evidence": ["065-e3", "065-e4", "065-e9", "065-e13"]
+    },
+    {
+      "id": "065-o8",
+      "objection": "The Qur'an says disasters are for what your hands have earned (42:30), so your scripture blames the victims.",
+      "answer": "42:30 does say this, adding that God pardons much, and reports speak of some calamities as punishment. The same scripture and Sunnah say trial can strike beyond the wrongdoers and falls hardest on the prophets. So a person may examine his own conduct, but has no ground to pronounce another's suffering a punishment.",
+      "evidence": ["065-e1", "065-e8", "065-e14"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "065-q1", "text": "These are several partial answers, not one formula; no single sentence answers the question, and none of them says why a particular tragedy happened.", "must_keep": true},
+    {"id": "065-q2", "text": "Human choice cannot explain illness, earthquakes or the death of a child.", "must_keep": true},
+    {"id": "065-q3", "text": "Nobody is asked to stop grieving or to stop fighting preventable harm; these answers are not reasons to accept it.", "must_keep": true},
+    {"id": "065-q4", "text": "The question is often asked through tears rather than in a seminar; an argument is not the same as comfort.", "must_keep": true},
+    {"id": "065-q5", "text": "No one may conclude that another person's suffering is a punishment.", "must_keep": true},
+    {"id": "065-q6", "text": "The hadith of the single dip in Paradise speaks of the most wretched among the people of Paradise, not of every person who suffers.", "must_keep": true},
+    {"id": "065-q7", "text": "The reward after death is a claim of faith, not something an observer can check.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 59, "why": "trusting God's wisdom when the reason is unseen"},
+    {"article": 15, "why": "another answer on mercy, suffering and evil"},
+    {"article": 67, "why": "God's decree and human responsibility"},
+    {"article": 12, "why": "the independent grounds for believing in God"},
+    {"article": 8, "why": "what happens after death"}
+  ],
+  "further_reading": [
+    {"en": "Ibn al-Qayyim, *Shifa' al-'Alil*, the chapters on wisdom in the creation of evil", "ar": "ابن القيم، *شفاء العليل*، فصول الحكمة في خلق الشر", "source": "ibn-qayyim-shifa"},
+    {"en": "Sami 'Amiri, *Mushkilat al-Sharr wa-Wujud Allah* (*The Problem of Evil and the Existence of God*)", "ar": "سامي عامري، *مشكلة الشر ووجود الله*"}
+  ]
+}

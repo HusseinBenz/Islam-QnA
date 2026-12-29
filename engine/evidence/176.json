@@ -1,0 +1,449 @@
+{
+  "id": 176,
+  "question": "Is Islam the reason some Muslim countries are poor or behind?",
+  "question_ar": "هل الإسلام سبب فقر بعض البلاد الإسلامية وتأخرها؟",
+  "opposing_view": {
+    "claim": "The poverty and scientific weakness of many Muslim countries show what Islam does to a society: it breeds resignation, gives religious authorities power over thought and ties economic life to medieval law, so Islam has failed or is itself the cause.",
+    "fair_concern": "People want their children to grow up in societies that are prosperous, educated and free, and no belief should be shielded from the question of what it does to the people who live under it.",
+    "cite": [
+      {
+        "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 138–139",
+        "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 138–139 من ملف PDF",
+        "url": "",
+        "source": "surur-atheism"
+      }
+    ],
+    "allegations": [
+      "176-a2"
+    ]
+  },
+  "items": [
+    {
+      "id": "176-e1",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The gap is real: around 2010 the 49 Muslim-majority countries averaged less than the world in income per head (9,000 dollars against 14,000, leaving Qatar out), literacy (73% against 84%), years of schooling (5.8 against 7.5) and life expectancy (66 against 69).",
+      "cite": [
+        {
+          "en": "Ahmet T. Kuru, *Islam, Authoritarianism, and Underdevelopment* (Cambridge University Press), Introduction, Table I.1",
+          "ar": "أحمد ت. كورو، *Islam, Authoritarianism, and Underdevelopment* (مطبعة جامعة كامبريدج)، المقدمة، الجدول I.1",
+          "url": "https://assets.cambridge.org/97811084/19093/excerpt/9781108419093_excerpt.pdf"
+        }
+      ],
+      "note": "Averages hide wide differences between countries, and the figures are from about 2010. Do not present them as current.",
+      "checked": "https://assets.cambridge.org/97811084/19093/excerpt/9781108419093_excerpt.pdf"
+    },
+    {
+      "id": "176-e2",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "From the eighth to the twelfth century the Muslim world produced thinkers such as al-Farabi, al-Biruni and Ibn Sina and played a pivotal role in long-distance trade, while Western Europe was marginal.",
+      "quote": "This historical experience shows that Islam was perfectly compatible with scholarly flourishing and socioeconomic progress.",
+      "cite": [
+        {
+          "en": "Ahmet T. Kuru, *Islam, Authoritarianism, and Underdevelopment*, Introduction",
+          "ar": "أحمد ت. كورو، *Islam, Authoritarianism, and Underdevelopment*، المقدمة",
+          "url": "https://assets.cambridge.org/97811084/19093/excerpt/9781108419093_excerpt.pdf"
+        }
+      ],
+      "note": "Past success shows compatibility. It does not show that religion produced the success: Kuru also counts Christians, Jews and agnostics among the philosophers of the period.",
+      "checked": "https://assets.cambridge.org/97811084/19093/excerpt/9781108419093_excerpt.pdf"
+    },
+    {
+      "id": "176-e3",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Kuru argues that the long decline cannot simply be blamed on Islam or on Western colonialism: it grew from an alliance of religious scholars and states, formed from the eleventh century, that marginalised independent thinkers and merchants.",
+      "quote": "contemporary Muslim countries’ political and socioeconomic problems have long-term historical origins and cannot simply be explained as the result of either Islam or Western colonialism",
+      "cite": [
+        {
+          "en": "Ahmet T. Kuru, *Islam, Authoritarianism, and Underdevelopment*, Introduction",
+          "ar": "أحمد ت. كورو، *Islam, Authoritarianism, and Underdevelopment*، المقدمة",
+          "url": "https://assets.cambridge.org/97811084/19093/excerpt/9781108419093_excerpt.pdf"
+        }
+      ],
+      "note": "Kuru holds that this alliance is not an essential part of the Quran and hadith. He is also sharply critical of the way Islamic jurisprudence, from al-Shafi'i and al-Ghazali onward, limited the role of reason, so he does not clear the religious scholarly tradition of responsibility. His is one scholarly account among several.",
+      "checked": "https://assets.cambridge.org/97811084/19093/excerpt/9781108419093_excerpt.pdf"
+    },
+    {
+      "id": "176-e4",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Eric Chaney, measuring the books produced in the Islamic world, finds that the share on science fell from the eleventh to twelfth century onward, before colonialism and the Mongol invasions, and that the evidence fits a rise in the political power of religious leaders.",
+      "quote": "The results challenge the claim that Islam as a religion is uniquely or inherently anti-science or anti-technology",
+      "cite": [
+        {
+          "en": "Eric Chaney, “Religion and the Rise and Fall of Islamic Science” (Harvard working paper, 2016)",
+          "ar": "إريك تشيني، “Religion and the Rise and Fall of Islamic Science” (ورقة بحثية، جامعة هارفارد، 2016)",
+          "url": "https://economics.sas.upenn.edu/index.php/system/files/2018-09/science_2016.pdf"
+        }
+      ],
+      "note": "The same paper concludes that religion matters: empowered religious leaders were at least a proximate cause of the decline. The measure (books held by Harvard) has limits the author states, and others, such as George Saliba, date the decline much later. Quote both sides of the finding together.",
+      "checked": "https://economics.sas.upenn.edu/index.php/system/files/2018-09/science_2016.pdf"
+    },
+    {
+      "id": "176-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Timur Kuran, a leading economic historian of the region, finds that it was not hostility to commerce that held the Middle East back but institutions of its traditional Islamic legal system: small, short-lived partnerships, inheritance rules that broke up capital, the rigid waqf and the lack of the corporation.",
+      "quote": "What made the region fall behind the West is not conservatism or hostility to commerce. Rather, its traditional institutions failed to generate incentives for organizational innovation in the private economy.",
+      "cite": [
+        {
+          "en": "Timur Kuran, “Legal Roots of Economic Underdevelopment in the Middle East”, *The European Financial Review*, 2011",
+          "ar": "تيمور كوران، “Legal Roots of Economic Underdevelopment in the Middle East”، *The European Financial Review*، 2011",
+          "url": "https://sites.duke.edu/timurkuran/files/2016/10/tefr-feb-mar-2011-legal-roots-of-economic-underdevelopment-in-the-middle-east-1.original.pdf"
+        }
+      ],
+      "note": "This is the strongest case against Islam's record. Kuran says the problems are unintended consequences of Islam's traditional legal system, and names the Quranic inheritance shares among them. He also says that the institutions needed for a modern economy have since been adopted, while the past still weighs on the region's private sectors and civil societies.",
+      "checked": "https://sites.duke.edu/timurkuran/files/2016/10/tefr-feb-mar-2011-legal-roots-of-economic-underdevelopment-in-the-middle-east-1.original.pdf"
+    },
+    {
+      "id": "176-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Across countries and regions, Marcus Noland found no robust link between any major world religion and economic performance, and nothing to support the view that Islam hinders growth: where the Muslim share of population was statistically significant, its effect was positive.",
+      "quote": "no robust relationship between adherence to major world religions and national economic performance is uncovered",
+      "cite": [
+        {
+          "en": "Marcus Noland, “Religion, Culture, and Economic Performance” (Institute for International Economics, Working Paper 03-8, 2003)",
+          "ar": "ماركوس نولاند، “Religion, Culture, and Economic Performance” (معهد الاقتصاد الدولي، ورقة العمل 03-8، 2003)",
+          "url": "https://econpapers.repec.org/RePEc:iie:wpaper:wp03-8"
+        }
+      ],
+      "note": "A statistical study of growth over particular periods, read here from its abstract. It tests correlation and does not settle what causes what. Do not turn 'positive where significant' into 'Islam makes countries rich'.",
+      "checked": "https://econpapers.repec.org/RePEc:iie:wpaper:wp03-8"
+    },
+    {
+      "id": "176-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Ibn al-Nafis (13th century), a recognised expert in Shafi'i law who also lectured in it, gave the earliest known description of the blood's circulation through the lungs.",
+      "cite": [
+        {
+          "en": "S. S. Amr and A. Tbakhi, “Ibn al-Nafis: Discoverer of the Pulmonary Circulation”, *Annals of Saudi Medicine*, 2007",
+          "ar": "س. س. عمرو و أ. طباخي، “Ibn al-Nafis: Discoverer of the Pulmonary Circulation”، *Annals of Saudi Medicine*، 2007",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6077055"
+        }
+      ],
+      "note": "One clear case of a religious scholar doing original science. It does not by itself show that religion causes discovery.",
+      "checked": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6077055"
+    },
+    {
+      "id": "176-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an places responsibility for a people's condition partly on what the people themselves do and become.",
+      "quote": "Indeed, Allāh will not change the condition of a people until they change what is in themselves.",
+      "quote_ar": "إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ",
+      "cite": [
+        {
+          "en": "Quran 13:11",
+          "ar": "الرعد: 11"
+        },
+        {
+          "en": "Quran 8:53",
+          "ar": "الأنفال: 53"
+        }
+      ],
+      "note": "In 8:53 the point is that God does not withdraw a favour until people change. The verses concern moral conduct and God's dealing with peoples; they are not an economic theory.",
+      "checked": "lookup.py, quran 13:11 and 8:53"
+    },
+    {
+      "id": "176-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Worldly defeat or success is not a verdict on the truth of a faith: after the Muslims' setback at Uhud, with the Prophet among them, they are told the cause lay in themselves and that fortunes alternate between peoples.",
+      "quote": "And these days [of varying conditions] We alternate among the people",
+      "quote_ar": "وَتِلْكَ الْأَيَّامُ نُدَاوِلُهَا بَيْنَ النَّاسِ",
+      "cite": [
+        {
+          "en": "Quran 3:140",
+          "ar": "آل عمران: 140"
+        },
+        {
+          "en": "Quran 3:165",
+          "ar": "آل عمران: 165"
+        }
+      ],
+      "note": "3:165 answers 'From where is this?' with 'It is from yourselves [i.e., due to your sin].' The setting is a battle, not an economy.",
+      "checked": "lookup.py, quran 3:140 and 3:165"
+    },
+    {
+      "id": "176-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an rejects reading wealth as God's honour and hardship as His humiliation, and turns the question to how people treat the orphan and the poor.",
+      "quote": "And as for man, when his Lord tries him and [thus] is generous to him and favors him, he says, \"My Lord has honored me.\"",
+      "quote_ar": "فَأَمَّا الْإِنسَانُ إِذَا مَا ابْتَلَاهُ رَبُّهُ فَأَكْرَمَهُ وَنَعَّمَهُ فَيَقُولُ رَبِّي أَكْرَمَنِ",
+      "cite": [
+        {
+          "en": "Quran 89:15–20",
+          "ar": "الفجر: 15–20"
+        },
+        {
+          "en": "Quran 43:33–35",
+          "ar": "الزخرف: 33–35"
+        }
+      ],
+      "note": "This cuts both ways: the riches of others do not show they are right, and it gives no excuse for leaving people poor, since the passage goes on to blame neglect of the orphan and the needy.",
+      "checked": "lookup.py, quran 89:15-20 and 43:33-35"
+    },
+    {
+      "id": "176-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Work and the seeking of provision are commanded alongside worship: believers are told to walk the earth and eat of its provision, to spread out after the Friday prayer, and not to forget their share of this world.",
+      "quote": "so walk among its slopes and eat of His provision",
+      "quote_ar": "فَامْشُوا فِي مَنَاكِبِهَا وَكُلُوا مِن رِّزْقِهِ",
+      "cite": [
+        {
+          "en": "Quran 67:15",
+          "ar": "الملك: 15"
+        },
+        {
+          "en": "Quran 62:10",
+          "ar": "الجمعة: 10"
+        },
+        {
+          "en": "Quran 28:77",
+          "ar": "القصص: 77"
+        }
+      ],
+      "note": "28:77 is advice given to Qarun by his people, telling him to seek the Hereafter with his wealth while not forgetting his share of the world.",
+      "checked": "lookup.py, quran 67:15, 62:10 and 28:77"
+    },
+    {
+      "id": "176-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet praised strength, told believers to pursue what benefits them and not to give up, and told a man to tie his camel as well as trust in God.",
+      "quote": "A strong believer is better and is more lovable to Allah than a weak believer",
+      "quote_ar": "الْمُؤْمِنُ الْقَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى اللَّهِ مِنَ الْمُؤْمِنِ الضَّعِيفِ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2664",
+          "ar": "صحيح مسلم 2664",
+          "url": "https://sunnah.com/muslim:2664",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 2517",
+          "ar": "جامع الترمذي 2517",
+          "url": "https://sunnah.com/tirmidhi:2517",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Muslim's report continues: 'احرص على ما ينفعك واستعن بالله ولا تعجز' (strive for what benefits you, seek God's help, do not feel helpless). The camel report is graded hasan by al-Albani and others, but al-Tirmidhi calls it rare and records Yahya al-Qattan's view that it is unsound: do not rest the point on it alone.",
+      "checked": "lookup.py, muslim:2664 and tirmidhi:2517"
+    },
+    {
+      "id": "176-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "After advice about pollinating date palms led to a poor crop, the Prophet told the farmers that they knew their worldly affairs better, so practical know-how is learned from experience.",
+      "quote": "You have better knowledge (of a technical skill) in the affairs of the world",
+      "quote_ar": "أَنْتُمْ أَعْلَمُ بِأَمْرِ دُنْيَاكُمْ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2363",
+          "ar": "صحيح مسلم 2363",
+          "url": "https://sunnah.com/muslim:2363",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "It concerns a technical matter. It does not mean that revealed rules on trade, interest or inheritance are open to change.",
+      "checked": "lookup.py, muslim:2363"
+    },
+    {
+      "id": "176-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an ranks those who know above those who do not and teaches the Prophet to ask for more knowledge.",
+      "quote": "Are those who know equal to those who do not know?",
+      "quote_ar": "هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ",
+      "cite": [
+        {
+          "en": "Quran 39:9",
+          "ar": "الزمر: 9"
+        },
+        {
+          "en": "Quran 20:114",
+          "ar": "طه: 114"
+        }
+      ],
+      "note": "In context the knowledge is first of all knowledge of God and the Hereafter. Do not present these verses as a programme of scientific research.",
+      "checked": "lookup.py, quran 39:9 and 20:114"
+    },
+    {
+      "id": "176-e15",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A religion held both in the centuries of leadership and in the centuries of lag cannot alone explain the change; the cause must include something that changed, though that can include how the religion was interpreted, taught and tied to power.",
+      "cite": [],
+      "note": "This rules out the simple version of the charge only. It leaves open that particular religious institutions or interpretations did harm.",
+      "checked": "logic, resting on 176-e2 and 176-e4"
+    }
+  ],
+  "objections": [
+    {
+      "id": "176-o1",
+      "objection": "Secular and unbelieving societies make the discoveries while religious people only criticise them, so unbelief is what makes progress possible.",
+      "answer": "It is true that today's leading research mostly comes from outside Muslim-majority countries, and Muslims should not deny it. But that does not isolate unbelief as the cause: funding, institutions, freedom to inquire and accumulated skill differ too, and researchers of many beliefs work in the same laboratories. Believers have done original science, including a Shafi'i jurist who described the circulation through the lungs. The fair form of the point is that where any authority, religious ones included, can shut down inquiry, knowledge suffers.",
+      "evidence": [
+        "176-e2",
+        "176-e4",
+        "176-e7"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 140–141",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 140–141 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "176-a1"
+      ]
+    },
+    {
+      "id": "176-o2",
+      "objection": "It is Islamic law itself that held the economy back: the Quran's inheritance shares broke up capital, partnerships dissolved at a death, waqfs froze wealth and there was no corporation. This is not just bad practice by Muslims.",
+      "answer": "This is the most serious case and part of it may well be right. Kuran makes it with detailed evidence, and the inheritance shares are in the Quran, with bequests limited to a third by hadith. Partnership forms, waqf rules and the absence of the corporation were largely juristic and have since been changed. Specialists dispute how rigid the law was: Murat Çizakça argues that it left enough flexibility, for partnerships and waqf deeds, and looks to causes such as state power and confiscation.",
+      "evidence": [
+        "176-e5"
+      ],
+      "cite": [
+        {
+          "en": "Quran 4:11",
+          "ar": "النساء: 11"
+        },
+        {
+          "en": "Sahih al-Bukhari 2742",
+          "ar": "صحيح البخاري 2742",
+          "url": "https://sunnah.com/bukhari:2742",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Murat Çizakça, review of Kuran, *The Long Divergence*, EH.net",
+          "ar": "مراد تشيزاكجا، مراجعة كتاب كوران *The Long Divergence*، موقع EH.net",
+          "url": "https://eh.net/?p=1807"
+        }
+      ]
+    },
+    {
+      "id": "176-o3",
+      "objection": "Religious authority strangled Muslim science and independent thought; the historians who study it say so.",
+      "answer": "Some do, with evidence worth taking seriously: Chaney and Kuru both point to religious scholars gaining political power from the eleventh century. What their findings indict is that concentration of power and what was done with it. Both say this does not show Islam as such is opposed to learning, and the earlier centuries had the same Quran. When and why science declined is still debated.",
+      "evidence": [
+        "176-e3",
+        "176-e4",
+        "176-e15"
+      ]
+    },
+    {
+      "id": "176-o4",
+      "objection": "Islam teaches that everything is decreed and that this world is a prison for the believer, so why would Muslims strive to improve it?",
+      "answer": "The saying about the prison is authentic. But the same sources command work, praise the strong believer, forbid giving in to helplessness and tell a man to tie his camel while trusting God. Belief in decree can be turned into an excuse for passivity, and that should be admitted, but the texts themselves reject that use.",
+      "evidence": [
+        "176-e8",
+        "176-e11",
+        "176-e12"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 2956",
+          "ar": "صحيح مسلم 2956",
+          "url": "https://sunnah.com/muslim:2956",
+          "source": "muslim-sahih"
+        }
+      ]
+    },
+    {
+      "id": "176-o5",
+      "objection": "God promised the believers power on earth, and they are weak. Either the promise failed or the religion is not what it claims.",
+      "answer": "The promise in the Quran is addressed to those who believe and do righteous deeds, so it is conditional, not a guarantee to every population that calls itself Muslim. The Quran itself told the Prophet's own companions after a setback that the cause was in themselves, and that fortunes alternate. This does not license judging any poor person or nation as less faithful.",
+      "evidence": [
+        "176-e8",
+        "176-e9",
+        "176-e10"
+      ],
+      "cite": [
+        {
+          "en": "Quran 24:55",
+          "ar": "النور: 55"
+        }
+      ]
+    },
+    {
+      "id": "176-o6",
+      "objection": "The statistics point at Islam: a well-known cross-country study found that countries with more Muslims are governed worse.",
+      "answer": "La Porta and colleagues did report that countries with high shares of Muslims, and also of Catholics, and those that are poor, near the equator, ethnically divided or using French or socialist law, show weaker government performance. That is a correlation among overlapping factors. On economic growth, Noland found no robust link with any major religion.",
+      "evidence": [
+        "176-e6"
+      ],
+      "cite": [
+        {
+          "en": "La Porta, Lopez-de-Silanes, Shleifer and Vishny, “The Quality of Government” (NBER Working Paper 6727, 1998)",
+          "ar": "لا بورتا ولوبيز دي سيلانس وشلايفر وفيشني، “The Quality of Government” (المكتب الوطني للبحوث الاقتصادية، ورقة العمل 6727، 1998)",
+          "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:6727"
+        }
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "176-q1",
+      "text": "Many Muslim-majority countries do lag behind world averages in income, education and life expectancy, and in science. This should be said plainly, not explained away.",
+      "must_keep": true
+    },
+    {
+      "id": "176-q2",
+      "text": "Muslims' own choices and institutions share the blame, including religious scholars allied with rulers and features of traditional Islamic law that serious historians argue held back economic organisation. Colonialism alone does not explain a decline that began before it.",
+      "must_keep": true
+    },
+    {
+      "id": "176-q3",
+      "text": "Why some societies grew rich is still debated among historians and economists. The evidence here shows that 'Islam did it' is too simple; it does not prove that religion played no part.",
+      "must_keep": true
+    },
+    {
+      "id": "176-q4",
+      "text": "Neither past glory nor present weakness shows whether Islam is true. That is a separate question.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 18,
+      "why": "What did Muslims contribute to science and civilization?"
+    },
+    {
+      "article": 7,
+      "why": "Is Islam compatible with science?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Jim al-Khalili, *The House of Wisdom (Pathfinders)*",
+      "ar": "جيم الخليلي، *بيت الحكمة*",
+      "url": "",
+      "source": "alkhalili-house"
+    },
+    {
+      "en": "Timur Kuran, *The Long Divergence: How Islamic Law Held Back the Middle East* (Princeton University Press, 2011)",
+      "ar": "تيمور كوران، *The Long Divergence: How Islamic Law Held Back the Middle East* (مطبعة جامعة برينستون، 2011)",
+      "url": ""
+    },
+    {
+      "en": "Ahmet T. Kuru, *Islam, Authoritarianism, and Underdevelopment* (Cambridge University Press, 2019)",
+      "ar": "أحمد ت. كورو، *Islam, Authoritarianism, and Underdevelopment* (مطبعة جامعة كامبريدج، 2019)",
+      "url": ""
+    },
+    {
+      "en": "Shakib Arslan, *Why Muslims Lagged Behind and Others Progressed*",
+      "ar": "شكيب أرسلان، *لماذا تأخر المسلمون ولماذا تقدم غيرهم*",
+      "url": ""
+    }
+  ]
+}

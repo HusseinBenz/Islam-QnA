@@ -1,0 +1,214 @@
+{
+  "id": 33,
+  "question": "Is it okay to have doubts and ask questions?",
+  "question_ar": "هل يجوز أن تكون لي شكوك وأن أسأل؟",
+  "opposing_view": {
+    "claim": "A religious person must believe without questioning; a doubt is already a betrayal of faith, and a religion that asks for submission has no room for someone who is not sure.",
+    "fair_concern": "Faith involves trust and loyalty, and endless questioning, or questions asked only to mock or to put off a decision, can wear a person down.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "033-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an records the angels, Abraham and Moses putting questions or requests to God, and each receiving a reply.",
+      "quote": "Yes, but so that my heart may be at rest",
+      "quote_ar": "رب أرني كيف تحيي الموتى قال أولم تؤمن قال بلى ولكن ليطمئن قلبي",
+      "cite": [
+        {"en": "Quran 2:260", "ar": "البقرة: 260", "url": "", "source": ""},
+        {"en": "Quran 2:30", "ar": "البقرة: 30", "url": "", "source": ""},
+        {"en": "Quran 7:143", "ar": "الأعراف: 143", "url": "", "source": ""}
+      ],
+      "note": "Abraham said: \"My Lord, show me how You give life to the dead.\" God asked, \"Do you not believe?\" and then showed him. The angels asked: \"Will You place on earth one who will cause corruption and shed blood?\" (2:30, ﴿أتجعل فيها من يفسد فيها ويسفك الدماء﴾); the reply was 'Indeed, I know that which you do not know'. Moses asked to see God and was told 'You will not see Me'; afterwards he said 'Exalted are You! I have repented to You' (7:143). So an answer is not always a granting. Abraham's and the angels' questions came from people who already believed.",
+      "checked": "lookup.py, quran 2:30 2:260 7:143"
+    },
+    {
+      "id": "033-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Companions were distressed by thoughts too grave to speak aloud, the Prophet treated their recoil from those thoughts as a sign of faith, not as unbelief.",
+      "quote": "That is clear faith",
+      "quote_ar": "ذاك صريح الإيمان",
+      "cite": [{"en": "Sahih Muslim 132", "ar": "صحيح مسلم 132", "url": "https://sunnah.com/muslim:132", "source": "muslim-sahih"}],
+      "note": "They said: we find in our minds what each of us considers too grave to express. He asked, \"Do you really experience that?\" and they said yes. The report concerns unwanted thoughts that trouble a believer. It does not say that a reasoned conclusion of disbelief is faith. Persistent intrusive thoughts are a different matter from an intellectual question (answer 53).",
+      "checked": "lookup.py, muslim:132 muslim:133"
+    },
+    {
+      "id": "033-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an asks its hearers to think: it demands proof from opponents, forbids following what one has no knowledge of, invites readers to test it for contradiction and tells people to reflect alone or in pairs.",
+      "quote": "Bring your proof, if you are truthful",
+      "quote_ar": "قل هاتوا برهانكم إن كنتم صادقين",
+      "cite": [
+        {"en": "Quran 2:111", "ar": "البقرة: 111", "url": "", "source": ""},
+        {"en": "Quran 17:36", "ar": "الإسراء: 36", "url": "", "source": ""},
+        {"en": "Quran 4:82", "ar": "النساء: 82", "url": "", "source": ""},
+        {"en": "Quran 34:46", "ar": "سبأ: 46", "url": "", "source": ""}
+      ],
+      "note": "34:46: 'stand for Allāh, [seeking truth] in pairs and individually, and then give thought' (أَن تَقُومُوا لِلَّهِ مَثْنَىٰ وَفُرَادَىٰ ثُمَّ تَتَفَكَّرُوا). 2:111 is a challenge to a claim made by others, not a statement about a believer's doubts.",
+      "checked": "lookup.py, quran 2:111 17:36 4:82 34:46"
+    },
+    {
+      "id": "033-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Asking those who know is the remedy the sources give for not knowing.",
+      "quote": "Ask the people of knowledge if you do not know",
+      "quote_ar": "فاسألوا أهل الذكر إن كنتم لا تعلمون",
+      "cite": [
+        {"en": "Quran 16:43", "ar": "النحل: 43", "url": "", "source": ""},
+        {"en": "Sunan Abi Dawud 336", "ar": "سنن أبي داود 336", "url": "https://sunnah.com/abudawud:336", "source": "abu-dawud-sunan"}
+      ],
+      "note": "The report reads: 'The cure for ignorance is inquiry' (فإنما شفاء العِيّ السؤال); the original words it 'The cure for ignorance is to ask'. It was said of a ruling on washing with a head wound, after a man died from wrong advice. Its grade is disputed: al-Albani grades it hasan, al-Arna'ut and Zubair Ali Za'i grade it weak. 16:43 in context tells doubters of human messengers to ask those who had earlier scripture; the general principle is drawn from it.",
+      "checked": "lookup.py, quran 16:43; abudawud:336"
+    },
+    {
+      "id": "033-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The sources also restrain some questions: believers are told not to ask about things that would distress them, Noah is told not to ask about what he has no knowledge of, the Prophet warned that earlier peoples were ruined by their questions and disputes, and he told a person caught in a regress about who created God to seek refuge and stop.",
+      "quote": "do not ask about things which, if they are shown to you, will distress you",
+      "quote_ar": "لَا تَسْأَلُوا عَنْ أَشْيَاءَ إِن تُبْدَ لَكُمْ تَسُؤْكُمْ",
+      "cite": [
+        {"en": "Quran 5:101", "ar": "المائدة: 101", "url": "", "source": ""},
+        {"en": "Quran 11:46", "ar": "هود: 46", "url": "", "source": ""},
+        {"en": "Sahih al-Bukhari 7288", "ar": "صحيح البخاري 7288", "url": "https://sunnah.com/bukhari:7288", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 134", "ar": "صحيح مسلم 134", "url": "https://sunnah.com/muslim:134", "source": "muslim-sahih"}
+      ],
+      "note": "5:101 speaks of the time of revelation, when a question could bring a disclosure or a ruling, and Bukhari 7288 joins the warning to commands and prohibitions. 5:102 says an earlier people asked such things and then disbelieved. Muslim 134 concerns the recurring thought 'who created your Lord?'; the question itself has an answer (answer 60). None of these forbids asking in order to understand, but the original's line that the Qur'an does not say 'believe and do not ask' must not be stretched to 'every question is encouraged'.",
+      "checked": "lookup.py, quran 5:101-102 11:46-47; bukhari:7288 muslim:134"
+    },
+    {
+      "id": "033-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an holds up settled belief without doubt as the goal and speaks critically of people who stay wavering in their doubt.",
+      "quote": "and then doubt not",
+      "quote_ar": "ثُمَّ لَمْ يَرْتَابُوا",
+      "cite": [
+        {"en": "Quran 49:15", "ar": "الحجرات: 15", "url": "", "source": ""},
+        {"en": "Quran 9:45", "ar": "التوبة: 45", "url": "", "source": ""}
+      ],
+      "note": "9:45 is about people who did not believe and asked to be excused from a campaign: 'they, in their doubt, are hesitating'. It is not said of a believer with a question.",
+      "checked": "lookup.py, quran 49:15 9:45"
+    },
+    {
+      "id": "033-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Al-Ghazali records a crisis of about two months in which he could not trust even the senses and reason, and says he was cured not by an arranged proof but by a light God cast into his breast.",
+      "quote_ar": "بنور قذفه الله تعالى في الصدر",
+      "cite": [{"en": "al-Ghazali, *Deliverance from Error* (al-Munqidh min al-Dalal), on his period of doubt", "ar": "الغزالي، *المنقذ من الضلال*، مداخل السفسطة وجحد العلوم", "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0_%D9%85%D9%86_%D8%A7%D9%84%D8%B6%D9%84%D8%A7%D9%84", "source": "ghazali-munqidh"}],
+      "note": "He also writes that thirst to grasp the true nature of things had been his habit from his youth (وكان التعطش إلى درك حقائق الأمور دأبي وديدني من أول أمري وريعان عمري). His recovery was not an argument he built, so do not present him as reasoning his way out. His example shows a great scholar passing through doubt, not that everyone will come out the same way.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0_%D9%85%D9%86_%D8%A7%D9%84%D8%B6%D9%84%D8%A7%D9%84"
+    },
+    {
+      "id": "033-e8",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Jeffrey Lang, a mathematics professor raised to distrust religion, expected the Qur'an to demand blind belief and found it raising his objections and answering them; he titled his book Even Angels Ask.",
+      "cite": [{"en": "Jeffrey Lang, *Even Angels Ask*", "ar": "جيفري لانغ، *حتى الملائكة تسأل*", "url": "", "source": "lang-angels"}],
+      "note": "One person's account of his own experience, as the original reports it; the book gives no page here."
+    },
+    {
+      "id": "033-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A person with a question is told to keep seeking: to ask God for guidance, as Muslims do in every unit of prayer, with the promise that those who strive will be guided.",
+      "quote": "Guide us to the straight path",
+      "quote_ar": "اهدنا الصراط المستقيم",
+      "cite": [
+        {"en": "Quran 1:6", "ar": "الفاتحة: 6", "url": "", "source": ""},
+        {"en": "Quran 29:69", "ar": "العنكبوت: 69", "url": "", "source": ""},
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 142–143, 145–146", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 142–143, 145–146 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ],
+      "note": "29:69: 'And those who strive for Us - We will surely guide them to Our ways' (وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا). Practical advice from the original answer, not from Surur: be sincere (asking to understand differs from asking to avoid), use good sources, be patient. From Surur: settle the basics and then take up the specific doubt; following Ibn Taymiyya, clear away the misunderstanding that blocks a person before presenting what is true. A prayer for guidance presumes some openness to God and is not itself evidence for someone who doubts that God exists.",
+      "checked": "lookup.py, quran 1:6 29:69; Surur's advice from the brief's lead (surur-atheism, PDF pp. 142-146)"
+    },
+    {
+      "id": "033-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The claim that nothing about reality can be known is itself a claim to know something about reality, and doubting a thing presupposes that there is a truth about it, so doubt is a stage of inquiry.",
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 103", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 103 من ملف PDF", "url": "", "source": "surur-atheism"}],
+      "note": "This defeats only total scepticism. A modest agnostic who says that the evidence about God is evenly balanced is not caught by it and has to be answered with the evidence. In the same way, one question left unclear does not by itself make false what is already well established.",
+      "checked": "citation and page as given in the brief's lead (surur-atheism, PDF p. 103); the argument is self-contained"
+    },
+    {
+      "id": "033-e11",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "The philosopher William James argued that where a choice is live, momentous and unavoidable and evidence cannot decide it, waiting is not neutral, against W. K. Clifford's rule that it is always wrong to believe on insufficient evidence.",
+      "quote": "We cannot escape the issue by remaining sceptical and waiting for more light",
+      "cite": [{"en": "William James, *The Will to Believe*", "ar": "وليم جيمس، *إرادة الاعتقاد*", "url": "https://www.gutenberg.org/files/26659/26659-h/26659-h.htm", "source": ""}],
+      "note": "James's reason: by waiting one avoids error if religion is untrue but loses the good if it is true, just as by disbelieving. His argument is contested among philosophers, applies only where intellect cannot settle the matter, and is not an Islamic argument, since the Qur'an presents its case as one that evidence supports. Clifford's words, which James quotes: 'It is wrong always, everywhere, and for every one, to believe anything upon insufficient evidence.'",
+      "checked": "https://www.gutenberg.org/files/26659/26659-h/26659-h.htm"
+    },
+    {
+      "id": "033-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali held that a person who goes on searching sincerely and dies before reaching the full truth is pardoned, while feeling no urge to inquire out of attachment to this world, or giving up the inquiry once the urge is there, is blameworthy unbelief.",
+      "cite": [{"en": "al-Ghazali, *Faysal al-Tafriqa*", "ar": "الغزالي، *فيصل التفرقة*", "url": "https://dhspriory.org/kenny/views/views32.htm", "source": "ghazali-faysal"}],
+      "note": "He was writing about people of his time who had heard of the Prophet. The English is a translation (R. Caspar, adapted by J. Kenny): 'if he does not give up, even should death take him away before he has reached the full truth, he will receive pardon'. Do not put it in quotation marks as al-Ghazali's own words. It is one scholar's judgement, not a text of revelation.",
+      "checked": "https://dhspriory.org/kenny/views/views32.htm"
+    }
+  ],
+  "objections": [
+    {
+      "id": "033-o1",
+      "objection": "Suspending judgement, as a doubter or agnostic, is a perfectly reasonable position to hold for life: if the evidence does not settle the matter, honesty says not to pretend that it does.",
+      "answer": "Part of this is right, and the Qur'an also forbids following what one has no knowledge of. But a claim that nothing can be known undermines itself, and the modest claim that the evidence is balanced has to be earned by looking at it and staying open to more. It is also not neutral in practice, since a life without prayer is lived either way. The Qur'an asks for active thought and does not treat lasting doubt as a place to settle. Al-Ghazali nonetheless held that one who dies still sincerely searching is pardoned. Whether the evidence for God is in fact balanced is a question this answer does not decide.",
+      "evidence": ["033-e10", "033-e3", "033-e6", "033-e12", "033-e11"],
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 187, 257", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 187, 257 من ملف PDF", "url": "", "source": "surur-atheism"}
+      ],
+      "allegations": ["033-a1"]
+    },
+    {
+      "id": "033-o2",
+      "objection": "The Qur'an and the hadith tell believers not to ask: questions that would distress them are forbidden, excessive questioning ruined earlier peoples, and a person wondering who created God is told to stop.",
+      "answer": "These texts exist and should not be hidden. The first two concern questions that could bring new burdens while revelation was still coming down, and disputing with prophets. The third concerns a recurring thought that regresses without end. The same sources demand proof, tell people to reflect and tell those who do not know to ask. So questions asked in order to understand are welcome, and not every question or every way of asking is.",
+      "evidence": ["033-e5", "033-e3", "033-e4"]
+    },
+    {
+      "id": "033-o3",
+      "objection": "The angels, Abraham and Moses already believed in God. Their questions were not doubts, so they give no licence to someone who is unsure whether God exists or Islam is true.",
+      "answer": "That is correct as to what they asked: Abraham said he did believe. Their stories show that a believer's question is not a betrayal. For someone who is not yet convinced, the relevant texts are different: the calls to reflect and to produce proof, and the report that distress at an unwanted thought is not unbelief.",
+      "evidence": ["033-e1", "033-e3", "033-e2"]
+    },
+    {
+      "id": "033-o4",
+      "objection": "If the Qur'an praises those who believe and do not doubt, then doubt is a sin after all, whatever comfort is offered.",
+      "answer": "The goal the Qur'an sets is certainty, and it does not praise doubt for its own sake. The verse on wavering is about people who did not believe and used it to hold back. An unwanted thought was treated by the Prophet as compatible with faith, and a question carried to those who know is the way towards certainty.",
+      "evidence": ["033-e6", "033-e2", "033-e4"]
+    },
+    {
+      "id": "033-o5",
+      "objection": "Al-Ghazali did not argue his way out of doubt; by his own account a light from God rescued him, which is no help to someone who is waiting for reasons.",
+      "answer": "His account does say that. His case shows that serious doubt is not new or shameful and that a man can return from it, not that argument alone will always do it. It does not remove the duty to examine the reasons, and the prayer for guidance sits alongside that examination rather than replacing it.",
+      "evidence": ["033-e7", "033-e9", "033-e3"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "033-q1", "text": "Welcoming questions does not mean that every question or way of asking is encouraged: the sources warn against some questioning, and there is a difference between asking to understand and asking to avoid.", "must_keep": true},
+    {"id": "033-q2", "text": "Doubt is not the destination. The Qur'an sets certainty as the goal, and a question should be carried towards an answer.", "must_keep": true},
+    {"id": "033-q3", "text": "Not every question is settled in a day; an open question does not by itself overturn what is already well established, but it may still need serious work.", "must_keep": true},
+    {"id": "033-q4", "text": "The angels and the prophets asked as believers, so their examples do not by themselves answer someone who doubts that God exists.", "must_keep": false},
+    {"id": "033-q5", "text": "Distressing thoughts that keep returning however often they are answered may need care of a different kind from an argument.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 53, "why": "telling a religious question from an intrusive thought"},
+    {"article": 60, "why": "the question 'who created God?' answered"},
+    {"article": 50, "why": "what to do when an answer cannot be found yet"},
+    {"article": 12, "why": "the evidence for God that a doubter should weigh"},
+    {"article": 23, "why": "people the message has not properly reached"}
+  ],
+  "further_reading": [
+    {"en": "Jeffrey Lang, *Even Angels Ask*", "ar": "جيفري لانغ، *حتى الملائكة تسأل*", "url": "", "source": "lang-angels"},
+    {"en": "al-Ghazali, *Deliverance from Error* (al-Munqidh min al-Dalal)", "ar": "الغزالي، *المنقذ من الضلال*", "url": "", "source": "ghazali-munqidh"}
+  ]
+}

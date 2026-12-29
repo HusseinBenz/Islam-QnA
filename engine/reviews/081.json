@@ -1,0 +1,11 @@
+{
+  "id": 81,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2", "problem": "'Munqidh al-Saqqar and earlier Muslim writers add a pilgrimage to God's house and water found in a dry valley' reads as if the writers add these things to the text.", "fix": "Say they also point to two likenesses: the pilgrimage to God's house and water found in a dry valley.", "small": true},
+    {"part": "pillar 2", "problem": "Al-Saqqar is named without his work or page.", "fix": "Add Hal Bashsharat al-Kutub bi-Muhammad?, p. 55.", "small": true},
+    {"part": "pillar 3", "problem": "'The tree cannot single out the Hejaz' answers a claim the reader has not been told about.", "fix": "Say first that some have taken the tree to be one of the Hejaz and so a pointer to Mecca.", "small": true},
+    {"part": "inoculation", "problem": "The heading asks why the reading is raised at all, and the response does not say.", "fix": "Add one sentence: the likeness of the names is why readers ask, and that is all it does. Or change the heading.", "small": true}
+  ]
+}

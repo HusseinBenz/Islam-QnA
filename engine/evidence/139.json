@@ -1,0 +1,643 @@
+{
+  "id": 139,
+  "question": "Does the Qur'an allow a man to hit his wife?",
+  "question_ar": "هل يبيح القرآن للرجل أن يضرب زوجته؟",
+  "opposing_view": {
+    "claim": "The Qur'an puts men in charge of women and, in 4:34, lets a husband desert the bed of a wife he fears is disobedient and beat her; this gives violence in the home divine approval.",
+    "fair_concern": "No one should be hurt by the person they live with, and no scripture should be a cover for an angry or cruel husband.",
+    "cite": [
+      {
+        "en": "Quran 4:34",
+        "ar": "النساء: 34",
+        "url": "",
+        "source": ""
+      },
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, p. 173",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 173",
+        "url": "",
+        "source": "spencer-truth"
+      },
+      {
+        "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 61",
+        "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 61 (الترجمة الإنجليزية)",
+        "url": "",
+        "source": "mahmoud-dialogue"
+      }
+    ],
+    "allegations": [
+      "139-a5"
+    ]
+  },
+  "items": [
+    {
+      "id": "139-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse on marital discord does permit striking: it is the third step, after advice and then separation in bed, for a wife whose nushuz (defiant breach of marital duty) is feared, and it forbids any further action once she returns.",
+      "quote": "Men are in charge of women by [right of] what Allāh has given one over the other and what they spend [for maintenance] from their wealth. So righteous women are devoutly obedient, guarding in [the husband's] absence what Allāh would have them guard. But those [wives] from whom you fear arrogance - [first] advise them; [then if they persist], forsake them in bed; and [finally], strike them [lightly]. But if they obey you [once more], seek no means against them. Indeed, Allāh is ever Exalted and Grand.",
+      "quote_ar": "الرِّجَالُ قَوَّامُونَ عَلَى النِّسَاءِ بِمَا فَضَّلَ اللَّهُ بَعْضَهُمْ عَلَىٰ بَعْضٍ وَبِمَا أَنفَقُوا مِنْ أَمْوَالِهِمْ ۚ فَالصَّالِحَاتُ قَانِتَاتٌ حَافِظَاتٌ لِّلْغَيْبِ بِمَا حَفِظَ اللَّهُ ۚ وَاللَّاتِي تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَاهْجُرُوهُنَّ فِي الْمَضَاجِعِ وَاضْرِبُوهُنَّ ۖ فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا عَلَيْهِنَّ سَبِيلًا ۗ إِنَّ اللَّهَ كَانَ عَلِيًّا كَبِيرًا",
+      "cite": [
+        {
+          "en": "Quran 4:34",
+          "ar": "النساء: 34",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Quote the whole verse or an exact part. '[lightly]' and '[first]' are the translators' brackets; the Arabic verb is simply wadribuhunna. The verse opens by tying men's charge over women to what they spend. Classical meaning of nushuz (al-Tabari): rising above the husband, refusing the bed, and opposing him in what he is owed.",
+      "checked": "lookup.py, quran 4:34"
+    },
+    {
+      "id": "139-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The next verse sends a couple in serious dissension to two arbitrators, one from each family, and the same chapter lets a wife who fears ill-treatment or neglect from her husband seek terms of settlement.",
+      "quote": "And if you fear dissension between the two, send an arbitrator from his people and an arbitrator from her people. If they both desire reconciliation, Allāh will cause it between them. Indeed, Allāh is ever Knowing and Aware.",
+      "quote_ar": "وَإِنْ خِفْتُمْ شِقَاقَ بَيْنِهِمَا فَابْعَثُوا حَكَمًا مِّنْ أَهْلِهِ وَحَكَمًا مِّنْ أَهْلِهَا إِن يُرِيدَا إِصْلَاحًا يُوَفِّقِ اللَّهُ بَيْنَهُمَا ۗ إِنَّ اللَّهَ كَانَ عَلِيمًا خَبِيرًا",
+      "cite": [
+        {
+          "en": "Quran 4:35",
+          "ar": "النساء: 35",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 4:128",
+          "ar": "النساء: 128",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "4:128 speaks of nushuz on the husband's side too; it offers settlement, not a matching right to strike.",
+      "checked": "lookup.py, quran 4:35 and 4:128"
+    },
+    {
+      "id": "139-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an commands husbands to live with their wives in kindness and forbids keeping a woman in order to harm her; the Prophet ruled out harm altogether.",
+      "quote": "And live with them in kindness.",
+      "quote_ar": "وعاشروهن بالمعروف",
+      "cite": [
+        {
+          "en": "Quran 4:19",
+          "ar": "النساء: 19",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 2:231",
+          "ar": "البقرة: 231",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sunan Ibn Majah 2341",
+          "ar": "سنن ابن ماجه 2341",
+          "url": "https://sunnah.com/ibnmajah:2341",
+          "source": "ibn-majah-sunan"
+        }
+      ],
+      "note": "2:231 is said of divorced women near the end of their waiting period: 'do not keep them, intending harm'. Ibn Majah 2341 ('neither harming nor reciprocating harm') is graded sahih or sahih li-ghayrihi by most, daif by Zubair Ali Zai.",
+      "checked": "lookup.py, quran 4:19, 2:231 and ibnmajah:2341"
+    },
+    {
+      "id": "139-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In the Farewell Pilgrimage sermon the permission to strike is tied to serious misconduct, limited to a blow that does not injure, ends when she complies, and stands beside duties of good treatment and provision.",
+      "quote": "If they do that, then abandon their beds and beat them with a beating that is not harmful. And if they obey you then you have no cause against them.",
+      "quote_ar": "فإن فعلن فاهجروهن في المضاجع واضربوهن ضربا غير مبرح فإن أطعنكم فلا تبغوا عليهن سبيلا",
+      "cite": [
+        {
+          "en": "Jami al-Tirmidhi 1163",
+          "ar": "جامع الترمذي 1163",
+          "url": "https://sunnah.com/tirmidhi:1163",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sahih Muslim 1218",
+          "ar": "صحيح مسلم 1218",
+          "url": "https://sunnah.com/muslim:1218",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Tirmidhi 1163 (graded hasan sahih) makes the condition 'manifest fahisha' (evil behaviour). In Muslim 1218 the condition is that they let someone their husbands dislike onto their bedding. The same sermon calls wives 'captives' ('awan) with their husbands, which a critic may quote.",
+      "checked": "lookup.py, tirmidhi:1163 and muslim:1218"
+    },
+    {
+      "id": "139-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The early interpretation preserved by al-Tabari makes the permitted blow a token one: asked what a non-severe blow is, Ibn Abbas answered a tooth-stick (siwak) or the like; Ibn al-Arabi says it must leave no wound and break nothing.",
+      "quote_ar": "السواك وشبهه يضربها به",
+      "cite": [
+        {
+          "en": "al-Tabari, *Jami al-Bayan*, on Quran 4:34",
+          "ar": "الطبري، *جامع البيان*، تفسير النساء: 34",
+          "url": "https://quran.com/4:34",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Ibn al-Arabi, *Ahkam al-Quran*, on Quran 4:34",
+          "ar": "ابن العربي، *أحكام القرآن*، تفسير النساء: 34",
+          "url": "https://islamweb.net/ar/library/index.php?page=bookcontents&flag=1&bk_no=46&ID=624",
+          "source": ""
+        }
+      ],
+      "note": "Reported by Ata from Ibn Abbas; the chain's grading was not checked. It is an interpretation, not a wording of the Qur'an, and not every jurist fixed the instrument.",
+      "checked": "Tabari text read at https://api.quran.com/api/v4/tafsirs/15/by_ayah/4:34 (reports 7442-7443); Ibn al-Arabi at islamweb.net, bk_no=46 ID=624"
+    },
+    {
+      "id": "139-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet first said not to strike women, then permitted it when Umar complained that wives had grown bold, and when many women came complaining he said that those husbands were not the best.",
+      "quote": "Many women have gone round Muhammad's family complaining against their husbands. They are not the best among you",
+      "quote_ar": "لقد طاف بآل محمد نساء كثير يشكون أزواجهن ليس أولئك بخياركم",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2146",
+          "ar": "سنن أبي داود 2146",
+          "url": "https://sunnah.com/abudawud:2146",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded sahih (al-Albani, al-Arnaut). It shows both that permission was given and that using it was disapproved; keep both halves. It begins: 'Do not beat Allah's handmaidens'.",
+      "checked": "lookup.py, abudawud:2146"
+    },
+    {
+      "id": "139-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet forbade striking a wife on the face or reviling her, and condemned flogging a wife as one flogs a slave.",
+      "quote": "do not strike her on the face, do not revile her",
+      "quote_ar": "ولا تضرب الوجه ولا تقبح",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2142",
+          "ar": "سنن أبي داود 2142",
+          "url": "https://sunnah.com/abudawud:2142",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 5204",
+          "ar": "صحيح البخاري 5204",
+          "url": "https://sunnah.com/bukhari:5204",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Abu Dawud 2142 is graded hasan sahih. Bukhari 5204 asks how a man can flog his wife like a slave and then sleep with her. It condemns that manner of beating; on its own it is not a ban on all striking, and its comparison assumes slaves were flogged.",
+      "checked": "lookup.py, abudawud:2142 and bukhari:5204"
+    },
+    {
+      "id": "139-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Aisha reported that the Prophet never struck a woman or a servant with his hand, and he taught that the best men are those best to their wives.",
+      "quote": "The best of you is the best to his wives, and I am the best of you to my wives",
+      "quote_ar": "خيركم خيركم لأهله وأنا خيركم لأهلي",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2328",
+          "ar": "صحيح مسلم 2328",
+          "url": "https://sunnah.com/muslim:2328",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Jami al-Tirmidhi 3895",
+          "ar": "جامع الترمذي 3895",
+          "url": "https://sunnah.com/tirmidhi:3895",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Aisha's words in Muslim 2328: 'ما ضرب رسول الله صلى الله عليه وسلم شيئا قط بيده ولا امرأة ولا خادما' (except in fighting for God's cause). Her own report in Muslim 974 says he once gave her a shove on the chest that hurt; do not present the record as if that report did not exist. Tirmidhi 3895 is graded sahih.",
+      "checked": "lookup.py, muslim:2328, tirmidhi:3895 and muslim:974"
+    },
+    {
+      "id": "139-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Habiba bint Sahl complained that her husband had beaten her and broken something of hers, the Prophet had the marriage ended; and he counselled another woman against a suitor known as a beater of women.",
+      "quote": "He beat her and broke some of her part. So she came to the Prophet (ﷺ) after morning, and complained to him against her husband.",
+      "quote_ar": "فضربها فكسر بعضها",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2228",
+          "ar": "سنن أبي داود 2228",
+          "url": "https://sunnah.com/abudawud:2228",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih Muslim 1480",
+          "ar": "صحيح مسلم 1480",
+          "url": "https://sunnah.com/muslim:1480",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Abu Dawud 2228 is graded sahih (al-Albani). Admit that the separation was by khul': the husband took back the two gardens he had given as dower, and the report records no punishment for him. Muslim 1480 (Fatima bint Qays, on Abu Jahm, in one narration 'ضراب للنساء') was advice on whom to marry, not a penalty.",
+      "checked": "lookup.py, abudawud:2228 and muslim:1480"
+    },
+    {
+      "id": "139-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A woman showed Aisha a green mark on her skin, and Aisha protested to the Prophet that she had seen nothing like what believing women suffer.",
+      "quote": "I have not seen any woman suffering as much as the believing women.",
+      "quote_ar": "ما رأيت مثل ما يلقى المؤمنات، لجلدها أشد خضرة من ثوبها",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5825",
+          "ar": "صحيح البخاري 5825",
+          "url": "https://sunnah.com/bukhari:5825",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The words 'caused by beating' are the English translator's gloss; the husband answered that she was disobedient and wanted to return to her first husband. She had complained that he was impotent, and his 'she has lied' answers that complaint; the report records no answer from him about the mark. The Prophet's answer in the report concerns remarriage; no ruling on the mark is recorded. The green veil (khimar) is what she wore; the report does not say the veil hid anything.",
+      "checked": "lookup.py, bukhari:5825"
+    },
+    {
+      "id": "139-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Recognised authorities narrowed the permission further: Ata held a husband should not strike even a disobedient wife, al-Shafi'i held that leaving it is better, and Ibn al-Arabi read the command as mere permission, with not striking preferable.",
+      "quote_ar": "لا يضربها وإن أمرها ونهاها فلم تطعه، ولكن يغضب عليها",
+      "cite": [
+        {
+          "en": "Ibn al-Arabi, *Ahkam al-Quran*, on Quran 4:34",
+          "ar": "ابن العربي، *أحكام القرآن*، تفسير النساء: 34",
+          "url": "https://islamweb.net/ar/library/index.php?page=bookcontents&flag=1&bk_no=46&ID=624",
+          "source": ""
+        },
+        {
+          "en": "Islamweb fatwa 55948, on al-Shafi'i's view",
+          "ar": "إسلام ويب، الفتوى 55948، في مذهب الشافعي",
+          "url": "https://www.islamweb.net/ar/fatwa/55948/",
+          "source": ""
+        }
+      ],
+      "note": "The Arabic quote is Ata. These are minority or preferential views; the mainstream law schools treat non-injurious striking for nushuz as permitted. Al-Shafi'i's view was checked through a secondary page, not al-Umm itself.",
+      "checked": "islamweb.net, Ahkam al-Quran (bk_no=46 ID=624) and fatwa 55948"
+    },
+    {
+      "id": "139-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Ashur, a leading twentieth-century commentator, held that where husbands cannot keep within limits, the authorities may forbid them to strike and punish those who do.",
+      "quote_ar": "يجوز لولاة الأمور إذا علموا أنّ الأزواج لا يحسنون وضع العقوبات الشرعية مواضعَها، ولا الوقوفَ عند حدودها أن يضربوا على أيديهم استعمال هذه العقوبة، ويعلنوا لهم أنّ من ضرب امرأته عوقب",
+      "cite": [
+        {
+          "en": "Ibn Ashur, *al-Tahrir wa-l-Tanwir*, on Quran 4:34",
+          "ar": "ابن عاشور، *التحرير والتنوير*، تفسير النساء: 34",
+          "url": "https://quran-tafsir.net/ashour/sura4-aya34.html",
+          "source": "ibn-ashur-tahrir"
+        }
+      ],
+      "note": "He also reads the permission as tied to the customs of peoples among whom such a blow was not counted as injury or insult, and notes that the majority made it conditional on causing no harm.",
+      "checked": "https://quran-tafsir.net/ashour/sura4-aya34.html"
+    },
+    {
+      "id": "139-e13",
+      "kind": "language",
+      "strength": "weak",
+      "claim": "Some modern readers, among them the translator Laleh Bakhtiar, take the verb in 4:34 to mean 'go away from them' and not 'strike them'.",
+      "cite": [
+        {
+          "en": "“An-Nisa, 34”, Wikipedia, on Laleh Bakhtiar's translation",
+          "ar": "ويكيبيديا الإنجليزية، مادة “An-Nisa, 34”، عن ترجمة لاله بختيار",
+          "url": "https://en.wikipedia.org/wiki/An-Nisa,_34",
+          "source": ""
+        }
+      ],
+      "note": "Contested. The classical commentators and jurists understood striking, and the Farewell sermon reports use the same verb with 'a blow that does not injure'. Mention it only as a modern minority reading.",
+      "checked": "https://en.wikipedia.org/wiki/An-Nisa,_34"
+    },
+    {
+      "id": "139-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Sound reports put a heavy duty on a wife not to refuse her husband's bed, speaking of the angels' curse or God's displeasure; the verse calling wives a 'tilth' was revealed to permit any position of intercourse.",
+      "quote": "If a man Invites his wife to sleep with him and she refuses to come to him, then the angels send their curses on her till morning",
+      "quote_ar": "إذا دعا الرجل امرأته إلى فراشه فأبت أن تجيء لعنتها الملائكة حتى تصبح",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5193",
+          "ar": "صحيح البخاري 5193",
+          "url": "https://sunnah.com/bukhari:5193",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1436",
+          "ar": "صحيح مسلم 1436",
+          "url": "https://sunnah.com/muslim:1436",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 2:223",
+          "ar": "البقرة: 223",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 4528",
+          "ar": "صحيح البخاري 4528",
+          "url": "https://sunnah.com/bukhari:4528",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Muslim 1436 also has 'and he spends the night angry with her'. The reports state a religious duty and a sin; they mention no force and give no authority for it. Classical law recognises excuses such as illness, but do not claim it had a concept of marital rape.",
+      "checked": "lookup.py, bukhari:5193, muslim:1436, quran 2:223 and bukhari:4528"
+    },
+    {
+      "id": "139-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Rights run in both directions: wives are owed the like of what they owe, though men have a degree over them, and the Prophet told a companion busy with worship that his wife had a right over him.",
+      "quote": "And due to them [i.e., the wives] is similar to what is expected of them, according to what is reasonable. But the men [i.e., husbands] have a degree over them",
+      "quote_ar": "ولهن مثل الذي عليهن بالمعروف وللرجال عليهن درجة",
+      "cite": [
+        {
+          "en": "Quran 2:228",
+          "ar": "البقرة: 228",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 5199",
+          "ar": "صحيح البخاري 5199",
+          "url": "https://sunnah.com/bukhari:5199",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 9:71",
+          "ar": "التوبة: 71",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "9:71 calls believing men and women allies (awliya) of one another. 2:228 is said in the context of divorce.",
+      "checked": "lookup.py, quran 2:228, 9:71 and bukhari:5199"
+    },
+    {
+      "id": "139-e16",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The husband must maintain his wife according to his means; most jurists held that a wife in nushuz loses that claim, while Ibn Hazm held it is owed to her whether or not she is in nushuz.",
+      "quote_ar": "وينفق الرجل على امرأته من حين يعقد نكاحها … ناشزا كانت أو غير ناشز",
+      "cite": [
+        {
+          "en": "Quran 65:7",
+          "ar": "الطلاق: 7",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 2:233",
+          "ar": "البقرة: 233",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Ibn al-Arabi, *Ahkam al-Quran*, on Quran 4:34",
+          "ar": "ابن العربي، *أحكام القرآن*، تفسير النساء: 34",
+          "url": "https://islamweb.net/ar/library/index.php?page=bookcontents&flag=1&bk_no=46&ID=624",
+          "source": ""
+        },
+        {
+          "en": "Ibn Hazm, *al-Muhalla*, no. 1918",
+          "ar": "ابن حزم، *المحلى*، مسألة 1918",
+          "url": "https://islamweb.net/ar/library/content/17/1969/",
+          "source": ""
+        }
+      ],
+      "note": "65:7 and 2:233 concern support after divorce and for nursing mothers; the general duty is also in Abu Dawud 2142 and Muslim 1218. Ibn Hazm says no Companion is recorded as denying maintenance to a wife in nushuz.",
+      "checked": "lookup.py, quran 65:7 and 2:233; Ibn al-Arabi at islamweb.net bk_no=46 ID=624; al-Muhalla at islamweb.net/ar/library/content/17/1969"
+    }
+  ],
+  "objections": [
+    {
+      "id": "139-o1",
+      "objection": "This is no misreading: the Qur'an, the Prophet's farewell sermon and classical law all give a husband the right to hit a disobedient wife, and only limit how hard.",
+      "answer": "True as far as the permission goes: the verse permits striking, the farewell sermon repeats it, and mainstream classical law allows it. What the critic leaves thin is the frame: it comes third, after advice and separation; the sermon ties it to serious misconduct and to a blow that does not injure; it must stop when she complies; the face and slave-like flogging are forbidden; and the Prophet disapproved of those who used it. Some authorities went further toward discouraging or suspending it.",
+      "evidence": [
+        "139-e1",
+        "139-e4",
+        "139-e5",
+        "139-e6",
+        "139-e7",
+        "139-e11",
+        "139-e12"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Sexual Behavior”",
+          "ar": "موقع cspii.org، صفحة “Sexual Behavior”",
+          "url": "https://www.cspii.org/methodology/research-reports/sexual-behaviour/",
+          "source": "cspii"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 160–161",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 160–161",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "139-a1"
+      ]
+    },
+    {
+      "id": "139-o2",
+      "objection": "A Bukhari report shows a woman bruised green and Aisha lamenting what believing women suffer; the veil hides what husbands do.",
+      "answer": "The report is sound and Aisha's protest is real. The words saying the mark came from beating are a translator's gloss, the husband answered that she was disobedient and wanted to return to her first husband, and the narration records no ruling on the mark. Nothing in it says the veil concealed it: she showed it. In other reports beating that broke something led the Prophet to end the marriage, and he warned a woman off a man known to beat.",
+      "evidence": [
+        "139-e10",
+        "139-e9"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5825",
+          "ar": "صحيح البخاري 5825",
+          "url": "https://sunnah.com/bukhari:5825",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "cspii.org, “Sexual Behavior”",
+          "ar": "موقع cspii.org، صفحة “Sexual Behavior”",
+          "url": "https://www.cspii.org/methodology/research-reports/sexual-behaviour/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "139-a1"
+      ]
+    },
+    {
+      "id": "139-o3",
+      "objection": "The beating is for refusing sex or plain disobedience, not for any crime, and the licence reaches other women under a man's authority.",
+      "answer": "Partly true. Classical exegesis, al-Tabari's included, counts refusing the marital bed among the forms of nushuz, and Ibn Ashur says the ground in the verse is defiance short of immorality, although the farewell reports name serious misconduct. The verse and reports cited here speak of wives; they give no general power over other women.",
+      "evidence": [
+        "139-e1",
+        "139-e4",
+        "139-e14",
+        "139-e12"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Sexual Behavior”",
+          "ar": "موقع cspii.org، صفحة “Sexual Behavior”",
+          "url": "https://www.cspii.org/methodology/research-reports/sexual-behaviour/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "139-a1"
+      ]
+    },
+    {
+      "id": "139-o4",
+      "objection": "A wife's support is payment for sex and obedience: she loses it if she refuses, disobeys, travels without leave, fasts voluntarily or goes on pilgrimage.",
+      "answer": "It is true that most jurists tied maintenance to the wife's not being in nushuz. It is not the only view: Ibn Hazm rejected it, saying no Companion is recorded as holding it and that withholding her support is itself an injustice. Voluntary fasting while the husband is at home needs his permission in a sound report (Bukhari 5195). The particular list in the law manual the critic cites, including travel and pilgrimage, was not checked against its text.",
+      "evidence": [
+        "139-e16"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5195",
+          "ar": "صحيح البخاري 5195",
+          "url": "https://sunnah.com/bukhari:5195",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "cspii.org, “Sexual Behavior”",
+          "ar": "موقع cspii.org، صفحة “Sexual Behavior”",
+          "url": "https://www.cspii.org/methodology/research-reports/sexual-behaviour/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "139-a2"
+      ]
+    },
+    {
+      "id": "139-o5",
+      "objection": "A wife has no say over her own body: she is a field to be used when he likes, and is cursed by angels if she refuses.",
+      "answer": "The reports of the curse are sound and state a real duty, which should not be explained away. The 'tilth' verse answered a superstition about positions, not a licence to force. The reports name no force; the Qur'an requires kindness and forbids harm, and the husband too owes his wife her right.",
+      "evidence": [
+        "139-e14",
+        "139-e15",
+        "139-e3"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5193",
+          "ar": "صحيح البخاري 5193",
+          "url": "https://sunnah.com/bukhari:5193",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1436",
+          "ar": "صحيح مسلم 1436",
+          "url": "https://sunnah.com/muslim:1436",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "cspii.org, “Sexual Behavior”",
+          "ar": "موقع cspii.org، صفحة “Sexual Behavior”",
+          "url": "https://www.cspii.org/methodology/research-reports/sexual-behaviour/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "139-a3"
+      ]
+    },
+    {
+      "id": "139-o6",
+      "objection": "The verse puts men in charge of women; this is the root of the worst of the Qur'an's rules on women.",
+      "answer": "The verse does give husbands a charge (qiwama) and 2:228 speaks of a degree; this should not be denied. The verse ties the charge to what men spend, and the Qur'an also says wives are owed the like of what they owe, calls believing men and women allies of one another, and orders kindness to wives.",
+      "evidence": [
+        "139-e1",
+        "139-e15",
+        "139-e3",
+        "139-e16"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 173",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 173",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "139-a4"
+      ]
+    },
+    {
+      "id": "139-o7",
+      "objection": "Saying 'lightly' and pointing to the Prophet's dislike is apologetics: 'lightly' is not in the Arabic, and his example does not repeal the verse.",
+      "answer": "Both points are correct: the bracket is interpretation, and the permission was not abrogated. But the limit does not rest on the translators: 'a blow that does not injure' is in sound reports of the Prophet's own sermon, and jurists who permit striking accept it. The 'separate, not strike' reading is a modern minority one and should not carry the answer.",
+      "evidence": [
+        "139-e1",
+        "139-e4",
+        "139-e5",
+        "139-e8",
+        "139-e13"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "139-q1",
+      "text": "The Qur'an does permit a husband to strike in 4:34. '[lightly]' is the translators' addition; the limit comes from the Prophet's words and the commentators, and mainstream classical law keeps the permission.",
+      "must_keep": true
+    },
+    {
+      "id": "139-q2",
+      "text": "The permission was not only theoretical: the Prophet first forbade striking and then allowed it, while saying that the husbands complained of were not the best.",
+      "must_keep": true
+    },
+    {
+      "id": "139-q3",
+      "text": "Classical exegesis counts refusing the marital bed without excuse as nushuz, and the reports about the angels' curse are authentic.",
+      "must_keep": true
+    },
+    {
+      "id": "139-q4",
+      "text": "Most jurists held that a wife in nushuz loses her maintenance; Ibn Hazm's refusal of this is a minority position.",
+      "must_keep": true
+    },
+    {
+      "id": "139-q5",
+      "text": "Aisha's report that the Prophet never struck a woman stands beside her own report that he once shoved her chest so that it hurt (Muslim 974).",
+      "must_keep": true
+    },
+    {
+      "id": "139-q6",
+      "text": "Nothing here shows that the permission has not been abused or that abuse does not happen in Muslim homes; a woman who is being hurt should seek protection, including through the law.",
+      "must_keep": true
+    },
+    {
+      "id": "139-q7",
+      "text": "The reports that ended a violent marriage or warned against a violent suitor record no penalty on the man, and Habiba returned her dower to leave.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 4,
+      "why": "what Islam says about women's rights"
+    },
+    {
+      "article": 90,
+      "why": "women's rights and duties in marriage"
+    },
+    {
+      "article": 86,
+      "why": "How do Islamic sources explain Muhammad's multiple marriages?"
+    }
+  ],
+  "further_reading": []
+}

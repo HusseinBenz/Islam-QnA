@@ -1,0 +1,172 @@
+{
+  "id": 54,
+  "question": "How can a religious disagreement be more productive?",
+  "question_ar": "كيف نجعل الخلاف الديني أكثر فائدة؟",
+  "opposing_view": {
+    "claim": "Religious arguments go nowhere: each side is defending what it already believes against a caricature of the other, a verse can be found for almost anything, and the two do not even agree on what would settle the matter.",
+    "fair_concern": "Fruitless quarrels hurt friendships and communities, and people want to be heard and represented fairly, not beaten.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "054-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an commands that argument be conducted in the best way, which covers both manner (courtesy, patience) and method (clarity, evidence, fairness).",
+      "quote": "Argue with them in the way that is best.",
+      "quote_ar": "وَجَادِلْهُم بِالَّتِي هِيَ أَحْسَنُ",
+      "cite": [{"en": "Quran 16:125", "ar": "النحل: 125"}],
+      "note": "The split into manner and method is the original's explanation of the phrase, not wording of the verse.",
+      "checked": "lookup.py, quran 16:125"
+    },
+    {
+      "id": "054-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "With the People of the Book the Qur'an commands the best manner of argument, excepting those who do wrong, and in the same verse tells Muslims to state what the two sides share: belief in what was revealed to each and one God.",
+      "quote": "Do not argue with the People of the Book except in the way that is best, except for those of them who do wrong.",
+      "quote_ar": "وَلَا تُجَادِلُوا أَهْلَ الْكِتَابِ إِلَّا بِالَّتِي هِيَ أَحْسَنُ إِلَّا الَّذِينَ ظَلَمُوا مِنْهُمْ",
+      "cite": [{"en": "Quran 29:46", "ar": "العنكبوت: 46"}],
+      "note": "The shared ground comes in the words that follow the quotation. See objection 054-o1 on the exception.",
+      "checked": "lookup.py, quran 29:46"
+    },
+    {
+      "id": "054-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Muslim scholars built a discipline of debate (adab al-bahth wa-l-munazara), whose old rule makes whoever transmits a statement answer for its accuracy and whoever makes a claim answer with evidence.",
+      "quote": "If you are transmitting, show that the transmission is accurate. If you are making a claim, show the evidence.",
+      "quote_ar": "إن كنت ناقلًا فالصحة، أو مدعيًا فالدليل",
+      "cite": [{"en": "Muhammad ibn 'Ali al-Sabban, Hashiya 'ala Sharh Adab al-'Adud, p. 6, citing 'Adud al-Din al-Iji", "ar": "محمد بن علي الصبان، حاشية على شرح آداب العضد، ص 6، نقلًا عن عضد الدين الإيجي", "url": "", "source": ""}],
+      "note": "A quotation needs a verifiable source; a claim needs an argument. The original says these manuals taught 'exactly these habits' of the whole answer; what is documented here is the rule on transmission and proof, so do not credit them with every piece of the advice."
+    },
+    {
+      "id": "054-e4",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A disagreement can only be about a view the other person actually holds, so read their own account and check that you can state their position and strongest reasons in a way they would accept.",
+      "cite": [],
+      "note": "The original's test: could you explain their view so that they would say, \"Yes, that's what I mean\"?",
+      "checked": "self-contained argument"
+    },
+    {
+      "id": "054-e5",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Agree first on what counts as evidence (reason, observation, a particular scripture) and state the precise disagreement in one sentence; otherwise the talk goes in circles, and many arguments dissolve or sharpen at this step.",
+      "cite": [],
+      "note": "One side may be arguing about a verse while the other disputes whether verses count at all.",
+      "checked": "self-contained argument"
+    },
+    {
+      "id": "054-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Testing wording and consequences matters: 'everything that begins to exist has a cause', the premise the classical argument for God uses, differs greatly from 'everything that exists has a cause', which would indeed raise the question of God's cause but which no serious version of the argument uses.",
+      "cite": [],
+      "note": "The same test of consistency applies to both sides.",
+      "checked": "self-contained argument"
+    },
+    {
+      "id": "054-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "A page reference to al-Tabari's History only shows where he recorded a report: in his preface he says that a report a reader finds objectionable or without sound basis came from those who transmitted it, and that he passed it on as it reached him.",
+      "quote_ar": "فليعلم أنه لم يؤت في ذلك من قبلنا، وإنما أتى من قبل بعض ناقليه إلينا",
+      "cite": [{"en": "al-Tabari, Tarikh al-Rusul wa-l-Muluk, preface", "ar": "الطبري، تاريخ الرسل والملوك، المقدمة", "url": "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84", "source": "tabari-tarikh"}],
+      "note": "This does not make every report in the book unreliable; each has to be judged by its chain.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+    },
+    {
+      "id": "054-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Context limits what a verse proves: the challenge in 3:93 to bring the Torah belongs, as Ibn Kathir explains, to a specific dispute about which foods were forbidden to the Children of Israel, and is not an endorsement of every later doctrine found in or attributed to the Bible.",
+      "quote": "Bring the Torah and recite it, if you are truthful.",
+      "quote_ar": "قُلْ فَأْتُوا بِالتَّوْرَاةِ فَاتْلُوهَا إِن كُنتُمْ صَادِقِينَ",
+      "cite": [
+        {"en": "Quran 3:93", "ar": "آل عمران: 93"},
+        {"en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, commentary on 3:93", "ar": "ابن كثير، تفسير القرآن العظيم، تفسير آل عمران 93", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/3:93", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "Ibn Kathir ties the dispute to the Jews' denial that God's law could be abrogated. The sentence about later doctrines is the original's inference from the context.",
+      "checked": "lookup.py, quran 3:93; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/3:93"
+    },
+    {
+      "id": "054-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "One verse says guidance is in God's hand, not the Prophet's, so it must be read with the verses that speak of human choice.",
+      "quote": "You do not guide whom you love, but God guides whom He wills,",
+      "quote_ar": "إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ",
+      "cite": [{"en": "Quran 28:56", "ar": "القصص: 56"}],
+      "checked": "lookup.py, quran 28:56"
+    },
+    {
+      "id": "054-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Another verse puts belief and disbelief to the hearer's choice; a question about human agency needs this verse and 28:56 together.",
+      "quote": "whoever wills, let him believe; and whoever wills, let him disbelieve.",
+      "quote_ar": "فَمَن شَاءَ فَلْيُؤْمِن وَمَن شَاءَ فَلْيَكْفُرْ",
+      "cite": [{"en": "Quran 18:29", "ar": "الكهف: 29"}],
+      "note": "The verse continues with a warning of the Fire for wrongdoers, so the choice is not without consequence.",
+      "checked": "lookup.py, quran 18:29"
+    },
+    {
+      "id": "054-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse calling the Qur'an a clarification of all things has to be read with its repeated commands to obey the Messenger, which together point to the Sunna as part of how the Qur'an guides.",
+      "quote": "a clarification of all things.",
+      "quote_ar": "تِبْيَانًا لِّكُلِّ شَيْءٍ",
+      "cite": [
+        {"en": "Quran 16:89", "ar": "النحل: 89"},
+        {"en": "Quran 4:59 and 4:80", "ar": "النساء: 59 و80"}
+      ],
+      "note": "This is an argument among those who accept the Qur'an; 4:59 also says to refer disputes to God and the Messenger.",
+      "checked": "lookup.py, quran 16:89, 4:59, 4:80"
+    },
+    {
+      "id": "054-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Prophet himself is told that his task is to remind and convey, not to control hearts, so the aim of a disagreement is to see more clearly, not to win, which frees both sides to listen.",
+      "cite": [{"en": "Quran 88:21–22 and 28:56", "ar": "الغاشية: 21–22، والقصص: 56"}],
+      "note": "The application to any two people in disagreement is drawn from the verses, not stated in them.",
+      "checked": "lookup.py, quran 88:21-22, 28:56"
+    }
+  ],
+  "objections": [
+    {
+      "id": "054-o1",
+      "objection": "The courtesy is conditional: 29:46 exempts 'those who do wrong', and some early authorities said the verse was cancelled by the command to fight.",
+      "answer": "The exception is real. Ibn Kathir explains the wrongdoers as those who turn from clear proof and stubbornly resist, with whom matters pass from debate to force, and reports Mujahid applying it to those at war or refusing jizya. He reports that Qatada and others held the verse abrogated by the sword verse, while others, including al-Tabari, held that it remains in force for anyone seeking to understand the religion, in line with 16:125. So the command to argue well stands on that second reading, and the dispute should be admitted.",
+      "evidence": ["054-e1", "054-e2"],
+      "cite": [{"en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, commentary on 29:46", "ar": "ابن كثير، تفسير القرآن العظيم، تفسير العنكبوت 46", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/29:46", "source": "ibn-kathir-tafsir"}]
+    },
+    {
+      "id": "054-o2",
+      "objection": "If God alone guides, there is no point in arguing at all.",
+      "answer": "The same Qur'an that says guidance belongs to God commands argument in the best way and puts belief to the hearer's choice. The speaker's task is to convey clearly and fairly; the result is not in his hands, which removes the need to win.",
+      "evidence": ["054-e1", "054-e9", "054-e10", "054-e12"]
+    },
+    {
+      "id": "054-o3",
+      "objection": "Quoting scripture settles nothing with someone who does not accept that scripture.",
+      "answer": "Correct, which is why the first step is to agree on what counts as evidence and to settle that disagreement before the rest. Reading a scripture as a whole shows what it teaches; it does not by itself show the other person that it is true.",
+      "evidence": ["054-e5", "054-e11"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "054-q1", "text": "The Qur'an's 'best way' carries an exception for those who do wrong, and early authorities disagreed about whether the verse was later abrogated.", "must_keep": true},
+    {"id": "054-q2", "text": "Good method does not guarantee agreement: a person can argue well and the other remain unpersuaded.", "must_keep": false},
+    {"id": "054-q3", "text": "Arguments from reading verses together persuade only those who accept the Qur'an; with others, shared evidence has to be found first.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 45, "why": "sources of knowledge: what counts as evidence"},
+    {"article": 60, "why": "who created God, and the wording of the causal premise"},
+    {"article": 67, "why": "decree and responsibility"},
+    {"article": 94, "why": "why Muslims read the Sunna"}
+  ],
+  "further_reading": []
+}

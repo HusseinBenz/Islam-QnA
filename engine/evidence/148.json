@@ -1,0 +1,456 @@
+{
+  "id": 148,
+  "question": "Why does the Qur'an call Mary \"sister of Aaron\"?",
+  "question_ar": "لماذا يسمي القرآن مريم «أخت هارون»؟",
+  "opposing_view": {
+    "claim": "The Qur'an confuses Mary the mother of Jesus with Miriam the sister of Moses and Aaron, who lived many centuries earlier, and the explanation offered when Christians raised the point was a rescue made after the fact.",
+    "fair_concern": "A book that claims to come from God should not mix up two people, and a reader is right to ask for an explanation that was not invented only to escape the difficulty.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, p. 56",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 56",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "148-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "148-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The words 'sister of Aaron' are spoken by Mary's own people as a reproach when she returns with a child, in the same breath as an appeal to the good name of her father and mother.",
+      "quote": "O sister [i.e., descendant] of Aaron, your father was not a man of evil, nor was your mother unchaste.",
+      "quote_ar": "يَا أُخْتَ هَارُونَ مَا كَانَ أَبُوكِ امْرَأَ سَوْءٍ وَمَا كَانَتْ أُمُّكِ بَغِيًّا",
+      "cite": [
+        {
+          "en": "Quran 19:27-28",
+          "ar": "مريم: 27-28",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The Qur'an reports the speech of the people; it is their way of addressing her. The bracket '[i.e., descendant]' is the Saheeh International translators' interpretation, not part of the Arabic.",
+      "checked": "lookup.py, quran 19:27-28"
+    },
+    {
+      "id": "148-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When the Christians of Najran put exactly this objection, that Moses lived long before Jesus, the Prophet answered that people used to name their children after earlier prophets and righteous people.",
+      "quote": "The (people of the old age) used to give names (to their persons) after the names of Apostles and pious persons who had gone before them",
+      "quote_ar": "إِنَّهُمْ كَانُوا يُسَمُّونَ بِأَنْبِيَائِهِمْ وَالصَّالِحِينَ قَبْلَهُمْ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2135",
+          "ar": "صحيح مسلم 2135",
+          "url": "https://sunnah.com/muslim:2135",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3155",
+          "ar": "جامع الترمذي 3155",
+          "url": "https://sunnah.com/tirmidhi:3155",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "The companion al-Mughira ibn Shu'ba says he did not know how to answer and took the question back to the Prophet. Al-Tirmidhi grades it hasan sahih gharib and says it is known only through Ibn Idris. The answer implies that the Aaron in the phrase need not be Moses' brother.",
+      "checked": "lookup.py, muslim:2135 and tirmidhi:3155"
+    },
+    {
+      "id": "148-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Early commentators gave several readings: a righteous man of Israel named Aaron to whom she was likened (Qatada); descent from Aaron the brother of Moses, as one says 'O brother of Tamim' to a member of that tribe (al-Suddi); or a notoriously wicked man. Al-Tabari prefers the report from the Prophet and concludes she was linked to a man of her own people.",
+      "quote_ar": "كانت من بني هارون أخي موسى، وهو كما تقول: يا أخا بني فلان",
+      "cite": [
+        {
+          "en": "al-Tabari, *Tafsir*, on Quran 19:28",
+          "ar": "الطبري، *جامع البيان*، تفسير سورة مريم: 28",
+          "url": "",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "The Arabic quote is al-Suddi's explanation. Ibn Kathir attributes the descent reading to 'Ali ibn Abi Talha and al-Suddi, and also records that Ibn Abi Hatim reports the 'wicked man' view from Sa'id ibn Jubayr. Do not use the story attached to Qatada's view that forty thousand men named Aaron walked in one funeral: it is given with no source.",
+      "checked": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-al-tabari/19/28.json"
+    },
+    {
+      "id": "148-e4",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "The Qur'an's own Arabic uses 'brother' and 'sister' beyond siblings: the prophet Hud is the 'brother' of the people of 'Ad, and one sign is called the 'sister' of another.",
+      "quote": "And to the ʿAad [We sent] their brother Hūd.",
+      "quote_ar": "وَإِلَىٰ عَادٍ أَخَاهُمْ هُودًا",
+      "cite": [
+        {
+          "en": "Quran 7:65",
+          "ar": "الأعراف: 65",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 46:21",
+          "ar": "الأحقاف: 21",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 43:48",
+          "ar": "الزخرف: 48",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "46:21 calls Hud 'the brother of ʿAad'. 43:48 says each sign shown to Pharaoh's people was greater than 'its sister' (أختها).",
+      "checked": "lookup.py, quran 7:65, 46:21, 43:48"
+    },
+    {
+      "id": "148-e5",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The Bible uses the same kind of family language for people separated by many generations: a woman of Jesus' day is a 'daughter of Abraham', Zacchaeus is a 'son of Abraham', and Elisabeth is 'of the daughters of Aaron'.",
+      "quote": "And ought not this woman, being a daughter of Abraham, whom Satan hath bound, lo, these eighteen years, be loosed from this bond on the sabbath day?",
+      "cite": [
+        {
+          "en": "Luke 13:16",
+          "ar": "لوقا 13: 16",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Luke 19:9",
+          "ar": "لوقا 19: 9",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Luke 1:5",
+          "ar": "لوقا 1: 5",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Quotation from the King James Version. These are 'son' and 'daughter' of an ancestor; they show the idiom of descent, not an example of the word 'sister'.",
+      "checked": "https://bible-api.com/luke+13:16?translation=kjv ; https://bible-api.com/luke+19:9?translation=kjv ; https://bible-api.com/luke+1:5?translation=kjv"
+    },
+    {
+      "id": "148-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself places Jesus long after Moses: messengers followed Moses, and Jesus came later still, confirming the Torah that was already before him.",
+      "quote": "And We did certainly give Moses the Scripture [i.e., the Torah] and followed up after him with messengers. And We gave Jesus, the son of Mary, clear proofs",
+      "quote_ar": "وَلَقَدْ آتَيْنَا مُوسَى الْكِتَابَ وَقَفَّيْنَا مِن بَعْدِهِ بِالرُّسُلِ ۖ وَآتَيْنَا عِيسَى ابْنَ مَرْيَمَ الْبَيِّنَاتِ",
+      "cite": [
+        {
+          "en": "Quran 2:87",
+          "ar": "البقرة: 87",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 5:46",
+          "ar": "المائدة: 46",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "5:46 says Jesus was sent 'following in their footsteps', 'confirming that which came before him in the Torah'. A writer who thought Jesus' mother was Moses' sister would make Jesus Moses' nephew, which these verses do not allow.",
+      "checked": "lookup.py, quran 2:87 and 5:46"
+    },
+    {
+      "id": "148-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir reports that Muhammad ibn Ka'b al-Qurazi took Mary to be literally the sister of Moses and Aaron, and rejects this as a plain error, because the Qur'an puts Jesus after the other messengers and David after Moses.",
+      "quote_ar": "وهذا القول خطأ محض",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on Quran 19:28",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير سورة مريم: 28",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Al-Qurazi was an early (second-generation) commentator. So the literal reading did occur to at least one early Muslim, and it was rejected. Ibn Kathir explains that the Torah's mention of Miriam as sister of Moses and Aaron led al-Qurazi astray; in his view the two women share a name only.",
+      "checked": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-ibn-kathir/19/28.json"
+    },
+    {
+      "id": "148-e8",
+      "kind": "scripture",
+      "strength": "background",
+      "claim": "In Luke's Gospel Mary is a relative of Elisabeth, who was 'of the daughters of Aaron' and wife of the priest Zacharias, so a family tie between Mary and Aaron's line is not foreign to the Christian account.",
+      "quote": "thy cousin Elisabeth",
+      "cite": [
+        {
+          "en": "Luke 1:5",
+          "ar": "لوقا 1: 5",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Luke 1:36",
+          "ar": "لوقا 1: 36",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 3:37",
+          "ar": "آل عمران: 37",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "This is an inference: Luke does not say Mary herself descended from Aaron, and the relationship could run through either parent. The Qur'an for its part puts Mary in the care of Zechariah in the sanctuary (3:37).",
+      "checked": "https://bible-api.com/luke+1:36?translation=kjv ; https://bible-api.com/luke+1:5?translation=kjv ; lookup.py, quran 3:37"
+    },
+    {
+      "id": "148-e9",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The Bible gives Miriam exactly the title in question, 'the sister of Aaron', and names Amram as the father of Aaron, Moses and Miriam, which is why a reader of the Bible thinks of Miriam.",
+      "quote": "And Miriam the prophetess, the sister of Aaron, took a timbrel in her hand",
+      "cite": [
+        {
+          "en": "Exodus 15:20",
+          "ar": "الخروج 15: 20",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Numbers 26:59",
+          "ar": "العدد 26: 59",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "This is the strongest point on the critic's side. Mary, Maryam and Miriam are forms of one name.",
+      "checked": "https://bible-api.com/exodus+15:20?translation=kjv ; https://bible-api.com/numbers+26:59?translation=kjv"
+    },
+    {
+      "id": "148-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The name 'Imran occurs three times in the Qur'an, each time for the family of Mary; the Qur'an does not name the father of Moses, and it leaves Moses' sister unnamed.",
+      "quote": "And [the example of] Mary, the daughter of ʿImrān, who guarded her chastity",
+      "quote_ar": "وَمَرْيَمَ ابْنَتَ عِمْرَانَ الَّتِي أَحْصَنَتْ فَرْجَهَا",
+      "cite": [
+        {
+          "en": "Quran 66:12",
+          "ar": "التحريم: 12",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 3:33-35",
+          "ar": "آل عمران: 33-35",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 28:11",
+          "ar": "القصص: 11",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "28:11 speaks only of 'his sister'. This is a statement about the Qur'an's text alone; the hadith does call Moses son of 'Imran (148-e11).",
+      "checked": "lookup.py, quran 66:12, 3:33-35, 28:11; text search of https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/ara-quransimple.min.json"
+    },
+    {
+      "id": "148-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report in Sahih Muslim calls Moses 'son of 'Imran', so in Islamic sources Moses' father and Mary's father bear the same name.",
+      "quote": "I passed by Moses b. 'Imran",
+      "quote_ar": "مَرَرْتُ لَيْلَةَ أُسْرِيَ بِي عَلَى مُوسَى بْنِ عِمْرَانَ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 165",
+          "ar": "صحيح مسلم 165",
+          "url": "https://sunnah.com/muslim:165",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim scholars hold these to be two different men with one name, as with the two women called Maryam.",
+      "checked": "lookup.py, muslim:165"
+    },
+    {
+      "id": "148-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Western scholars of Islam have noted that these kinship words need not be read in modern terms: A. J. Wensinck wrote that Arabic 'sister' and 'daughter' can mean extended kinship, descent or spiritual affinity, and that Muslim tradition is clear that eighteen centuries separate the biblical Amram from Mary's father.",
+      "quote": "It is not necessary to assume that these kinship links are to be interpreted in modern terms. The words \"sister\" and \"daughter\", like their male counterparts, in Arabic usage can indicate extended kinship, descendance or spiritual affinity.",
+      "cite": [
+        {
+          "en": "A. J. Wensinck, 'Maryam', *Encyclopaedia of Islam*, new edition, vol. 6, p. 630",
+          "ar": "أ. ج. فنسنك، مادة «مريم»، *دائرة المعارف الإسلامية* (بالإنجليزية)، الطبعة الجديدة، ج 6، ص 630",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Barbara Stowasser (*Women in the Qur'an, Traditions, and Interpretation*, 1994) calls the confusion of the two women completely wrong. Angelika Neuwirth argues that it is not a genealogical mistake but a deliberate literary linking of the houses (typology). Other academics disagree (148-q4). Read as quoted on the page below, not in the books themselves.",
+      "checked": "https://en.wikipedia.org/wiki/Mary_in_Islam"
+    },
+    {
+      "id": "148-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Ishaq, as quoted by Ibn Kathir, traces Mary's father 'Imran back to Solomon son of David, which is a line of Judah and not of Aaron.",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on Quran 3:33",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير سورة آل عمران: 33",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "This cuts against reading 'sister of Aaron' as descent through her father. It leaves the 'named after' reading untouched, and descent through her mother remains possible but is not stated by any text cited here.",
+      "checked": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-ibn-kathir/3/33.json"
+    }
+  ],
+  "objections": [
+    {
+      "id": "148-o1",
+      "objection": "The Qur'an simply confuses two women with one name: Mary the mother of Jesus and Miriam, the sister of Moses and Aaron, whom the Bible itself calls 'the sister of Aaron'.",
+      "answer": "The resemblance is real: Exodus 15:20 uses that very title for Miriam. But the Qur'an elsewhere puts messengers, and the Torah's whole history, between Moses and Jesus, and surrounds Mary with Zechariah and John, not with Moses. 'Sister' and 'brother' in Arabic, and in the Qur'an, reach beyond siblings, and the words are her people's form of address. A confusion would make Jesus the nephew of Moses, which the Qur'an nowhere says and in effect rules out.",
+      "evidence": [
+        "148-e1",
+        "148-e4",
+        "148-e6",
+        "148-e9",
+        "148-e8"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 56",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 56",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "148-a1"
+      ]
+    },
+    {
+      "id": "148-o2",
+      "objection": "The explanation was made up afterwards: it appears only when Christians raised the problem and the Muslim envoy had no answer.",
+      "answer": "It is true that the explanation was given in reply to the question, and that al-Mughira did not know what to say. But timing does not decide whether it is right. What it says can be checked against the text and the language: naming after earlier righteous people and linking someone to a forebear are ordinary customs, and the Qur'an's own chronology already separated the two women. The report is in Sahih Muslim with the objection, and al-Tirmidhi's wording keeps the envoy's admission that he could not answer it.",
+      "evidence": [
+        "148-e2",
+        "148-e4",
+        "148-e6"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 2135",
+          "ar": "صحيح مسلم 2135",
+          "url": "https://sunnah.com/muslim:2135",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3155",
+          "ar": "جامع الترمذي 3155",
+          "url": "https://sunnah.com/tirmidhi:3155",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "allegations": [
+        "148-a1"
+      ]
+    },
+    {
+      "id": "148-o3",
+      "objection": "It is not only 'sister of Aaron': Mary is also 'daughter of 'Imran', the Bible's Amram, father of Moses, Aaron and Miriam. Two matching family links cannot be chance.",
+      "answer": "This is the harder form of the objection. The names do match, and a hadith in Muslim calls Moses son of 'Imran. But the Qur'an itself uses 'Imran only for Mary's family and never names Moses' father, and Muslim scholars hold that there were two men of that name many centuries apart. Some academics read the linking of the names as deliberate, joining Mary to the priestly house; others read it as confusion.",
+      "evidence": [
+        "148-e10",
+        "148-e11",
+        "148-e9",
+        "148-e12"
+      ]
+    },
+    {
+      "id": "148-o4",
+      "objection": "Muslims cannot even agree which Aaron is meant, and reading it as 'descendant' fails because Mary is placed in the line of David, not of Aaron.",
+      "answer": "The commentators did differ, and the genealogy Ibn Ishaq gives for her father does run to David. The reply does not depend on the descent reading: the report in Sahih Muslim points to naming after an earlier righteous person, and al-Tabari concludes that she was linked to a man of her own people. Descent through her mother is possible, and Luke makes her a relative of a 'daughter of Aaron', but neither is proved.",
+      "evidence": [
+        "148-e2",
+        "148-e3",
+        "148-e13",
+        "148-e8"
+      ]
+    },
+    {
+      "id": "148-o5",
+      "objection": "Early Muslims themselves understood it literally, or had no answer: al-Qurazi said she was the real sister of Aaron, and in another report Ka'b told 'A'isha there were six hundred years between them.",
+      "answer": "Al-Qurazi did say so, and Ibn Kathir rejects it as a plain error against the Qur'an's own order of the messengers. In the other report Ka'b says the Aaron meant is not Moses' brother; 'A'isha calls this false; he answers that if the Prophet said so then the Prophet knows best, but otherwise he counts six hundred years between them, and she says nothing more. Ibn Sirin, who reports it, only says 'I was told', so the chain is broken, and Ibn Kathir says its dating is questionable. These show early discussion, not an agreed literal reading.",
+      "evidence": [
+        "148-e7",
+        "148-e3"
+      ],
+      "cite": [
+        {
+          "en": "al-Tabari, *Tafsir*, on Quran 19:28",
+          "ar": "الطبري، *جامع البيان*، تفسير سورة مريم: 28",
+          "url": "",
+          "source": "tabari-tafsir"
+        }
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "148-q1",
+      "text": "The resemblance that prompts the question is real: the Bible calls Miriam 'the sister of Aaron' and names her father Amram, the Qur'an calls Mary 'daughter of 'Imran', and a sound hadith also calls Moses 'son of 'Imran'. A reader coming from the Bible has a fair reason to ask.",
+      "must_keep": true
+    },
+    {
+      "id": "148-q2",
+      "text": "The verse does not itself explain the phrase. The explanation comes from a hadith given when the question was asked, and commentators still differ over which Aaron is meant: a righteous namesake, the ancestor Aaron, or someone else.",
+      "must_keep": true
+    },
+    {
+      "id": "148-q3",
+      "text": "Reading it as descent from Aaron sits uneasily with the genealogy Ibn Ishaq gives Mary's father through David, so that reading should be offered as one possibility, not as settled.",
+      "must_keep": true
+    },
+    {
+      "id": "148-q4",
+      "text": "Academic historians are divided. Gabriel Said Reynolds (*The Qur'an and the Bible*, 2018) judges it likely that the Qur'an's author conflated the two women named Mary; others, such as Wensinck, Stowasser and Neuwirth, do not accept that this is shown. What can be said is that the phrase does not force the conclusion of confusion.",
+      "must_keep": true
+    },
+    {
+      "id": "148-q5",
+      "text": "No source outside the Muslim reports identifies a particular righteous Aaron of Mary's own time.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 22,
+      "why": "What does Islam say about Jesus?"
+    },
+    {
+      "article": 77,
+      "why": "Why does the Qur'an share stories with earlier scriptures?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on Quran 19:28",
+      "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير سورة مريم: 28",
+      "url": "",
+      "source": "ibn-kathir-tafsir"
+    },
+    {
+      "en": "Barbara Freyer Stowasser, *Women in the Qur'an, Traditions, and Interpretation*",
+      "ar": "باربرا ستواسر، *المرأة في القرآن والحديث والتفسير* (بالإنجليزية)",
+      "url": "",
+      "source": ""
+    }
+  ]
+}

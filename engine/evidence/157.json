@@ -1,0 +1,598 @@
+{
+  "id": 157,
+  "question": "Does Islam promise martyrs 72 virgins?",
+  "question_ar": "هل يَعِد الإسلام الشهيد باثنتين وسبعين حورية؟",
+  "opposing_view": {
+    "claim": "Islam draws men to kill and die by promising the slain a sure place in Paradise, seventy-two virgins and bodily pleasure, with such honour that they wish to be killed again.",
+    "fair_concern": "A promise of reward after death can be used to send young people to their deaths and to take other people's lives, and it is right to ask what such a promise really says and what limits it.",
+    "cite": [
+      {
+        "en": "cspii.org, “Violent Jihad”",
+        "ar": "موقع cspii.org، صفحة “Violent Jihad”",
+        "url": "https://www.cspii.org/methodology/research-reports/violent-jihad/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "157-a3"
+    ]
+  },
+  "items": [
+    {
+      "id": "157-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an promises the people of Paradise marriage to the hur and speaks of them as virgins of equal age, but it gives no number and ties none of this to martyrs alone.",
+      "quote": "Indeed, We have produced them [i.e., the women of Paradise] in a [new] creation And made them virgins,",
+      "quote_ar": "إِنَّا أَنشَأْنَاهُنَّ إِنشَاءً … فَجَعَلْنَاهُنَّ أَبْكَارًا",
+      "cite": [
+        {
+          "en": "Quran 56:35-37",
+          "ar": "الواقعة: 35-37"
+        },
+        {
+          "en": "Quran 44:54",
+          "ar": "الدخان: 54"
+        },
+        {
+          "en": "Quran 52:20",
+          "ar": "الطور: 20"
+        },
+        {
+          "en": "Quran 78:31-34",
+          "ar": "النبأ: 31-34"
+        }
+      ],
+      "note": "56:38 says these are for 'the companions of the right', the general body of the saved. 78:33 uses kawa'ib, which al-Tabari explains, citing Ibn Abbas and Qatada, as young women with rounded breasts. 44:54: 'And We will marry them to fair women with large, [beautiful] eyes.' The bodily description is in the text and should not be explained away.",
+      "checked": "lookup.py, quran 44:54, 52:20, 56:35-38, 78:31-35; https://api.quran.com/api/v4/tafsirs/15/by_ayah/78:33"
+    },
+    {
+      "id": "157-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "One hadith, listing six honours of the martyr, does say he is married to seventy-two wives from the hur, and several hadith scholars grade it sound.",
+      "quote": "he is married to seventy two wives along Al-Huril-'Ayn of Paradise",
+      "quote_ar": "وَيُزَوَّجُ اثْنَتَيْنِ وَسَبْعِينَ زَوْجَةً مِنَ الْحُورِ الْعِينِ",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 1663",
+          "ar": "جامع الترمذي 1663",
+          "url": "https://sunnah.com/tirmidhi:1663",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sunan Ibn Majah 2799",
+          "ar": "سنن ابن ماجه 2799",
+          "url": "https://sunnah.com/ibnmajah:2799",
+          "source": "ibn-majah-sunan"
+        }
+      ],
+      "note": "Al-Tirmidhi grades it sahih gharib (sound, known through a single line of transmission); al-Albani and Ahmad Shakir grade it sahih, Zubair Ali Zai hasan. Ibn Majah 2799, through the same teacher Bahir ibn Sa'd and also graded sound, has 'married to (wives) from among the wide-eyed houris' with no number. The difference of wording is a fact; it does not by itself show the number is false. It is in neither al-Bukhari nor Muslim.",
+      "checked": "lookup.py, tirmidhi:1663 and ibnmajah:2799"
+    },
+    {
+      "id": "157-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The report in al-Bukhari gives every man of the first group to enter Paradise two wives from the hur, whether or not he was a martyr.",
+      "quote": "everyone will have two wives from the houris",
+      "quote_ar": "لِكُلِّ امْرِئٍ زَوْجَتَانِ مِنَ الْحُورِ الْعِينِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3254",
+          "ar": "صحيح البخاري 3254",
+          "url": "https://sunnah.com/bukhari:3254",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:3254"
+    },
+    {
+      "id": "157-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim, reviewing the reports with large numbers of wives, held that the sound hadiths speak of two for each and that nothing in the Sahih goes beyond that, while still holding that a believer will have more than two.",
+      "quote_ar": "والأحاديث الصحيحة إنما فيها أن لكل منهم زوجتين، وليس في الصحيح زيادة على ذلك",
+      "cite": [
+        {
+          "en": "Ibn Qayyim al-Jawziyya, Hadi al-Arwah, chapter 53",
+          "ar": "ابن قيم الجوزية، حادي الأرواح، الباب الثالث والخمسون"
+        }
+      ],
+      "note": "He adds that if the larger numbers are preserved, they may mean attendants beyond the two wives, varying with rank, or may be a loose retelling of a report about the strength given in Paradise. He also says there is no doubt a believer has more than two, citing the hadith of the pearl tent with several households. The chapter does not discuss the martyr's hadith of al-Tirmidhi 1663 by name. Do not present him as rejecting it.",
+      "checked": "https://raw.githubusercontent.com/OpenITI/0775AH/master/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.HadiArwah/0751IbnQayyimJawziyya.HadiArwah.JK000083-ara1"
+    },
+    {
+      "id": "157-e5",
+      "kind": "hadith",
+      "strength": "weak",
+      "claim": "Other often-quoted reports of seventy-two wives are weak: one giving them to the lowest person in Paradise, and a sexually explicit one giving them to everyone who enters.",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 2562",
+          "ar": "جامع الترمذي 2562",
+          "url": "https://sunnah.com/tirmidhi:2562",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sunan Ibn Majah 4337",
+          "ar": "سنن ابن ماجه 4337",
+          "url": "https://sunnah.com/ibnmajah:4337",
+          "source": "ibn-majah-sunan"
+        }
+      ],
+      "note": "Ibn Majah 4337 is graded very weak by al-Albani, Muhammad Fuad Abd al-Baqi and Shu'ayb al-Arna'ut. Tirmidhi 2562 is graded weak by al-Albani and Ahmad Shakir (Zubair Ali Zai calls it hasan). Neither should be presented as established teaching.",
+      "checked": "lookup.py, tirmidhi:2562 and ibnmajah:4337"
+    },
+    {
+      "id": "157-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Islam's own sources say the joys of Paradise are beyond what anyone can picture.",
+      "quote": "And no soul knows what has been hidden for them of comfort for eyes [i.e., satisfaction] as reward for what they used to do.",
+      "quote_ar": "فَلَا تَعْلَمُ نَفْسٌ مَّا أُخْفِيَ لَهُم مِّن قُرَّةِ أَعْيُنٍ جَزَاءً بِمَا كَانُوا يَعْمَلُونَ",
+      "cite": [
+        {
+          "en": "Quran 32:17",
+          "ar": "السجدة: 17"
+        },
+        {
+          "en": "Sahih al-Bukhari 3244",
+          "ar": "صحيح البخاري 3244",
+          "url": "https://sunnah.com/bukhari:3244",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The hadith has God say He has prepared what no eye has seen, no ear has heard and no human heart has imagined, and then cites this verse.",
+      "checked": "lookup.py, quran 32:17 and bukhari:3244"
+    },
+    {
+      "id": "157-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The Companion Ibn Abbas is reported to have said that the things of Paradise share only their names with the things of this world.",
+      "quote_ar": "ليس في الدنيا من الجنة شيء إلا الأسماء",
+      "cite": [
+        {
+          "en": "Tafsir al-Tabari on Quran 2:25",
+          "ar": "تفسير الطبري، البقرة: 25",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "Al-Tabari transmits it with its chain (al-A'mash from Abu Zabyan from Ibn Abbas) as one of several views on the fruit of Paradise. It means the reality differs in kind from the words; it does not mean the joys are unreal or merely symbolic.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:25"
+    },
+    {
+      "id": "157-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Above the gardens and companions, the sources place God's good pleasure and the sight of Him.",
+      "quote": "but approval from Allāh is greater.",
+      "quote_ar": "وَرِضْوَانٌ مِّنَ اللَّهِ أَكْبَرُ",
+      "cite": [
+        {
+          "en": "Quran 9:72",
+          "ar": "التوبة: 72"
+        },
+        {
+          "en": "Sahih Muslim 181",
+          "ar": "صحيح مسلم 181",
+          "url": "https://sunnah.com/muslim:181",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim 181: after entering Paradise, nothing they are given is dearer to them than looking at their Lord.",
+      "checked": "lookup.py, quran 9:72 and muslim:181"
+    },
+    {
+      "id": "157-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Paradise is promised to women as fully as to men, and families who were righteous enter it together.",
+      "quote": "whoever does righteousness, whether male or female, while he is a believer - those will enter Paradise, being given provision therein without account.",
+      "quote_ar": "وَمَنْ عَمِلَ صَالِحًا مِّن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَأُولَٰئِكَ يَدْخُلُونَ الْجَنَّةَ يُرْزَقُونَ فِيهَا بِغَيْرِ حِسَابٍ",
+      "cite": [
+        {
+          "en": "Quran 40:40",
+          "ar": "غافر: 40"
+        },
+        {
+          "en": "Quran 13:23",
+          "ar": "الرعد: 23"
+        },
+        {
+          "en": "Quran 43:70-71",
+          "ar": "الزخرف: 70-71"
+        }
+      ],
+      "note": "43:71 adds that there is in Paradise 'whatever the souls desire and [what] delights the eyes'. The Qur'an does not describe a woman's reward in the same terms as the hur.",
+      "checked": "lookup.py, quran 40:40, 13:23, 43:70-71"
+    },
+    {
+      "id": "157-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Dying in battle earns nothing by itself: a man who fought to be called brave is among the first condemned to the Fire.",
+      "quote": "You have told a lie. You fought that you might be called a\" brave warrior\". And you were called so.",
+      "quote_ar": "كَذَبْتَ وَلَكِنَّكَ قَاتَلْتَ لأَنْ يُقَالَ جَرِيءٌ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1905",
+          "ar": "صحيح مسلم 1905",
+          "url": "https://sunnah.com/muslim:1905",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2810",
+          "ar": "صحيح البخاري 2810",
+          "url": "https://sunnah.com/bukhari:2810",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2516",
+          "ar": "سنن أبي داود 2516",
+          "url": "https://sunnah.com/abudawud:2516",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Bukhari 2810: only the one who fights so that God's word may be uppermost is in God's cause, not the one fighting for booty, fame or show. Abu Dawud 2516 (hasan): no reward for one who goes to jihad seeking worldly gain.",
+      "checked": "lookup.py, muslim:1905, bukhari:2810, abudawud:2516"
+    },
+    {
+      "id": "157-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The word 'martyr' covers far more than the battlefield: victims of plague, drowning, fire and collapse, a woman who dies in pregnancy, and anyone who sincerely asked for martyrdom and died in bed.",
+      "quote": "Who sought martyrdom with sincerity will be ranked by Allah among the martyrs even if he died on his bed.",
+      "quote_ar": "مَنْ سَأَلَ اللَّهَ الشَّهَادَةَ بِصِدْقٍ بَلَّغَهُ اللَّهُ مَنَازِلَ الشُّهَدَاءِ وَإِنْ مَاتَ عَلَى فِرَاشِهِ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1909",
+          "ar": "صحيح مسلم 1909",
+          "url": "https://sunnah.com/muslim:1909",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1915",
+          "ar": "صحيح مسلم 1915",
+          "url": "https://sunnah.com/muslim:1915",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 3111",
+          "ar": "سنن أبي داود 3111",
+          "url": "https://sunnah.com/abudawud:3111",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "checked": "lookup.py, muslim:1909, muslim:1915, abudawud:3111"
+    },
+    {
+      "id": "157-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The promise gives no licence for suicide, for killing women and children, or for aggression.",
+      "quote": "Allah's Messenger (ﷺ) forbade the killing of women and children",
+      "quote_ar": "فَنَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ قَتْلِ النِّسَاءِ وَالصِّبْيَانِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3015",
+          "ar": "صحيح البخاري 3015",
+          "url": "https://sunnah.com/bukhari:3015",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 5778",
+          "ar": "صحيح البخاري 5778",
+          "url": "https://sunnah.com/bukhari:5778",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 2:190",
+          "ar": "البقرة: 190"
+        },
+        {
+          "en": "Quran 4:29",
+          "ar": "النساء: 29"
+        }
+      ],
+      "note": "Bukhari 5778 warns that whoever kills himself deliberately will be punished in the Fire by the means he used. 2:190: 'Fight in the way of Allāh those who fight against you but do not transgress.'",
+      "checked": "lookup.py, bukhari:3015, bukhari:5778, quran 2:190, 4:29"
+    },
+    {
+      "id": "157-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "It is true that the Prophet ﷺ promised Paradise to those killed in battle and that Companions, hearing it, threw away their food and fought until they died.",
+      "quote": "He threw away all the dates he had with him. Then he fought the enemies until he was killed",
+      "quote_ar": "فَرَمَى بِمَا كَانَ مَعَهُ مِنَ التَّمْرِ . ثُمَّ قَاتَلَهُمْ حَتَّى قُتِلَ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1901",
+          "ar": "صحيح مسلم 1901",
+          "url": "https://sunnah.com/muslim:1901",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4046",
+          "ar": "صحيح البخاري 4046",
+          "url": "https://sunnah.com/bukhari:4046",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2512",
+          "ar": "سنن أبي داود 2512",
+          "url": "https://sunnah.com/abudawud:2512",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Muslim 1901 is 'Umayr ibn al-Humam at Badr; in the same report the Prophet ﷺ tells his men not to go forward unless he is ahead of them. Bukhari 4046 is an unnamed man at Uhud. In Abu Dawud 2512 (sahih), when a man charged the enemy before Constantinople, Abu Ayyub denied that 2:195 ('do not throw yourselves into destruction') forbade it.",
+      "checked": "lookup.py, muslim:1901, bukhari:4046, abudawud:2512"
+    },
+    {
+      "id": "157-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Fighting is highly honoured but is not put above everything: prayer and kindness to parents are ranked before it, a believer who never fights is still promised Paradise, and Muslims are told not to wish for battle.",
+      "quote": "Do not wish to face the enemy (in a battle) and ask Allah to save you (from calamities) but if you should face the enemy, then be patient",
+      "quote_ar": "لاَ تَتَمَنَّوْا لِقَاءَ الْعَدُوِّ، وَسَلُوا اللَّهَ الْعَافِيَةَ، فَإِذَا لَقِيتُمُوهُمْ فَاصْبِرُوا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2966",
+          "ar": "صحيح البخاري 2966",
+          "url": "https://sunnah.com/bukhari:2966",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2782",
+          "ar": "صحيح البخاري 2782",
+          "url": "https://sunnah.com/bukhari:2782",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2790",
+          "ar": "صحيح البخاري 2790",
+          "url": "https://sunnah.com/bukhari:2790",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 2966 continues that Paradise is under the shade of swords: steadfastness in battle is praised once it comes. Bukhari 2790 also says Paradise has a hundred ranks reserved for those who strive in God's cause.",
+      "checked": "lookup.py, bukhari:2966, bukhari:2782, bukhari:2790"
+    },
+    {
+      "id": "157-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an also honours believers who were put to death simply for believing, without fighting.",
+      "quote": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy,",
+      "quote_ar": "وَمَا نَقَمُوا مِنْهُمْ إِلَّا أَن يُؤْمِنُوا بِاللَّهِ الْعَزِيزِ الْحَمِيدِ",
+      "cite": [
+        {
+          "en": "Quran 85:4-8",
+          "ar": "البروج: 4-8"
+        }
+      ],
+      "note": "The people burned in the trench. The passage does not use the word shahid; calling them martyrs is the ordinary reading of their death.",
+      "checked": "lookup.py, quran 85:4-8"
+    },
+    {
+      "id": "157-e16",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The Bible also pictures the life to come with feasting and wine, though Jesus teaches in Matthew that there is no marriage in the resurrection.",
+      "quote": "At the resurrection they neither marry nor are given in marriage but are like the angels in heaven.",
+      "cite": [
+        {
+          "en": "Isaiah 25:6",
+          "ar": "إشعياء 25: 6",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+25%3A6&version=NRSVUE"
+        },
+        {
+          "en": "Matthew 26:29",
+          "ar": "متى 26: 29",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A29&version=NRSVUE"
+        },
+        {
+          "en": "Matthew 22:30",
+          "ar": "متى 22: 30",
+          "url": "https://bible.usccb.org/bible/matthew/22"
+        }
+      ],
+      "note": "Isaiah 25:6 (NRSVUE) speaks of 'a feast of rich food, a feast of well-aged wines'; Matthew 26:29 of drinking the fruit of the vine new in the Father's kingdom. The quoted line is Matthew 22:30 (NAB). So the difference over marriage is real.",
+      "checked": "https://bible.usccb.org/bible/matthew/22; https://www.biblegateway.com/passage/?search=Isaiah+25%3A6%3BMatthew+26%3A29&version=NRSVUE"
+    }
+  ],
+  "objections": [
+    {
+      "id": "157-o1",
+      "objection": "Do not call the seventy-two virgins a Western invention: it is in one of your six major hadith collections, and your own scholars grade it sound.",
+      "answer": "That is right. Al-Tirmidhi 1663 promises the martyr seventy-two wives from the hur, and al-Tirmidhi, al-Albani and others accept it. What can be added: the Qur'an gives no number, al-Bukhari's report gives two to each man, the version in Ibn Majah 2799 has no number, and several of the other popular reports of seventy-two are weak.",
+      "evidence": [
+        "157-e1",
+        "157-e2",
+        "157-e3",
+        "157-e4",
+        "157-e5"
+      ]
+    },
+    {
+      "id": "157-o2",
+      "objection": "Muhammad drove his men to fight recklessly by promising instant Paradise to whoever fell advancing, and praised a man who threw off his armour to plunge into the enemy.",
+      "answer": "The core is true: Muslim 1901 records the promise at Badr and 'Umayr throwing away his dates, and classical Muslims honoured such courage. The armour story of 'Awf ibn al-Harith is weaker: Ibn Ishaq has it from 'Asim ibn 'Umar ibn Qatada, a later scholar who was not at Badr and names no witness. The promise was not for any death in any fight: intention and lawful limits govern it, and Muslims were told not to wish for battle.",
+      "evidence": [
+        "157-e13",
+        "157-e10",
+        "157-e12",
+        "157-e14"
+      ],
+      "cite": [
+        {
+          "en": "Ibn Ishaq's account of Badr, quoted in Ibn Kathir, al-Bidaya wa'l-Nihaya",
+          "ar": "رواية ابن إسحاق لغزوة بدر كما في البداية والنهاية لابن كثير",
+          "url": "",
+          "source": "ibn-kathir-bidaya"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 105",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 105",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "157-a1"
+      ]
+    },
+    {
+      "id": "157-o3",
+      "objection": "The texts load fighting and dying with every incentive: the Qur'an's bargain of lives for Paradise, the highest ranks for fighters, and the fighter called the best of people.",
+      "answer": "The incentives are real: 9:111 speaks of those who 'kill and are killed', 3:195 and 4:95 reward fighters, and Bukhari has these honours. But 4:95 promises good to those who stay behind too, Bukhari 2782 puts prayer and parents before jihad, and the reward is void without a sincere purpose and lawful conduct.",
+      "evidence": [
+        "157-e14",
+        "157-e10",
+        "157-e12"
+      ],
+      "cite": [
+        {
+          "en": "Quran 9:111",
+          "ar": "التوبة: 111"
+        },
+        {
+          "en": "Quran 3:195",
+          "ar": "آل عمران: 195"
+        },
+        {
+          "en": "Quran 4:95",
+          "ar": "النساء: 95"
+        }
+      ],
+      "allegations": [
+        "157-a2"
+      ]
+    },
+    {
+      "id": "157-o4",
+      "objection": "The Qur'an's paradise is a place of bodily pleasure, with full-breasted virgins and wine, unlike anything in Jewish or Christian scripture.",
+      "answer": "The bodily joys are there and mainstream Muslims take them as real; on marriage the contrast with Matthew 22:30 is fair. But the Bible also speaks of feasting and wine, the same passages describe it as free of idle and sinful talk, the reality is said to be beyond imagining, and God's pleasure and the sight of Him are ranked highest.",
+      "evidence": [
+        "157-e1",
+        "157-e6",
+        "157-e7",
+        "157-e8",
+        "157-e16"
+      ],
+      "cite": [
+        {
+          "en": "Quran 56:25-26",
+          "ar": "الواقعة: 25-26"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 57–58",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 57–58",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "157-a4"
+      ]
+    },
+    {
+      "id": "157-o5",
+      "objection": "A Christian martyr suffers death for his faith; a Muslim martyr dies while killing for God, which is exactly what jihadists mean today.",
+      "answer": "The battlefield martyr does fight, and 9:111 says so plainly; Ibn Ishaq also has Abdullah ibn Jahsh inviting volunteers who wished for martyrdom before the Nakhla raid, having been told not to force anyone. But the term is much wider, including plague and drowning, the Qur'an honours believers killed only for believing, and suicide and the killing of women and children are forbidden.",
+      "evidence": [
+        "157-e11",
+        "157-e15",
+        "157-e12"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 98",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 98",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Ibn Kathir, al-Bidaya wa'l-Nihaya, the expedition of Abdullah ibn Jahsh",
+          "ar": "ابن كثير، البداية والنهاية، سرية عبد الله بن جحش",
+          "url": "",
+          "source": "ibn-kathir-bidaya"
+        }
+      ],
+      "allegations": [
+        "157-a5"
+      ]
+    },
+    {
+      "id": "157-o6",
+      "objection": "This is a paradise designed for men: what does a woman get?",
+      "answer": "The Qur'an promises Paradise to women and men alike, with whatever the soul desires, and reunites righteous families; a woman who dies in pregnancy is named a martyr. It does not describe her reward in the same terms as the hur, and that should be said openly.",
+      "evidence": [
+        "157-e9",
+        "157-e11"
+      ]
+    },
+    {
+      "id": "157-o7",
+      "objection": "Suicide bombers are told the virgins await them.",
+      "answer": "The texts give them no such guarantee: deliberate self-killing is threatened with the Fire, women and children may not be killed, and even a man who fell in battle for reputation is condemned. Whoever uses the promise to recruit for such acts leaves out its conditions.",
+      "evidence": [
+        "157-e12",
+        "157-e10"
+      ]
+    }
+  ],
+  "set_aside": [
+    {
+      "allegation": "157-a6",
+      "why": "Whether unending punishment is just is a different question from what martyrs are promised; answer 68 (how Islam understands lasting punishment for rejecting God) deals with it."
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "157-q1",
+      "text": "A hadith that al-Tirmidhi, al-Albani and others accept does promise the martyr seventy-two wives from the hur (al-Tirmidhi 1663). It is not in the Qur'an, al-Bukhari or Muslim, but it cannot honestly be called a myth or a fabrication.",
+      "must_keep": true
+    },
+    {
+      "id": "157-q2",
+      "text": "The Qur'an's Paradise includes real bodily joys, among them marriage to the hur, described as virgins; this should not be explained away as pure metaphor or as a mistranslation for fruit.",
+      "must_keep": true
+    },
+    {
+      "id": "157-q3",
+      "text": "The promise of Paradise did spur early Muslims to fight to the death, and the battlefield martyr is one who fought, not only one who suffered.",
+      "must_keep": true
+    },
+    {
+      "id": "157-q4",
+      "text": "Two wives is not a stated ceiling: Ibn al-Qayyim, who noted that the Sahih reports give two, also held that a believer will have more.",
+      "must_keep": false
+    },
+    {
+      "id": "157-q5",
+      "text": "Limits on warfare and on suicide do not stop some groups from invoking the promise; the texts answer them, but the misuse is real.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 171,
+      "why": "whether the pleasures of Paradise are too physical"
+    },
+    {
+      "article": 26,
+      "why": "what jihad means and its limits"
+    },
+    {
+      "article": 68,
+      "why": "lasting punishment"
+    },
+    {
+      "article": 8,
+      "why": "What happens after death in Islam?"
+    }
+  ],
+  "further_reading": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": 167,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2 (Christians)", "problem": "The pillar shows that Barrett and Johnson's table does not supply 60 million, but says nothing for or against the separate total of 50 million war dead. A hostile reader may note that 9 million and 50 million come close to 60 million, while the core claim says the largest parts cannot bear their figures. The pillar itself does not overstate.", "fix": "Add one plain sentence saying that the 50 million is not tested here, or that it mixes war dead from many causes only if the evidence shows this.", "small": true},
+    {"part": "more 167-o1", "problem": "The reply speaks of 'a list of battles running from 632 to 1922' although the claim above it mentions no list.", "fix": "Say that the battles usually listed run from 632 to 1922, or name the list in the claim.", "small": true}
+  ]
+}

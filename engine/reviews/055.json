@@ -1,0 +1,10 @@
+{
+  "id": 55,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier, second paragraph", "problem": "'Nor does the promise of a best explanation in 25:33 cover every believer' has nothing for 'Nor' to follow, and the page has not yet mentioned any promise: pillar 2 only says that 25:32–33 answers a challenge.", "fix": "Write, for example: 'The same passage says no argument is brought without a better explanation in reply (25:33). That promise does not cover every believer.'", "small": true},
+    {"part": "inoculation, response, second paragraph", "problem": "'Ibn Zayd linked it to firmness' leaves out that he explained 'with it' as Islam, not the Qur'an, and 'firmness' alone does not say that he linked it to other verses.", "fix": "Write: 'Ibn Zayd read it as Islam and linked it to verses commanding firmness.'", "small": true},
+    {"part": "inoculation, response, third paragraph", "problem": "The two sentences on 88:22 and 9:73 are reported without saying how they bear on the objection, so the reader has to work that out.", "fix": "Lead in with the point of each, for example that 88:22 in al-Tabari's explanation denies any power to force, and that the harshness of 9:73 is a matter of striving against particular opponents, which for the hypocrites includes the tongue or a stern face.", "small": true}
+  ]
+}

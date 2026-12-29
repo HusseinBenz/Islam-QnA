@@ -1,0 +1,282 @@
+{
+  "id": 73,
+  "question": "Do Qur'an 4:78 and 4:79 contradict each other about misfortune?",
+  "question_ar": "هل تتعارض آيتا النساء 4:78 و4:79 في تفسير المصيبة؟",
+  "opposing_view": {
+    "claim": "Within two lines the Qur'an says that everything, good and bad, is from God, and then that good is from God but evil is from yourself. Both cannot be true, and a book that says in the same passage that it has no contradiction has one right there.",
+    "fair_concern": "A reader is right to expect a text that claims divine origin to mean what it says consistently, and not to have suffering explained in whichever way suits the moment.",
+    "cite": [
+      {
+        "en": "Quran 4:78-79",
+        "ar": "النساء: 78-79"
+      }
+    ],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "073-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Verse 78 answers people who credited good to God and blamed hardship on the Prophet, and says that all of it is from God.",
+      "quote": "If good comes to them, they say, 'This is from God,' and if evil befalls them, they say, 'This is from you [Muhammad].' Say: **All is from God** (kullun min 'indi Allah). So what is the matter with these people that they can hardly understand any statement?",
+      "quote_ar": "وَإِن تُصِبْهُمْ حَسَنَةٌ يَقُولُوا هَٰذِهِ مِنْ عِندِ اللَّهِ ۖ وَإِن تُصِبْهُمْ سَيِّئَةٌ يَقُولُوا هَٰذِهِ مِنْ عِندِكَ ۚ قُلْ **كُلٌّ مِّنْ عِندِ اللَّهِ** ۖ فَمَالِ هَٰؤُلَاءِ الْقَوْمِ لَا يَكَادُونَ يَفْقَهُونَ حَدِيثًا",
+      "cite": [
+        {
+          "en": "Quran 4:78",
+          "ar": "النساء: 78"
+        }
+      ],
+      "note": "The accusation is the key: 'from you' means your presence brings us bad luck.",
+      "checked": "lookup.py, quran 4:78"
+    },
+    {
+      "id": "073-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Verse 79 attributes good to God's favour and harm to the person who suffers it.",
+      "quote": "Whatever good befalls you is from God, and whatever evil befalls you is **from yourself**. And We have sent you to the people as a messenger, and sufficient is God as Witness.",
+      "quote_ar": "مَّا أَصَابَكَ مِنْ حَسَنَةٍ فَمِنَ اللَّهِ ۖ وَمَا أَصَابَكَ مِن سَيِّئَةٍ **فَمِن نَّفْسِكَ** ۚ وَأَرْسَلْنَاكَ لِلنَّاسِ رَسُولًا ۚ وَكَفَىٰ بِاللَّهِ شَهِيدًا",
+      "cite": [
+        {
+          "en": "Quran 4:79",
+          "ar": "النساء: 79"
+        }
+      ],
+      "checked": "lookup.py, quran 4:79"
+    },
+    {
+      "id": "073-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Blaming misfortune on a messenger is an old move: Pharaoh's people did the same with Moses.",
+      "cite": [
+        {
+          "en": "Quran 7:131",
+          "ar": "الأعراف: 131"
+        }
+      ],
+      "note": "7:131 says in the same breath that their fortune is 'with Allah', the same answer as 4:78.",
+      "checked": "lookup.py, quran 7:131"
+    },
+    {
+      "id": "073-e4",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The two verses answer different questions: verse 78 says by whose decree events happen; verse 79 says who is owed thanks for good and who bears responsibility for harm. An event can be decreed by God and also brought about through a person's own conduct.",
+      "cite": [],
+      "note": "The original's example: a drought happens within God's decree, while people may still be answerable for hoarding, waste or injustice that make the shortage worse."
+    },
+    {
+      "id": "073-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari reads 'from yourself' as 'because of a sin you committed', and reports from the early exegete Abu Salih the gloss that keeps both verses at once: by your sin, and I decreed it for you.",
+      "quote_ar": "بذنبك، وأنا قدّرتها عليك",
+      "cite": [
+        {
+          "en": "Tafsir al-Tabari on 4:79",
+          "ar": "تفسير الطبري، النساء: 79",
+          "url": "https://quran.com/4:79",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Tafsir Ibn Kathir on 4:79",
+          "ar": "تفسير ابن كثير، النساء: 79",
+          "url": "https://quran.com/4:79",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir cites the same gloss, glosses 'from yourself' as 'from your own side and your own deed', and quotes 42:30. He takes the address to the Prophet to mean people in general. Al-Tabari also reports from Ibn Abbas that the good was the victory at Badr and the harm the Prophet's wounds at Uhud.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/4:79; https://api.quran.com/api/v4/tafsirs/14/by_ayah/4:79"
+    },
+    {
+      "id": "073-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Shinqiti, in his book on verses that seem to conflict, says there is no conflict: in 78 people blamed drought and sickness on the Prophet and are told that God brings both rain and drought; in 79 good is God's bounty and harm comes by way of one's own deeds.",
+      "quote_ar": "أي: من قبلك، ومن قبل عملك أنت",
+      "cite": [
+        {
+          "en": "al-Shinqiti, Daf' Iham al-Idtirab, on 4:78-79 (pp. 90-91)",
+          "ar": "الشنقيطي، دفع إيهام الاضطراب، النساء 78-79 (ص 90-91)",
+          "url": "https://islamhouse.com/read/ar/دفع-إيهام-الاضطراب-عن-آيات-الكتاب-2827175",
+          "source": "shinqiti-daf"
+        }
+      ],
+      "checked": "https://islamhouse.com/read/ar/دفع-إيهام-الاضطراب-عن-آيات-الكتاب-2827175"
+    },
+    {
+      "id": "073-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Another verse states that misfortune follows from what people's own hands have earned, and that God pardons much.",
+      "quote": "Whatever misfortune befalls you is because of what your hands have earned, and He pardons much",
+      "quote_ar": "وَمَا أَصَابَكُم مِّن مُّصِيبَةٍ فَبِمَا كَسَبَتْ أَيْدِيكُمْ وَيَعْفُو عَن كَثِيرٍ",
+      "cite": [
+        {
+          "en": "Quran 42:30",
+          "ar": "الشورى: 30"
+        }
+      ],
+      "checked": "lookup.py, quran 42:30"
+    },
+    {
+      "id": "073-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "About the single setback at Uhud the Qur'an says both that it was from the believers themselves and, in the next verse, that it happened by God's permission.",
+      "quote": "Say, \"It is from yourselves [i.e., due to your sin].\" … And what struck you on the day the two armies met [at Uḥud] was by permission of Allāh",
+      "quote_ar": "قل هو من عند أنفسكم … وما أصابكم يوم التقى الجمعان فبإذن الله",
+      "cite": [
+        {
+          "en": "Quran 3:165-166",
+          "ar": "آل عمران: 165-166"
+        }
+      ],
+      "note": "Not used in the original, and the clearest parallel: the same event, the same audience, both attributions side by side, so the Qur'an does not treat them as rivals.",
+      "checked": "lookup.py, quran 3:165-166"
+    },
+    {
+      "id": "073-e9",
+      "kind": "language",
+      "strength": "weak",
+      "claim": "The change from 'min 'indi Allah' (verse 78) to 'min Allah' (verse 79) is said to mark the difference between decree and grace.",
+      "cite": [
+        {
+          "en": "Quran 4:78-79",
+          "ar": "النساء: 78-79"
+        }
+      ],
+      "note": "Too thin to carry weight. The same 'min 'indi' is used for human fault in 3:165 ('min 'indi anfusikum', from yourselves), and in 4:78 the accusers use it of the Prophet. The difference that matters is what each verse is answering and the words 'from yourself', not 'indi.",
+      "checked": "lookup.py, quran 4:78-79 and 3:165"
+    },
+    {
+      "id": "073-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet said that prophets are tried most severely, then those nearest to them, so suffering is not by itself a mark of guilt.",
+      "quote": "The Prophets, then those nearest to them, then those nearest to them. A man is tried according to his religion",
+      "quote_ar": "الأنبياء ثم الأمثل فالأمثل فيبتلى الرجل على حسب دينه",
+      "cite": [
+        {
+          "en": "Sunan al-Tirmidhi 2398",
+          "ar": "سنن الترمذي 2398",
+          "url": "https://sunnah.com/tirmidhi:2398",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sahih al-Bukhari 5648",
+          "ar": "صحيح البخاري 5648",
+          "url": "https://sunnah.com/bukhari:5648",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Graded hasan sahih by al-Tirmidhi and al-Albani. Bukhari 5648 adds that any harm, even a thorn, expiates a Muslim's sins: affliction can cleanse as well as follow from fault. See also 2:155 on testing.",
+      "checked": "lookup.py, tirmidhi:2398, bukhari:5648 and quran 2:155"
+    },
+    {
+      "id": "073-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Three verses later the Qur'an invites readers to reflect on it and says that a book from other than God would contain much contradiction.",
+      "quote": "Do they not reflect upon the Qur'an? Had it been from other than God, they would have found in it much contradiction.",
+      "quote_ar": "أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ اللَّهِ لَوَجَدُوا فِيهِ اخْتِلَافًا كَثِيرًا",
+      "cite": [
+        {
+          "en": "Quran 4:82",
+          "ar": "النساء: 82"
+        }
+      ],
+      "note": "An invitation to test, not in itself proof that the test is passed. The original draws from it a method: check the Arabic, the question each passage answers, related passages, and the scope of each statement.",
+      "checked": "lookup.py, quran 4:82"
+    }
+  ],
+  "objections": [
+    {
+      "id": "073-o1",
+      "objection": "'All is from God' leaves nothing over to be 'from yourself'. If evil is from me, then not all is from God.",
+      "answer": "The word 'from' is doing two jobs: from God as the one whose decree nothing escapes, and from yourself as the one whose conduct occasioned the harm and who answers for it. The Qur'an puts both on the one defeat at Uhud, and early exegesis put them in one sentence: by your sin, and God decreed it.",
+      "evidence": [
+        "073-e4",
+        "073-e5",
+        "073-e8"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "073-o2",
+      "objection": "Verse 79 does the very thing verse 78 condemns: the accusers said the trouble was 'from you', and now God tells the man 'it is from yourself'.",
+      "answer": "The accusers meant that the Prophet's presence brought bad luck on them. Verse 79 says a harm traces to the conduct of the one it befalls, which rules out pinning it on another's mere presence. Commentators differ on the addressee: al-Tabari reads it as said to Muhammad about what happened to him, Ibn Kathir as said to him but meant for people in general.",
+      "evidence": [
+        "073-e1",
+        "073-e2",
+        "073-e5"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "073-o3",
+      "objection": "If every harm is from oneself, then the sick child and the earthquake victim brought it on themselves, which is both false and cruel.",
+      "answer": "The verses on human fault speak of what our hands earn, but the Qur'an and hadith also speak of testing, and say prophets are tried hardest. Affliction can be a consequence, a trial or an expiation, and no observer may declare which it is for another person. The early glosses of 4:79 do say 'because of your sin', so the softer wording 'often follows' is a reading in the light of the other texts.",
+      "evidence": [
+        "073-e7",
+        "073-e10"
+      ],
+      "cite": [
+        {
+          "en": "Quran 2:155",
+          "ar": "البقرة: 155"
+        }
+      ],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "073-q1",
+      "text": "Verse 79 gives no licence to treat every affliction as a judgment on the person who suffers it: the righteous and the Prophet himself were tried with illness and loss.",
+      "must_keep": true
+    },
+    {
+      "id": "073-q2",
+      "text": "Harmonising the two verses does not by itself settle how God's decree fits with human responsibility, nor explain evils that no one's conduct caused.",
+      "must_keep": true
+    },
+    {
+      "id": "073-q3",
+      "text": "The classical glosses read 'from yourself' plainly as 'because of your sin'; saying harm only 'often' follows from our actions relies on reading the verse with other texts.",
+      "must_keep": false
+    },
+    {
+      "id": "073-q4",
+      "text": "The difference between 'min 'indi Allah' and 'min Allah' should not be offered as the proof; the same 'min 'indi' is used of human fault in 3:165.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 65,
+      "why": "why illness and loss strike the righteous too"
+    },
+    {
+      "article": 67,
+      "why": "how God's decree fits with human choice"
+    },
+    {
+      "article": 169,
+      "why": "Does the Qur'an contradict itself about questioning on Judgment Day?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Munqidh al-Saqqar, Tanzih al-Qur'an al-Karim 'an Da'awa al-Ta'inin",
+      "ar": "منقذ السقار، تنزيه القرآن الكريم عن دعاوى الطاعنين",
+      "url": "",
+      "source": ""
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 id: 65
 order: 65
 question: How can there be suffering if God is good?
-summary: Islamic teaching gives several partial answers, not one formula. Real choice makes moral responsibility possible and explains much human harm. Life is presented as a test in which hardship can bring growth and forgiveness. The afterlife sets right what this life does not. And a wider view can reveal wisdom we cannot yet see. None of this asks anyone to stop grieving or stop fighting preventable harm.
+summary: Islam does not call suffering unreal. In Sunni belief God wills a world containing harm for a wisdom: people face real choices and trials, and justice is completed after death. No single reason covers every case, least of all a child's, and none explains why a particular tragedy happened.
 created_at: 2026-11-17
 tags:
   - god
@@ -13,50 +13,84 @@ sources:
   - tirmidhi-jami
   - ibn-qayyim-shifa
   - ibn-kathir-tafsir
-  - ibn-majah-sunan
+  - mahmoud-dialogue
+  - surur-atheism
 ---
 
-This may be the hardest question anyone asks about God, and it is often asked through tears rather than in a seminar. No single sentence answers it. Islamic teaching offers several connected answers, each of which addresses part of the problem.
+A girl of five dies slowly of a disease nobody chose. An earthquake brings a school down on its pupils. A man who ordered killings dies old and comfortable. Someone able to prevent such things, and good, would prevent them. So either there is no such God, or he is not good.
 
-## 1. Much suffering comes from human choice
+Whoever says this is often refusing to betray the victims. Suffering is really bad. An answer that quietly renames it as something fine, or asks the bereaved to be grateful for it, deserves to be turned down.
 
-A great deal of pain is caused by people: war, cruelty, exploitation, neglect. The Qur'an attributes it plainly: *"Corruption has appeared on land and sea because of what people's hands have earned"* (30:41).
+The pain is not in dispute. Could a good God have reasons for allowing what we are right to hate, and would we necessarily see them if he did?
 
-A world with genuine moral choice is a world in which people can choose badly. If God prevented every harmful choice the moment it was made, there would be no real responsibility, no real courage, generosity or justice, because none of these can exist where harm is impossible. The person who abuses freedom is responsible for the harm, not the One who gave freedom.
+## Could a good God allow this?
 
-Islam also commands people to resist that harm. The Prophet ﷺ said: *"There should be neither harm nor reciprocating harm"* (Sunan Ibn Majah 2341), and *"Whoever among you sees a wrong, let him change it with his hand; if he cannot, then with his tongue; if he cannot, then with his heart"* (Sahih Muslim 49).
+**Terrible suffering does not by itself show that God is not good, if this life is a real trial whose account stays open after death and whose reasons we see only in part.**
 
-## 2. Life is a test, and hardship is not wasted
+### 1. What people do to one another
 
-Human choice cannot explain illness, earthquakes or the death of a child. Here the Qur'an speaks of trial:
+*"Corruption has appeared on land and sea because of what people's hands have earned"* (Quran 30:41). Courage, generosity and justice as we know them need a world where our acts can do real good or harm (Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 23–24).
 
-> *"Every soul will taste death. And We test you with evil and with good as a trial, and to Us you will be returned."* (Quran 21:35)
+This places blame on the wrongdoer, though in Sunni belief God [decrees all that happens](article.html?id=67). It does not explain why a given massacre was not stopped.
 
-> *"He who created death and life to test you, which of you is best in deed."* (Quran 67:2)
+### 2. Tried, which is different from rejected
 
-Hardship in this view is not a sign that God has abandoned someone. The Prophet ﷺ said: *"No fatigue, illness, worry, grief, harm or distress befalls a Muslim, not even a thorn that pricks him, but God expiates some of his sins by it"* (Sahih al-Bukhari 5641; Sahih Muslim 2573). Asked who are tested most severely, he said: *"The prophets, then those most like them, then those most like them"* (Jami' al-Tirmidhi 2398). Hardship can bring patience, compassion, humility and a return to God that ease rarely produces.
+The Qur'an says that hardship and ease are both trials (Quran 21:35). The Prophet ﷺ named the prophets first among those tried most severely (Jami' al-Tirmidhi 2398).
 
-## 3. This life is not the whole story
+So affliction is not mainly presented as punishment. Even a thorn's prick expiates some of a believer's sins (Sahih al-Bukhari 5641). God could have made people otherwise, but ready-made patience would not be the patience someone chose under loss. That does not show every degree of pain is needed.
 
-If death were the end, many sufferings would remain unredeemed forever. Islam teaches that it is not the end:
+### 3. An account that is still open
 
-> *"Whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it."* (Quran 99:7–8)
+Earthquake and plague take the good with the bad. Within the faith, believers killed by plague, drowning or collapse are counted as martyrs (Sahih al-Bukhari 2829). This is not said of every victim.
 
-Those who escaped justice in this life will face it, and losses that seemed irreparable will be made good. The Prophet ﷺ described the person who suffered most in this world being dipped once into Paradise and asked, *"Did you ever see any hardship?"* He replies, *"No, my Lord. I never experienced hardship"* (Sahih Muslim 2807). This is a claim of faith, but it changes the arithmetic of suffering entirely.
+Justice comes later:*"Whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it"* (Quran 99:7–8). The Prophet ﷺ said that the most wretched in this world among the people of Paradise, dipped once into it, will say he never knew hardship (Sahih Muslim 2807).
 
-## 4. A wider view can reveal hidden wisdom
+**Why an unseen reason still counts.** Our failing to see a reason does not show that there is none. So it cannot establish that no good reason could exist, where there are [independent grounds](article.html?id=12) for trusting God.
 
-In the Qur'an's story of Moses and al-Khidr (18:65–82), Moses watches a boat being damaged and objects. He later learns that a ruler was seizing every sound boat, and the damage protected the owners' livelihood. Ibn Kathir and other commentators draw the lesson that events which look purely harmful may serve purposes we cannot see from where we stand. Ibn al-Qayyim devoted long chapters of *Shifa' al-'Alil* to the wisdom in God's creating what we experience as evil. Evil is never willed for its own sake, but it is permitted within a whole that is good. See [trusting God's wisdom](article.html?id=59).
+The stronger charge is that so much apparently pointless suffering makes a good reason unlikely, and philosophers still dispute it. A Muslim weighs it against the other grounds for belief, and life after death changes whether a loss is final. Someone who finds no such grounds will not be moved by this alone.
 
-## Room for grief and for action
+In the Qur'an, al-Khidr damages poor men's boat, which looks like pure harm until Moses is told that it saves the boat from a king who was seizing sound ones (Quran 18:79).
 
-None of these answers asks anyone to pretend. The Prophet ﷺ wept at the death of his son (Sahih al-Bukhari 1303). Muslims are commanded to relieve suffering, heal the sick and stop injustice, not to watch it with folded arms. These answers explain why suffering does not disprove a good God. They are not reasons to accept preventable suffering.
+The same story has al-Khidr kill a boy (Quran 18:74). His reason is that the boy's parents were believers, whom he might overburden *"by transgression and disbelief"*, and that God would give them a better child (Quran 18:80–81). He says he did not act on his own judgement (Quran 18:82), so it licenses nobody.
 
-The earlier answer [if God is merciful, why is there suffering?](article.html?id=15) offers a further perspective.
+**What no one should take from this.** These are partial answers, and none says why your tragedy happened. Human choice cannot explain illness, earthquakes or a child's death. The reward after death is a claim of faith that no observer can check, and the single dip speaks only of people bound for Paradise.
+
+The Qur'an does say that disaster befalls people for what their own hands have earned, and that God pardons much (Quran 42:30). Yet trial can strike beyond wrongdoers (Quran 8:25), so **nobody may call another's suffering a punishment**.
+
+Nor is anyone asked to stop grieving, or to put up with harm that can be fought. The Prophet told believers to change wrong as far as they can (Sahih Muslim 49). Many ask this through tears, and argument is not comfort.
+
+## The infant under the rubble
+
+**"Your trials are for people who can learn from them. A baby crushed in an earthquake learns nothing, chooses nothing and passes no test. Nor does an animal burning in a forest. And when your reasons run out, you appeal to a hidden wisdom that would excuse any horror at all."**
+
+You are right that the test alone cannot explain an infant. A child's suffering may try the parents and the rescuers, but that does not explain it for the child.
+
+Ibn al-Qayyim raises this very question, and holds that God's wisdom is not limited to testing (*Shifa' al-'Alil*, chapter 21). Some reports speak of care and recompense, but each reaches only so far.
+
+The Prophet ﷺ said that his infant son Ibrahim has a nurse in Paradise (Sahih al-Bukhari 1382). That report speaks of him, not of every child.
+
+He also said that wrongs even among animals will be made good (Sahih Muslim 2582). That concerns what one creature does to another, not an animal burning in a forest. For these cases, the wider wisdom is all this answer offers.
+
+Hidden wisdom would be empty if it were the only reason to think God good; it is offered beside [other grounds](article.html?id=12) for trusting Him. It explains no particular death, and gives nobody leave to cause harm or to watch it happen.
+
+---
+
+The Prophet ﷺ wept as his infant son Ibrahim died, and said those tears were mercy (Sahih al-Bukhari 1303). Nobody who grieves for the victims has to stop to weigh any of this.
 
 ## References
 
-- Quran 18:65–82, 21:35, 30:41, 67:2 and 99:7–8. Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 18:65–82.
-- [Sahih al-Bukhari 5641](https://sunnah.com/bukhari:5641) and [Sahih Muslim 2573](https://sunnah.com/muslim:2573). [Jami' al-Tirmidhi 2398](https://sunnah.com/tirmidhi:2398). [Sahih Muslim 2807](https://sunnah.com/muslim:2807) and [49](https://sunnah.com/muslim:49). [Sunan Ibn Majah 2341](https://sunnah.com/ibnmajah:2341). [Sahih al-Bukhari 1303](https://sunnah.com/bukhari:1303).
-- Ibn al-Qayyim, *Shifa' al-'Alil*, the chapters on wisdom in the creation of evil.
+- Quran 18:65–82, 21:35, 21:47, 30:41, 99:7–8.
+- Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 23–24.
+- [Sahih al-Bukhari 5641](https://sunnah.com/bukhari:5641).
+- [Sahih Muslim 2573](https://sunnah.com/muslim:2573).
+- [Jami' al-Tirmidhi 2398](https://sunnah.com/tirmidhi:2398).
+- [Sahih Muslim 2807](https://sunnah.com/muslim:2807).
+- [Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 18:80](https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/18:80).
+- [Ibn al-Qayyim, *Shifa' al-'Alil*, chapter 21, on clearing the divine decree of evil](https://ar.wikisource.org/wiki/%D8%B4%D9%81%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%84/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A_%D9%88%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%88%D9%86).
+- [Sahih Muslim 771](https://sunnah.com/muslim:771).
+- [Sahih al-Bukhari 2829](https://sunnah.com/bukhari:2829).
+- [Sahih al-Bukhari 5734](https://sunnah.com/bukhari:5734).
+- [Sahih al-Bukhari 1382](https://sunnah.com/bukhari:1382).
+- [Sahih Muslim 2582](https://sunnah.com/muslim:2582).
+- Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 130–132.
 - Further reading: Sami 'Amiri, *Mushkilat al-Sharr wa-Wujud Allah* (*The Problem of Evil and the Existence of God*).

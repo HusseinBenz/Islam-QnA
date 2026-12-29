@@ -1,0 +1,675 @@
+{
+  "id": 92,
+  "question": "What limits does Islamic law place on fighting?",
+  "question_ar": "ما الضوابط التي تضعها الشريعة على القتال؟",
+  "opposing_view": {
+    "claim": "Islam's limits on war are thin: its scripture orders necks struck, prisoners may be put to death, women and children may die in night raids or be enslaved, and the Prophet's campaigns remain a binding model for fighting non-Muslims.",
+    "fair_concern": "Civilians and prisoners must be safe from anyone who kills in God's name, and reassuring summaries should not hide the harder texts.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 104–111",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 104–111",
+        "source": "spencer-truth"
+      },
+      {
+        "en": "cspii.org, “Violent Jihad”",
+        "ar": "موقع cspii.org، صفحة “Violent Jihad”",
+        "url": "https://www.cspii.org/methodology/research-reports/violent-jihad/",
+        "source": "cspii"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "092-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The basic rule is to fight those who fight and not to transgress.",
+      "quote": "Fight in the way of God those who fight you, but do not transgress. Indeed, God does not love transgressors.",
+      "quote_ar": "وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا ۚ إِنَّ اللَّهَ لَا يُحِبُّ الْمُعْتَدِينَ",
+      "cite": [
+        {
+          "en": "Quran 2:190",
+          "ar": "البقرة: 190"
+        }
+      ],
+      "note": "The passage goes on (2:191-193) to command killing the enemy wherever met in that war and to say that if they cease there is no aggression except against oppressors. Do not present 2:190 as if it were the whole passage.",
+      "checked": "lookup.py, quran 2:190-193"
+    },
+    {
+      "id": "092-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Non-Muslims who do not fight Muslims over religion or drive them from home may be treated with kindness and justice.",
+      "quote": "God does not forbid you from those who do not fight you because of religion and do not expel you from your homes, from being righteous toward them and acting justly toward them.",
+      "quote_ar": "لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَارِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ",
+      "cite": [
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        }
+      ],
+      "checked": "lookup.py, quran 60:8"
+    },
+    {
+      "id": "092-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "After a woman was found killed on a campaign, the Prophet forbade killing women and children, and in another report ordered a commander not to kill a woman or a hired labourer, saying she was not one to have been fought.",
+      "quote": "forbade the killing of women and children",
+      "quote_ar": "فنهى عن قتل النساء والصبيان",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3015",
+          "ar": "صحيح البخاري 3015",
+          "url": "https://sunnah.com/bukhari:3015",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1744",
+          "ar": "صحيح مسلم 1744",
+          "url": "https://sunnah.com/muslim:1744a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2669",
+          "ar": "سنن أبي داود 2669",
+          "url": "https://sunnah.com/abudawud:2669",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Abu Dawud 2669 is graded hasan sahih by al-Albani.",
+      "checked": "lookup.py, bukhari:3015, muslim:1744, abudawud:2669"
+    },
+    {
+      "id": "092-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet's standing instruction to commanders forbade treachery, mutilation, theft from spoils and killing a child.",
+      "quote": "Fight in the name of God... Do not steal from the spoils, do not act treacherously, do not mutilate, and do not kill a child",
+      "quote_ar": "اغزوا باسم الله ... ولا تغلّوا، ولا تغدروا، ولا تمثلوا، ولا تقتلوا وليدًا",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1731",
+          "ar": "صحيح مسلم 1731",
+          "url": "https://sunnah.com/muslim:1731a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2474",
+          "ar": "صحيح البخاري 2474",
+          "url": "https://sunnah.com/bukhari:2474",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 2474 forbids plunder and mutilation. Abu Dawud 2613 gives the same instruction.",
+      "checked": "lookup.py, abudawud:2613 and bukhari:2474"
+    },
+    {
+      "id": "092-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The same instruction offered the enemy Islam or, failing that, jizya, and if either was accepted they were to be left alone; fighting followed if both were refused.",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2612",
+          "ar": "سنن أبي داود 2612",
+          "url": "https://sunnah.com/abudawud:2612",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Quran 9:29",
+          "ar": "التوبة: 29"
+        },
+        {
+          "en": "Quran 2:256",
+          "ar": "البقرة: 256"
+        }
+      ],
+      "note": "Those who paid jizya kept their religion and laws; 9:29 adds 'while they are humbled', and 2:256 says there is no compulsion in religion. The original says classical scholars described the aims of war as defending the community, protecting freedom to convey the message and removing barriers to choosing a religion; it names no source for that.",
+      "checked": "lookup.py, abudawud:2612 (same hadith as Sahih Muslim 1731), quran 9:29 and 2:256"
+    },
+    {
+      "id": "092-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Killing a person under covenant with the Muslims is gravely sinful.",
+      "quote": "Whoever kills a person under a covenant (mu'ahad) will not smell the fragrance of Paradise",
+      "quote_ar": "من قتل معاهدًا لم يرح رائحة الجنة",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3166",
+          "ar": "صحيح البخاري 3166",
+          "url": "https://sunnah.com/bukhari:3166",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:3166"
+    },
+    {
+      "id": "092-e7",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Ibn Qudama records jurists extending protection to the elderly, monks in retreat, the blind, the chronically ill and peasants who do not fight.",
+      "cite": [
+        {
+          "en": "Ibn Qudama, al-Mughni, the book of jihad",
+          "ar": "ابن قدامة، المغني، كتاب الجهاد",
+          "source": "ibn-qudama-mughni"
+        }
+      ],
+      "note": "Taken from the original and not re-read here. Do not say every school agreed on the whole list: the firm texts name women, children and hired labourers. A report naming the old man (Abu Dawud 2614) is graded weak."
+    },
+    {
+      "id": "092-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Feeding the captive is praised as a mark of the righteous.",
+      "quote": "give food, despite loving it, to the poor, the orphan and the captive",
+      "quote_ar": "وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا",
+      "cite": [
+        {
+          "en": "Quran 76:8",
+          "ar": "الإنسان: 8"
+        }
+      ],
+      "checked": "lookup.py, quran 76:8"
+    },
+    {
+      "id": "092-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The order to strike necks is for the battle itself: once the enemy is subdued they are bound as prisoners, and the verse then names release as a favour or ransom.",
+      "quote": "So when you meet those who disbelieve [in battle], strike [their] necks until, when you have inflicted slaughter upon them, then secure [their] bonds, and either [confer] favor afterwards or ransom [them] until the war lays down its burdens.",
+      "quote_ar": "فَإِذَا لَقِيتُمُ الَّذِينَ كَفَرُوا فَضَرْبَ الرِّقَابِ حَتَّىٰ إِذَا أَثْخَنتُمُوهُمْ فَشُدُّوا الْوَثَاقَ فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً حَتَّىٰ تَضَعَ الْحَرْبُ أَوْزَارَهَا",
+      "cite": [
+        {
+          "en": "Quran 47:4",
+          "ar": "محمد: 4"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 47:4",
+          "ar": "الطبري، جامع البيان، تفسير محمد: 4",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/47:4",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "Al-Tabari reports that Ibn 'Umar, 'Ata and al-Hasan al-Basri objected to killing a captive on the strength of this verse. He himself holds that the verse stands but that the ruler may also kill or ransom or release, as the Prophet did each. Others held the verse abrogated.",
+      "checked": "lookup.py, quran 47:4; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/47:4"
+    },
+    {
+      "id": "092-e10",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Prophet released prisoners: the chief Thumama was freed without payment after three days and then embraced Islam, and the captives of Hawazin were returned to their people.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4372",
+          "ar": "صحيح البخاري 4372",
+          "url": "https://sunnah.com/bukhari:4372",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2307",
+          "ar": "صحيح البخاري 2307",
+          "url": "https://sunnah.com/bukhari:2307",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The Hawazin delegation had already accepted Islam, and their captives were returned in place of their property, with the soldiers giving up their shares.",
+      "checked": "lookup.py, bukhari:4372 and bukhari:2307"
+    },
+    {
+      "id": "092-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "An enemy polytheist who asks for protection must be given it and escorted to safety; Ibn Kathir explains that this holds whether he accepts the message or not.",
+      "quote": "And if any of the polytheists seeks your protection, grant him protection so that he may hear the word of God, then escort him to his place of safety.",
+      "quote_ar": "وَإِنْ أَحَدٌ مِّنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَامَ اللَّهِ ثُمَّ أَبْلِغْهُ مَأْمَنَهُ",
+      "cite": [
+        {
+          "en": "Quran 9:6",
+          "ar": "التوبة: 6"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, on 9:6",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير التوبة: 6",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "checked": "lookup.py, quran 9:6"
+    },
+    {
+      "id": "092-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Usama killed a fighter who had just declared faith, the Prophet rebuked him repeatedly and rejected killing on a guess about what was in the man's heart.",
+      "quote": "Did you split open his heart to know whether he meant it?",
+      "quote_ar": "أفلا شققت عن قلبه حتى تعلم أقالها أم لا؟",
+      "cite": [
+        {
+          "en": "Sahih Muslim 96",
+          "ar": "صحيح مسلم 96",
+          "url": "https://sunnah.com/muslim:96a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6872",
+          "ar": "صحيح البخاري 6872",
+          "url": "https://sunnah.com/bukhari:6872",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, muslim:96 and bukhari:6872"
+    },
+    {
+      "id": "092-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Battle is not to be sought: the Prophet told his men not to wish to meet the enemy but to ask God for safety and stand firm if they met, and the Qur'an orders accepting peace when the enemy inclines to it.",
+      "quote": "Do not wish to face the enemy",
+      "quote_ar": "لا تتمنوا لقاء العدو، وسلوا الله العافية",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2966",
+          "ar": "صحيح البخاري 2966",
+          "url": "https://sunnah.com/bukhari:2966",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 8:61",
+          "ar": "الأنفال: 61"
+        }
+      ],
+      "note": "The same speech says Paradise is under the shade of swords: it honours courage in battle while discouraging the wish for it.",
+      "checked": "lookup.py, bukhari:2966 and quran 8:61"
+    },
+    {
+      "id": "092-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "After Badr the Qur'an reproved taking captives for ransom before the enemy had been subdued, then let the ransom stand as lawful and addressed the captives with an offer of God's forgiveness.",
+      "quote": "It is not for a prophet to have captives [of war] until he inflicts a massacre [upon Allāh's enemies] in the land.",
+      "quote_ar": "مَا كَانَ لِنَبِيٍّ أَن يَكُونَ لَهُ أَسْرَىٰ حَتَّىٰ يُثْخِنَ فِي الْأَرْضِ",
+      "cite": [
+        {
+          "en": "Quran 8:67-70",
+          "ar": "الأنفال: 67-70"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 8:67",
+          "ar": "الطبري، جامع البيان، تفسير الأنفال: 67",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/8:67",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "Al-Tabari reads it as saying that killing those captured at Badr would have been more correct than ransoming them. He also reports from Ibn 'Abbas that this was when the Muslims were few, and that once they grew strong 47:4 gave the choice of releasing or ransoming; in that report killing and enslaving remain options too.",
+      "checked": "lookup.py, quran 8:67-70; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/8:67"
+    },
+    {
+      "id": "092-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ibn 'Abbas answered a Kharijite that the Prophet did not kill children and neither should he, unless he knew what Khidr knew about the boy; and Khidr says in the Qur'an that he did not act on his own initiative.",
+      "quote": "And I did it not of my own accord.",
+      "quote_ar": "وَمَا فَعَلْتُهُ عَنْ أَمْرِي",
+      "cite": [
+        {
+          "en": "Quran 18:82",
+          "ar": "الكهف: 82"
+        },
+        {
+          "en": "Sahih Muslim 1812",
+          "ar": "صحيح مسلم 1812",
+          "url": "https://sunnah.com/muslim:1812b",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The condition cannot be met by anyone without revelation. That reading is an inference from the two texts.",
+      "checked": "lookup.py, quran 18:80-82 and muslim:1812"
+    },
+    {
+      "id": "092-e16",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Nawawi explains that the night-raid report concerns attacks in the dark where women and children cannot be told apart and are not aimed at without necessity, while the ban on killing them applies when they can be distinguished.",
+      "quote_ar": "والمراد إذا لم يتعمدوا من غير ضرورة",
+      "cite": [
+        {
+          "en": "al-Nawawi, Sharh Sahih Muslim, on hadith 1745",
+          "ar": "النووي، شرح صحيح مسلم، شرح الحديث 1745",
+          "url": "https://hadithprophet.com/hadith-50535.html",
+          "source": "nawawi-sharh-muslim"
+        }
+      ],
+      "note": "He gives this as the view of the Shafi'is, Malik, Abu Hanifa and the majority, permitting the night raid even though women and children may die in it. The words 'without necessity' leave room for an exception.",
+      "checked": "https://hadithprophet.com/hadith-50535.html"
+    },
+    {
+      "id": "092-e17",
+      "kind": "history",
+      "strength": "background",
+      "claim": "The biography does report a severed head brought to the Prophet: Ibn Ishaq relates that Ibn Mas'ud cut off Abu Jahl's head at Badr and brought it to him, and that he praised God.",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, on Badr",
+          "ar": "ابن هشام، السيرة النبوية، غزوة بدر",
+          "url": "https://hadithunlocked.com/ibnhisham/49/33",
+          "source": ""
+        }
+      ],
+      "note": "Ibn Ishaq gives it from unnamed men of Banu Makhzum, with no full chain. The separate report that the Prophet prayed two units on the day he heard of the head (Ibn Majah 1391) is graded weak.",
+      "checked": "https://hadithunlocked.com/ibnhisham/49/33; lookup.py, ibnmajah:1391"
+    }
+  ],
+  "objections": [
+    {
+      "id": "092-o1",
+      "objection": "At Badr God rebuked the Prophet for preferring ransom to beheading the prisoners, so revelation favours slaughter and teaches that killing God's enemies advances the religion.",
+      "answer": "The rebuke is real: 8:67 faults taking captives for ransom before the enemy was subdued, the Prophet wept over it (Muslim 1763), al-Tabari says killing them would have been more correct, and Ibn Ishaq's gloss speaks of the triumph of the religion. The setting is the first battle, with the Muslims few. The verses do not order the captives already held to be killed: the ransom is left as lawful and the captives are offered forgiveness (8:69-70). Ibn 'Abbas is reported to say that once the Muslims were strong, 47:4 opened release and ransom.",
+      "evidence": [
+        "092-e14",
+        "092-e9"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 1763",
+          "ar": "صحيح مسلم 1763",
+          "url": "https://sunnah.com/muslim:1763",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 109–111",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 109–111",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "092-a1"
+      ]
+    },
+    {
+      "id": "092-o2",
+      "objection": "Beheading is Qur'anic: necks are to be struck (8:12, 47:4), Companions keep offering to behead people, the war stories celebrate severed heads, and armed groups quote these verses today.",
+      "answer": "The verses do say to strike necks, and the sword was how men were killed then. But 47:4 speaks of meeting the enemy in battle and turns to binding prisoners once they are subdued; 8:12 is addressed to the angels at Badr. When 'Umar asked to behead Hatib, and again Ibn Sayyad, the Prophet refused; that spared two particular men and shows no ban on beheading. The biography does report Abu Jahl's head being brought to him; only the report that he then prayed is graded weak. The ruler was permitted to execute captives, so the case against beheading a hostage rests on other limits, such as a covenant or safe conduct where the hostage has one.",
+      "evidence": [
+        "092-e9",
+        "092-e17",
+        "092-e6",
+        "092-e11"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3007",
+          "ar": "صحيح البخاري 3007",
+          "url": "https://sunnah.com/bukhari:3007",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1354",
+          "ar": "صحيح البخاري 1354",
+          "url": "https://sunnah.com/bukhari:1354",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1955",
+          "ar": "صحيح مسلم 1955",
+          "url": "https://sunnah.com/muslim:1955",
+          "source": "muslim-sahih"
+        }
+      ],
+      "allegations": [
+        "092-a3",
+        "092-a4"
+      ]
+    },
+    {
+      "id": "092-o3",
+      "objection": "Prisoners may be put to death, and the Prophet himself had hundreds of captives executed.",
+      "answer": "This is true and must be said. Most jurists let the ruler execute prisoners. The Prophet had 'Uqba ibn Abi Mu'ayt put to death after Badr, and the men of Banu Qurayza after Sa'd ibn Mu'adh's judgment for siding with the besiegers; Jabir puts their number at four hundred. The sources also record ransom, free release and return of captives, 47:4 names only favour and ransom, and some early authorities objected to killing captives.",
+      "evidence": [
+        "092-e9",
+        "092-e10"
+      ],
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2686",
+          "ar": "سنن أبي داود 2686",
+          "url": "https://sunnah.com/abudawud:2686",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 1582",
+          "ar": "جامع الترمذي 1582",
+          "url": "https://sunnah.com/tirmidhi:1582",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "cspii.org, “The Badr Pact”",
+          "ar": "موقع cspii.org، صفحة “The Badr Pact”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/the-badr-pact-a-military-agreement-named-after-islams-first-jihad-battle/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "092-a8"
+      ]
+    },
+    {
+      "id": "092-o4",
+      "objection": "The defeated face only death for the men, slavery for the women and children, or conversion.",
+      "answer": "The worst of this happened: Sa'd's judgment on Banu Qurayza was death for the fighting men and captivity for the women and children (Bukhari 4121), and classical law allowed enslaving captives. But it is not the whole rule. The standing instruction lets an enemy keep his religion by paying jizya; captives could be freed or ransomed; and after Khaybar the Jews stayed to work the land for half its yield, until 'Umar later expelled them.",
+      "evidence": [
+        "092-e5",
+        "092-e9",
+        "092-e10"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4121",
+          "ar": "صحيح البخاري 4121",
+          "url": "https://sunnah.com/bukhari:4121",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2285",
+          "ar": "صحيح البخاري 2285",
+          "url": "https://sunnah.com/bukhari:2285",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "cspii.org, “Violent Jihad”",
+          "ar": "موقع cspii.org، صفحة “Violent Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/violent-jihad/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "092-a7"
+      ]
+    },
+    {
+      "id": "092-o5",
+      "objection": "The limits dissolve in practice: the Prophet allowed night raids that killed women and children, saying they are 'from them', and had property wrecked near Ta'if because its owner would not come out.",
+      "answer": "The night-raid report is authentic. Jurists read it as covering attacks where people cannot be told apart, not the deliberate choice of women and children; Abu Dawud adds al-Zuhri's remark that the Prophet later forbade killing them, which is a narrator's statement. The words about hima in the same report concern reserved grazing land, not anyone's protection. The Ta'if story is in Ibn Ishaq, during a siege; its chain was not checked here. Damage to enemy property in war was not ruled out altogether (59:5), though Abu Bakr is reported, with a broken chain, to have forbidden felling fruit trees and wrecking inhabited places.",
+      "evidence": [
+        "092-e16",
+        "092-e3"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3012",
+          "ar": "صحيح البخاري 3012",
+          "url": "https://sunnah.com/bukhari:3012",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2672",
+          "ar": "سنن أبي داود 2672",
+          "url": "https://sunnah.com/abudawud:2672",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Muwatta Malik 968",
+          "ar": "موطأ مالك 968"
+        }
+      ],
+      "allegations": [
+        "092-a6",
+        "092-a10"
+      ]
+    },
+    {
+      "id": "092-o6",
+      "objection": "A report allows killing a child, even of believing parents, if it is known he will grow up an unbeliever, as Khidr did.",
+      "answer": "The report is Ibn 'Abbas refusing permission: the Prophet did not kill children, so do not, unless you know what Khidr knew. Khidr's act in the Qur'an rested on knowledge God gave him, not on his own judgement (18:82), so no one can claim the exception.",
+      "evidence": [
+        "092-e15",
+        "092-e4"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “What the books leave out”",
+          "ar": "موقع cspii.org، صفحة “What the books leave out”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "092-a9"
+      ]
+    },
+    {
+      "id": "092-o7",
+      "objection": "Tabuk was an unprovoked march into Byzantine lands to set the pattern of war on Christians, and a Christian ruler was seized and made to pay jizya.",
+      "answer": "The expedition did go towards Byzantine territory, and Ukaydir of Duma was seized, spared and made to pay jizya. There was fear in Medina of attack from the north: 'Umar recalls talk that Ghassan, allies of Byzantium, were shoeing horses to invade, though that report does not tie it to Tabuk. The army returned without a battle against the Byzantines. Still, 9:29 does command fighting People of the Book until they pay jizya, so this cannot be called purely a reply to an attack already made.",
+      "evidence": [
+        "092-e5"
+      ],
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 3037",
+          "ar": "سنن أبي داود 3037",
+          "url": "https://sunnah.com/abudawud:3037",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 5191",
+          "ar": "صحيح البخاري 5191",
+          "url": "https://sunnah.com/bukhari:5191",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 154–155",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 154–155",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "092-a2"
+      ]
+    },
+    {
+      "id": "092-o8",
+      "objection": "Muhammad is the model for all times, so his campaigns from Badr onwards are a standing call to jihad against non-Muslims.",
+      "answer": "Muslims do take him as a model (33:21, a verse set in the siege of Medina), and jurists did draw war law from his campaigns. The model includes its limits: not seeking battle, accepting peace, keeping covenants, no treachery, no targeting of women or children, safe conduct for those who ask. Taking the fighting and dropping the limits does not follow him.",
+      "evidence": [
+        "092-e13",
+        "092-e4",
+        "092-e11"
+      ],
+      "cite": [
+        {
+          "en": "Quran 33:21-22",
+          "ar": "الأحزاب: 21-22"
+        },
+        {
+          "en": "cspii.org, “The Badr Pact”",
+          "ar": "موقع cspii.org، صفحة “The Badr Pact”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/the-badr-pact-a-military-agreement-named-after-islams-first-jihad-battle/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "092-a5"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "092-q1",
+      "text": "Killing captives was not forbidden outright: the Prophet had some executed, and most classical jurists let the ruler choose execution as well as release or ransom. Do not list 'killing captives' as a plain violation of the sources.",
+      "must_keep": true
+    },
+    {
+      "id": "092-q2",
+      "text": "Captive women and children were taken, including after Banu Qurayza, and classical law allowed enslavement.",
+      "must_keep": true
+    },
+    {
+      "id": "092-q3",
+      "text": "The ban on killing women and children concerns targeting them: an authentic report tolerated their deaths in night raids where they could not be told apart.",
+      "must_keep": true
+    },
+    {
+      "id": "092-q4",
+      "text": "Classical jurists did not limit war to self-defence: the standing instruction and 9:29 allow fighting those who refuse both Islam and jizya, and those who paid held a subordinate status.",
+      "must_keep": true
+    },
+    {
+      "id": "092-q5",
+      "text": "These are rules in texts; what any army actually did, in any period, needs its own evidence.",
+      "must_keep": true
+    },
+    {
+      "id": "092-q6",
+      "text": "The firm agreement is on women and children; the wider list of protected people is juristic and should not be presented as unanimous.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 26,
+      "why": "what jihad means and the sword verse"
+    },
+    {
+      "article": 3,
+      "why": "whether Islam promotes violence"
+    },
+    {
+      "article": 84,
+      "why": "Banu Qurayza"
+    },
+    {
+      "article": 28,
+      "why": "slavery and captives"
+    },
+    {
+      "article": 25,
+      "why": "whether Islam was spread by force, and the 'ordered to fight' hadith"
+    },
+    {
+      "article": 131,
+      "why": "Did Muhammad ﷺ have poets and critics killed?"
+    },
+    {
+      "article": 132,
+      "why": "What happened at Khaybar, and was Kinana tortured?"
+    },
+    {
+      "article": 133,
+      "why": "Why were the Banu Qaynuqa and Banu al-Nadir expelled from Medina?"
+    },
+    {
+      "article": 134,
+      "why": "Why did the early Muslims raid Meccan caravans?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Qudama, *al-Mughni*, the book of jihad",
+      "ar": "ابن قدامة، *المغني*، كتاب الجهاد",
+      "source": "ibn-qudama-mughni"
+    }
+  ]
+}

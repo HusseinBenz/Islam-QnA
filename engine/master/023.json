@@ -1,0 +1,83 @@
+{
+  "id": 23,
+  "question": "What happens to people who never heard of Islam?",
+  "summary": "The Qur'an says God does not punish until He has sent a messenger, so never having been reached by one is not by itself a crime. It is severe toward knowing rejection. What actually reached a particular person, and what they made of it, only God knows.",
+  "mirror": [
+    "A girl is born in a valley that no preacher has ever entered. A boy grows up hearing of Muhammad only as a violent impostor. Neither chose the time or the place. If God condemns them for that, He is punishing an accident of birth, and we would call a human judge who did so unjust.",
+    "The instinct underneath is a good one. Nobody should suffer for what they had no way of knowing, and an honest, generous life should not be written off because of where it was lived. Whoever presses this is asking God to be no less fair than a decent judge."
+  ],
+  "pivot": "The answer turns on what must reach a person before God holds them to account. Does Islam judge people by where they were born, or by what was actually put before them?",
+  "core": {
+    "heading": "What has to reach a person first",
+    "claim": "**The Qur'an ties accountability to a message that has reached people, so being born out of its reach is not by itself a ground for punishment.**",
+    "pillars": [
+      {
+        "lead": "A messenger comes before any penalty",
+        "body": [
+          "> *\"We never punish until We have sent a messenger.\"* (Quran 17:15)",
+          "Messengers were sent, the Qur'an says, *\"so that people would have no argument against Allah\"* (Quran 4:165). Someone no message reached still has that argument. Ibn Kathir reads 17:15 as a mark of God's justice. The Qur'an was likewise revealed to warn its first hearers and *\"whomever it reaches\"* (Quran 6:19).",
+          "One care is needed. Never hearing of Muhammad is not the same as never hearing from any messenger, since the Qur'an says a warner passed through every nation (Quran 35:24) and that many messengers go unnamed (Quran 40:78)."
+        ],
+        "evidence": ["023-e1", "023-e3"]
+      },
+      {
+        "lead": "A name is not yet a message",
+        "body": [
+          "Al-Ghazali, in *Faysal al-Tafriqa*, weighed the case of the Byzantine Christians and Turks of his own day. Those who had never heard Muhammad's name were excused. So were those who had heard only that he was a lying impostor.",
+          "He held to account those who knew the truth of the message, with its evidence, and rejected it. A person who goes on searching sincerely and dies before reaching the truth is pardoned."
+        ],
+        "evidence": ["023-e4"]
+      },
+      {
+        "lead": "Each measured by what they had",
+        "body": [
+          "> *\"Indeed, Allah does not wrong anyone, even by the weight of an atom.\"* (Quran 4:40)",
+          "God asks of no soul more than it can bear (Quran 2:286). The Prophet ﷺ also taught that a child before maturity and a person without reason are not charged for what they do (Sunan Abi Dawud 4403)."
+        ],
+        "evidence": ["023-e2", "023-e6"]
+      }
+    ],
+    "warrant": {
+      "lead": "Why birth cannot be the charge",
+      "body": [
+        "A penalty that waits for a messenger cannot fall on someone merely for living out of earshot. A judge who wrongs no one by an atom weighs what each person was given. Where these texts condemn, they condemn a response to something received."
+      ]
+    },
+    "qualifier": {
+      "lead": "What this does not promise",
+      "body": [
+        "It does not say that every decent person is saved. For someone the message truly reached and who rejects it, the texts are severe. No religion other than Islam will be accepted (Quran 3:85), and good done without faith is repaid in this life and does not by itself save (Sahih Muslim 2808).",
+        "Nor does living before Muhammad by itself excuse. The Prophet told a man that both their fathers were in the Fire (Sahih Muslim 203). A'isha asked whether Ibn Jud'an, who kept family ties and fed the poor before Islam, would benefit from it. The answer was no, for he had never once asked God to forgive him on the Day of Judgment (Sahih Muslim 214).",
+        "Al-Nawawi held that Arabs who died in idol worship before Islam are in the Fire because the call of Abraham and other prophets had reached them. Scholars differ about people who lived between prophets.",
+        "Some reports say that those who died between prophets, among others, will be tested on the Day of Judgment. Al-Bayhaqi and Ibn Kathir accept them; Ibn 'Abd al-Barr did not. Al-Ghazali's hope that God's mercy covers most of the distant peoples of his day is a scholar's hope, and no verse states it.",
+        "Only God knows what reached anyone and what lay in their heart, so Muslims assign no individual to Paradise or Hell beyond those revelation names. Why some receive clearer evidence than others is not fully explained; the reply rests on His justice in judging each by what was given. Why He does not make [His existence impossible to doubt](article.html?id=174) is a related question."
+      ],
+      "keeps": ["023-q1", "023-q2", "023-q3", "023-q5", "023-q6", "023-q7"]
+    }
+  },
+  "inoculation": {
+    "heading": "Has not everyone heard by now?",
+    "objection": "Your own collection says that a Jew or Christian who hears of Muhammad and dies without believing is among the people of the Fire (Sahih Muslim 153). Nearly everyone has heard of him today. Your excuse shelters a few remote tribes and leaves out almost everyone alive.",
+    "response": [
+      "The hadith is sound, and hearing of the Prophet does carry a responsibility. What the wording does not spell out is what counts as hearing. A name in the news is thin, and a distorted portrait is worse than thin. Al-Ghazali treated those who had only the caricature like those who had heard nothing.",
+      "The Qur'an's language points the same way. It warns the person who opposes the Messenger *\"after guidance has become clear to him\"* (Quran 4:115).",
+      "Part of your point stands. A person who has had a fair account, understood it and turned away is not covered. A bad first impression is no permanent shelter either: al-Ghazali counted it unbelief to feel no urge to look into the claim out of attachment to this world, or to abandon the inquiry once that urge had come."
+    ],
+    "evidence": ["023-e7", "023-e4", "023-e3"]
+  },
+  "close": "The Prophet ﷺ stopped a woman from declaring that God had honoured a newly dead Companion, saying he hoped good for him but did not know what would be done (Sahih al-Bukhari 1243). A Muslim can claim no more knowledge than that about the girl in the valley, and can trust she will not be wronged.",
+  "more": [
+    {
+      "objection": "023-o1",
+      "claim": "A person who harms no one, is honest and works for others is more truly religious than many who pray and fast, and should enter Paradise first.",
+      "reply": "Much of this is right. Someone who prays and fasts but wrongs people loses his good deeds to them (Sahih Muslim 2581), and no good goes unseen (Quran 99:7). Yet Islam does not reduce religion to conduct. It calls giving God partners a great injustice (Quran 31:13) and says good without faith is repaid in this world (Sahih Muslim 2808). For someone the message truly reached, the disagreement is plain. For others, God knows what reached them and judges accordingly.",
+      "evidence": ["023-e11", "023-e10", "023-e8", "023-e9"]
+    },
+    {
+      "objection": "023-o2",
+      "claim": "God's mercy is unequal, since some people saw prophets work miracles with their own eyes while others only hear reports, which is not the same as seeing.",
+      "reply": "The difference is real. Yet seeing carried its own risk: when Jesus' disciples asked for a table from heaven, God warned that whoever disbelieved afterwards would be punished as no one else (Quran 5:115). Later people can still examine the Qur'an, and each is asked only what they can bear (Quran 2:286). Why evidence is shared out unevenly remains unexplained.",
+      "evidence": ["023-e13", "023-e2"]
+    }
+  ]
+}

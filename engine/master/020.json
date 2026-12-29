@@ -1,0 +1,95 @@
+{
+  "id": 20,
+  "question": "How did the Prophet ﷺ treat his enemies?",
+  "summary": "He fought his enemies, had some individuals put to death and approved the killing of Banu Qurayza's surrendered fighting men. Yet with opponents in his power his usual course was restraint: prisoners mostly ransomed, a captive chief freed, safety at Mecca without requiring conversion, a hostile leader won over with gifts, and mutilation forbidden.",
+  "mirror": [
+    "A warlord shows his character once he wins, and on this view Muhammad ﷺ showed his. He cursed opponents and had some of them killed, while others found faith just when an army made refusing it dangerous. Robert Spencer reads the record this way in *The Truth about Muhammad* (pp. 105–107, 175–177).",
+    "The instinct behind the charge is sound. A man whom over a billion people treat as a model should be judged by what he did to those at his mercy. If there was revenge in his life, his imitators keep it alive, and reverence is no reason to look away."
+  ],
+  "pivot": "A story of kindness or a story of killing can be picked out of almost any long conflict. So what did he usually do with people who had harmed him once he had the upper hand, and what were the exceptions?",
+  "core": {
+    "heading": "What he did when he had the upper hand",
+    "claim": "**With enemies in his power, his usual course was to spare, ransom or win them over, but he also fought, had individuals put to death and approved the execution of a tribe's fighting men.**",
+    "pillars": [
+      {
+        "lead": "Captives who lived",
+        "body": [
+          "Of about seventy prisoners taken at Badr, the general course was ransom rather than death (Sahih Muslim 1763; Sunan Abi Dawud 2691). He said he would have freed them for nothing had al-Mutim ibn Adi, a polytheist, been alive to ask (Sahih al-Bukhari 3139). The Quran rebukes taking ransom before the enemy was subdued (Quran 8:67), and allows release as a favour or for ransom (Quran 47:4).",
+          "Later a captured chief, Thumama ibn Uthal, was held for three days tied to a pillar of the mosque, then released with no ransom and no condition. Once free, he chose Islam (Sahih al-Bukhari 4372)."
+        ],
+        "evidence": ["020-e13", "020-e5"]
+      },
+      {
+        "lead": "The terms at Mecca",
+        "body": [
+          "When Mecca fell, the city that had driven out his community was offered safety: enter Abu Sufyan's house, lay down your arms or shut your door (Sahih Muslim 1780; Sunan Abi Dawud 3021). **None of those terms required anyone to become Muslim.**",
+          "Safwan ibn Umayya, a leading opponent, then received large gifts. By his own account he still detested the Prophet, and the giving turned that into love (Sahih Muslim 2313)."
+        ],
+        "evidence": ["020-e2", "020-e4"]
+      },
+      {
+        "lead": "A ceiling on anger",
+        "body": [
+          "In Bukhari's report of the day he presented himself to a chief of Ta'if and was turned away, he was offered the destruction of those who had rejected him. He declined, hoping their descendants would worship God (Sahih al-Bukhari 3231). The biographies, not this report, add that he was stoned there. The Quran told him:",
+          "> *\"Repel evil with what is better, and the one between whom and you there was enmity will become like a devoted friend.\"* (Quran 41:34)",
+          "When the dead of Uhud were mutilated, some of his own followers, the Ansar, vowed to repay double. Revelation capped retaliation at equality and preferred patience (Quran 16:126; Jami' al-Tirmidhi 3129). He also forbade mutilating the dead (Sahih al-Bukhari 5516)."
+        ],
+        "evidence": ["020-e1", "020-e16", "020-e11"]
+      }
+    ],
+    "warrant": {
+      "lead": "Why power is the test",
+      "body": [
+        "Restraint toward the strong can be mere caution. Prisoners after a battle and a city after its fall are different, because harsher treatment was open to him. Ransom, release and announced safety show what he was prepared to do with victory."
+      ]
+    },
+    "qualifier": {
+      "lead": "Where the mercy stopped",
+      "body": [
+        "He was no pacifist. Aisha reports that he never took revenge for himself, and excepts in the same sentence fighting in God's cause and punishment for violating what God had made inviolable (Sahih Muslim 2328; Sahih al-Bukhari 3560). He sometimes called on God against particular enemies (Sahih al-Bukhari 240), including in the dawn prayer until Quran 3:128 was revealed (Sahih al-Bukhari 4069).",
+        "The gravest case is Banu Qurayza. After the siege of Medina they surrendered, Sa'd ibn Muadh ruled that their fighting men be executed and their women and children enslaved, and the Prophet approved (Sahih al-Bukhari 4121; Sahih Muslim 1768).",
+        "These were a tribe's men, not a few individuals: a sound report counts four hundred (Jami' al-Tirmidhi 1582), Ibn Ishaq six or seven hundred. Ibn Umar says the tribe had been left in place until it too fought (Sahih al-Bukhari 4028). See [what happened to Banu Qurayza](article.html?id=84).",
+        "The amnesty at Mecca had named exceptions, some of whom were executed (Sunan Abi Dawud 2683; Sahih al-Bukhari 4286), and there was killing on the way in. The famous words *\"Go, for you are free\"* have a weak chain."
+      ],
+      "keeps": ["020-q1", "020-q2", "020-q3", "020-q4", "020-q5", "020-q6"]
+    }
+  },
+  "inoculation": {
+    "heading": "The man who asked about his children",
+    "objection": "\"Never avenged himself? He thanked God over Abu Jahl's severed head and addressed the dead in a well. Uqba ibn Abi Muayt had throttled him at prayer and heaped camel entrails on him. Captured at Badr, Uqba asked who would care for his children, was told 'the Fire', and was killed. If that is not a personal score, what is?\"",
+    "response": [
+      "The execution happened, and al-Albani graded the report of that exchange sound, though not every critic of hadith agrees (Sunan Abi Dawud 2686). Uqba's earlier attacks explain why he was singled out. They do not make the answer gentle.",
+      "Whether this was justice on a persecutor or a settled score turns on his motive, which these reports do not state. A believer will read it beside Aisha's words. A critic can still fairly press it.",
+      "The two other scenes vary in weight. He did address the Quraysh dead in a dry well, asking whether they had found their Lord's promise true (Sahih al-Bukhari 3976), words Qatada reads as a rebuke. The prayer of thanks over Abu Jahl's severed head rests on a report graded weak (Sunan Ibn Majah 1391)."
+    ],
+    "evidence": ["020-e12", "020-e13"]
+  },
+  "close": "What someone does with people at his mercy is a fair measure of him. Anyone who claims this example for war has to take its limits along with it.",
+  "handled": ["020-o1"],
+  "more": [
+    {
+      "objection": "020-o2",
+      "claim": "He was above all a warrior, occupied with campaigns and booty, and because Muslims must imitate him, war is a standing model and Islam is no religion of peace.",
+      "reply": "He did lead and send many expeditions, spent surplus revenue on arms (Sahih al-Bukhari 2904) and wished to be martyred again and again (Sahih al-Bukhari 2972). Yet one report has fighting in only eight of nineteen expeditions (Sahih Muslim 1814), while Ibn Ishaq counts nine of twenty-seven. The Meccan years had no fighting, war was bounded and open to peace (Quran 2:190, 8:61), and he died with his armour pledged for barley (Sahih al-Bukhari 2916). Imitation includes those limits. See [whether Islam promotes violence](article.html?id=3).",
+      "evidence": ["020-e15", "020-e9"]
+    },
+    {
+      "objection": "020-o3",
+      "claim": "Leading opponents such as Abu Sufyan professed Islam only under threat of death, and the Meccans embraced it willingly or unwillingly.",
+      "reply": "There was pressure: an army stood outside the city, and in Ibn Ishaq's biography al-Abbas urges Abu Sufyan to testify before his head is struck off. The announced safety still covered those who stayed indoors, with no profession required (Sahih Muslim 1780). How sincere each profession was cannot be known. See [whether Islam was spread by force](article.html?id=25).",
+      "evidence": ["020-e2", "020-e4"]
+    },
+    {
+      "objection": "020-o4",
+      "claim": "On seeing Hamza's mutilated body he vowed to mutilate thirty of Quraysh, setting a standard of revenge that militants still follow.",
+      "reply": "Anger after Uhud is real in the sources, and the companions' vow is in a report graded hasan (good). The Prophet's own vow rests on chains graded weak. The sources also show where the anger was stopped: retaliation capped at equality, patience preferred (Quran 16:126) and mutilation banned (Sahih al-Bukhari 5516). Quoting the vow without the ban misleads.",
+      "evidence": ["020-e11"]
+    },
+    {
+      "objection": "020-o5",
+      "claim": "At Hunayn he favoured recent converts from Quraysh to secure their loyalty, and dismissed a Muslim who complained by saying no justice was to be found if not with him.",
+      "reply": "He did favour them, and said openly that it was to win their hearts (Sahih Muslim 1059), a policy one may still question. He did answer that no one would be just if God and His Messenger were not. The complaint angered him, and he recalled that Moses had borne worse with patience (Sahih al-Bukhari 3150). In another report, after a sharp rebuke, he forbade killing a man who told him to be just (Sahih Muslim 1063).",
+      "evidence": ["020-e14"]
+    }
+  ]
+}

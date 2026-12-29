@@ -1,0 +1,213 @@
+{
+  "id": 50,
+  "question": "What if I cannot find an answer to a question about Islam?",
+  "question_ar": "ماذا أفعل إذا لم أجد جوابًا عن سؤال يخص الإسلام؟",
+  "opposing_view": {
+    "claim": "If a searcher cannot find an answer, that is because there is none: telling him to ask a specialist or leave the matter open only protects belief from a problem it cannot solve.",
+    "fair_concern": "An honest person should not be asked to silence a real doubt or to pretend that a difficulty has been solved when it has not.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "050-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an tells those who do not know to ask those who do, so not knowing calls for asking the right people, not for stopping.",
+      "quote": "So ask the people of knowledge, if you do not know.",
+      "quote_ar": "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+      "cite": [{"en": "Quran 16:43", "ar": "النحل: 43"}],
+      "note": "In context the words are addressed to those who doubted that God sends men as messengers, telling them to ask the people of earlier scripture (Saheeh International: 'people of the message'). Using it for any question of knowledge applies the principle more widely.",
+      "checked": "lookup.py, quran 16:43"
+    },
+    {
+      "id": "050-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Companion Ibn Mas'ud taught that admitting one does not know is itself part of knowledge.",
+      "quote": "It is part of knowledge that, when a person does not know something, he says: God knows best",
+      "quote_ar": "إن من العلم أن يقول لما لا يعلم: الله أعلم",
+      "cite": [
+        {"en": "Sahih al-Bukhari 4809", "ar": "صحيح البخاري 4809", "url": "https://sunnah.com/bukhari:4809", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 4822", "ar": "صحيح البخاري 4822", "url": "https://sunnah.com/bukhari:4822", "source": "bukhari-sahih"}
+      ],
+      "note": "The original cites this only as 'Book of Commentary, Surat al-Dukhan' (that wording is at 4822, in the second person). Ibn Mas'ud said it against a man who was giving his own account of a Qur'anic sign, and then gave the explanation he did know.",
+      "checked": "lookup.py, bukhari:4809 and bukhari:4822"
+    },
+    {
+      "id": "050-e3",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "One question a person cannot yet answer does not overturn what he has independent good reason to believe; it stays an open point to be noted and returned to.",
+      "cite": [],
+      "note": "This holds only as far as the reasons for belief are in fact good, and only for a gap in knowledge, not for a demonstrated contradiction in something essential."
+    },
+    {
+      "id": "050-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "An apparently new question, how God can judge what He already knows we will do, was discussed at length by classical theologians: God's knowledge does not compel the choice, and the Qur'an affirms both human will and God's will.",
+      "quote": "So whoever wills may take a way to his Lord. And you do not will unless God wills",
+      "quote_ar": "فَمَن شَاءَ اتَّخَذَ إِلَىٰ رَبِّهِ سَبِيلًا ۝ وَمَا تَشَاءُونَ إِلَّا أَن يَشَاءَ اللَّهُ",
+      "cite": [
+        {"en": "Quran 76:29-30", "ar": "الإنسان: 29–30"},
+        {"en": "Quran 7:11-18", "ar": "الأعراف: 11–18"},
+        {"en": "Quran 18:50", "ar": "الكهف: 50"}
+      ],
+      "note": "The original uses 7:11-18 and 18:50 to show Iblis choosing to refuse out of pride. It names no theologian; answer 67 treats decree and responsibility."
+    },
+    {
+      "id": "050-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Al-Bukhari and Muslim report that the Prophet was once affected by sorcery, so that he imagined he had done something he had not done.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 3175", "ar": "صحيح البخاري 3175", "url": "https://sunnah.com/bukhari:3175", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 5763", "ar": "صحيح البخاري 5763", "url": "https://sunnah.com/bukhari:5763", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 5765", "ar": "صحيح البخاري 5765", "url": "https://sunnah.com/bukhari:5765", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 2189", "ar": "صحيح مسلم 2189", "url": "https://sunnah.com/muslim:2189a", "source": "muslim-sahih"}
+      ],
+      "note": "Bukhari 5765 specifies what he imagined: that he had had relations with his wives when he had not.",
+      "checked": "lookup.py, bukhari:3175, bukhari:5763, bukhari:5765, muslim:2189"
+    },
+    {
+      "id": "050-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Nawawi records from Qadi 'Iyad and al-Mazari that the sorcery affected the Prophet's body and private worldly matters, while the delivery of revelation is protected by God, as the evidence for his truthfulness establishes; the reports themselves say nothing about revelation.",
+      "cite": [{"en": "al-Nawawi, Sharh Sahih Muslim, on hadith 2189", "ar": "النووي، شرح صحيح مسلم، الحديث 2189", "source": "nawawi-sharh-muslim"}],
+      "note": "The protection of revelation rests on the independent case for prophethood, not on the sorcery reports."
+    },
+    {
+      "id": "050-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "One sound report says the Dajjal is blind in the right eye and another says the left.",
+      "cite": [
+        {"en": "Sahih Muslim 169", "ar": "صحيح مسلم 169", "url": "https://sunnah.com/muslim:169e", "source": "muslim-sahih"},
+        {"en": "Sahih Muslim 2934", "ar": "صحيح مسلم 2934", "url": "https://sunnah.com/muslim:2934a", "source": "muslim-sahih"}
+      ],
+      "checked": "lookup.py, muslim:169 and muslim:2934"
+    },
+    {
+      "id": "050-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Qadi 'Iyad, quoted by Ibn Hajar, held that both reports can be true, since the word for one-eyed covers different kinds of defect: one eye is effaced and the other defective and protruding.",
+      "cite": [{"en": "Ibn Hajar, Fath al-Bari, 13:86", "ar": "ابن حجر، فتح الباري 13/86", "url": "https://hadithanswers.com/description-of-dajjals-eyes/", "source": "ibn-hajar-fath"}],
+      "note": "Not the only view: Ibn 'Abd al-Barr did not combine them but preferred the right-eye report, which both al-Bukhari and Muslim transmit; al-Nawawi approved 'Iyad's reconciliation, and al-Qurtubi saw a difficulty in it in one work and defended it in another. The page number is the original's; the page checked quotes Fath al-Bari under hadith 7128.",
+      "checked": "https://hadithanswers.com/description-of-dajjals-eyes/"
+    },
+    {
+      "id": "050-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an describes those firm in knowledge as affirming difficult verses as from their Lord while not claiming to have mastered them all.",
+      "quote": "We believe in it; all of it is from our Lord",
+      "quote_ar": "آمَنَّا بِهِ كُلٌّ مِّنْ عِندِ رَبِّنَا",
+      "cite": [{"en": "Quran 3:7", "ar": "آل عمران: 7"}],
+      "note": "Readers differ over where to pause: some stop at 'except God', others include those firm in knowledge among the people who know the interpretation (Ibn Kathir reports both). The verse speaks of the ambiguous verses of the Qur'an; extending it to other open questions is an application.",
+      "checked": "lookup.py, quran 3:7; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/3:7"
+    },
+    {
+      "id": "050-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A good inquiry states the question precisely, goes to someone in the right field who will hear it all and show his sources, and accepts that the honest answer may be a reading list, a conversation, an account of a disagreement, or 'this is still debated'.",
+      "cite": [],
+      "note": "Advice to the reader; for example, 'How can God's prior knowledge coexist with my free choice?' can be answered where 'Islam does not make sense about fate' cannot. For parents and teachers: hear the whole question and make it safe to ask again."
+    },
+    {
+      "id": "050-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "When Abraham, already a believer, asked to see how God gives life to the dead so that his heart would be at rest, he was answered and not rebuked.",
+      "quote": "Yes, but [I ask] only that my heart may be satisfied.",
+      "quote_ar": "بَلَىٰ وَلَٰكِن لِّيَطْمَئِنَّ قَلْبِي",
+      "cite": [{"en": "Quran 2:260", "ar": "البقرة: 260"}],
+      "checked": "lookup.py, quran 2:260"
+    },
+    {
+      "id": "050-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Companions said they found in themselves thoughts too grave to speak of, the Prophet told them this was clear faith.",
+      "cite": [{"en": "Sahih Muslim 132", "ar": "صحيح مسلم 132", "url": "https://sunnah.com/muslim:132", "source": "muslim-sahih"}],
+      "note": "Classical readers take 'clear faith' to be the horror at the thought, not the thought itself; the report does not say so in words, so do not present it as praise of doubt.",
+      "checked": "lookup.py, muslim:132"
+    },
+    {
+      "id": "050-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When a man asked three times whether pilgrimage was due every year, the Prophet said a yes would have made it binding and beyond their power, then told them to leave him as long as he left them, because those before them were destroyed by their many questions and their disputing with their prophets.",
+      "quote_ar": "ذروني ما تركتكم فإنما هلك من كان قبلكم بكثرة سؤالهم واختلافهم على أنبيائهم",
+      "cite": [{"en": "Sahih Muslim 1337", "ar": "صحيح مسلم 1337", "url": "https://sunnah.com/muslim:1337", "source": "muslim-sahih"}],
+      "note": "The instruction is wider than the one man's question: it discourages pressing for rulings that were not given.",
+      "checked": "lookup.py, muslim:1337"
+    },
+    {
+      "id": "050-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet said that Satan prompts a chain of questions, 'Who created this?', ending in 'Who created your Lord?', and that whoever reaches that point should seek refuge in God and stop.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 3276", "ar": "صحيح البخاري 3276", "url": "https://sunnah.com/bukhari:3276", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 134", "ar": "صحيح مسلم 134", "url": "https://sunnah.com/muslim:134", "source": "muslim-sahih"}
+      ],
+      "checked": "lookup.py, bukhari:3276 and muslim:134"
+    },
+    {
+      "id": "050-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ibn 'Abbas says Quran 5:101 came about people questioning the Prophet in mockery, and Anas links it to a man asking who his father was.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 4622", "ar": "صحيح البخاري 4622", "url": "https://sunnah.com/bukhari:4622", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 4621", "ar": "صحيح البخاري 4621", "url": "https://sunnah.com/bukhari:4621", "source": "bukhari-sahih"}
+      ],
+      "checked": "lookup.py, bukhari:4621 and bukhari:4622"
+    }
+  ],
+  "objections": [
+    {
+      "id": "050-o1",
+      "objection": "Islam in fact tells believers to stop asking: the Qur'an says not to ask about things that would distress you, the Prophet blamed earlier peoples for excessive questioning, and told one troubled by 'Who created your Lord?' to seek refuge and stop.",
+      "answer": "These texts exist and set limits. Ibn 'Abbas reports that 5:101 came about people questioning the Prophet in mockery; Anas links it to a man asking who his father was. The warning about earlier peoples was said when a man asked repeatedly whether pilgrimage was due every year, which could have added a burden, but it is wider than that one man: it discourages pressing for rulings that were not given. The advice to stop concerns a chain of whispered questions ending in who created the Creator. None forbids sincere inquiry, which the Qur'an directs to people of knowledge and records Abraham making, but Islam does discourage some kinds of questioning.",
+      "evidence": ["050-e1", "050-e11", "050-e12", "050-e13", "050-e14", "050-e15"],
+      "cite": [
+        {"en": "Quran 5:101", "ar": "المائدة: 101"},
+        {"en": "Sahih al-Bukhari 4622", "ar": "صحيح البخاري 4622", "url": "https://sunnah.com/bukhari:4622", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 1337", "ar": "صحيح مسلم 1337", "url": "https://sunnah.com/muslim:1337", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 4621", "ar": "صحيح البخاري 4621", "url": "https://sunnah.com/bukhari:4621", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 3276", "ar": "صحيح البخاري 3276", "url": "https://sunnah.com/bukhari:3276", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 134", "ar": "صحيح مسلم 134", "url": "https://sunnah.com/muslim:134", "source": "muslim-sahih"}
+      ]
+    },
+    {
+      "id": "050-o2",
+      "objection": "The classical answers are patches: difficult reports are stretched until they no longer clash, so no text could ever count against the religion.",
+      "answer": "Reconciling two reports is one method, not the only one, and a reconciliation may be more or less convincing. Scholars have also preferred the stronger report, as Ibn 'Abd al-Barr did with the Dajjal's eye, and the early jurist al-Jassas is reported to have rejected the sorcery reports altogether. A reader may judge an explanation strained; what the examples show is that the difficulty was faced openly, not that each proposed answer must be accepted.",
+      "evidence": ["050-e6", "050-e8"],
+      "cite": [{"en": "Sahih al-Bukhari 3175", "ar": "صحيح البخاري 3175", "url": "https://sunnah.com/bukhari:3175", "source": "bukhari-sahih"}]
+    },
+    {
+      "id": "050-o3",
+      "objection": "'Leave it open' is a permanent escape: a believer can park every problem and never have to change his mind.",
+      "answer": "Suspending judgement on one point is reasonable when the grounds for the wider belief are strong, as in any field of knowledge. It is not a licence to ignore those grounds: an open question should be written down, pursued and weighed again, and many serious unresolved problems, or one striking at the foundations, would be a reason to re-examine the grounds themselves.",
+      "evidence": ["050-e2", "050-e3", "050-e9", "050-e10"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "050-q1", "text": "Not every question has been settled; some honest answers are 'this is still debated' or 'God knows best'.", "must_keep": true},
+    {"id": "050-q2", "text": "Leaving one question open is reasonable only where there is strong reason for what one believes; it is not a refusal to think.", "must_keep": true},
+    {"id": "050-q3", "text": "Scholars do not always agree on how to resolve a difficult report: some reconcile, some prefer one version, and a few have rejected a report others accept.", "must_keep": false},
+    {"id": "050-q4", "text": "Islamic texts do discourage some questions, such as mocking or burden-seeking ones and whispered chains with no end.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 67, "why": "decree and responsibility"}
+  ],
+  "further_reading": [
+    {"en": "*Bayan al-Islam*, an Arabic encyclopedia of responses to questions about Islam", "ar": "*بيان الإسلام*، موسوعة عربية في الرد على الشبهات"},
+    {"en": "al-Jassas, biography (on his rejection of the sorcery reports)", "ar": "الجصاص، ترجمته (في ردّه أحاديث السحر)", "url": "https://en.wikipedia.org/wiki/Al-Jassas"}
+  ]
+}

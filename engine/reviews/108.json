@@ -1,0 +1,10 @@
+{
+  "id": 108,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation response, third paragraph", "problem": "'It still cannot give every report the same certainty' follows a sentence about the Qur'an, so 'It' can be read as the Qur'an. The limit is also about reports only, while the argument defends the Companions as a body and does not by itself vouch for each one.", "fix": "Write 'That argument defends them as a body; it does not by itself vouch for each individual, or give every report the same certainty.'", "small": true},
+    {"part": "core pillar 3, second paragraph", "problem": "'Companions could also criticise how one another narrated, without accusing each other of inventing' generalises from the single example of 'A'isha.", "fix": "Write ''A'isha could criticise how Abu Hurayra narrated without accusing him of inventing' and keep the rest of the example.", "small": true},
+    {"part": "core qualifier, first paragraph", "problem": "The Pool reports are attributed to al-Bukhari with no number, so the reader cannot check them.", "fix": "Add (Sahih al-Bukhari 6576, 6585).", "small": true}
+  ]
+}

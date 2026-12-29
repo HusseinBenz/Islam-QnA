@@ -1,0 +1,12 @@
+{
+  "id": 16,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 016-o4 reply", "problem": "'Nobody can observe the event today' concedes less than the critic's point and suggests others could watch it then. 016-q5 says the act was not something others could observe and cannot be re-observed now.", "fix": "Write 'It is true that others could not observe the act itself, then or now, and reports of its physical effects do not show their cause (Sahih al-Bukhari 4592).'", "small": true},
+    {"part": "more, 016-o5 reply", "problem": "'Scholars differ over reports of a wager on it' does not say why the wager matters, so it reads as unrelated. 016-o8 offers it as the reason to think the words came before the outcome.", "fix": "For example: 'Reports of a wager on the outcome would place the words before it; scholars differ over their grading (al-Tirmidhi 3193, 3194).'", "small": true},
+    {"part": "inoculation, second response paragraph", "problem": "The only outside-the-text sign that he did not expect it, the fear at the first revelation (Sahih al-Bukhari 3, noted on 016-e12 and listed in 016-o3), is left out, so 'had not expected' rests on the book's own word.", "fix": "Add that the report of the first revelation shows him returning frightened and fearing for himself (Sahih al-Bukhari 3), and keep the statement that this does not exclude self-suggestion.", "small": true},
+    {"part": "qualifier", "problem": "'The word ummi' appears without saying why the word matters to a reader who has not met it.", "fix": "Write 'The word ummi, often translated as unlettered, can also mean people without a scripture.'", "small": true},
+    {"part": "close", "problem": "'The pages where the book turns on the man' can be read as pages of this website.", "fix": "Write 'the passages where the book turns on the man who recited it'.", "small": true}
+  ]
+}

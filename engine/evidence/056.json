@@ -1,0 +1,674 @@
+{
+  "id": 56,
+  "question": "What kinds of questions about Islam does this site answer?",
+  "question_ar": "ما أنواع الأسئلة عن الإسلام التي يجيب عنها هذا الموقع؟",
+  "opposing_view": {
+    "claim": "Sorting hard questions into tidy groups lets a site choose which questions count and how they are framed, so that a sharp objection is moved into a milder category and every road ends in the site's own answer.",
+    "fair_concern": "A reader with a real difficulty should be able to find the question they are actually asking, not be handed a different one, and should be told what the list does not cover."
+  },
+  "items": [
+    {
+      "id": "056-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Asking what Islam teaches and asking how we know it teaches that are two different questions, and many arguments stall because they are mixed up.",
+      "quote": "Some questions are about *what* Islam teaches. Others are about *how we know* what it teaches. Many arguments get stuck because the two are mixed up.",
+      "quote_ar": "بعض الأسئلة عن *ما* يقرره الإسلام، وبعضها عن *كيف نعرف* ما يقرره. وكثير من النقاشات يتعثر لأن الأمرين يختلطان.",
+      "cite": [],
+      "note": "The original adds that the map groups the questions so that readers can find the one they are actually asking."
+    },
+    {
+      "id": "056-e2",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "One discomfort, for example about a legal penalty, can hide three separate questions (is the law moral, is its source authentic, how did scholars interpret it), and each needs a different kind of answer.",
+      "quote": "Someone troubled by a legal penalty, for example, may really be asking whether the law is moral, or whether its source is authentic, or how scholars interpreted it. Each needs a different kind of answer.",
+      "quote_ar": "فمن أقلقته عقوبة شرعية مثلًا، قد يكون سؤاله الحقيقي: هل الحكم أخلاقي؟ أو: هل مصدره ثابت؟ أو: كيف فهمه العلماء؟ ولكل منها جواب من نوع مختلف.",
+      "cite": []
+    },
+    {
+      "id": "056-e3",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The map has three sets: two broad groups, Foundations and Sources and interpretation, and a third set about the inquiry itself, which the page lists first under 'Asking well'.",
+      "quote": "The answers fall into two broad groups. Foundations covers God, the Qur'an, the Prophet and Islamic law. Sources and interpretation covers how Muslims know, authenticate and read their texts. A third set is about the inquiry itself, meaning how to ask, check and disagree well.",
+      "quote_ar": "تنقسم الإجابات إلى مجموعتين كبيرتين. الأصول تشمل الله والقرآن والنبي ﷺ والشريعة. والمصادر والفهم تشمل كيف يعرف المسلمون نصوصهم ويوثّقونها ويقرؤونها. وثمة مجموعة ثالثة عن البحث نفسه، أي كيف نسأل ونتحقق ونختلف اختلافًا حسنًا.",
+      "cite": [],
+      "note": "Rests on the site itself: a reader can check it by opening the links. Headings in the original: 'Asking well' (حسن السؤال), 'Foundations' (الأصول), 'Sources and interpretation' (المصادر والفهم), 'Overlaps' (مواضع التداخل)."
+    },
+    {
+      "id": "056-e4",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "'Asking well' covers how to approach hard questions in the first place: where they come from, how to think about them and how to discuss them.",
+      "quote": "How to approach hard questions in the first place: where they come from, how to think about them, and how to discuss them.",
+      "quote_ar": "كيف نقترب من الأسئلة الصعبة أصلًا: من أين تأتي، وكيف نفكر فيها، وكيف نتحاور حولها.",
+      "cite": [],
+      "note": "Full list, verbatim. English:\n- [The Qur'an's image of armour and facing doubts](article.html?id=36) · [Why the same questions keep coming up](article.html?id=37) · [How media and culture shape questions](article.html?id=38) · [Why a question can feel personal](article.html?id=39)\n- [How teachers can welcome hard questions](article.html?id=40) · [How Islamic teaching uses reason](article.html?id=41) · [Building an informed faith](article.html?id=42) · [Critical thinking in practice](article.html?id=43)\n- [The basics of Islamic studies](article.html?id=44) · [Sources of knowledge](article.html?id=45) · [Choosing what to read](article.html?id=46) · [Why people disagree about the same rule](article.html?id=47)\n- [Community and prayer](article.html?id=48) · [Checking a claim about a text](article.html?id=49) · [When you can't find an answer](article.html?id=50) · [Comparing worldviews fairly](article.html?id=52)\n- [Questions and intrusive thoughts](article.html?id=53) · [Productive disagreement](article.html?id=54) · [Explaining Islam responsibly](article.html?id=55)\nArabic:\n- [صورة السابغات ومواجهة الشبهات](article.html?id=36) · [لماذا تتكرر الأسئلة نفسها](article.html?id=37) · [أثر الإعلام والثقافة](article.html?id=38) · [لماذا يأخذ السؤال طابعًا شخصيًا](article.html?id=39)\n- [كيف يستقبل المعلم الأسئلة الصعبة](article.html?id=40) · [الاستدلال العقلي في النصوص](article.html?id=41) · [الإيمان القائم على الفهم](article.html?id=42) · [التفكير الناقد في التطبيق](article.html?id=43)\n- [أساسيات العلوم الإسلامية](article.html?id=44) · [مصادر المعرفة](article.html?id=45) · [اختيار ما نقرأ](article.html?id=46) · [لماذا نختلف في الحكم نفسه](article.html?id=47)\n- [الصحبة والدعاء](article.html?id=48) · [التحقق من دعوى عن نص](article.html?id=49) · [حين لا تجد جوابًا](article.html?id=50) · [المقارنة المنصفة بين الرؤى](article.html?id=52)\n- [السؤال والوسواس](article.html?id=53) · [الخلاف المثمر](article.html?id=54) · [مسؤولية شرح الإسلام](article.html?id=55)"
+    },
+    {
+      "id": "056-e5",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Foundations includes questions about God and about reason, science and freedom.",
+      "cite": [],
+      "note": "Full lists, verbatim. English:\n**God.** [Fitrah](article.html?id=57) · [Creation as evidence](article.html?id=58) · [Trusting God's wisdom](article.html?id=59) · [Who created God?](article.html?id=60) · [Laws of nature](article.html?id=61) · [Evolution](article.html?id=62) · [The multiverse](article.html?id=63) · [Quantum physics](article.html?id=126) · [Why worship?](article.html?id=64) · [Suffering](article.html?id=65) · [Unanswered prayers](article.html?id=66) · [Decree and responsibility](article.html?id=67) · [Lasting punishment](article.html?id=68)\n**Reason, science and freedom.** [Reason and revelation](article.html?id=120) · [Can science answer everything?](article.html?id=121) · [Claims that science and Islam conflict](article.html?id=122) · [Freedom](article.html?id=123) · [Belief, questions and public speech](article.html?id=124)\nArabic:\n**الله.** [الفطرة](article.html?id=57) · [الخلق دليلًا](article.html?id=58) · [الثقة بحكمة الله](article.html?id=59) · [من خلق الله؟](article.html?id=60) · [قوانين الطبيعة](article.html?id=61) · [التطور](article.html?id=62) · [الأكوان المتعددة](article.html?id=63) · [فيزياء الكم](article.html?id=126) · [لماذا العبادة؟](article.html?id=64) · [المعاناة](article.html?id=65) · [الدعاء الذي لا يبدو مستجابًا](article.html?id=66) · [القدر والمسؤولية](article.html?id=67) · [العذاب الدائم](article.html?id=68)\n**العقل والعلم والحرية.** [العقل والوحي](article.html?id=120) · [هل يجيب العلم عن كل شيء؟](article.html?id=121) · [دعوى تعارض العلم والإسلام](article.html?id=122) · [الحرية](article.html?id=123) · [الاعتقاد والسؤال والتعبير العام](article.html?id=124)"
+    },
+    {
+      "id": "056-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Foundations includes questions about the Qur'an: its wording, particular verses, its literary challenge, future events and stories shared with earlier scriptures.",
+      "cite": [],
+      "note": "Full list, verbatim. English:\n**The Qur'an.** [The plural \"We\"](article.html?id=51) · [*Hadhan* in 20:63](article.html?id=69) · [Two forms of \"Sabians\"](article.html?id=70) · [The sun and the muddy spring](article.html?id=71) · [Spreading out the earth](article.html?id=72) · [4:78–79 on misfortune](article.html?id=73) · [The literary challenge](article.html?id=75) · [Future events](article.html?id=76) · [Shared stories](article.html?id=77)\nArabic:\n**القرآن.** [صيغة الجمع](article.html?id=51) · [«هذان» في طه 63](article.html?id=69) · [الصابئون والصابئين](article.html?id=70) · [الشمس والعين الحمئة](article.html?id=71) · [مدّ الأرض](article.html?id=72) · [النساء 78–79 والمصيبة](article.html?id=73) · [التحدي البلاغي](article.html?id=75) · [الإخبار بالمستقبل](article.html?id=76) · [القصص المشتركة](article.html?id=77)"
+    },
+    {
+      "id": "056-e7",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Foundations includes questions about the Prophet and about law and society, among them the subjects critics press hardest, such as Aisha's age, Banu Qurayza, stoning and apostasy.",
+      "cite": [],
+      "note": "Full lists, verbatim. English:\n**The Prophet.** [His conduct](article.html?id=74) · [His teachings](article.html?id=78) · [His miracles](article.html?id=79) · [The Advocate in John](article.html?id=80) · [The Valley of Baca](article.html?id=81) · [Mount Paran](article.html?id=82) · [Aisha's age](article.html?id=11) · [Banu Qurayza](article.html?id=84) · [Safiyya](article.html?id=85) · [His marriages](article.html?id=86) · ['Urayna](article.html?id=87)\n**Law and society.** [Women's rights and duties](article.html?id=90) · [Inheritance](article.html?id=91) · [Limits on fighting](article.html?id=92) · [Stoning](article.html?id=106) · [Apostasy](article.html?id=107) · [Theft](article.html?id=110)\nArabic:\n**النبي ﷺ.** [سيرته](article.html?id=74) · [تعاليمه](article.html?id=78) · [معجزاته](article.html?id=79) · [المعزّي في يوحنا](article.html?id=80) · [وادي بكا](article.html?id=81) · [جبل فاران](article.html?id=82) · [سن عائشة](article.html?id=11) · [بنو قريظة](article.html?id=84) · [صفية](article.html?id=85) · [تعدد زيجاته](article.html?id=86) · [العرنيون](article.html?id=87)\n**الشريعة والمجتمع.** [حقوق المرأة وواجباتها](article.html?id=90) · [الميراث](article.html?id=91) · [ضوابط القتال](article.html?id=92) · [الرجم](article.html?id=106) · [الردة](article.html?id=107) · [السرقة](article.html?id=110)"
+    },
+    {
+      "id": "056-e8",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Sources and interpretation includes questions about the Sunnah and about hadith: why the Sunnah is followed and how reports were preserved and judged.",
+      "cite": [],
+      "note": "Full lists, verbatim. English:\n**The Sunnah.** [Settled teachings and open questions](article.html?id=93) · [If the Qur'an explains everything](article.html?id=94) · [Does following Muhammad give him God's authority?](article.html?id=95) · [The case for the Sunnah](article.html?id=96)\n**Hadith.** [Solitary reports](article.html?id=97) · [Disputed transmitters](article.html?id=98) · [Writing hadith down](article.html?id=99) · [Before the great collections](article.html?id=100) · [Judging a report sound](article.html?id=101) · [Apparent contradictions](article.html?id=102)\nArabic:\n**السنة.** [الثوابت ومسائل الاجتهاد](article.html?id=93) · [إذا كان القرآن تبيانًا لكل شيء](article.html?id=94) · [هل في اتباع النبي ﷺ إعطاؤه حق الحكم؟](article.html?id=95) · [أدلة حجية السنة](article.html?id=96)\n**الحديث.** [خبر الآحاد](article.html?id=97) · [الطعن في الرواة](article.html?id=98) · [كتابة الحديث](article.html?id=99) · [قبل الكتب الكبرى](article.html?id=100) · [الحكم بصحة الحديث](article.html?id=101) · [التعارض الظاهري](article.html?id=102)"
+    },
+    {
+      "id": "056-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Sources and interpretation also includes questions about consensus, the limits of interpretation and the reliability of the Companions.",
+      "cite": [],
+      "note": "Full list, verbatim. English:\n**Consensus, interpretation and the Companions.** [Why consensus matters](article.html?id=103) · [Ahmad ibn Hanbal on consensus](article.html?id=104) · [Can texts mean anything?](article.html?id=105) · [Trusting the Companions](article.html?id=108) · [The Companions' mistakes](article.html?id=109)\nArabic:\n**الإجماع والفهم والصحابة.** [حجية الإجماع](article.html?id=103) · [الإمام أحمد والإجماع](article.html?id=104) · [هل تحتمل النصوص كل معنى؟](article.html?id=105) · [الثقة بالصحابة](article.html?id=108) · [أخطاء الصحابة](article.html?id=109)"
+    },
+    {
+      "id": "056-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Some subjects belong to more than one group, so a reader whose concern is not met by one answer is told to try the other group.",
+      "quote": "Some subjects belong to more than one group. A question about apostasy, for example, can be a question about morality (Foundations) or about how the ruling was derived (Sources and interpretation). If one answer does not seem to address your concern, try the other group.",
+      "quote_ar": "بعض الموضوعات تنتمي إلى أكثر من مجموعة. فالسؤال عن الردة مثلًا قد يكون سؤالًا أخلاقيًا (الأصول) أو سؤالًا عن طريقة استنباط الحكم (المصادر والفهم). فإن لم يجب أحد الأجوبة عن همّك، فجرّب المجموعة الأخرى.",
+      "cite": []
+    },
+    {
+      "id": "056-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The classical works behind the answers are listed in a separate guide to sources.",
+      "quote": "To look up the classical works behind these answers, see the guide to sources",
+      "quote_ar": "وللاطلاع على المصادر التي تعتمد عليها هذه الإجابات، انظر دليل المصادر",
+      "cite": [],
+      "note": "Link: [guide to sources](article.html?id=125); Arabic: [دليل المصادر](article.html?id=125)."
+    },
+    {
+      "id": "056-e12",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "Foundations also has groups on war and treaties, people of other faiths, women, family and sexuality, and worship and daily life. Many of these answers reply to claims made by named critics, and give the page or address of each claim.",
+      "cite": [],
+      "note": "The group of each answer is given in 'links'. Every link must appear on the page, in short lists under group headings."
+    }
+  ],
+  "objections": [
+    {
+      "id": "056-o1",
+      "objection": "Splitting a complaint about a harsh penalty into morality, authenticity and interpretation is a way of dodging it: the reader who says 'this is wrong' is sent off to study chains of transmission and juristic opinion.",
+      "answer": "The split does not remove the moral question: it keeps it as one of the three, to be answered as a moral question. Showing that a report is authentic does not by itself show that a ruling is just or how it applies, and disliking a ruling does not by itself show that its source is weak. Keeping them apart stops an answer to one passing as an answer to another. The map itself says a subject such as apostasy can be approached either way and tells the reader to try the other group.",
+      "evidence": [
+        "056-e1",
+        "056-e2",
+        "056-e10"
+      ]
+    },
+    {
+      "id": "056-o2",
+      "objection": "A map that only leads to the site's own answers is a closed loop: it decides which questions exist and supplies its own replies.",
+      "answer": "It is a map of this site, not of everything said on these subjects, and it should not be read as complete even for the site. It does list ways out of the loop: an answer on checking a claim about a text, one on comparing worldviews fairly, one on what to do when no answer is found, and a guide to the works behind the answers so that they can be looked up.",
+      "evidence": [
+        "056-e4",
+        "056-e11"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "056-q1",
+      "text": "The map does not list every answer on the site. Several introductory answers are missing from it, including ones on what Islam is, whether it was spread by the sword, jihad, slavery and whether the Qur'an has been changed, so a subject that is not on the map should not be assumed to be unanswered.",
+      "must_keep": true
+    },
+    {
+      "id": "056-q2",
+      "text": "The grouping is a help for finding a question, not a strict division: some subjects belong to more than one group.",
+      "must_keep": true
+    },
+    {
+      "id": "056-q3",
+      "text": "Listing a question shows that the site addresses it, not that the answer settles it or will meet every reader's concern.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 36,
+      "why": "Asking well: the Qur'an's image of armour and facing doubts"
+    },
+    {
+      "article": 37,
+      "why": "Asking well: why the same questions keep coming up"
+    },
+    {
+      "article": 38,
+      "why": "Asking well: how media and culture shape questions"
+    },
+    {
+      "article": 39,
+      "why": "Asking well: why a question can feel personal"
+    },
+    {
+      "article": 40,
+      "why": "Asking well: how teachers can welcome hard questions"
+    },
+    {
+      "article": 41,
+      "why": "Asking well: how Islamic teaching uses reason"
+    },
+    {
+      "article": 42,
+      "why": "Asking well: building an informed faith"
+    },
+    {
+      "article": 43,
+      "why": "Asking well: critical thinking in practice"
+    },
+    {
+      "article": 44,
+      "why": "Asking well: the basics of Islamic studies"
+    },
+    {
+      "article": 45,
+      "why": "Asking well: sources of knowledge"
+    },
+    {
+      "article": 46,
+      "why": "Asking well: choosing what to read"
+    },
+    {
+      "article": 47,
+      "why": "Asking well: why people disagree about the same rule"
+    },
+    {
+      "article": 48,
+      "why": "Asking well: community and prayer"
+    },
+    {
+      "article": 49,
+      "why": "Asking well: checking a claim about a text"
+    },
+    {
+      "article": 50,
+      "why": "Asking well: when you can't find an answer"
+    },
+    {
+      "article": 52,
+      "why": "Asking well: comparing worldviews fairly"
+    },
+    {
+      "article": 53,
+      "why": "Asking well: questions and intrusive thoughts"
+    },
+    {
+      "article": 54,
+      "why": "Asking well: productive disagreement"
+    },
+    {
+      "article": 55,
+      "why": "Asking well: explaining Islam responsibly"
+    },
+    {
+      "article": 57,
+      "why": "God: fitrah"
+    },
+    {
+      "article": 58,
+      "why": "God: creation as evidence"
+    },
+    {
+      "article": 59,
+      "why": "God: trusting God's wisdom"
+    },
+    {
+      "article": 60,
+      "why": "God: who created God?"
+    },
+    {
+      "article": 61,
+      "why": "God: laws of nature"
+    },
+    {
+      "article": 62,
+      "why": "God: evolution"
+    },
+    {
+      "article": 63,
+      "why": "God: the multiverse"
+    },
+    {
+      "article": 126,
+      "why": "God: quantum physics"
+    },
+    {
+      "article": 64,
+      "why": "God: why worship?"
+    },
+    {
+      "article": 65,
+      "why": "God: suffering"
+    },
+    {
+      "article": 66,
+      "why": "God: unanswered prayers"
+    },
+    {
+      "article": 67,
+      "why": "God: decree and responsibility"
+    },
+    {
+      "article": 68,
+      "why": "God: lasting punishment"
+    },
+    {
+      "article": 120,
+      "why": "Reason, science and freedom: reason and revelation"
+    },
+    {
+      "article": 121,
+      "why": "Reason, science and freedom: can science answer everything?"
+    },
+    {
+      "article": 122,
+      "why": "Reason, science and freedom: claims that science and Islam conflict"
+    },
+    {
+      "article": 123,
+      "why": "Reason, science and freedom: freedom"
+    },
+    {
+      "article": 124,
+      "why": "Reason, science and freedom: belief, questions and public speech"
+    },
+    {
+      "article": 51,
+      "why": "The Qur'an: the plural 'We'"
+    },
+    {
+      "article": 69,
+      "why": "The Qur'an: hadhan in 20:63"
+    },
+    {
+      "article": 70,
+      "why": "The Qur'an: two forms of 'Sabians'"
+    },
+    {
+      "article": 71,
+      "why": "The Qur'an: the sun and the muddy spring"
+    },
+    {
+      "article": 72,
+      "why": "The Qur'an: spreading out the earth"
+    },
+    {
+      "article": 73,
+      "why": "The Qur'an: 4:78–79 on misfortune"
+    },
+    {
+      "article": 75,
+      "why": "The Qur'an: the literary challenge"
+    },
+    {
+      "article": 76,
+      "why": "The Qur'an: future events"
+    },
+    {
+      "article": 77,
+      "why": "The Qur'an: shared stories"
+    },
+    {
+      "article": 74,
+      "why": "The Prophet: his conduct"
+    },
+    {
+      "article": 78,
+      "why": "The Prophet: his teachings"
+    },
+    {
+      "article": 79,
+      "why": "The Prophet: his miracles"
+    },
+    {
+      "article": 80,
+      "why": "The Prophet: the Advocate in John"
+    },
+    {
+      "article": 81,
+      "why": "The Prophet: the Valley of Baca"
+    },
+    {
+      "article": 82,
+      "why": "The Prophet: Mount Paran"
+    },
+    {
+      "article": 11,
+      "why": "The Prophet: Aisha's age"
+    },
+    {
+      "article": 84,
+      "why": "The Prophet: Banu Qurayza"
+    },
+    {
+      "article": 85,
+      "why": "The Prophet: Safiyya"
+    },
+    {
+      "article": 86,
+      "why": "The Prophet: his marriages"
+    },
+    {
+      "article": 87,
+      "why": "The Prophet: 'Urayna"
+    },
+    {
+      "article": 90,
+      "why": "Law and society: women's rights and duties"
+    },
+    {
+      "article": 91,
+      "why": "Law and society: inheritance"
+    },
+    {
+      "article": 92,
+      "why": "Law and society: limits on fighting"
+    },
+    {
+      "article": 106,
+      "why": "Law and society: stoning"
+    },
+    {
+      "article": 107,
+      "why": "Law and society: apostasy"
+    },
+    {
+      "article": 110,
+      "why": "Law and society: theft"
+    },
+    {
+      "article": 93,
+      "why": "The Sunnah: settled teachings and open questions"
+    },
+    {
+      "article": 94,
+      "why": "The Sunnah: if the Qur'an explains everything"
+    },
+    {
+      "article": 95,
+      "why": "The Sunnah: does following Muhammad give him God's authority?"
+    },
+    {
+      "article": 96,
+      "why": "The Sunnah: the case for the Sunnah"
+    },
+    {
+      "article": 97,
+      "why": "Hadith: solitary reports"
+    },
+    {
+      "article": 98,
+      "why": "Hadith: disputed transmitters"
+    },
+    {
+      "article": 99,
+      "why": "Hadith: writing hadith down"
+    },
+    {
+      "article": 100,
+      "why": "Hadith: before the great collections"
+    },
+    {
+      "article": 101,
+      "why": "Hadith: judging a report sound"
+    },
+    {
+      "article": 102,
+      "why": "Hadith: apparent contradictions"
+    },
+    {
+      "article": 103,
+      "why": "Consensus, interpretation and the Companions: why consensus matters"
+    },
+    {
+      "article": 104,
+      "why": "Consensus, interpretation and the Companions: Ahmad ibn Hanbal on consensus"
+    },
+    {
+      "article": 105,
+      "why": "Consensus, interpretation and the Companions: can texts mean anything?"
+    },
+    {
+      "article": 108,
+      "why": "Consensus, interpretation and the Companions: trusting the Companions"
+    },
+    {
+      "article": 109,
+      "why": "Consensus, interpretation and the Companions: the Companions' mistakes"
+    },
+    {
+      "article": 125,
+      "why": "the guide to sources"
+    },
+    {
+      "article": 146,
+      "why": "Foundations, God: was Allah a pagan god?"
+    },
+    {
+      "article": 150,
+      "why": "Foundations, God: is there a soul?"
+    },
+    {
+      "article": 172,
+      "why": "Foundations, God: did monotheism evolve?"
+    },
+    {
+      "article": 173,
+      "why": "Foundations, God: God without religion?"
+    },
+    {
+      "article": 174,
+      "why": "Foundations, God: why can we not see God?"
+    },
+    {
+      "article": 175,
+      "why": "Foundations, God: morality without God"
+    },
+    {
+      "article": 149,
+      "why": "Foundations, God: religion as an opium"
+    },
+    {
+      "article": 127,
+      "why": "Foundations, The Qur'an: the \"Satanic verses\""
+    },
+    {
+      "article": 160,
+      "why": "Foundations, The Qur'an: other people's words in the Qur'an?"
+    },
+    {
+      "article": 155,
+      "why": "Foundations, The Qur'an: abrogation, war and peace"
+    },
+    {
+      "article": 156,
+      "why": "Foundations, The Qur'an: how much is about unbelievers?"
+    },
+    {
+      "article": 151,
+      "why": "Foundations, The Qur'an: the disconnected letters"
+    },
+    {
+      "article": 168,
+      "why": "Foundations, The Qur'an: 31:34 and the womb"
+    },
+    {
+      "article": 169,
+      "why": "Foundations, The Qur'an: questioning on Judgment Day"
+    },
+    {
+      "article": 148,
+      "why": "Foundations, The Qur'an: Mary, \"sister of Aaron\""
+    },
+    {
+      "article": 158,
+      "why": "Foundations, The Qur'an: the Trinity"
+    },
+    {
+      "article": 159,
+      "why": "Foundations, The Qur'an: the crucifixion"
+    },
+    {
+      "article": 171,
+      "why": "Foundations, The Qur'an: the pleasures of Paradise"
+    },
+    {
+      "article": 130,
+      "why": "Foundations, The Prophet: the first revelation"
+    },
+    {
+      "article": 128,
+      "why": "Foundations, The Prophet: did revelation suit his wishes?"
+    },
+    {
+      "article": 129,
+      "why": "Foundations, The Prophet: his marriage to Zaynab"
+    },
+    {
+      "article": 131,
+      "why": "Foundations, The Prophet: poets and critics"
+    },
+    {
+      "article": 147,
+      "why": "Foundations, The Prophet: what historians can know"
+    },
+    {
+      "article": 161,
+      "why": "Foundations, The Prophet: the Night Journey and Jerusalem"
+    },
+    {
+      "article": 164,
+      "why": "Foundations, The Prophet: \"victorious through terror\""
+    },
+    {
+      "article": 134,
+      "why": "Foundations, War and treaties: the caravan raids"
+    },
+    {
+      "article": 133,
+      "why": "Foundations, War and treaties: Banu Qaynuqa and Banu al-Nadir"
+    },
+    {
+      "article": 132,
+      "why": "Foundations, War and treaties: Khaybar and Kinana"
+    },
+    {
+      "article": 138,
+      "why": "Foundations, War and treaties: the Treaty of Hudaybiyya"
+    },
+    {
+      "article": 136,
+      "why": "Foundations, War and treaties: war until the world submits?"
+    },
+    {
+      "article": 157,
+      "why": "Foundations, War and treaties: martyrs and 72 virgins"
+    },
+    {
+      "article": 167,
+      "why": "Foundations, War and treaties: did jihad kill 270 million?"
+    },
+    {
+      "article": 144,
+      "why": "Foundations, People of other faiths: hatred of Jews?"
+    },
+    {
+      "article": 137,
+      "why": "Foundations, People of other faiths: jizya and dhimmi status"
+    },
+    {
+      "article": 163,
+      "why": "Foundations, People of other faiths: leaving Arabia"
+    },
+    {
+      "article": 154,
+      "why": "Foundations, People of other faiths: one morality for Muslims, another for others?"
+    },
+    {
+      "article": 135,
+      "why": "Foundations, People of other faiths: lying to non-Muslims"
+    },
+    {
+      "article": 166,
+      "why": "Foundations, People of other faiths: obeying a non-Muslim country's laws"
+    },
+    {
+      "article": 165,
+      "why": "Foundations, People of other faiths: migration to take over?"
+    },
+    {
+      "article": 139,
+      "why": "Foundations, Women, family and sexuality: 4:34 and hitting a wife"
+    },
+    {
+      "article": 140,
+      "why": "Foundations, Women, family and sexuality: two women witnesses"
+    },
+    {
+      "article": 141,
+      "why": "Foundations, Women, family and sexuality: proving rape"
+    },
+    {
+      "article": 142,
+      "why": "Foundations, Women, family and sexuality: captives and concubines"
+    },
+    {
+      "article": 143,
+      "why": "Foundations, Women, family and sexuality: 65:4 and child marriage"
+    },
+    {
+      "article": 152,
+      "why": "Foundations, Women, family and sexuality: female genital cutting"
+    },
+    {
+      "article": 170,
+      "why": "Foundations, Women, family and sexuality: homosexuality"
+    },
+    {
+      "article": 145,
+      "why": "Foundations, Worship and daily life: Hajj and paganism"
+    },
+    {
+      "article": 162,
+      "why": "Foundations, Worship and daily life: the change of prayer direction"
+    },
+    {
+      "article": 153,
+      "why": "Foundations, Worship and daily life: halal slaughter and animals"
+    },
+    {
+      "article": 176,
+      "why": "Foundations, Worship and daily life: poverty in Muslim countries"
+    }
+  ],
+  "further_reading": []
+}

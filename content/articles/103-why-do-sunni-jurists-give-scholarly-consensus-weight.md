@@ -2,7 +2,7 @@
 id: 103
 order: 103
 question: Why do Sunni jurists give scholarly consensus weight?
-summary: Sunni jurists hold that when the qualified scholars of the community agree on a religious question, that agreement is binding. They give two kinds of reason. The theological one is the Qur'an's description of the community as witnesses and its warning against leaving "the way of the believers". The historical one is that the earliest generations were closest to the texts. Any particular claim of consensus still has to be shown.
+summary: Sunni defenders hold that real agreement among qualified scholars is a secure sign of what revelation means. They argue from Qur'anic verses by inference, from many prophetic reports taken together, and from the first readers' closeness to the text. Any claimed consensus still has to be proven.
 created_at: 2026-11-17
 tags:
   - basics
@@ -10,53 +10,72 @@ tags:
 sources:
   - ghazali-mustasfa
   - juwayni-burhan
-  - ibn-taymiyya-majmu
-  - ibn-majah-sunan
   - ibn-kathir-tafsir
+  - muslim-sahih
 ---
 
-Suppose someone proposes a new reading of a verse. If the reading adds a detail that earlier scholars simply did not discuss, it may be a genuine contribution. It is a different matter if the reading requires that **every** scholar from the Companions onward misunderstood a clear text. How strong would the evidence need to be for a claim like that? That question is what consensus (*ijma'*) addresses.
+Muslims say that religious authority belongs to revelation. Yet here is a source the Qur'an never names, defended with verses that need stretching and reports with weak chains, and then treated as binding. On this view, consensus is scholars' opinion raised to the rank of scripture.
 
-## What consensus is
+The worry is healthy. Nobody's opinion should be treated as God's word without good grounds. An honest question deserves evidence, and a count of heads, however old and learned the heads, can be used to shut it down.
 
-In classical Sunni legal theory, *ijma'* is **the agreement of the qualified scholars (mujtahids) of the community, in a given generation, on a religious ruling.** Works of legal theory such as al-Juwayni's *al-Burhan* and al-Ghazali's *al-Mustasfa* treat a consensus, once established, as a binding proof.
+The thing to settle is narrow. Can the agreement of qualified people tell us what a revealed text means, and how far would that reach?
 
-Jurists understand that a consensus always has a **foundation** in the Qur'an or Sunnah, whether the link is direct or reached by inference. Ibn Taymiyya stressed that there is no true consensus without a textual basis, even if not every scholar who agreed cited it. Consensus does not create new religion. It confirms the meaning of what was revealed.
+## What scholarly agreement is taken to show
 
-## The theological argument
+**When the qualified scholars of a generation truly agree on a religious ruling, its Sunni defenders treat that as a binding witness to what revelation already teaches.**
 
-Several verses ground the argument:
+### 1. A community the Qur'an relies on
 
-> *"And thus We have made you a middle community, that you may be witnesses over the people."* (Quran 2:143)
+The Qur'an calls the Muslims a middle community, made witnesses over people (Quran 2:143), and one that enjoins right and forbids wrong (Quran 3:110). Jurists infer that such a body will not, as a whole, approve what is wrong.
 
-> *"You are the best community brought forth for mankind. You enjoin what is right and forbid what is wrong."* (Quran 3:110)
+Al-Shafi'i, after long reflection, pointed to another verse:
 
 > *"Whoever opposes the Messenger after guidance has become clear to him and follows other than the way of the believers, We will turn him to what he has turned to and drive him into Hell."* (Quran 4:115)
 
-Al-Shafi'i is reported to have taken 4:115 as the Qur'anic proof of consensus. To depart from the way the believers as a whole have agreed upon is linked with opposing the Messenger. Commentators including Ibn Kathir explain the verse in this light.
+Leaving the believers' way is condemned here alongside opposing the Messenger. Ibn Kathir counts this among the strongest inferences, while noting that some found it doubtful.
 
-A well-known hadith adds: *"My community will not agree upon error"* (Sunan Ibn Majah 3950, and other routes). Its individual chains have weaknesses, and hadith critics discussed them. Many scholars held that its many routes, together with related reports, strengthen its meaning.
+### 2. Many reports with one meaning
 
-The argument does not claim any individual scholar is infallible. It claims that **God would not let the whole community of scholars agree on a falsehood in religion**. It is a promise about the community, not about any person in it.
+Al-Ghazali defended consensus, yet judged the reports from the Prophet ﷺ a stronger proof than the verses. He held that no single report protecting the community from error is mass-transmitted, but that many, differently worded and accepted since the Companions, together give knowledge (*al-Mustasfa*, pp. 138–140).
 
-## The historical argument
+His comparison is Hatim, known to be generous from many stories, none certain alone. He counts this sound report:
 
-A second line of reasoning is historical. The Companions and the first generations:
+> *"A group of people from my Umma will always remain triumphant on the right path"* (Sahih Muslim 1920)
 
-- spoke the Qur'an's Arabic as their native language;
-- knew the circumstances in which verses were revealed;
-- watched the Prophet apply the teachings;
-- transmitted the practice of worship directly.
+Alone, it says only that truth will not vanish from the community.
 
-Their shared understanding of a clear text is therefore strong evidence of its meaning. When a new interpretation claims that **all** early readers overlooked something obvious, the burden of proof on that interpretation is very heavy. This is why jurists treat debates about well-known rulings, such as the [penalty for adultery](article.html?id=106) or [apostasy](article.html?id=107), partly as debates about how established sources have been read.
+### 3. Readers who stood close to the text
 
-## The caution
+The earliest Muslims spoke the Qur'an's Arabic natively, knew the occasions of revelation, watched the Prophet apply it and handed on the practice of worship. Where they shared a reading of a clear text, that is strong evidence of its meaning. By itself it does not make them infallible.
 
-The authority of consensus does not make every **claim** of consensus true. Some writers asserted consensus too easily, when they simply knew of no disagreement. Any appeal to consensus therefore depends on showing **who agreed, on what question, and how securely we know it**. Some consensus is certain, for example that the daily prayers are five. Other claims are disputed. Imam Ahmad ibn Hanbal's famous warning on this point is discussed [in a separate answer](article.html?id=104).
+**Why agreement adds weight without adding religion.** The verses and reports speak of the community. Jurists infer that they apply to its qualified scholars, as those able to judge what a text requires, so their agreement is how the community's agreement is known.
+
+A consensus is understood to rest on the Qur'an or Sunnah, directly or by inference. Ibn Taymiyya stressed that no true consensus lacks a textual basis, even if not everyone who agreed cited it (*Majmu' al-Fatawa*). What the agreement settles is how that basis is to be read.
+
+New points that earlier scholars never discussed may still be real contributions. A reading that needs **all of them to have misread** a clear text carries a very heavy burden. So debates on the penalties for [adultery](article.html?id=106) and [apostasy](article.html?id=107) turn partly on how established sources have been read.
+
+**What these arguments leave open.** No verse names consensus, and al-Ghazali held that none states it explicitly. He read the apparent sense of 4:115 as standing with the Messenger against those who fight him. The best-known report, that the community will not agree upon error, has weaknesses in its individual chains. Ibn Majah's is graded very weak (Sunan Ibn Majah 3950). The case rests on many routes and related reports.
+
+The protection claimed is for the scholars as a whole, never for one of them. Nor is every announced consensus real: some writers claimed it when they merely knew of no disagreement. One must show who agreed, on what, and how securely we know it. The five daily prayers pass easily; other claims are disputed, and [Ahmad ibn Hanbal warned against claiming consensus too readily](article.html?id=104).
+
+## Is the proof going in a circle?
+
+**"You prove consensus from a report, then tell me the report is reliable because the community accepted it. You have assumed the very thing you set out to prove."**
+
+Al-Ghazali saw this problem. He answered that the report is not established by consensus. It rests on how people ordinarily behave: generations of differing temperaments and schools would not have let an unproven report found a decisive principle without challenge.
+
+He reports no open denial until al-Nazzam (*al-Mustasfa*, pp. 139–140). That is a historical argument, so it breaks the circle, but it is only as strong as its premise. Knowing of no objector is less than knowing there was none, and a doubter may fairly press there.
+
+---
+
+No human opinion should be passed off as God's word. Asking a claimed consensus to show its names, its question and its proof is a demand that believer and doubter can make together.
 
 ## References
 
-- Quran 2:143, 3:110 and 4:115. Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 4:115.
-- [Sunan Ibn Majah 3950](https://sunnah.com/ibnmajah:3950), "My community will not agree upon error."
-- Al-Juwayni, *Al-Burhan fi Usul al-Fiqh*. Al-Ghazali, *Al-Mustasfa*, the chapter on consensus.
-- Ibn Taymiyya, *Majmu' al-Fatawa*, on consensus and its textual basis.
+- Quran 2:143, 3:110, 4:115.
+- Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 4:115.
+- [al-Ghazali, *al-Mustasfa*, pp. 138–140](https://shamela.ws/book/5459/136).
+- [Sahih Muslim 1920](https://sunnah.com/muslim:1920).
+- [al-Ghazali, *al-Mustasfa*, p. 138](https://shamela.ws/book/5459/136).
+- [al-Ghazali, *al-Mustasfa*, pp. 139–140](https://shamela.ws/book/5459/137).
+- Further reading: al-Juwayni, *al-Burhan fi Usul al-Fiqh*.

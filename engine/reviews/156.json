@@ -1,0 +1,10 @@
+{
+  "id": 156,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more 156-o3", "problem": "'245 verses or about 2.6% by one count' reads as though 245 verses were 2.6% of the verses, while the page gives the total as 6,236, so the two figures do not match as verse shares. The evidence does not say what the 2.6% is measured against.", "fix": "Keep one figure: 'Kind words about non-Muslims are a tiny part of the Qur'an, 245 verses by one count, and nearby verses weaken them, so quoting them misrepresents the book.'", "small": true},
+    {"part": "pillar 1", "problem": "'In these schemes war falls within rulings and narratives' goes a little past the evidence: neither scheme names war, and the comments on the Prophet's own battles are not plainly 'narratives' in either.", "fix": "Write 'Neither scheme makes war a heading of its own; its laws come under rulings.'", "small": true},
+    {"part": "more 156-o2", "problem": "In the last sentence, the clause 'where jihad is not always fighting' does not explain why the 31% is no measure of the Qur'an; the reason is that the figure combines three bodies of text.", "fix": "Write 'The 31% combines three bodies of text and is no measure of the Qur'an. There, too, jihad is not always fighting (Quran 25:52).'", "small": true}
+  ]
+}

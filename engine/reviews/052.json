@@ -1,0 +1,9 @@
+{
+  "id": 52,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3 (order of nature)", "problem": "'Ask how much each starting point explains' is followed only by what theism offers. The other side's starting point was named a paragraph earlier and is not set beside it again.", "fix": "'Theism offers a mind as the source of an order minds can grasp; the other view takes the order itself as given.'", "small": true},
+    {"part": "pillar 4 (disagreement)", "problem": "'People also disagree about history and unsettled science' leaves the reader to supply why that matters.", "fix": "'People also disagree about history and unsettled science without concluding there is nothing to find.'", "small": true}
+  ]
+}

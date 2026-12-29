@@ -1,0 +1,8 @@
+{
+  "id": 54,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation response, 'the sword verse'", "problem": "The term appears without explanation. A general reader may not connect it with the 'command to fight' named in the objection.", "fix": "Write 'abrogated by the command to fight, known as the sword verse'.", "small": true}
+  ]
+}

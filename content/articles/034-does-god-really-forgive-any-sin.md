@@ -2,64 +2,101 @@
 id: 34
 order: 33
 question: Does God really forgive any sin?
-summary: Yes. Whoever turns back to God sincerely will find Him forgiving, whatever they have done and however many times. There is no sin greater than His mercy, and no one stands between you and Him.
+summary: Yes, for the person who turns back while there is still time, including from idolatry and, in the mainstream view, killing. It asks something: stopping, regretting, and giving back what was taken or seeking pardon from those wronged. Association with God is not forgiven to one who dies upon it.
 created_at: 2026-11-16
 tags:
   - heart
   - god
 sources:
-  - nawawi-forty
   - nawawi-riyad
   - ibn-qayyim-madarij
+  - ibn-kathir-tafsir
+  - bukhari-sahih
+  - muslim-sahih
+  - tirmidhi-jami
+  - nawawi-sharh-muslim
+  - mahmoud-dialogue
+  - nawawi-forty
 ---
 
-If you are asking this question because of something you have done, read this verse slowly. Many scholars have called it the most hopeful verse in the Quran:
+Anyone who has been badly hurt knows how it sounds when the culprit says God has forgiven him. Some deeds seem too heavy for that, and some have been repeated too often for another apology to mean much. A promise that covers all of it appears to make wrongdoing cheap.
 
-> *"Say: O My servants who have transgressed against themselves, do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful."* — Quran 39:53
+Or else it has small print: a sin that does not count, a deadline, a condition nobody mentioned. Then the person who most needed comfort learns it was meant for someone else. Serious wrongs should not be waved away, and nobody ashamed should be misled.
 
-God calls them *My servants* while they are still in their sin. He does not say "some sins". He says *all*.
+Two things need checking. Does the offer truly reach the worst cases, and what does it ask of the one who accepts it, above all toward the people he harmed?
 
-## How wide is His mercy?
+## Whom the offer reaches, and on what terms
 
-The Prophet Muhammad ﷺ conveyed these words from God, the last hadith in al-Nawawi's *Forty*:
+**In mainstream Islamic teaching, God will forgive any sin of a person who turns back before death, and turning back includes giving back what was taken or seeking the pardon of those wronged.**
 
-> *"O son of Adam, as long as you call upon Me and hope in Me, I will forgive you whatever you have done, and I will not mind. O son of Adam, if your sins were to reach the clouds of the sky and you then asked My forgiveness, I would forgive you."* — Jami' al-Tirmidhi 3540
+### 1. Said first to grave offenders
 
-He once saw a mother who had lost her child in the confusion after a battle. She found the child, clasped it to her chest and nursed it. He asked his Companions: "Do you think this woman would throw her child into the fire?" They said, "No." He said: "God is more merciful to His servants than this mother is to her child" (Sahih al-Bukhari 5999).
+> *"O My servants who have transgressed against themselves, do not despair of the mercy of Allah. Indeed, Allah forgives all sins."* (Quran 39:53)
 
-He also said that God divided mercy into a hundred parts and sent down just one, by which all creatures show compassion to each other. He has kept ninety-nine for the Day of Resurrection (Sahih Muslim 2752).
+Ibn 'Abbas reports that idolaters who had killed many and committed much fornication asked whether anything could atone for them, and this verse was part of the reply (Sahih al-Bukhari 4810). The other passage sent in reply promises that for those who repent, believe and do good, God will replace their evil deeds with good (Quran 25:68–70).
 
-## The man who killed a hundred
+### 2. A killer, and a repeat offender
 
-The Prophet ﷺ told of a man who had murdered ninety-nine people and asked whether he could still repent. The first person he asked said no, and he killed him too. Then he asked a scholar, who said: "What could stand between you and repentance?" The man set out for a town of good people to begin again, and died on the road. God forgave him, because he had turned toward Him (Sahih Muslim 2766).
+The Prophet ﷺ told of a man from an earlier people who had killed a hundred. A scholar answered him with the words *"What could stand between you and repentance?"*, and sent him to live among people who worshipped God. He died on the way, and the angels of mercy took him (Sahih Muslim 2766).
 
-## Nobody in between
+Falling again does not end it. Another report describes a servant who sins, asks forgiveness, sins and asks again, and is forgiven each time (Sahih Muslim 2758).
 
-In Islam there is no confession to a priest and no one whose permission you need. You speak to God directly, wherever you are, in any language:
+### 3. What turning back involves
 
-> *"When My servants ask you about Me: I am near. I answer the call of the caller when he calls on Me."* — Quran 2:186
+Al-Nawawi, in *Riyad al-Salihin*, sets out the conditions: stop the sin, regret it, resolve not to return, and where someone was wronged, give back what was taken or seek their pardon.
 
-## What repentance requires
+No priest is needed, since God says *"I am near"* and answers whoever calls (Quran 2:186). The door stays open by night and by day (Sahih Muslim 2759).
 
-Al-Nawawi summarises the conditions in *Riyad al-Salihin*:
+**Wide in reach, strict in meaning.** The offer is shown reaching idolatry and bloodshed, so it was not made only for small faults. Its conditions also stop it from being a licence. Someone who plans to sin now and repent later has neither the regret nor the resolve, and cannot know how long he has.
 
-1. Stop the sin.
-2. Feel real regret for it.
-3. Resolve not to go back to it.
-4. If you wronged another person, put it right: return what was taken, or ask their pardon.
+**Where the promise stops.** Repentance offered only when death has arrived is refused (Quran 4:18). The Qur'an says God does not forgive association with Him (Quran 4:48). Read together with the calls to repent, such as 39:53, this concerns one who dies upon it unrepentant, a matter tied to [lasting punishment](article.html?id=68). A living idolater who turns back is forgiven, for Islam wipes out what came before (Sahih Muslim 121).
 
-If you fall again, repent again. God does not tire of forgiving until you tire of asking.
+Other verses refuse some who disbelieve again and again (Quran 3:90, 4:137). They are read of those who go further into disbelief and do not truly repent. Just before the first of them, 3:89 excepts those who repent and set things right.
 
-## Does that include the worst sins?
+On deliberately killing a believer (Quran 4:93), Ibn 'Abbas is reported to have said there is no repentance (Sahih al-Bukhari 4764). Other scholars hold that it is accepted. Nor does turning to God simply cancel a victim's right.
 
-The Quran says God does not forgive associating partners with Him for a person who dies upon it without repenting (4:48). While a person lives, even that is wiped away by turning back. Most of the Prophet's Companions had been idol-worshippers.
+And hope is no certificate. Nobody can declare himself surely saved or perfectly sincere.
 
-The reward goes beyond pardon:
+## And the hundred he killed?
 
-> *"Except for those who repent, believe and do righteous deeds. For them Allah will replace their evil deeds with good."* — Quran 25:70
+**"Your killer walks off with the angels of mercy. He never asked those hundred people for pardon, and he could not. You say their right survives, but your own story ends with him rescued and them unmentioned. Whose mercy was that to give?"**
 
-## Do not wait
+The story shows that the offer reaches even him. It does not say what became of his victims' claims, and it should not be made to.
 
-The door stays open as long as you are alive. The Prophet ﷺ said that God stretches out His hand at night to accept the repentance of those who sinned by day, and by day for those who sinned at night (Sahih Muslim 2759).
+Another report does speak of wrongs between people. It urges the wrongdoer to seek release now, before a Day with no money, when the debt is paid from his good deeds or the victim's bad ones are loaded onto him (Sahih al-Bukhari 6534).
 
-Despair, the feeling of being "too far gone", is itself a mistake about who God is. Ibn al-Qayyim devotes some of the most beautiful pages of *Madarij al-Salikin* to this.
+So pardon for the sin against God is not presented as writing off the person harmed. If a victim's voice still seems missing from that story, the observation is fair.
+
+---
+
+A wronged person is right to insist that harm is not waved away, and an ashamed one is right to ask whether hope includes him. It does include him, and the harm stays on the account until it is settled.
+
+## Other claims, answered briefly
+
+**"Even a devout believer cannot say whether he will reach Paradise or be sincere enough, so the whole effort is uncertain or out of reach."** (discussed in Mostafa Mahmoud, *Dialogue with an Atheist*, p. 172)
+
+The first part is true: believers are told not to claim themselves pure (Quran 53:32), and even the Prophet relied on God's pardon and mercy, not his deeds alone (Sahih al-Bukhari 6467). Hopelessness does not follow. Each is asked for what they are able (Quran 64:16), and those who strive are promised guidance (Quran 29:69).
+
+## References
+
+- Quran 2:186, 4:17–18, 4:48, 4:93, 23:60–61, 25:68–70, 25:70, 29:69, 39:53, 53:32, 64:16.
+- [Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 39:53](https://quran.com/39:53/tafsirs/en-tafisr-ibn-kathir).
+- [Sahih al-Bukhari 4810](https://sunnah.com/bukhari:4810).
+- [Sahih Muslim 2766](https://sunnah.com/muslim:2766a).
+- [Sahih al-Bukhari 3470](https://sunnah.com/bukhari:3470).
+- al-Nawawi, *Riyad al-Salihin*.
+- [Sahih al-Bukhari 6534](https://sunnah.com/bukhari:6534).
+- [Sahih Muslim 121](https://sunnah.com/muslim:121).
+- [Sahih Muslim 2759](https://sunnah.com/muslim:2759a).
+- [Jami' al-Tirmidhi 3537](https://sunnah.com/tirmidhi:3537).
+- [Sahih Muslim 2703](https://sunnah.com/muslim:2703).
+- [Sahih Muslim 2758](https://sunnah.com/muslim:2758a).
+- [Sahih al-Bukhari 4764](https://sunnah.com/bukhari:4764).
+- [al-Nawawi on Sahih Muslim, quoted in Ibn al-Mulaqqin, *Hada'iq al-Awliya'*](https://shamela.ws/book/1330/51).
+- [Sahih al-Bukhari 6467](https://sunnah.com/bukhari:6467).
+- [Sahih al-Bukhari 6463](https://sunnah.com/bukhari:6463).
+- [Sahih al-Bukhari 1243](https://sunnah.com/bukhari:1243).
+- [Sahih al-Bukhari 2898](https://sunnah.com/bukhari:2898).
+- Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 172–173.
+- Further reading: Ibn al-Qayyim, *Madarij al-Salikin*.
+- Further reading: al-Nawawi, *The Forty Hadith*, the last hadith.

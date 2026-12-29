@@ -1,0 +1,577 @@
+{
+  "id": 149,
+  "question": "Is religion just an opium for the suffering?",
+  "question_ar": "هل الدين مجرد أفيون للشعوب؟",
+  "opposing_view": {
+    "claim": "Religion is a product of unjust social conditions that consoles their victims with an unreal happiness. It teaches the poor to put up with injustice while they wait for Paradise, and lets the rich keep their wealth on the ground that God made people in different ranks.",
+    "fair_concern": "Comforting words can be used to keep suffering people quiet, and anyone who cares about them should want the causes of their suffering removed, not only soothed.",
+    "cite": [
+      {
+        "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 45",
+        "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 45 (الترجمة الإنجليزية)",
+        "url": "",
+        "source": "mahmoud-dialogue"
+      },
+      {
+        "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 33–34",
+        "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 33–34 من ملف PDF",
+        "url": "",
+        "source": "surur-atheism"
+      }
+    ],
+    "allegations": [
+      "149-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "149-e1",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Marx's 'opium' line sits in a passage that calls religion both an expression of real suffering and a protest against it, and then asks for its abolition as an illusory happiness so that real happiness can be demanded.",
+      "quote": "Religious suffering is, at one and the same time, the expression of real suffering and a protest against real suffering. Religion is the sigh of the oppressed creature, the heart of a heartless world, and the soul of soulless conditions. It is the opium of the people.",
+      "cite": [
+        {
+          "en": "Karl Marx, *A Contribution to the Critique of Hegel's Philosophy of Right*, Introduction (1844)",
+          "ar": "كارل ماركس، *إسهام في نقد فلسفة الحق عند هيغل*، المقدمة (1844)",
+          "url": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/intro.htm"
+        }
+      ],
+      "note": "Be fair to Marx: he is more sympathetic than the slogan suggests, but he still holds that religion is an illusion to be overcome. The passage continues: 'The abolition of religion as the illusory happiness of the people is the demand for their real happiness.' No published Arabic translation was checked, so translate from the English.",
+      "checked": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/intro.htm"
+    },
+    {
+      "id": "149-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an rejects the idea that wealth shows God's favour and poverty His contempt, and turns the blame on people who neglect orphans, do not urge the feeding of the poor and love money.",
+      "quote": "No! But you do not honor the orphan And you do not encourage one another to feed the poor.",
+      "quote_ar": "كَلَّا ۖ بَل لَّا تُكْرِمُونَ الْيَتِيمَ وَلَا تَحَاضُّونَ عَلَىٰ طَعَامِ الْمِسْكِينِ",
+      "cite": [
+        {
+          "en": "Quran 89:15-20",
+          "ar": "الفجر: 15-20"
+        },
+        {
+          "en": "Quran 107:1-3",
+          "ar": "الماعون: 1-3"
+        }
+      ],
+      "note": "89:15-16 quote the two complaints being rejected: 'My Lord has honored me' and 'My Lord has humiliated me.' 107:1-3 ties denial of the Recompense to driving away the orphan and not encouraging the feeding of the poor.",
+      "checked": "lookup.py, quran 89:15-20, 107:1-3"
+    },
+    {
+      "id": "149-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse about people raised 'in degrees' answers Meccans who thought revelation should have gone to a great man: God shares out livelihoods so that people serve one another, and His mercy is worth more than what the rich pile up.",
+      "quote": "It is We who have apportioned among them their livelihood in the life of this world and have raised some of them above others in degrees [of rank] that they may make use of one another for service. But the mercy of your Lord is better than whatever they accumulate.",
+      "quote_ar": "نَحْنُ قَسَمْنَا بَيْنَهُم مَّعِيشَتَهُمْ فِي الْحَيَاةِ الدُّنْيَا ۚ وَرَفَعْنَا بَعْضَهُمْ فَوْقَ بَعْضٍ دَرَجَاتٍ لِّيَتَّخِذَ بَعْضُهُم بَعْضًا سُخْرِيًّا ۗ وَرَحْمَتُ رَبِّكَ خَيْرٌ مِّمَّا يَجْمَعُونَ",
+      "cite": [
+        {
+          "en": "Quran 43:31-35",
+          "ar": "الزخرف: 31-35"
+        },
+        {
+          "en": "Ibn Kathir, commentary on Quran 43:32",
+          "ar": "ابن كثير، تفسير الزخرف: 32",
+          "url": "https://api.quran.com/api/v4/tafsirs/en-tafisr-ibn-kathir/by_ayah/43:32",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir reports from al-Suddi and others that people employ one another in work because each needs the other; he also reports from Qatada and al-Dahhak that some come to own others. He lists differences of wealth, provision, intellect and other strengths. 43:33-35 add that silver roofs and gold are only the enjoyment of this life. The verse does affirm difference in livelihood.",
+      "checked": "lookup.py, quran 43:31-35; https://api.quran.com/api/v4/tafsirs/en-tafisr-ibn-kathir/by_ayah/43:32 and the Arabic ar-tafsir-ibn-kathir"
+    },
+    {
+      "id": "149-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The other proof-text, 16:71, observes that the better-off do not hand their provision to their slaves to make them equals, inside a passage arguing against worshipping beings who provide nothing.",
+      "quote": "And Allāh has favored some of you over others in provision.",
+      "quote_ar": "وَاللَّهُ فَضَّلَ بَعْضَكُمْ عَلَىٰ بَعْضٍ فِي الرِّزْقِ",
+      "cite": [
+        {
+          "en": "Quran 16:71-73",
+          "ar": "النحل: 71-73"
+        }
+      ],
+      "note": "The verse goes on: 'But those who were favored would not hand over their provision to those whom their right hands possess so they would be equal to them therein. Then is it the favor of Allāh they reject?' 16:73 turns to the worship of others besides God. It is an argument about God and idols, not an economic programme, but it does describe inequality and mentions slaves without objecting there.",
+      "checked": "lookup.py, quran 16:71-73"
+    },
+    {
+      "id": "149-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an gives the poor a right inside other people's wealth and states that certain public revenue is to be shared so that it does not circulate only among the rich.",
+      "quote": "so that it will not be a perpetual distribution among the rich from among you.",
+      "quote_ar": "كَيْ لَا يَكُونَ دُولَةً بَيْنَ الْأَغْنِيَاءِ مِنكُمْ",
+      "cite": [
+        {
+          "en": "Quran 59:7",
+          "ar": "الحشر: 7"
+        },
+        {
+          "en": "Quran 70:24-25",
+          "ar": "المعارج: 24-25"
+        },
+        {
+          "en": "Quran 4:32",
+          "ar": "النساء: 32"
+        }
+      ],
+      "note": "70:24-25: 'within whose wealth is a known right For the petitioner and the deprived'. 59:7 speaks of one kind of public revenue (fay'), so do not present it as a rule about all wealth. 4:32 gives men and women each a share of what they earn and tells them not to covet what others have been given.",
+      "checked": "lookup.py, quran 59:7, 70:24-25, 4:32"
+    },
+    {
+      "id": "149-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Zakat is an obligation taken from the rich and given to the poor, the collector is warned against wronging anyone, and the first caliph was prepared to fight those who withheld it.",
+      "quote": "Allah has made it obligatory on them to pay the Zakat which will be taken from the rich among them and given to the poor among them.",
+      "quote_ar": "أَنَّ اللَّهَ قَدْ فَرَضَ عَلَيْهِمْ صَدَقَةً تُؤْخَذُ مِنْ أَغْنِيَائِهِمْ فَتُرَدُّ عَلَى فُقَرَائِهِمْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1496",
+          "ar": "صحيح البخاري: 1496",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1400",
+          "ar": "صحيح البخاري: 1400",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "1496 ends by warning that nothing screens the prayer of the oppressed from God. In 1400 Abu Bakr calls zakat the due on property; the setting is the revolt of Arab tribes after the Prophet's death.",
+      "checked": "lookup.py, bukhari:1496, bukhari:1400"
+    },
+    {
+      "id": "149-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "God is the opponent of an employer who takes a worker's labour and withholds the wage, and a person who prayed, fasted and paid zakat can lose it all to the people whose wealth, blood or honour he wronged.",
+      "quote": "One who employs a laborer and takes full work from him but does not pay him for his lab our",
+      "quote_ar": "وَرَجُلٌ اسْتَأْجَرَ أَجِيرًا فَاسْتَوْفَى مِنْهُ وَلَمْ يُعْطِهِ أَجْرَهُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2270",
+          "ar": "صحيح البخاري: 2270",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2581",
+          "ar": "صحيح مسلم: 2581",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "'lab our' is a typo in the looked-up English; write 'labour'. Muslim 2581 is the hadith of the bankrupt: acts of worship do not cancel wrongs done to people, which cuts against the idea that devotion excuses the exploiter.",
+      "checked": "lookup.py, bukhari:2270, muslim:2581"
+    },
+    {
+      "id": "149-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does not praise submission to oppression: it calls believers to fight for oppressed men, women and children, and blames those who stayed oppressed when they could have left.",
+      "quote": "Was not the earth of Allāh spacious [enough] for you to emigrate therein?",
+      "quote_ar": "أَلَمْ تَكُنْ أَرْضُ اللَّهِ وَاسِعَةً فَتُهَاجِرُوا فِيهَا",
+      "cite": [
+        {
+          "en": "Quran 4:97-98",
+          "ar": "النساء: 97-98"
+        },
+        {
+          "en": "Quran 4:75",
+          "ar": "النساء: 75"
+        },
+        {
+          "en": "Quran 4:135",
+          "ar": "النساء: 135"
+        },
+        {
+          "en": "Quran 57:25",
+          "ar": "الحديد: 25"
+        }
+      ],
+      "note": "4:98 excuses those who cannot find a way out. The setting of 4:97 is emigration from persecution, not class conflict. 4:135 commands justice even against oneself, whether the party is rich or poor; 57:25 gives justice among people as a purpose of sending messengers.",
+      "checked": "lookup.py, quran 4:75, 4:97-98, 4:135, 57:25"
+    },
+    {
+      "id": "149-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet told Muslims to help an oppressor by stopping him, ranked a word of justice before a tyrant among the highest struggles, and warned that a people who do not restrain a wrongdoer may all be punished.",
+      "quote": "The best fighting (jihad) in the path of Allah is (to speak) a word of justice to an oppressive ruler",
+      "quote_ar": "أَفْضَلُ الْجِهَادِ كَلِمَةُ عَدْلٍ عِنْدَ سُلْطَانٍ جَائِرٍ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4344",
+          "ar": "سنن أبي داود: 4344",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 2444",
+          "ar": "صحيح البخاري: 2444",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 4338",
+          "ar": "سنن أبي داود: 4338",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "4344 is graded sahih by al-Albani and hasan by Zubair Ali Zai. 4338 is graded sahih by both. Bukhari 2444: help your brother, oppressor or oppressed, the oppressor 'By preventing him from oppressing others'.",
+      "checked": "lookup.py, abudawud:4344, abudawud:4338, bukhari:2444"
+    },
+    {
+      "id": "149-e10",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Islamic sources remember the early movement as one the weak joined and the affluent resisted, not as a creed handed down by owners to keep others quiet.",
+      "quote": "'Do the nobles or the poor follow him?' I replied, 'It is the poor who follow him.'",
+      "quote_ar": "فَأَشْرَافُ النَّاسِ يَتَّبِعُونَهُ أَمْ ضُعَفَاؤُهُمْ فَقُلْتُ بَلْ ضُعَفَاؤُهُمْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7",
+          "ar": "صحيح البخاري: 7",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 34:34-35",
+          "ar": "سبأ: 34-35"
+        },
+        {
+          "en": "Quran 11:27",
+          "ar": "هود: 27"
+        }
+      ],
+      "note": "In Bukhari 7 the speaker is Abu Sufyan, then an opponent, answering Heraclius. 34:34 says that in every town warned, the affluent rejected the message. These are Muslim sources; see the qualifier on the mixed social background of the first converts.",
+      "checked": "lookup.py, bukhari:7, quran 34:34-35, 11:27"
+    },
+    {
+      "id": "149-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Faith is not a trade of this life for the next: the Qur'an asks who has forbidden the good things God provided, tells the believer not to forget his share of the world, and promises a good life to those who do right.",
+      "quote": "But seek, through that which Allāh has given you, the home of the Hereafter; and [yet], do not forget your share of the world. And do good as Allāh has done good to you.",
+      "quote_ar": "وَابْتَغِ فِيمَا آتَاكَ اللَّهُ الدَّارَ الْآخِرَةَ ۖ وَلَا تَنسَ نَصِيبَكَ مِنَ الدُّنْيَا ۖ وَأَحْسِن كَمَا أَحْسَنَ اللَّهُ إِلَيْكَ",
+      "cite": [
+        {
+          "en": "Quran 28:77",
+          "ar": "القصص: 77"
+        },
+        {
+          "en": "Quran 7:32",
+          "ar": "الأعراف: 32"
+        },
+        {
+          "en": "Quran 16:97",
+          "ar": "النحل: 97"
+        }
+      ],
+      "note": "In 28:77 the words are advice to the rich man Qarun from his people. A 'good life' is not a promise of riches or ease, and Islam does forbid some pleasures, among them drink and sex outside marriage.",
+      "checked": "lookup.py, quran 28:77, 7:32, 16:97"
+    },
+    {
+      "id": "149-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Trust in God is joined to effort: the believer is told to pursue what benefits him, seek God's help and not give up, and the Qur'an says a person has only what he strives for.",
+      "quote": "cherish that which gives you benefit (in the Hereafter) and seek help from Allah and do not lose heart",
+      "quote_ar": "احْرِصْ عَلَى مَا يَنْفَعُكَ وَاسْتَعِنْ بِاللَّهِ وَلاَ تَعْجِزْ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2664",
+          "ar": "صحيح مسلم: 2664",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 53:39",
+          "ar": "النجم: 39"
+        }
+      ],
+      "note": "The words '(in the Hereafter)' are the translator's addition and are not in the Arabic, which says 'what benefits you'. The same hadith goes on to teach acceptance of what has already happened. 53:39 is about a person's own deeds and reward, not wages.",
+      "checked": "lookup.py, muslim:2664, quran 53:39"
+    },
+    {
+      "id": "149-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The critic has real texts to point to: the poor are promised entry to Paradise before the rich, and a person is told to look at those below him in wealth so as not to belittle God's favours.",
+      "quote": "The poor are admitted into Paradise before the rich, by five hundres years, (i.e.) half a day",
+      "quote_ar": "يَدْخُلُ الْفُقَرَاءُ الْجَنَّةَ قَبْلَ الأَغْنِيَاءِ بِخَمْسِمِائَةِ عَامٍ نِصْفِ يَوْمٍ",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 2353",
+          "ar": "جامع الترمذي: 2353",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sahih Muslim 2963",
+          "ar": "صحيح مسلم: 2963",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "'hundres' is a typo in the looked-up English; write 'hundred'. Tirmidhi graded it hasan sahih. Muslim 2963 is advice on one's own gratitude; neither text tells the rich to keep what they owe or the wronged to give up their rights.",
+      "checked": "lookup.py, tirmidhi:2353, muslim:2963"
+    },
+    {
+      "id": "149-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Authentic reports also command patience with a ruler whose conduct one dislikes and forbid breaking away from him, which limits any reading of Islam as a charter for revolt.",
+      "quote": "Whoever disapproves of something done by his ruler then he should be patient",
+      "quote_ar": "مَنْ كَرِهَ مِنْ أَمِيرِهِ شَيْئًا فَلْيَصْبِرْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7053",
+          "ar": "صحيح البخاري: 7053",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1847",
+          "ar": "صحيح مسلم: 1847",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "One route in Muslim 1847 adds 'even if your back is flogged and your wealth is snatched, you should listen and obey' (وإن ضرب ظهرك وأخذ مالك). Al-Daraqutni judged that route broken (Abu Sallam did not hear from Hudhayfa); the other route of the hadith, through Abu Idris, does not have the addition. Muslim did include it, so do not call it rejected by all. Patience is not approval, and word-of-justice reports (149-e9) stand beside these.",
+      "checked": "lookup.py, bukhari:7053, muslim:1847; https://salahsafa.blogspot.com/2018/07/blog-post_17.html (al-Daraqutni, al-Tatabbu')"
+    },
+    {
+      "id": "149-e15",
+      "kind": "science",
+      "strength": "background",
+      "claim": "A Pew Research Center study of survey data found actively religious people more likely than the unaffiliated to say they are very happy in about half of the countries studied, and it says the figures do not show that religious practice is the cause.",
+      "cite": [
+        {
+          "en": "Pew Research Center, *Religion's Relationship to Happiness, Civic Engagement and Health Around the World* (2019)",
+          "ar": "مركز بيو للأبحاث، *علاقة الدين بالسعادة والمشاركة المدنية والصحة حول العالم* (2019)",
+          "url": "https://www.pewresearch.org/religion/2019/01/31/religions-relationship-to-happiness-civic-engagement-and-health-around-the-world/"
+        }
+      ],
+      "note": "U.S. and 25 other countries. 'Actives report being happier than the unaffiliated by a statistically significant margin in almost half (12 countries)'. It answers the claim that unbelievers have won all the happiness; it says nothing about whether any religion is true, and it is not specifically about Muslims.",
+      "checked": "https://www.pewresearch.org/religion/2019/01/31/religions-relationship-to-happiness-civic-engagement-and-health-around-the-world/"
+    },
+    {
+      "id": "149-e16",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "That a belief comforts people, or arose among people in certain conditions, does not settle whether it is true; the evidence for and against it has to be weighed on its own.",
+      "cite": [],
+      "note": "This cuts both ways: comfort is no proof of religion either. A theory that traces every belief to economic conditions would also have to say why that theory is exempt.",
+      "checked": "self-contained argument; no factual claim"
+    }
+  ],
+  "objections": [
+    {
+      "id": "149-o1",
+      "objection": "Religion tells the poor to bear injustice quietly because a better world is coming, so the people who benefit from injustice have nothing to fear.",
+      "answer": "Partly true: Islam teaches patience, gratitude and a reward for the poor. But it does not stop there. It makes the poor's share a duty on the rich, threatens the employer who withholds a wage, tells believers to stop oppressors and to speak before tyrants, and blames those who stayed under oppression when they could leave. Comfort offered alongside a command to remove the wrong is not the same as comfort offered in its place.",
+      "evidence": [
+        "149-e8",
+        "149-e9",
+        "149-e7",
+        "149-e12",
+        "149-e13"
+      ]
+    },
+    {
+      "id": "149-o2",
+      "objection": "The Qur'an sanctifies inequality: God favoured some over others in provision and raised some above others in rank, so the class order is His will.",
+      "answer": "It is true that the Qur'an affirms differences in livelihood and does not promise to level them. In context, 43:32 rebukes Meccans who ranked people by wealth, explains difference by mutual need and says mercy is worth more than money; 16:71 is an argument against idolatry. Elsewhere the Qur'an denies that wealth is a mark of honour and attaches duties to it. Describing that people differ is not permission to wrong the one below.",
+      "evidence": [
+        "149-e3",
+        "149-e4",
+        "149-e2",
+        "149-e5"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 47–48",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 47–48 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "149-a3"
+      ]
+    },
+    {
+      "id": "149-o3",
+      "objection": "By protecting private property, wage labour and differences of rank, and by punishing theft, Islam sides with owners and offers the exploited no answer.",
+      "answer": "Islam does protect property and wages and is not a programme for abolishing classes. It also limits ownership: zakat is owed by right and can be enforced, some public revenue must not circulate only among the rich, a withheld wage is a sin God himself prosecutes, and wrongs against others' wealth can wipe out a worshipper's deeds. Whether this is enough to end exploitation is a fair question about policy; it is not the same as having no answer. The penalty for theft and its conditions are treated in answer 110.",
+      "evidence": [
+        "149-e5",
+        "149-e6",
+        "149-e7"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 37–40, 47–49",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 37–40, 47–49 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "149-a4"
+      ]
+    },
+    {
+      "id": "149-o4",
+      "objection": "Unbelievers enjoy the real happiness of this world, while believers get fasting, prohibitions, fear of judgment and illusions.",
+      "answer": "Islam does forbid some things and asks for discipline. It does not ask believers to give up the good things of life: the Qur'an defends them and promises a good life to the righteous. Survey research does not bear out the picture of the unbeliever as plainly the happier one, though it shows association only and varies by country.",
+      "evidence": [
+        "149-e11",
+        "149-e15"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 175",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 175 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "149-a2"
+      ]
+    },
+    {
+      "id": "149-o5",
+      "objection": "Paradise is wishful thinking: believers console themselves with an imagined reward and miss the life they actually have.",
+      "answer": "Wanting something to be true is no evidence for it, and no evidence against it: the case for or against a hereafter has to be made on other grounds. In Islam the hope is also tied to conduct here, since it is joined to effort, to the feeding of the poor and to answering for wrongs done, and it does not tell the believer to forget his share of this world.",
+      "evidence": [
+        "149-e16",
+        "149-e11",
+        "149-e12",
+        "149-e2"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 5",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 5 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "149-a5"
+      ]
+    },
+    {
+      "id": "149-o6",
+      "objection": "Religion did not come from God; it grew out of social conditions and serves as a weapon of one class against another.",
+      "answer": "Religions do arise in particular societies and can be used by a class for its own ends. That shows how a belief can be used, not whether it is true. The sources also remember early Islam as a message the weak took up and the affluent resisted, though the first converts were socially mixed. Marx himself saw protest as well as consolation in religion.",
+      "evidence": [
+        "149-e16",
+        "149-e10",
+        "149-e1"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 45",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 45 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "149-a6"
+      ]
+    },
+    {
+      "id": "149-o7",
+      "objection": "Your own sources order Muslims to stay patient under bad rulers, and one even says to obey though your back is beaten and your wealth taken. That is the opium.",
+      "answer": "The command to be patient is authentic and should be admitted. The report in al-Bukhari is concerned with breaking away from the ruler, and it sits beside commands to speak justice to tyrants and restrain wrongdoers. The harshest wording comes in a route that al-Daraqutni judged broken, though Muslim included it. None of this makes the ruler's wrong lawful, but it does rule out an easy picture of Islam as a theory of revolution.",
+      "evidence": [
+        "149-e14",
+        "149-e9"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "149-q1",
+      "text": "Islam does teach patience, contentment and reward after death for the poor and the wronged, and such teaching can be misused to tell them to wait.",
+      "must_keep": true
+    },
+    {
+      "id": "149-q2",
+      "text": "The Qur'an affirms differences in wealth and rank, protects property and mentions slavery as an existing institution. It does not set out to abolish classes.",
+      "must_keep": true
+    },
+    {
+      "id": "149-q3",
+      "text": "Authentic reports command patience with a ruler one dislikes and forbid breaking away from him; speaking the truth to a tyrant is not the same as a call to revolt.",
+      "must_keep": true
+    },
+    {
+      "id": "149-q4",
+      "text": "The first Muslims were not only the poor: the Cambridge History of Islam names younger sons and brothers of great merchants as one group, beside those of lesser standing and the unprotected.",
+      "must_keep": false
+    },
+    {
+      "id": "149-q5",
+      "text": "What the texts require is not a record of what Muslim rulers and owners have done.",
+      "must_keep": true
+    },
+    {
+      "id": "149-q6",
+      "text": "Showing that religion can console, or can move people to act for justice, does not show that it is true. It only answers the charge that it is nothing but a sedative.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 15,
+      "why": "why there is suffering at all"
+    },
+    {
+      "article": 28,
+      "why": "slavery, which 16:71 mentions"
+    },
+    {
+      "article": 110,
+      "why": "the punishment for theft"
+    },
+    {
+      "article": 171,
+      "why": "the descriptions of Paradise"
+    },
+    {
+      "article": 176,
+      "why": "Islam and poverty in Muslim countries"
+    },
+    {
+      "article": 13,
+      "why": "What is the purpose of life?"
+    },
+    {
+      "article": 175,
+      "why": "Can there be morality without God?"
+    },
+    {
+      "article": 121,
+      "why": "Can science answer every question about reality?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 48–54",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 48–54 (الترجمة الإنجليزية)",
+      "url": "",
+      "source": "mahmoud-dialogue"
+    },
+    {
+      "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 36, 48–49",
+      "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 36, 48–49 من ملف PDF",
+      "url": "",
+      "source": "surur-atheism"
+    },
+    {
+      "en": "*The Cambridge History of Islam*, on the first converts, as quoted in Wikipedia, 'Muhammad in Mecca'",
+      "ar": "*تاريخ كامبريدج للإسلام*، عن أوائل من أسلم، كما نُقل في مقالة ويكيبيديا «Muhammad in Mecca»",
+      "url": "https://en.wikipedia.org/wiki/Muhammad_in_Mecca"
+    }
+  ]
+}

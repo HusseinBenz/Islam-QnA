@@ -1,0 +1,309 @@
+{
+  "id": 18,
+  "question": "What did Muslims contribute to science and civilization?",
+  "question_ar": "ماذا قدّم المسلمون للعلم والحضارة؟",
+  "opposing_view": {
+    "claim": "The science of the medieval Muslim world was largely Greek, Persian and Indian learning passed on, much of it by non-Muslims or freethinkers, and it owed little to Islam. The list of achievements is inflated, and the religion's authority later helped to stifle it.",
+    "fair_concern": "History should not be stretched to flatter a religion or a people, and credit should go to everyone who did the work, whatever they believed."
+  },
+  "items": [
+    {
+      "id": "018-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an's first revealed words command reading, and it ranks those who know above those who do not and praises reflection on the creation of the heavens and the earth.",
+      "quote": "Read, in the name of your Lord who created.",
+      "quote_ar": "اقرأ باسم ربك الذي خلق",
+      "cite": [
+        {
+          "en": "Quran 96:1",
+          "ar": "العلق: 1"
+        },
+        {
+          "en": "Quran 39:9",
+          "ar": "الزمر: 9"
+        },
+        {
+          "en": "Quran 3:190-191",
+          "ar": "آل عمران: 190–191"
+        },
+        {
+          "en": "Sahih al-Bukhari 3",
+          "ar": "صحيح البخاري 3",
+          "url": "https://sunnah.com/bukhari:3",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "39:9 asks, in the original's wording, \"Are those who know equal to those who do not know?\" (﴿قل هل يستوي الذين يعلمون والذين لا يعلمون﴾). 3:191 has the reflecting believers say \"Our Lord, You did not create this without purpose\" (﴿ربنا ما خلقت هذا باطلا﴾). In context these verses speak of knowing and remembering God, not of laboratory science; 39:9 sets the knowing beside the one who prays at night. Bukhari 3 reports the first revelation.",
+      "checked": "lookup.py, quran 96:1, 39:9, 3:190-191, bukhari:3"
+    },
+    {
+      "id": "018-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that every disease has a cure, which gives a reason to search for remedies.",
+      "quote": "God has not sent down a disease without sending down a cure for it",
+      "quote_ar": "ما أنزل الله داء إلا أنزل له شفاء",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5678",
+          "ar": "صحيح البخاري 5678",
+          "url": "https://sunnah.com/bukhari:5678",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The original says the sentence turned medicine into a search with a guaranteed result. That is interpretation: the hadith promises that a cure exists, not that a given search will find it.",
+      "checked": "lookup.py, bukhari:5678"
+    },
+    {
+      "id": "018-e3",
+      "kind": "hadith",
+      "strength": "weak",
+      "claim": "A widely quoted report makes seeking knowledge a duty on every Muslim.",
+      "quote": "Seeking knowledge is an obligation upon every Muslim",
+      "quote_ar": "طلب العلم فريضة على كل مسلم",
+      "cite": [
+        {
+          "en": "Sunan Ibn Majah 224",
+          "ar": "سنن ابن ماجه 224",
+          "url": "https://sunnah.com/ibnmajah:224",
+          "source": "ibn-majah-sunan"
+        }
+      ],
+      "note": "The narration at Ibn Majah 224, which has an added clause, is graded very weak by al-Albani and al-Arnaut. Al-Albani is reported to accept the first sentence alone on its combined routes (Sahih al-Jami'), while others judge its routes weak. Do not rest the case on it. Religious knowledge is also what it was traditionally understood to mean.",
+      "checked": "lookup.py, ibnmajah:224; https://surahquran.com/Hadith-80262.html (search summary of rulings on the first sentence)"
+    },
+    {
+      "id": "018-e4",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Daily worship and religious law created practical problems that called for science: prayer times for astronomy, the direction of Mecca for geometry and geography, and inheritance shares for calculation.",
+      "cite": [
+        {
+          "en": "Quran 4:11",
+          "ar": "النساء: 11"
+        }
+      ],
+      "note": "4:11 is one of the verses fixing inheritance shares. The link from these duties to the growth of science is a historical explanation the original gives without a source.",
+      "checked": "lookup.py, quran 4:11"
+    },
+    {
+      "id": "018-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Scholars in this civilisation did original work in mathematics and optics: al-Khwarizmi wrote the book that gave algebra its name, his own name gave us 'algorithm', and Ibn al-Haytham showed that we see because light enters the eye and insisted that claims be tested by experiment.",
+      "quote": "insisted that claims be tested by experiment",
+      "quote_ar": "وأصرّ على اختبار الدعاوى بالتجربة",
+      "cite": [
+        {
+          "en": "Jim Al-Khalili, *The House of Wisdom*",
+          "ar": "جيم الخليلي، *بيت الحكمة*",
+          "url": "",
+          "source": "alkhalili-house"
+        }
+      ],
+      "note": "Al-Khwarizmi died about 850 and Ibn al-Haytham about 1040. The original says Ibn al-Haytham 'is often described as a pioneer of the scientific method'; keep that hedge. It also says al-Biruni (d. about 1050) calculated the earth's radius to within a small margin of the modern figure; the accuracy was not checked here, so treat it as background only."
+    },
+    {
+      "id": "018-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In medicine, Ibn Sina's Canon was a textbook in European universities for centuries, al-Zahrawi described and drew surgical instruments, and al-Razi wrote a celebrated treatise distinguishing smallpox from measles.",
+      "cite": [
+        {
+          "en": "Jim Al-Khalili, *The House of Wisdom*",
+          "ar": "جيم الخليلي، *بيت الحكمة*",
+          "url": "",
+          "source": "alkhalili-house"
+        },
+        {
+          "en": "Stanford Encyclopedia of Philosophy, \"Abu Bakr al-Razi\"",
+          "ar": "موسوعة ستانفورد للفلسفة، مادة «أبو بكر الرازي» (بالإنجليزية)",
+          "url": "https://plato.stanford.edu/entries/abu-bakr-al-razi/"
+        }
+      ],
+      "note": "The original gives: Ibn Sina (d. 1037), used some five hundred years; al-Zahrawi of Córdoba (d. 1013), some two hundred instruments; al-Razi (d. about 925), 'the first' to distinguish the two diseases clearly. The entry confirms the treatise, not the word 'first'.",
+      "checked": "https://plato.stanford.edu/entries/abu-bakr-al-razi/"
+    },
+    {
+      "id": "018-e7",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Cities such as Baghdad, Damascus and Cairo had public hospitals that treated patients free of charge, with separate wards, pharmacies and medical teaching.",
+      "cite": [
+        {
+          "en": "Jim Al-Khalili, *The House of Wisdom*",
+          "ar": "جيم الخليلي، *بيت الحكمة*",
+          "url": "",
+          "source": "alkhalili-house"
+        }
+      ],
+      "note": "The original states this without pointing to a specific passage, and no passage of Al-Khalili was checked for it. A later check could not confirm it: the National Library of Medicine exhibit page on Islamic hospitals is no longer maintained, and a search summary of it says they were financed by charitable endowments and that how many had formal teaching is not known, without confirming free care or separate wards. Keep as further context outside the proof, hedged ('are reported to'), and do not present Al-Khalili as checked for it.",
+      "checked": "not verified; web search summary of https://nlm.nih.gov/exhibition/islamic_medical/islamic_12.html (page itself no longer maintained)"
+    },
+    {
+      "id": "018-e8",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Astronomers of the Islamic world built new mathematical devices to repair Ptolemy's models, including the Tusi couple, which also appears in the work of Copernicus.",
+      "cite": [
+        {
+          "en": "F. Jamil Ragep, on the Tusi couple and Copernicus; George Saliba, on Maragha astronomy",
+          "ar": "ف. جميل رجب، عن «مزدوجة الطوسي» وكوبرنيكوس؛ وجورج صليبا، عن فلك مراغة (بالإنجليزية)",
+          "url": ""
+        }
+      ],
+      "note": "That Copernicus used tools found earlier in Arabic astronomy is widely accepted. How, or whether, he got them from those astronomers is still debated: Viktor Blåsjö (2018) argues he did not need them. Say 'also appears', not 'was copied'. New material, not in the original. Checked only from search summaries, not from the papers themselves (the earlier mpiwg-berlin link now returns 404), so keep it as further context outside the proof and do not present Ragep or Saliba as checked for it.",
+      "checked": "web search summaries only, of work by F. Jamil Ragep and of https://dspace.library.uu.nl/bitstream/handle/1874/374781/blasjo2.pdf?sequence=1"
+    },
+    {
+      "id": "018-e9",
+      "kind": "history",
+      "strength": "background",
+      "claim": "A large translation movement in Abbasid Baghdad brought the learning of Greece, Persia and India into Arabic, with scholars of several faiths taking part, among them the Christian translator Hunayn ibn Ishaq.",
+      "cite": [
+        {
+          "en": "Dimitri Gutas, *Greek Thought, Arabic Culture* (1998)",
+          "ar": "ديمتري غوتاس، *الفكر اليوناني والثقافة العربية* (1998)",
+          "url": "https://archive.org/download/DimitriGutasGreekThoughtArabicCultureTheGraecoArabicTranslationMovementInBaghdad/Dimitri%20Gutas-Greek%20Thought%2C%20Arabic%20Culture_%20The%20Graeco-Arabic%20Translation%20Movement%20in%20Baghdad%20and%20Early%20%27Abbasaid%20Society%20%282nd-4th%205th-10th%20c.%29%20%28Arabic%20Thought%20%26%20Culture%29%20%20-Routledge%20%281998%29_text.pdf"
+        }
+      ],
+      "note": "The original says the House of Wisdom gathered scholars of many faiths to translate. Gutas argues it was a library, not an academy, and that the Greek translation work was not run from it. Credit the translation movement, and do not describe the House of Wisdom as a research academy.",
+      "checked": "web search summary of Gutas's position (archive.org copy and secondary accounts)"
+    },
+    {
+      "id": "018-e10",
+      "kind": "history",
+      "strength": "background",
+      "claim": "The numerals used today, with zero, reached Europe from India through the Muslim world, and words such as alkali, zenith and azimuth and star names such as Altair, Aldebaran and Betelgeuse came the same way.",
+      "cite": [
+        {
+          "en": "Jim Al-Khalili, *The House of Wisdom*",
+          "ar": "جيم الخليلي، *بيت الحكمة*",
+          "url": "",
+          "source": "alkhalili-house"
+        }
+      ],
+      "note": "The numerals are Indian in origin; the Muslim world passed them on and they are called Arabic numerals for that reason."
+    },
+    {
+      "id": "018-e11",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Fatima al-Fihri is said to have founded al-Qarawiyyin in Fez in 859, often called the oldest continuously operating university.",
+      "quote": "It is often cited as the oldest continuously operating university in the world",
+      "quote_ar": "ويُذكر كثيرًا على أنه أقدم جامعة ما زالت تعمل في العالم",
+      "cite": [
+        {
+          "en": "\"University of al-Qarawiyyin\" (overview of the sources and dispute)",
+          "ar": "«جامعة القرويين» (عرض للمصادر والخلاف، بالإنجليزية)",
+          "url": "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin"
+        }
+      ],
+      "note": "The founding story comes largely from the much later chronicler Ibn Abi Zar', and some historians doubt it. It began as a mosque and teaching centre and was reorganised as a state university in 1963; 'oldest university' depends on the definition. If mentioned, say 'tradition holds'.",
+      "checked": "web search summary of https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin and https://en.wikipedia.org/wiki/Fatima_al-Fihriya"
+    },
+    {
+      "id": "018-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Eric Chaney finds that the share of science among books produced in the Islamic world fell from the eleventh to twelfth century onward, and that the evidence fits a rise in the political power of religious leaders, while rejecting the claim that Islam is inherently anti-science.",
+      "quote": "The results challenge the claim that Islam as a religion is uniquely or inherently anti-science or anti-technology",
+      "cite": [
+        {
+          "en": "Eric Chaney, \"Religion and the Rise and Fall of Islamic Science\" (Harvard working paper, 2016)",
+          "ar": "إريك تشيني، \"Religion and the Rise and Fall of Islamic Science\" (ورقة بحثية، جامعة هارفارد، 2016)",
+          "url": "https://economics.sas.upenn.edu/index.php/system/files/2018-09/science_2016.pdf"
+        }
+      ],
+      "note": "Taken from the evidence of answer 176. The same paper holds that empowered religious leaders were at least a proximate cause of the decline. Its measure (books held by Harvard) has limits, and others such as George Saliba date the decline much later. Give both sides of the finding.",
+      "checked": "evidence 176-e4; https://economics.sas.upenn.edu/index.php/system/files/2018-09/science_2016.pdf"
+    }
+  ],
+  "objections": [
+    {
+      "id": "018-o1",
+      "objection": "Muslims only preserved and handed on what Greeks, Persians and Indians had discovered.",
+      "answer": "Much was inherited, and translation was a large part of the story. But the inheritance was also extended and corrected: algebra as a discipline with its own book, experimental optics, clinical description of disease, and new devices in astronomy that reappear in Copernicus.",
+      "evidence": [
+        "018-e5",
+        "018-e6",
+        "018-e8",
+        "018-e9",
+        "018-e10"
+      ]
+    },
+    {
+      "id": "018-o2",
+      "objection": "These people succeeded despite Islam, not because of it: translators were often Christians, and a figure like al-Razi is reported to have rejected prophecy.",
+      "answer": "Non-Muslims did take part, and the achievement belongs to a shared civilisation. The report about al-Razi comes mainly from his opponent Abu Hatim al-Razi; the Stanford Encyclopedia treats it with caution and leaves open how far he went, so he should not be presented either as a model of orthodoxy or as a proven rejecter of revelation. The case for Islam's part is modest: its scripture honours knowledge and its worship posed practical questions. That shows encouragement, not that faith alone produced the science.",
+      "evidence": [
+        "018-e1",
+        "018-e2",
+        "018-e4",
+        "018-e9"
+      ],
+      "cite": [
+        {
+          "en": "Stanford Encyclopedia of Philosophy, \"Abu Bakr al-Razi\"",
+          "ar": "موسوعة ستانفورد للفلسفة، مادة «أبو بكر الرازي» (بالإنجليزية)",
+          "url": "https://plato.stanford.edu/entries/abu-bakr-al-razi/"
+        }
+      ]
+    },
+    {
+      "id": "018-o3",
+      "objection": "If the Qur'an drives people to knowledge, why did science in Muslim lands decline while the religion stayed?",
+      "answer": "The original names invasion, political division and economic change. That is not the whole picture: one economic study links the fall partly to the growing political power of religious leaders, while denying that Islam as such is anti-science. Historians disagree about when and why the decline happened. The claim that Muslims led the world whenever they took the Qur'an most seriously is not something the evidence can test, and should not be asserted as proof.",
+      "evidence": [
+        "018-e12"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "018-q1",
+      "text": "The later decline of science in Muslim lands had many causes, including invasion, political division and economic change, and historians also debate the part played by religious authorities.",
+      "must_keep": true
+    },
+    {
+      "id": "018-q2",
+      "text": "The work drew on Greek, Persian and Indian learning, and scholars of other faiths took part.",
+      "must_keep": true
+    },
+    {
+      "id": "018-q3",
+      "text": "Some popular claims are hedged or disputed: Ibn al-Haytham is 'often described' as a pioneer of the scientific method, and al-Qarawiyyin is 'often cited' as the oldest university.",
+      "must_keep": true
+    },
+    {
+      "id": "018-q4",
+      "text": "These achievements show what a civilisation shaped by Islam did; they do not by themselves show that Islam is true.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 7,
+      "why": "whether Islam is compatible with science"
+    },
+    {
+      "article": 176,
+      "why": "the causes of later decline"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Jim Al-Khalili, *The House of Wisdom*",
+      "ar": "جيم الخليلي، *بيت الحكمة*",
+      "url": "",
+      "source": "alkhalili-house"
+    },
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 55–57",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 55–57 (الترجمة الإنجليزية)",
+      "url": "",
+      "source": "mahmoud-dialogue"
+    }
+  ]
+}

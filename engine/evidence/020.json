@@ -1,0 +1,703 @@
+{
+  "id": 20,
+  "question": "How did the Prophet ﷺ treat his enemies?",
+  "question_ar": "كيف عامل النبي ﷺ أعداءه؟",
+  "opposing_view": {
+    "claim": "Muhammad was a warlord who settled scores when he had the power: enemies were killed or cursed, leading opponents professed Islam under threat, and because Muslims must imitate him, his example keeps warfare and revenge alive.",
+    "fair_concern": "A man held up as a model for over a billion people should be judged by what he did to those at his mercy, and no one should excuse revenge or coerced faith because a religious figure is involved.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 105–107",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 105–107",
+        "url": "",
+        "source": "spencer-truth"
+      },
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 175–177",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 175–177",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "020-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Offered the destruction of the people who had rejected him, on what he called the worst of his trials at their hands, he declined and hoped their descendants would worship God.",
+      "quote": "No. I hope that God will bring from their descendants people who will worship God alone",
+      "quote_ar": "بل أرجو أن يخرج الله من أصلابهم من يعبد الله وحده لا يشرك به شيئًا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3231",
+          "ar": "صحيح البخاري 3231",
+          "url": "https://sunnah.com/bukhari:3231",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari's wording names 'the day of al-Aqaba', when he presented himself to Ibn Abd Yalil (a chief of Ta'if), and does not mention stoning or blood in his sandals. Those details come from the biographies (Ibn Ishaq), so do not attribute them to Bukhari. Eleven or so years later he besieged Ta'if after Hunayn and withdrew without taking it (Bukhari 4325; Muslim 1059); its people accepted Islam afterwards, so 'within a generation' should not be told as if forbearance alone brought them in.",
+      "checked": "lookup.py, bukhari:3231, bukhari:4325, muslim:1059"
+    },
+    {
+      "id": "020-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "At the conquest of Mecca the announced safety did not depend on becoming Muslim: it covered those who entered Abu Sufyan's house, laid down arms or shut their doors.",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1780",
+          "ar": "صحيح مسلم 1780",
+          "url": "https://sunnah.com/muslim:1780",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 3021",
+          "ar": "سنن أبي داود 3021",
+          "url": "https://sunnah.com/abudawud:3021",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Abu Dawud 3021 is graded hasan by al-Albani. The same Muslim report says the Ansar were told to cut down the armed bands Quraysh had gathered, and people were killed on the way in: the city was not taken without any bloodshed. Abu Dawud 3024 reports that those gathered at the Kaaba then came out and pledged Islam.",
+      "checked": "lookup.py, muslim:1780, abudawud:3021, abudawud:3024"
+    },
+    {
+      "id": "020-e3",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "The biographies relate that he entered Mecca with his head bowed and told those who had persecuted him that no blame lay on them and they were free.",
+      "quote": "Go, for you are free.",
+      "quote_ar": "اذهبوا فأنتم الطلقاء",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya",
+          "ar": "ابن هشام، السيرة النبوية",
+          "url": "",
+          "source": "ibn-hisham-sira"
+        },
+        {
+          "en": "Safi al-Rahman al-Mubarakpuri, The Sealed Nectar",
+          "ar": "صفي الرحمن المباركفوري، الرحيق المختوم",
+          "url": "",
+          "source": "mubarakpuri-nectar"
+        },
+        {
+          "en": "Martin Lings, Muhammad: His Life Based on the Earliest Sources",
+          "ar": "مارتن لينغز، محمد رسول الله وحياته اعتمادًا على أقدم المصادر",
+          "url": "",
+          "source": "lings-muhammad"
+        }
+      ],
+      "note": "The words 'Go, for you are free' have no sound chain: Ibn Ishaq gives them from 'some of the people of knowledge', and al-Albani graded them weak (al-Silsila al-Da'ifa 1163). The amnesty itself and the name 'al-tulaqa' (the freed ones) for those spared are established in the two Sahihs. The reply with Joseph's words (Quran 12:92) comes through chains that each have some weakness, though islamqa judges that they strengthen one another. Say 'the early biographies relate' and do not rest the case on the wording.",
+      "checked": "https://islamqa.info/ar/answers/290672; lookup.py, muslim:1059"
+    },
+    {
+      "id": "020-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Safwan ibn Umayya, a leading opponent, was given large gifts after the conquest while by his own account he still detested the Prophet, and says the giving turned that into love.",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2313",
+          "ar": "صحيح مسلم 2313",
+          "url": "https://sunnah.com/muslim:2313",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Malik, al-Muwatta', Book of Marriage (no. 1136 in the online numbering)",
+          "ar": "موطأ مالك، كتاب النكاح (برقم 1136 في الترقيم الإلكتروني)",
+          "url": "https://sunnah.com/malik"
+        }
+      ],
+      "note": "The Muwatta relates that Safwan fled, was sent a safe-conduct, and asked for two months to decide about Islam and was given four. That report is Ibn Shihab's, with a broken chain (graded weak by al-Hilali), so use it only as 'it is related'. Verse 9:6 orders safe passage for a polytheist who asks protection and hears the Quran.",
+      "checked": "lookup.py, muslim:2313, malik:1136, quran 9:6"
+    },
+    {
+      "id": "020-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A captured enemy chief, Thumama ibn Uthal, was held for three days, released without ransom or condition, and then chose Islam.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4372",
+          "ar": "صحيح البخاري 4372",
+          "url": "https://sunnah.com/bukhari:4372",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "He was tied to a pillar of the mosque during the three days. The report does not describe special treatment beyond the daily question and the release, so 'treated him well' rests on the outcome and his own words.",
+      "checked": "lookup.py, bukhari:4372"
+    },
+    {
+      "id": "020-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "He answered a Bedouin's rough demand with a smile and a gift, and stood for a Jew's funeral.",
+      "quote": "Was it not a human soul?",
+      "quote_ar": "أليست نفسًا؟",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3149",
+          "ar": "صحيح البخاري 3149",
+          "url": "https://sunnah.com/bukhari:3149",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1312",
+          "ar": "صحيح البخاري 1312",
+          "url": "https://sunnah.com/bukhari:1312",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:3149, bukhari:1312"
+    },
+    {
+      "id": "020-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Aisha reports that he never struck a woman or servant and never took revenge for himself, while excepting fighting in God's cause and punishment for violating what God had made inviolable.",
+      "quote_ar": "ما ضرب رسول الله صلى الله عليه وسلم شيئا قط بيده ولا امرأة ولا خادما إلا أن يجاهد في سبيل الله",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2328",
+          "ar": "صحيح مسلم 2328",
+          "url": "https://sunnah.com/muslim:2328",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3560",
+          "ar": "صحيح البخاري 3560",
+          "url": "https://sunnah.com/bukhari:3560",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The original quotes only the first part. The exceptions are in the same sentence and must not be hidden.",
+      "checked": "lookup.py, muslim:2328, bukhari:3560"
+    },
+    {
+      "id": "020-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Asked to curse the polytheists, he refused and said he was sent as mercy.",
+      "quote": "I was not sent to curse. I was sent as a mercy",
+      "quote_ar": "إني لم أُبعث لعّانًا، وإنما بُعثت رحمة",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2599",
+          "ar": "صحيح مسلم 2599",
+          "url": "https://sunnah.com/muslim:2599",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Other sound reports show he did call on God against particular persecutors on some occasions (see the qualifiers).",
+      "checked": "lookup.py, muslim:2599"
+    },
+    {
+      "id": "020-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "He forbade killing women and children in war.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3015",
+          "ar": "صحيح البخاري 3015",
+          "url": "https://sunnah.com/bukhari:3015",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The original calls his rules 'centuries ahead of their time'; that comparison is not sourced, so state the rules and leave the comparison out or make it modestly.",
+      "checked": "lookup.py, bukhari:3015"
+    },
+    {
+      "id": "020-e10",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Abu Bakr is reported to have told his army not to kill women, children or the elderly, not to cut fruit trees or wreck inhabited places, and to leave those devoted to worship alone.",
+      "cite": [
+        {
+          "en": "Malik, al-Muwatta', Book of Jihad (no. 968 in the online numbering)",
+          "ar": "موطأ مالك، كتاب الجهاد (برقم 968 في الترقيم الإلكتروني)",
+          "url": "https://sunnah.com/malik"
+        }
+      ],
+      "note": "Yahya ibn Sa'id, who relates it, did not meet Abu Bakr, so the chain is broken, though jurists have long cited it. The same report also orders striking men with shaved crowns (understood as fighting clergy), so do not present it as a blanket protection of all religious figures. The original says Abu Bakr was 'following his teaching'; that link is the writer's inference.",
+      "checked": "lookup.py, malik:968"
+    },
+    {
+      "id": "020-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "After the mutilations at Uhud, when the Ansar had vowed to repay double, the revelation permitted no more than equal retaliation and preferred patience, the Prophet told them at the conquest to hold back, and he forbade mutilating the dead.",
+      "quote": "And if you punish [an enemy, O believers], punish with an equivalent of that with which you were harmed. But if you are patient - it is better for those who are patient.",
+      "quote_ar": "وإن عاقبتم فعاقبوا بمثل ما عوقبتم به ولئن صبرتم لهو خير للصابرين",
+      "cite": [
+        {
+          "en": "Quran 16:126",
+          "ar": "النحل: 126"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3129",
+          "ar": "جامع الترمذي 3129",
+          "url": "https://sunnah.com/tirmidhi:3129",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sahih al-Bukhari 5516",
+          "ar": "صحيح البخاري 5516",
+          "url": "https://sunnah.com/bukhari:5516",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Tirmidhi 3129 (Ubayy ibn Ka'b) is graded hasan sahih by al-Albani. It attributes the vow to the Ansar, not the Prophet. His own vow to mutilate thirty (or seventy) comes through the biography and other chains that are weak: Ibn Ishaq's has an unnamed narrator, and al-Albani graded the Abu Hurayra version weak (al-Silsila al-Da'ifa 550). Do not say the ban was revealed on a particular day unless citing this report.",
+      "checked": "lookup.py, quran 16:126, tirmidhi:3129, bukhari:5516; web search summary of https://dorar.net/h/7OITm2hH (page itself not opened)"
+    },
+    {
+      "id": "020-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Uqba ibn Abi Muayt, who had throttled the Prophet at prayer and heaped camel entrails on him, was put to death after Badr despite asking who would care for his children.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3856",
+          "ar": "صحيح البخاري 3856",
+          "url": "https://sunnah.com/bukhari:3856",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1794",
+          "ar": "صحيح مسلم 1794",
+          "url": "https://sunnah.com/muslim:1794",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2686",
+          "ar": "سنن أبي داود 2686",
+          "url": "https://sunnah.com/abudawud:2686",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Abu Dawud 2686 records the answer about his children as 'the Fire'; al-Albani graded it hasan sahih, al-Arnaut sahih, Zubair Ali Zai weak. His earlier attacks explain why he was singled out; they do not make the exchange gentle.",
+      "checked": "lookup.py, bukhari:3856, muslim:1794, abudawud:2686"
+    },
+    {
+      "id": "020-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Of about seventy prisoners taken at Badr the general course was ransom, not death, and the Prophet said he would have freed them outright had al-Mutim ibn Adi, a polytheist, been alive to ask.",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1763",
+          "ar": "صحيح مسلم 1763",
+          "url": "https://sunnah.com/muslim:1763",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2691",
+          "ar": "سنن أبي داود 2691",
+          "url": "https://sunnah.com/abudawud:2691",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 3139",
+          "ar": "صحيح البخاري 3139",
+          "url": "https://sunnah.com/bukhari:3139",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 47:4",
+          "ar": "محمد: 4"
+        },
+        {
+          "en": "Quran 76:8",
+          "ar": "الإنسان: 8"
+        }
+      ],
+      "note": "47:4 allows release as a favour or for ransom; 76:8 praises feeding the captive. But 8:67 rebukes taking ransom before the enemy was subdued, so do not present ransom as the only view the Quran voices about Badr. Abu Dawud 2691 (sahih per al-Albani) gives the ransom as four hundred per head.",
+      "checked": "lookup.py, muslim:1763, abudawud:2691, bukhari:3139, quran 47:4, 76:8, 8:67"
+    },
+    {
+      "id": "020-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "At Hunayn he openly gave more to recent converts to win their hearts, and when a man accused him of injustice he bore it and refused to let the man be killed.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3150",
+          "ar": "صحيح البخاري 3150",
+          "url": "https://sunnah.com/bukhari:3150",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1059",
+          "ar": "صحيح مسلم 1059",
+          "url": "https://sunnah.com/muslim:1059",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1063",
+          "ar": "صحيح مسلم 1063",
+          "url": "https://sunnah.com/muslim:1063",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 9:60",
+          "ar": "التوبة: 60"
+        }
+      ],
+      "note": "He was angered: his face changed colour (Muslim 1062). His answer included 'May God have mercy on Moses, he was harmed with more than this and was patient'. Muslim 1063 (a man at al-Ji'rana who said 'Do justice') may be a separate man; there the reply was a sharp 'Woe to you', followed by the refusal to have him killed. He told the Ansar plainly why he gave to others (Muslim 1059; Bukhari 4330). 9:60 names 'those whose hearts are to be reconciled' as a lawful recipient, but of zakat, not booty: use it only for the principle.",
+      "checked": "lookup.py, bukhari:3150, muslim:1062, muslim:1063, muslim:1059, bukhari:4330, quran 9:60"
+    },
+    {
+      "id": "020-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Fighting was permitted to people who had been wronged and expelled, bounded against transgression and open to peace, and the Prophet told his men not to wish to meet the enemy.",
+      "quote": "Fight in the way of Allāh those who fight against you but do not transgress.",
+      "quote_ar": "وقاتلوا في سبيل الله الذين يقاتلونكم ولا تعتدوا",
+      "cite": [
+        {
+          "en": "Quran 2:190",
+          "ar": "البقرة: 190"
+        },
+        {
+          "en": "Quran 22:39–40",
+          "ar": "الحج: 39–40"
+        },
+        {
+          "en": "Quran 8:61",
+          "ar": "الأنفال: 61"
+        },
+        {
+          "en": "Sahih al-Bukhari 2966",
+          "ar": "صحيح البخاري 2966",
+          "url": "https://sunnah.com/bukhari:2966",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1814",
+          "ar": "صحيح مسلم 1814",
+          "url": "https://sunnah.com/muslim:1814",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim 1814: nineteen expeditions, fighting in eight. Bukhari 3949 also gives nineteen; Ibn Ishaq counts twenty-seven with fighting in nine. The Meccan years were without fighting (compare 4:77, 'Restrain your hands'). Bukhari 2966 goes on: when you meet them be firm, and Paradise is under the shades of swords.",
+      "checked": "lookup.py, quran 2:190, 22:39-40, 8:61, 4:77, bukhari:2966, bukhari:3949, muslim:1814"
+    },
+    {
+      "id": "020-e16",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran tells him to repel evil with what is better and describes his mission as mercy; several of his fiercest opponents ended as his followers.",
+      "quote": "Good and evil are not equal. Repel evil with what is better, and the one between whom and you there was enmity will become like a devoted friend.",
+      "quote_ar": "ولا تستوي الحسنة ولا السيئة ادفع بالتي هي أحسن فإذا الذي بينك وبينه عداوة كأنه ولي حميم",
+      "cite": [
+        {
+          "en": "Quran 41:34",
+          "ar": "فصلت: 34"
+        },
+        {
+          "en": "Quran 21:107",
+          "ar": "الأنبياء: 107"
+        }
+      ],
+      "note": "Second wording in the original: 'We have not sent you except as a mercy to the worlds.' The examples (Khalid, Abu Sufyan, Ikrima) come from the biographies; Khalid accepted Islam before the conquest, so not all of them were won by the amnesty.",
+      "checked": "lookup.py, quran 41:34, 21:107"
+    },
+    {
+      "id": "020-e17",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "After the siege of Medina, Banu Qurayza were besieged and surrendered; Sa'd ibn Mu'adh ruled that their fighting men be executed and their women and children taken captive, and the Prophet approved the ruling.",
+      "quote": "You have judged according to the judgment of God.",
+      "quote_ar": "قضيت بحكم الله",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4121",
+          "ar": "صحيح البخاري 4121",
+          "url": "https://sunnah.com/bukhari:4121",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3043",
+          "ar": "صحيح البخاري 3043",
+          "url": "https://sunnah.com/bukhari:3043",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1768",
+          "ar": "صحيح مسلم 1768",
+          "url": "https://sunnah.com/muslim:1768a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "This was the execution of a tribe's fighting men, not of a few individuals. 'Fighting men' was judged by physical puberty (answer 84), and the women and children were enslaved and shared out. Some narrations have 'the judgment of the King'. The full account is in answer 84.",
+      "checked": "lookup.py, bukhari:4121, bukhari:3043, muslim:1768"
+    },
+    {
+      "id": "020-e18",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The men of Banu Qurayza who were executed numbered in the hundreds: a report from Jabir graded sound says four hundred, while Ibn Ishaq gives six or seven hundred.",
+      "quote": "And they were four hundred.",
+      "quote_ar": "وكانوا أربعمائة",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 1582",
+          "ar": "سنن الترمذي 1582",
+          "url": "https://sunnah.com/tirmidhi:1582",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya",
+          "ar": "ابن هشام، السيرة النبوية",
+          "url": "",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "Tirmidhi 1582 is graded sahih by al-Albani and Ahmad Shakir. Ibn Ishaq's figure is as quoted by Ibn Kathir (al-Bidaya, vol. 4), with 800 to 900 noted as the highest estimate.",
+      "checked": "lookup.py, tirmidhi:1582; Ibn Ishaq as verified for answer 84 (084-e7)"
+    },
+    {
+      "id": "020-e19",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ibn 'Umar reports that Qurayza had been allowed to stay and shown favour when al-Nadir were exiled, until they too fought; then their men were killed and their women, children and property were shared out.",
+      "quote_ar": "وأقر قريظة ومن عليهم، حتى حاربت قريظة",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4028",
+          "ar": "صحيح البخاري 4028",
+          "url": "https://sunnah.com/bukhari:4028",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1766",
+          "ar": "صحيح مسلم 1766",
+          "url": "https://sunnah.com/muslim:1766a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The same report says some who came to the Prophet were given safety and embraced Islam, and ends by saying he exiled all the Jews of Medina.",
+      "checked": "lookup.py, bukhari:4028, muslim:1766"
+    }
+  ],
+  "objections": [
+    {
+      "id": "020-o1",
+      "objection": "At Badr he settled old grudges: he had cursed the Quraysh chiefs, had Uqba killed though he pleaded for his children and told him Hell would care for them, gave thanks over Abu Jahl's severed head, and mocked the dead thrown into a well.",
+      "answer": "Much of this is true. He did call on God against named persecutors after they dumped camel entrails on him as he prayed (Bukhari 240), Uqba was executed with the reported exchange (Abu Dawud 2686), and he addressed the dead at the well, asking whether they had found their Lord's promise true (Bukhari 3976; Qatada explains it as a rebuke). The dead were put into a dry well, and these were leaders who had led an army against him. The scene of thanks over Abu Jahl's head is weaker: the report that he prayed two rak'as at the news of the head is graded weak (Ibn Majah 1391). Sound reports only say he sent to learn Abu Jahl's fate (Bukhari 3962). Most prisoners were not killed but ransomed. So Badr shows severity toward particular ringleaders, not a general massacre of the defeated.",
+      "evidence": [
+        "020-e12",
+        "020-e13"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 240",
+          "ar": "صحيح البخاري 240",
+          "url": "https://sunnah.com/bukhari:240",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3976",
+          "ar": "صحيح البخاري 3976",
+          "url": "https://sunnah.com/bukhari:3976",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Ibn Majah 1391",
+          "ar": "سنن ابن ماجه 1391",
+          "url": "https://sunnah.com/ibnmajah:1391",
+          "source": "ibn-majah-sunan"
+        }
+      ],
+      "allegations": [
+        "020-a1"
+      ]
+    },
+    {
+      "id": "020-o2",
+      "objection": "He was above all a warrior: nineteen or twenty-seven expeditions, spoils spent on arms, pledges to jihad and a wish to be killed fighting again and again. Since Muslims must imitate him, war is a standing model and Islam cannot be called a religion of peace.",
+      "answer": "He did lead and send many expeditions in the Medina years, did spend what was left of the Nadir property on arms and horses (Bukhari 2904), took pledges to Islam and jihad (Bukhari 2962) and spoke of wishing to be martyred repeatedly (Bukhari 2972). What the count leaves out: fighting in eight of nineteen (Muslim 1814), thirteen years in Mecca without fighting, permission framed as a response to wrong and bounded against transgression, peace to be accepted when offered, and an instruction not to wish for battle. War booty did not make him rich: he died with his armour pledged for barley (Bukhari 2916). Imitation follows the conditions and limits, not the bare fact of fighting. How jurists and militants read this is the subject of the answers on violence and jihad.",
+      "evidence": [
+        "020-e15",
+        "020-e9"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2904",
+          "ar": "صحيح البخاري 2904",
+          "url": "https://sunnah.com/bukhari:2904",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2972",
+          "ar": "صحيح البخاري 2972",
+          "url": "https://sunnah.com/bukhari:2972",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2916",
+          "ar": "صحيح البخاري 2916",
+          "url": "https://sunnah.com/bukhari:2916",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "020-a2",
+        "020-a5",
+        "020-a7"
+      ]
+    },
+    {
+      "id": "020-o3",
+      "objection": "Leading opponents became Muslim under threat of death: Abu Sufyan still doubted, and professed only when told to do so before he lost his head; Ibn Sa'd says the Meccans accepted Islam willingly or unwillingly.",
+      "answer": "The exchange in which al-Abbas urged Abu Sufyan to testify before his head was struck off is in Ibn Ishaq's biography, and an army of thousands stood outside the city; no one should claim there was no pressure. The words are al-Abbas's in that account. The shorter hadith version has Abu Sufyan accept Islam and the safety then announced extends to anyone who stayed indoors, with no profession required (Abu Dawud 3021; Muslim 1780). Safwan was courted over time while still hostile. The Quran says faith cannot be compelled (2:256, treated in the answer on the sword). Whether every profession that day was sincere cannot be known.",
+      "evidence": [
+        "020-e2",
+        "020-e4"
+      ],
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya",
+          "ar": "ابن هشام، السيرة النبوية",
+          "url": "",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "allegations": [
+        "020-a3"
+      ]
+    },
+    {
+      "id": "020-o4",
+      "objection": "He set a standard of revenge: seeing Hamza's mutilated body he vowed to mutilate thirty of Quraysh, and his followers vowed mutilation such as no one had seen.",
+      "answer": "Anger and vows of retaliation after Uhud are reported, and the companions' vow is in a hasan report. The Prophet's own vow rests on chains graded weak. The same tradition shows where it ended: retaliation capped at equality with patience preferred (16:126), an instruction at the conquest to hold back, and a standing ban on mutilation. A militant who cites the vow and omits the ban is quoting half the story.",
+      "evidence": [
+        "020-e11"
+      ],
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2667",
+          "ar": "سنن أبي داود 2667",
+          "url": "https://sunnah.com/abudawud:2667",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "allegations": [
+        "020-a4"
+      ]
+    },
+    {
+      "id": "020-o5",
+      "objection": "At Hunayn he favoured recent converts from Quraysh to buy their loyalty, and brushed off a Muslim who complained.",
+      "answer": "He did favour them, and said openly that it was to reconcile their hearts; he explained this to the Ansar, who had their own complaint. That is a stated policy, not a hidden one, though one may question it. The complaint was not simply brushed off: he was visibly angry, answered that no one would be just if God and His Messenger were not, and recalled Moses' patience (Bukhari 3150). In a report of a man who told him to his face to be just, from the same distribution, he forbade Umar to kill him (Muslim 1063).",
+      "evidence": [
+        "020-e14"
+      ],
+      "cite": [],
+      "allegations": [
+        "020-a6"
+      ]
+    },
+    {
+      "id": "020-o6",
+      "objection": "The amnesty was not total: at the conquest he ordered certain men and women killed even if found at the Kaaba.",
+      "answer": "True. A sound report says he gave safety to the people except four men and two women (Abu Dawud 2683), and Ibn Khatal was killed while clinging to the Kaaba's cover (Bukhari 4286). Not all of the named were killed: Ibn Abi Sarh was brought by Uthman and his pledge accepted, though the Prophet hesitated and said someone might have killed him first. The amnesty was for the great body of the city, with named exceptions.",
+      "evidence": [
+        "020-e2"
+      ],
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2683",
+          "ar": "سنن أبي داود 2683",
+          "url": "https://sunnah.com/abudawud:2683",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 4286",
+          "ar": "صحيح البخاري 4286",
+          "url": "https://sunnah.com/bukhari:4286",
+          "source": "bukhari-sahih"
+        }
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "020-q1",
+      "text": "The amnesty at Mecca had named exceptions, some of whom were executed (Abu Dawud 2683; Bukhari 4286), and there was some fighting on entry. 'There were no reprisals' is too strong.",
+      "must_keep": true
+    },
+    {
+      "id": "020-q2",
+      "text": "He did fight, and Aisha's statement excepts fighting in God's cause and punishment for violations of God's limits. His mercy was not pacifism.",
+      "must_keep": true
+    },
+    {
+      "id": "020-q3",
+      "text": "He sometimes called on God against particular enemies (Bukhari 240; and in the dawn prayer until 3:128 was revealed, Bukhari 4069). The refusal to curse in Muslim 2599 is not a claim that he never did.",
+      "must_keep": true
+    },
+    {
+      "id": "020-q4",
+      "text": "Uqba ibn Abi Muayt was executed after Badr, and a report graded sound by al-Albani records the harsh answer about his children.",
+      "must_keep": true
+    },
+    {
+      "id": "020-q5",
+      "text": "The words 'Go, for you are free' are weak in their chain, and the stoning details of Ta'if come from the biographies, not from Bukhari 3231.",
+      "must_keep": true
+    },
+    {
+      "id": "020-q6",
+      "text": "After Banu Qurayza surrendered, their fighting men were executed by a ruling the Prophet approved, and the women and children were enslaved. This was the killing of a tribe's men, not of a few individuals.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 84,
+      "why": "What happened to Banu Qurayza after the siege of Medina?"
+    },
+    {
+      "article": 92,
+      "why": "the limits Islamic law places on fighting"
+    },
+    {
+      "article": 26,
+      "why": "the meaning of jihad and the 'sword verse'"
+    },
+    {
+      "article": 3,
+      "why": "whether Islam promotes violence"
+    },
+    {
+      "article": 25,
+      "why": "whether Islam was spread by force"
+    },
+    {
+      "article": 131,
+      "why": "Did Muhammad ﷺ have poets and critics killed?"
+    },
+    {
+      "article": 134,
+      "why": "Why did the early Muslims raid Meccan caravans?"
+    },
+    {
+      "article": 138,
+      "why": "Did Muhammad ﷺ break the Treaty of Hudaybiyya?"
+    },
+    {
+      "article": 164,
+      "why": "Did Muhammad ﷺ say he was \"made victorious through terror\"?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Karen Armstrong, *Muhammad: A Prophet for Our Time*",
+      "ar": "كارين أرمسترونغ، *محمد: نبي لزماننا*",
+      "url": "",
+      "source": "armstrong-muhammad"
+    }
+  ]
+}

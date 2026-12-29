@@ -1,0 +1,74 @@
+{
+  "id": 12,
+  "question": "How do we know that God exists?",
+  "summary": "Through reasons and signs rather than laboratory proof. Things that begin, or depend on others, do not explain their own existence, which points to a source that depends on nothing. The order of nature adds support. Philosophers dispute the premises, and showing that this source is the God of Islam takes further argument.",
+  "mirror": [
+    "Point a telescope anywhere, the sceptic says, and you will find more universe, never a signature. Why should it need anything outside itself? Bertrand Russell answered the argument for a first cause by saying that the universe is just there. Adding an unseen being only trades one mystery for a larger one.",
+    "And what cannot be demonstrated need not be believed. Behind this lies a sound rule: nobody should stake a life on weaker grounds than they would accept for any other serious claim, or plug a gap in our knowledge with whatever they already hoped was true."
+  ],
+  "pivot": "Since a maker of the universe would not be one more object inside it, the test cannot be whether a telescope finds him. Is there anything about the world that the world cannot account for by itself?",
+  "core": {
+    "heading": "Can the world account for itself?",
+    "claim": "**There is good reason to hold that the world rests on something that depends on nothing, since neither its parts nor their sum shows how it could hold itself up.**",
+    "pillars": [
+      {
+        "lead": "Nothing, itself, or something beyond",
+        "body": [
+          "The Qur'an raises the matter by asking: *\"Or were they created by nothing, or were they the creators of themselves?\"* (Quran 52:35). Many who first heard this already believed in a Creator (Quran 31:25) and quarrelled over worshipping others beside him. The reasoning does not borrow their belief.",
+          "Nothing has no power to produce anything. A thing cannot create itself, since it would have to exist before it existed. So if the world began, it has a cause beyond it, which is the argument from origination in al-Ghazali's *al-Iqtisad fi al-I'tiqad*."
+        ],
+        "evidence": ["012-e1", "012-e2"]
+      },
+      {
+        "lead": "A chain that only borrows",
+        "body": [
+          "A second line of thought needs no first moment. Take a chain in which each member exists only because of another. Make it as long as you like and every member is still waiting on something else. Describing how things in the universe behave does not say why there is a universe.",
+          "Ibn Taymiyya held that causes which give existence cannot regress for ever: what finally explains them must depend on nothing (*Dar' Ta'arud al-'Aql wa-l-Naql*, 3:314–315). The Qur'an speaks of God in those terms: *\"Allah, the Eternal Refuge. He neither begets nor is born\"* (Quran 112:2–3), so asking [who created him](article.html?id=60) misses what is claimed."
+        ],
+        "evidence": ["012-e3", "012-e10"]
+      },
+      {
+        "lead": "Order that invites a second look",
+        "body": [
+          "*\"So return your vision to the sky: do you see any breaks?\"* (Quran 67:3). This is an invitation to reflect, and no statement of physics. The laws of nature are stable and mathematical, and life depends on several physical values lying within narrow ranges.",
+          "That gives a reason to think the source is no blind thing. It supports the case without carrying it alone. [A multiverse](article.html?id=63) is the main rival account, though it is unconfirmed and would itself need explaining."
+        ],
+        "evidence": ["012-e5", "012-e6"]
+      }
+    ],
+    "warrant": {
+      "lead": "How these fit together",
+      "body": [
+        "An explanation has to end somewhere that does not raise the same question again. Nothing, self-creation and borrowed existence all fail that test. What remains did not begin and relies on nothing, so it is no physical thing made of parts. A world that need not have been, and is ordered, then suggests will and knowledge."
+      ]
+    },
+    "qualifier": {
+      "lead": "What this does not reach",
+      "body": [
+        "These are reasons and signs, and philosophers still dispute the premises. Physics has not settled whether the universe had an absolute beginning. The causal argument also stops short of Islam: that this reality has will, knowledge and a message needs further arguments, including the case for prophethood.",
+        "Faith remains a choice, and nothing here forces it. Islam also teaches that every child is born upon [the fitrah](article.html?id=57), an original disposition (Sahih al-Bukhari 1358). You may test that against yourself, but it cannot replace the arguments."
+      ],
+      "keeps": ["012-q1", "012-q2", "012-q3", "012-q4"]
+    }
+  },
+  "inoculation": {
+    "heading": "Is a disputed premise enough?",
+    "objection": "Your case hangs on the idea that dependent things need an explanation. A universe made of dependent parts need not be dependent as a whole. It may simply be there. Philosophers are split, as you admit, and where nothing is demonstrated I am free to withhold belief.",
+    "response": [
+      "Part of this stands. Reasoning from parts to whole is not automatically valid, and the principle is where philosophers part company. Yet some properties do carry over, as a wall of bricks is brick, and a totality made only of dependent things shows nothing that could hold it up.",
+      "Strict demonstration cannot be the price of every reasonable belief. Proofs rest on first principles, and people rightly accept that the outer world and other minds exist without proving either. Al-Ghazali wrote in *Deliverance from Error* that he regained trust in reason's first truths through a light God cast into his breast, not an arranged proof.",
+      "That does not show God exists. It means the question is whether the reasons, taken together, are good. Nor should every doubter be called insincere. In the Qur'an God does not punish before sending a messenger (Quran 17:15), so accountability is tied to what has actually reached a person."
+    ],
+    "evidence": ["012-e3", "012-e13", "012-e14"]
+  },
+  "close": "Wanting reasons as good as you would ask of any serious claim is right. These can be examined one premise at a time, and what you make of them remains yours.",
+  "handled": ["012-o2", "012-o4"],
+  "more": [
+    {
+      "objection": "012-o3",
+      "claim": "Even if there is a creator, several gods could exist and share out the running of the universe between them.",
+      "reply": "The causal argument alone does not count how many. But the Qur'an argues that each god would take off what he created and some would try to overcome others (Quran 23:91), whereas the world is one ordered whole. Perfectly agreeing gods can be imagined, yet nothing gives a reason to posit a second.",
+      "evidence": ["012-e12", "012-e10"]
+    }
+  ]
+}

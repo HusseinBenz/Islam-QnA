@@ -1,0 +1,132 @@
+{
+  "id": 104,
+  "question": "Did Ahmad ibn Hanbal reject all claims of consensus?",
+  "question_ar": "هل أنكر الإمام أحمد إمكان ثبوت الإجماع؟",
+  "opposing_view": {
+    "claim": "Imam Ahmad himself said that whoever claims consensus is lying, so he rejected consensus and no claim of scholarly agreement can be trusted.",
+    "fair_concern": "Claims that 'all scholars agree' are sometimes made carelessly and used to shut down honest inquiry.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "104-e1",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ahmad's son 'Abd Allah reports him rebuking the claim of consensus, giving the reason that people may have differed, naming whose claim it was, and offering the wording to use instead.",
+      "quote": "Whoever claims consensus is lying. Perhaps the people disagreed. This is the claim of Bishr al-Marisi and al-Asamm. Rather, let him say: 'We do not know that people disagreed,' or 'It has not reached me.'",
+      "quote_ar": "من ادعى الإجماع فهو كاذب، لعل الناس قد اختلفوا، هذه دعوى بشر المريسي والأصم، ولكن يقول: لا نعلم الناس اختلفوا، أو لم يبلغني ذلك",
+      "cite": [
+        {"en": "'Abd Allah ibn Ahmad, Masa'il, no. 1587", "ar": "عبد الله بن أحمد، مسائل الإمام أحمد، رقم 1587", "url": "https://shamela.ws/book/16663/82"},
+        {"en": "Abu Ya'la, Al-'Udda fi Usul al-Fiqh, 4:1059–1060", "ar": "أبو يعلى، العدة في أصول الفقه 4/1059–1060", "source": "abu-yala-udda"}
+      ],
+      "note": "The original gives it 'in substance', so treat the English as a faithful paraphrase. Al-Asamm and Bishr al-Marisi were theologians. The original calls them Mu'tazili and related; Bishr is usually classed as Jahmi or Murji'i rather than Mu'tazili, so say simply 'theologians'.",
+      "checked": "https://shamela.ws/book/16663/82 (al-Jami' li-'Ulum al-Imam Ahmad, quoting Masa'il 'Abd Allah 1587); web search results for https://en.wikipedia.org/wiki/Bishr_al-Marisi"
+    },
+    {
+      "id": "104-e2",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Other students report the same stance: Ahmad preferred 'I know of no disagreement' to 'the people have agreed'.",
+      "quote_ar": "ولكن يقول: لا أعلم فيه اختلافًا، فهو أحسن من قوله: إجماع الناس",
+      "cite": [{"en": "Narrations of al-Marwazi, Abu Talib and Abu al-Harith from Ahmad, in Al-Jami' li-'Ulum al-Imam Ahmad, Usul al-Fiqh", "ar": "روايات المروذي وأبي طالب وأبي الحارث عن أحمد، في الجامع لعلوم الإمام أحمد، أصول الفقه", "url": "https://shamela.ws/book/16663/82"}],
+      "note": "The quoted words are Abu Talib's report. Al-Marwazi reports that Ahmad said to be suspicious of those who say 'they agreed', but that 'I know of no one who differed' is allowed.",
+      "checked": "https://shamela.ws/book/16663/82"
+    },
+    {
+      "id": "104-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Abu Dawud records Ahmad himself citing people's agreement that Quran 7:204 concerns the prayer.",
+      "quote": "When the Qur'an is recited, listen to it and be silent",
+      "quote_ar": "أجمع الناس أن هذه الآية في الصلاة",
+      "cite": [
+        {"en": "Abu Dawud al-Sijistani, Masa'il al-Imam Ahmad, p. 48", "ar": "أبو داود السجستاني، مسائل الإمام أحمد، ص 48"},
+        {"en": "Quran 7:204", "ar": "الأعراف: 204"}
+      ],
+      "note": "Ahmad said it in reply to someone who held that reciting the Fatiha behind the imam is excepted from the verse.",
+      "checked": "http://abu0hamza.blogspot.com/2013/11/blog-post_5796.html (quoting Masa'il Abi Dawud p. 48)"
+    },
+    {
+      "id": "104-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Asked why he held that the festival takbir runs from the dawn of 'Arafa to the last of the days of Tashriq, Ahmad answered by consensus, naming 'Umar, 'Ali, Ibn Mas'ud and Ibn 'Abbas.",
+      "quote_ar": "بالإجماع، عمر وعلي",
+      "cite": [{"en": "Narration of al-Hasan ibn Thawab, in Abu Ya'la, Al-'Udda, 4:1059–1063", "ar": "رواية الحسن بن ثواب، في العدة لأبي يعلى 4/1059–1063", "source": "abu-yala-udda"}],
+      "note": "The 'consensus' here is the position of named Companions.",
+      "checked": "https://shamela.ws/book/16663/82 and https://shamela.ws/book/16663/83"
+    },
+    {
+      "id": "104-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Abu Ya'la says the saying seems on its face to deny consensus but does not: Ahmad spoke out of scruple, since a disagreement might not have reached a person, or he meant someone ignorant of the early differences.",
+      "quote_ar": "وليس ذلك على ظاهره، وإنما قال هذا على طريق الورع، نحو أن يكون هناك خلاف لم يبلغه",
+      "cite": [{"en": "Abu Ya'la, Al-'Udda fi Usul al-Fiqh, 4:1059–1060", "ar": "أبو يعلى، العدة في أصول الفقه 4/1059–1060", "source": "abu-yala-udda"}],
+      "note": "Abu Ya'la's proof is that Ahmad affirmed consensus in other narrations and appealed to it.",
+      "checked": "http://abu0hamza.blogspot.com/2013/11/blog-post_5796.html (quoting al-'Udda 4:1059)"
+    },
+    {
+      "id": "104-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Rajab explained that Ahmad was rebuking Mu'tazili jurists who claimed everyone's agreement for their own views while knowing little of what the Companions and Successors had said.",
+      "cite": [{"en": "Al-Mardawi, Al-Tahbir Sharh al-Tahrir, 4:1528, citing Ibn Rajab", "ar": "المرداوي، التحبير شرح التحرير 4/1528، نقلًا عن ابن رجب", "source": "mardawi-tahbir"}],
+      "note": "Ibn Rajab's remark, as quoted elsewhere, continues that one hardly finds Ahmad arguing from a consensus later than the Successors or the first three generations.",
+      "checked": "http://abu0hamza.blogspot.com/2013/11/blog-post_5796.html (quoting Ibn Rajab through al-Taqrir wa al-Tahbir 3:106)"
+    },
+    {
+      "id": "104-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Musawwada says theologian-jurists such as al-Marisi and al-Asamm claimed consensus while knowing only the views of the likes of Abu Hanifa and Malik, not those of the Companions and Successors.",
+      "quote_ar": "يدعون الإجماع ولا يعرفون إلا قول أبي حنيفة ومالك ونحوهما، ولا يعلمون أقوال الصحابة والتابعين",
+      "cite": [{"en": "Al Taymiyya, Al-Musawwada fi Usul al-Fiqh, p. 316", "ar": "آل تيمية، المسودة في أصول الفقه، ص 316", "source": "al-taymiyya-musawwada"}],
+      "checked": "http://abu0hamza.blogspot.com/2013/11/blog-post_5796.html (quoting al-Musawwada 1/316)"
+    },
+    {
+      "id": "104-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim connects the rebuke with the misuse of alleged consensus, often only ignorance of any dissent, to set aside sound hadith.",
+      "cite": [{"en": "Ibn al-Qayyim, Mukhtasar al-Sawa'iq al-Mursala, p. 583", "ar": "ابن القيم، مختصر الصواعق المرسلة، ص 583", "source": "ibn-qayyim-sawaiq"}],
+      "note": "In I'lam al-Muwaqqi'in he says the same: Ahmad and al-Shafi'i rejected this kind of claim, not the very possibility of consensus.",
+      "checked": "http://abu0hamza.blogspot.com/2013/11/blog-post_5796.html (quoting I'lam al-Muwaqqi'in 1:30); the Sawa'iq page is as the original gives it"
+    },
+    {
+      "id": "104-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "'I know of no disagreement' reports what a writer has found, while 'there is a consensus' claims that every qualified scholar held one view, so the second needs far more evidence than not having heard of dissent.",
+      "cite": [],
+      "note": "A documented consensus, such as that the daily prescribed prayers are five, is strong evidence; one resting on unawareness of dissent is weaker."
+    }
+  ],
+  "objections": [
+    {
+      "id": "104-o1",
+      "objection": "The words are plain: whoever claims consensus is lying. Ahmad denied that consensus can be established, and the later Hanbali explanations only rescue a doctrine their school wanted to keep.",
+      "answer": "On its face it does read so, as Abu Ya'la admits. But the report itself gives a reason, possible unknown dissent, names particular claimants and offers a substitute wording, and Ahmad appealed to consensus himself on prayer and takbir. The explanation rests on his own practice, not only on later loyalty.",
+      "evidence": ["104-e1", "104-e3", "104-e4", "104-e5"]
+    },
+    {
+      "id": "104-o2",
+      "objection": "At most Ahmad accepted only the consensus of the Companions or the earliest generations, so later claims of consensus are still ruled out in his view.",
+      "answer": "There is something in this. His examples concern early authorities, and Ibn Rajab says he hardly argues from consensus after the first generations. Some scholars read him as limiting it to the Companions; others answer that nothing in his words sets that limit. The point remains open.",
+      "evidence": ["104-e4", "104-e6"],
+      "cite": [{"en": "Al-Iqna' fi Hujjiyyat al-Ijma', on the ninth objection", "ar": "الإقناع في حجية الإجماع، الشبهة التاسعة", "url": "https://shamela.ws/book/267/60"}]
+    }
+  ],
+  "qualifiers": [
+    {"id": "104-q1", "text": "The saying is sharply worded and on its face appears to deny consensus; the reading given here is an interpretation, though one grounded in Ahmad's other statements and practice.", "must_keep": true},
+    {"id": "104-q2", "text": "Scholars differ over how far Ahmad thought consensus could be established beyond the Companions and the early generations.", "must_keep": true},
+    {"id": "104-q3", "text": "Defending consensus does not validate every claim of it: claims differ in strength and still have to be documented.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 103, "why": "why claims of consensus differ in strength"}
+  ],
+  "further_reading": [
+    {"en": "Abu Ya'la, *Al-'Udda fi Usul al-Fiqh*", "ar": "أبو يعلى، *العدة في أصول الفقه*", "source": "abu-yala-udda"},
+    {"en": "Al-Mardawi, *Al-Tahbir Sharh al-Tahrir*", "ar": "المرداوي، *التحبير شرح التحرير*", "source": "mardawi-tahbir"}
+  ]
+}

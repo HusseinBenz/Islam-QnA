@@ -1,0 +1,154 @@
+{
+  "id": 69,
+  "question": "Why does Qur'an 20:63 use hadhan where some expect hadhayn?",
+  "question_ar": "لماذا جاء «هذان» بالألف في الآية 20:63؟",
+  "opposing_view": {
+    "claim": "After the emphatic particle inna a dual noun should be accusative, hadhayni, so hadhani in 20:63 is a grammatical mistake in a text said to be flawless Arabic.",
+    "fair_concern": "A book presented as God's own speech in clear Arabic should be able to face a plain grammatical question, and the person asking deserves a real explanation, not a dismissal.",
+    "cite": [{"en": "Quran 20:63", "ar": "طه: 63"}]
+  },
+  "items": [
+    {
+      "id": "069-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the most widely recited reading today, Hafs from 'Asim, Pharaoh's sorcerers say of Moses and Aaron 'in hadhani la-sahirani'.",
+      "quote": "These two are surely magicians who want to drive you out of your land with their magic.",
+      "quote_ar": "إِنْ هَٰذَانِ لَسَاحِرَانِ يُرِيدَانِ أَن يُخْرِجَاكُم مِّنْ أَرْضِكُم بِسِحْرِهِمَا",
+      "cite": [{"en": "Quran 20:63", "ar": "طه: 63"}]
+    },
+    {
+      "id": "069-e2",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Arabic grammar was systematised after the Qur'an from the speech of the Arabs, with the Qur'an as a primary source, so a school rule records the commonest pattern and is not a test the Qur'an must pass.",
+      "quote": "A rule taught in a modern textbook summarises the **most common** pattern. It does not record every pattern that was actually in use.",
+      "quote_ar": "والقاعدة في الكتاب المدرسي تلخص **الغالب** من الاستعمال، ولا تحصي كل ما كان مستعملًا فعلًا.",
+      "cite": [],
+      "note": "The original dates the systematising of grammar to the eighth and ninth centuries, a century or more after the Qur'an."
+    },
+    {
+      "id": "069-e3",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "Classical works record an Arabic usage in which the dual keeps its -an ending in nominative, accusative and genitive alike; grammarians attribute it to tribes including Banu al-Harith ibn Ka'b and Kinana.",
+      "cite": [
+        {"en": "Ibn 'Aqil, *Sharh Ibn 'Aqil 'ala Alfiyyat Ibn Malik*, with Muhammad Muhyi al-Din 'Abd al-Hamid, *Minhat al-Jalil*, 1:57–58", "ar": "ابن عقيل، *شرح ابن عقيل على ألفية ابن مالك*، مع *منحة الجليل* لمحمد محيي الدين عبد الحميد، 1/57–58", "source": "ibn-aqil-sharh"},
+        {"en": "Ibn Faris, *Al-Sahibi fi Fiqh al-Lugha*, pp. 25–26", "ar": "ابن فارس، *الصاحبي في فقه اللغة*، ص 25–26", "source": "ibn-faris-sahibi"}
+      ]
+    },
+    {
+      "id": "069-e4",
+      "kind": "language",
+      "strength": "background",
+      "claim": "A frequently quoted line of early poetry has ghayataha with the dual's -a where standard grammar expects ghayatayha.",
+      "quote": "Her father and her father's father have reached the utmost peaks of glory.",
+      "quote_ar": "إنّ أباها وأبا أباها ... قد بلغا في المجد غايتاها",
+      "cite": [],
+      "note": "The original names no separate source or poet for the line."
+    },
+    {
+      "id": "069-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The same pattern occurs in a hadith: the Prophet said 'la witrani fi laylatin', where standard grammar would expect witrayni after the la of negation.",
+      "quote": "There are no two witr prayers in one night",
+      "quote_ar": "لا وتران في ليلة",
+      "cite": [{"en": "Sunan Abi Dawud 1439", "ar": "سنن أبي داود 1439", "url": "https://sunnah.com/abudawud:1439", "source": "abu-dawud-sunan"}],
+      "note": "Graded sahih by al-Albani.",
+      "checked": "lookup.py, abudawud:1439"
+    },
+    {
+      "id": "069-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari judged the right reading to be inna hadhani, on the agreement of the authoritative reciters and the written text, and explained it as the usage of al-Harith ibn Ka'b, Khath'am, Zubayd and neighbouring Yemeni tribes.",
+      "quote_ar": "وهي لغة الحارث بن كعب، وخثعم، وزبيد، ومن وليهم من قبائل اليمن",
+      "cite": [{"en": "al-Tabari, Jami' al-Bayan, on 20:63", "ar": "الطبري، جامع البيان، تفسير طه: 63", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/20:64", "source": "tabari-tafsir"}],
+      "note": "In the same discussion he passes on that one grammarian heard people of Banu Kinana and others keep the alif where the genitive or accusative was due. He compares the fixed form to alladhina, which does not change with case.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/20:64 (discussion of 20:63)"
+    },
+    {
+      "id": "069-e7",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "In the Hafs reading the particle is the lightened 'in', which may leave the case of what follows unchanged, with la- on the predicate, so hadhani is an ordinary nominative.",
+      "quote": "When *inna* is lightened in this way, Arabic generally lets it leave the case of what follows unchanged",
+      "quote_ar": "وإذا خففت «إنّ» على هذا النحو جاز في العربية إهمالها فلا تغير إعراب ما بعدها",
+      "cite": [{"en": "al-Tabari, Jami' al-Bayan, on 20:63", "ar": "الطبري، جامع البيان، تفسير طه: 63", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/20:64", "source": "tabari-tafsir"}],
+      "note": "Al-Tabari reports this analysis from a grammarian of Basra, and also reports that some rejected it, holding that lightened in would need illa ('these are nothing but two magicians').",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/20:64 (discussion of 20:63)"
+    },
+    {
+      "id": "069-e8",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The canonical readings differ here: Abu 'Amr reads inna hadhayni, others inna hadhani, and Hafs in hadhani, which shows early authorities knew of the question and accepted the forms as Arabic.",
+      "quote": "The variation shows that early authorities were fully aware of the question and accepted the forms as authentic Arabic. They were not covering up a mistake.",
+      "quote_ar": "ويدل هذا الاختلاف على أن الأئمة المتقدمين كانوا على علم تام بالمسألة، وقبلوا الصيغ عربية صحيحة، لا أنهم كانوا يسترون خطأً.",
+      "cite": [{"en": "al-Tabari, Jami' al-Bayan, commentary on 20:63", "ar": "الطبري، جامع البيان، تفسير طه 63", "source": "tabari-tafsir"}]
+    },
+    {
+      "id": "069-e9",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "A report from 'Urwa says 'A'isha called hadhani and two other forms the scribes' mistake; al-Suyuti judged its chain sound, others find it defective, and Ibn Ashta read 'mistake' as a poor choice among permitted readings, not wrong writing.",
+      "cite": [
+        {"en": "al-Suyuti, al-Itqan fi 'Ulum al-Qur'an", "ar": "السيوطي، الإتقان في علوم القرآن", "url": "https://islamqa.info/en/answers/135752"},
+        {"en": "al-Tabari, Jami' al-Bayan, on 4:162", "ar": "الطبري، جامع البيان، تفسير النساء: 162", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/4:162", "source": "tabari-tafsir"}
+      ],
+      "note": "Al-Suyuti: the chain meets the conditions of al-Bukhari and Muslim. Those who reject it point to errors in some of what Hisham ibn 'Urwa narrated in Iraq and to the oddness of 'A'isha not having heard the verses recited this way.",
+      "checked": "https://islamqa.info/en/answers/135752; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/4:162"
+    },
+    {
+      "id": "069-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari rejected the scribe-error explanation for a similar form in 4:162: the Companions would not have taught an error, and the Muslims' shared recitation of it as written is the strongest proof that it is correct.",
+      "quote": "That all the Muslims transmit it in recitation just as it is drawn in the script is the clearest proof that it is sound and correct, and that the scribe had no hand in it.",
+      "quote_ar": "وفي نقل المسلمين جميعًا ذلك قراءةً، على ما هو به في الخط مرسومًا، أدلُّ الدليل على صحة ذلك وصوابه، وأن لا صنع في ذلك للكاتب.",
+      "cite": [{"en": "al-Tabari, Jami' al-Bayan, on 4:162", "ar": "الطبري، جامع البيان، تفسير النساء: 162", "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/4:162", "source": "tabari-tafsir"}],
+      "note": "The English is a direct rendering of the Arabic. Said of al-muqimina in 4:162, one of the three forms in the report; applying it to 20:63 uses the same reasoning.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/4:162"
+    },
+    {
+      "id": "069-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A claimed grammatical error is tested by asking which reading is meant, how classical grammarians parse it, and whether the form is attested elsewhere in early Arabic.",
+      "quote": "That gives a far stronger basis for judgment than applying one later classroom rule to every early usage.",
+      "quote_ar": "وهذا أساس للحكم أقوى بكثير من تطبيق قاعدة مدرسية متأخرة على كل استعمال قديم.",
+      "cite": []
+    }
+  ],
+  "objections": [
+    {
+      "id": "069-o1",
+      "objection": "The dialect explanation is a rescue devised after the fact: a marginal tribal habit is produced to excuse what is plainly a mistake.",
+      "answer": "The usage is recorded by grammarians describing Arabic, appears in an often-quoted line of poetry and in a sound hadith, and was reported as heard from tribesmen. It is the less common pattern, and that should be said, but less common is not wrong.",
+      "evidence": ["069-e3", "069-e4", "069-e5", "069-e6"]
+    },
+    {
+      "id": "069-o2",
+      "objection": "The lightened 'in' only helps Hafs. Most early reciters read the heavy inna, which should be followed by hadhayni.",
+      "answer": "Correct that the two readings need separate accounts. For inna hadhani, the one al-Tabari preferred, the answer is the usage that keeps the dual's alif in every case, or his comparison with a form that does not change. For in hadhani, the lightened particle explains it, though some grammarians disputed that analysis. Abu 'Amr's inna hadhayni follows the common rule.",
+      "evidence": ["069-e6", "069-e7", "069-e8"]
+    },
+    {
+      "id": "069-o3",
+      "objection": "'A'isha herself said the scribes got it wrong, in a report al-Suyuti graded as meeting the standard of al-Bukhari and Muslim.",
+      "answer": "The report exists and al-Suyuti did judge its chain sound, so it should not be brushed aside as a forgery. Other scholars find a hidden flaw in it, and some who accept it read 'mistake' as a choice among permitted readings. Al-Tabari, who quotes it, rejects scribal error: the reading was passed on by recitation, not copied from one scribe's page.",
+      "evidence": ["069-e9", "069-e10"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "069-q1", "text": "The dual with alif in every case is a less common usage than the standard school rule, not the usual one.", "must_keep": true},
+    {"id": "069-q2", "text": "The lightened 'in' explanation applies to the Hafs type of reading, not to inna hadhani, and not every early grammarian accepted it.", "must_keep": true},
+    {"id": "069-q3", "text": "The report from 'A'isha cannot simply be called weak: al-Suyuti judged its chain sound, and its status and meaning are disputed.", "must_keep": true},
+    {"id": "069-q4", "text": "Showing that the form is attested Arabic answers the charge of a grammatical error; it does not by itself settle where the Qur'an comes from.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 70, "why": "the two forms of Sabians, one of the other words named in the same report"}
+  ],
+  "further_reading": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": 27,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3, third paragraph", "problem": "The paragraph opens 'Yes, where Muslims ruled...', but no yes-or-no question has been asked there, so it reads as a leftover from drafting.", "fix": "Delete 'Yes,' and begin 'Where Muslims ruled, the law reached non-Muslims too'.", "small": true},
+    {"part": "pillar 2, 'Those names can mislead a modern ear'", "problem": "It follows the Ibn al-Qayyim quotation, so 'those names' seems to mean justice, mercy, benefit and wisdom, not the five aims.", "fix": "Write 'The names of the five aims can mislead a modern ear.'", "small": true},
+    {"part": "qualifier, first paragraph", "problem": "'Strict conditions make these hard to apply without removing them' can be read as saying they are hard to apply unless they are removed.", "fix": "Write 'Strict conditions make these hard to apply but do not remove them.'", "small": true},
+    {"part": "more, 027-o4 reply", "problem": "'One who never fought, or thought of it, dies with a branch of hypocrisy' can be misread as including those who did think of fighting.", "fix": "Write 'one who dies having neither fought nor thought of fighting dies with a branch of hypocrisy'.", "small": true},
+    {"part": "close", "problem": "'Muslims have long argued over how to read much of it' is wider than the evidence, which says the schools differ on many details and that clear texts and agreed rulings are not open in the same way. It can suggest that the severe penalties are still up for debate, which the inoculation does not claim.", "fix": "Write 'Muslims have long differed over many of its details'.", "small": true}
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "id": 146,
+  "question": "Was Allah originally a pagan god?",
+  "question_ar": "هل كان «الله» في الأصل إلهًا وثنيًّا؟",
+  "opposing_view": {
+    "claim": "Before Islam, Allah may simply have been a tribal god of the Quraysh, one deity among the idols around the Kaaba, so the God of Islam grew out of Arabian paganism.",
+    "fair_concern": "People want to know whether a faith that claims to come from the one God is really a local cult under a new form, and an honest answer has to face what the pre-Islamic Arabs actually believed.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 33–34",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 33–34",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "146-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran says openly that its pagan opponents already named Allah as the creator of the heavens and earth; its quarrel with them was not over introducing that name.",
+      "quote": "If you asked them, \"Who created the heavens and earth and subjected the sun and the moon?\" they would surely say, \"Allāh.\" Then how are they deluded?",
+      "quote_ar": "وَلَئِن سَأَلْتَهُم مَّنْ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَسَخَّرَ الشَّمْسَ وَالْقَمَرَ لَيَقُولُنَّ اللَّهُ ۖ فَأَنَّىٰ يُؤْفَكُونَ",
+      "cite": [
+        {
+          "en": "Quran 29:61",
+          "ar": "العنكبوت: 61",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 31:25",
+          "ar": "لقمان: 25",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 43:87",
+          "ar": "الزخرف: 87",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, quran 29:61 31:25 43:87"
+    },
+    {
+      "id": "146-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The pagans worshipped other beings alongside Allah as go-betweens who would bring them closer to him, and the Quran condemns exactly this; it also rejects al-Lat, al-'Uzza and Manat as mere names with no authority.",
+      "quote": "We only worship them that they may bring us nearer to Allāh in position.",
+      "quote_ar": "مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَا إِلَى اللَّهِ زُلْفَىٰ",
+      "cite": [
+        {
+          "en": "Quran 39:3",
+          "ar": "الزمر: 3",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 10:18",
+          "ar": "يونس: 18",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 53:19–23",
+          "ar": "النجم: 19–23",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The Quran also reports that they gave Allah daughters (16:57) and set aside one share of their crops and cattle for him and another for their 'partners' (6:136).",
+      "checked": "lookup.py, quran 39:3 10:18 53:19-23 16:57 6:136"
+    },
+    {
+      "id": "146-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Islam does not claim to introduce a new God: it claims to restore the worship of the one God taught by every messenger, including Abraham at the Sacred House.",
+      "quote": "And We sent not before you any messenger except We revealed to him that, \"There is no deity except Me, so worship Me.\"",
+      "quote_ar": "وَمَا أَرْسَلْنَا مِن قَبْلِكَ مِن رَّسُولٍ إِلَّا نُوحِي إِلَيْهِ أَنَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدُونِ",
+      "cite": [
+        {
+          "en": "Quran 21:25",
+          "ar": "الأنبياء: 25",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 22:26",
+          "ar": "الحج: 26",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 42:13",
+          "ar": "الشورى: 13",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "This states what Islam claims. It is not independent historical proof that Abraham was at Mecca.",
+      "checked": "lookup.py, quran 21:25 22:26 42:13"
+    },
+    {
+      "id": "146-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The pagan pilgrim chant addressed one Lord and then added a partner he owned; the Prophet objected to the addition.",
+      "quote": "But one associate with Thee, you possess mastery over him, but he does not possess mastery (over you).",
+      "quote_ar": "إِلاَّ شَرِيكًا هُوَ لَكَ تَمْلِكُهُ وَمَا مَلَكَ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1185",
+          "ar": "صحيح مسلم 1185",
+          "url": "https://sunnah.com/muslim:1185",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Reported by Ibn 'Abbas. The Prophet tried to stop them after the words 'there is no associate with Thee'; they said this while circling the Kaaba.",
+      "checked": "lookup.py, muslim:1185"
+    },
+    {
+      "id": "146-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "At Uhud the pagan leader praised the idol Hubal and the Prophet had his companions answer with Allah, so each side treated Hubal and Allah as different.",
+      "quote": "Abu Sufyan said, \"Superior may be Hubal!\" On that the Prophet said (to his companions), \"Reply to him.\" They asked, \"What may we say?\" He said, \"Say: Allah is More Elevated and More Majestic!\"",
+      "quote_ar": "قَالَ أَبُو سُفْيَانَ أُعْلُ هُبَلْ‏.‏ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ أَجِيبُوهُ ‏\"‏‏.‏ قَالُوا مَا نَقُولُ قَالَ ‏\"‏ قُولُوا اللَّهُ أَعْلَى وَأَجَلُّ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4043",
+          "ar": "صحيح البخاري 4043",
+          "url": "https://sunnah.com/bukhari:4043",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:4043"
+    },
+    {
+      "id": "146-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When the Prophet entered Mecca he struck down the idols around the Kaaba, while the worship of Allah at that House continued.",
+      "quote": "When the Prophet (ﷺ) entered Mecca on the day of the Conquest, there were 360 idols around the Ka`ba. The Prophet (ﷺ) started striking them with a stick he had in his hand",
+      "quote_ar": "دَخَلَ النَّبِيُّ صلى الله عليه وسلم مَكَّةَ يَوْمَ الْفَتْحِ وَحَوْلَ الْبَيْتِ سِتُّونَ وَثَلاَثُمِائَةِ نُصُبٍ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4287",
+          "ar": "صحيح البخاري 4287",
+          "url": "https://sunnah.com/bukhari:4287",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The report says he struck all the idols; it does not itself mention Allah. That Allah was not an idol among them is an inference from this and the other items, so do not present it as the report's wording.",
+      "checked": "lookup.py, bukhari:4287"
+    },
+    {
+      "id": "146-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In the treaty of al-Hudaybiya the pagan negotiator did not know 'the Most Merciful' but accepted 'In Your name, O Allah' as the formula the Arabs already wrote.",
+      "quote": "As for 'Beneficent,' by Allah, I do not know what it means. So write: By Your Name O Allah, as you used to write previously.",
+      "quote_ar": "أَمَّا الرَّحْمَنُ فَوَاللَّهِ مَا أَدْرِي مَا هُوَ وَلَكِنِ اكْتُبْ بِاسْمِكَ اللَّهُمَّ‏.‏ كَمَا كُنْتَ تَكْتُبُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2731",
+          "ar": "صحيح البخاري 2731",
+          "url": "https://sunnah.com/bukhari:2731",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The speaker is Suhayl ibn 'Amr for Quraysh. In the same report he asks for the Prophet to be written as 'Muhammad bin Abdullah': the name 'Abd Allah ('servant of Allah') was that of the Prophet's father, who lived before Islam.",
+      "checked": "lookup.py, bukhari:2731"
+    },
+    {
+      "id": "146-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Before the Prophet's mission, Zayd ibn 'Amr rejected what Quraysh practised and appealed against them to the religion of Abraham.",
+      "quote": "O people of Quraish! By Allah, none amongst you is on the religion of Abraham except me.",
+      "quote_ar": "يَا مَعَاشِرَ قُرَيْشٍ، وَاللَّهِ مَا مِنْكُمْ عَلَى دِينِ إِبْرَاهِيمَ غَيْرِي",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3828",
+          "ar": "صحيح البخاري 3828",
+          "url": "https://sunnah.com/bukhari:3828",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Reported by Asma bint Abi Bakr; al-Bukhari gives it with the wording 'al-Layth said: Hisham wrote to me'. Islamic tradition also holds that idol customs were later innovations (Sahih al-Bukhari 3521 names 'Amr ibn 'Amir al-Khuza'i as the first to set animals loose for false gods).",
+      "checked": "lookup.py, bukhari:3828 bukhari:3521"
+    },
+    {
+      "id": "146-e9",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "A leading academic study concludes that the Quran's pagan opponents, like the Muslims, held Allah to be a supremely powerful creator and probably the patron of the Meccan sanctuary, and that pre-Islamic poetry broadly agrees.",
+      "quote": "both the community of Believers around Muḥammad and their pagan opponents accepted Allāh as a supremely powerful creator and probably also as the patron deity of the local sanctuary",
+      "cite": [
+        {
+          "en": "Nicolai Sinai, *Rain-Giver, Bone-Breaker, Score-Settler: Allāh in Pre-Quranic Poetry* (2019), pp. 16, 57",
+          "ar": "نيقولاي سيناي، *Rain-Giver, Bone-Breaker, Score-Settler: Allāh in Pre-Quranic Poetry*، 2019، ص 16 و57",
+          "url": "https://lockwoodpressonline.com/index.php/ebooks/catalog/download/9/16/4735?inline=1",
+          "source": ""
+        }
+      ],
+      "note": "Sinai finds the poetry shows Allah creating the world and humans, sending rain and ruling over events, but not judging the dead. He writes that the Associators' partner deities had a subordinate status. He also notes the authenticity of pre-Islamic verse has to be weighed line by line.",
+      "checked": "https://lockwoodpressonline.com/index.php/ebooks/catalog/download/9/16/4735?inline=1"
+    },
+    {
+      "id": "146-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "That polytheists used a name, or believed some things about the being it names, does not show that the name stands for a god they invented; people can keep a true idea of a supreme creator while adding false ones to it.",
+      "cite": [],
+      "note": "The argument removes the inference from 'pagans used the word' to 'the God is pagan'. It does not by itself prove that monotheism came first or that Islam is true."
+    },
+    {
+      "id": "146-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The oldest sure evidence for a deity called Allah is in Ancient North Arabian inscriptions, where he is sometimes listed simply as one god among others and appears less often than some other deities.",
+      "quote": "Overall, the Ancient North Arabian data that provide conclusive evidence for an individual deity by the name of Allāh, while not absent, are relatively limited, and other deities like Ruḍā and Allāt have a more frequent presence.",
+      "cite": [
+        {
+          "en": "Nicolai Sinai, *Rain-Giver, Bone-Breaker, Score-Settler: Allāh in Pre-Quranic Poetry* (2019), pp. 11–13",
+          "ar": "نيقولاي سيناي، *Rain-Giver, Bone-Breaker, Score-Settler: Allāh in Pre-Quranic Poetry*، 2019، ص 11–13",
+          "url": "https://lockwoodpressonline.com/index.php/ebooks/catalog/download/9/16/4735?inline=1",
+          "source": ""
+        }
+      ],
+      "note": "An example is an epitaph from Qaryat al-Faw, around the turn of the era, entrusting a grave to Kahl, Allah and 'Aththar. Sinai says such lists treat the word as a proper name 'without necessarily implying that the god in question was superior to the others named'. These finds are far older than the Meccan setting of Islam.",
+      "checked": "https://lockwoodpressonline.com/index.php/ebooks/catalog/download/9/16/4735?inline=1"
+    },
+    {
+      "id": "146-e12",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "'Allah' can readily be explained as al-ilah, 'the God'; pre-Islamic Arabic-speaking Christians used al-ilah for their God, and pagan and Christian poets understood one another when they named Allah or al-ilah.",
+      "quote": "Pagan and Christian producers and consumers of Arabic poetry patently recognized each other as referring to the same deity when invoking Allāh or al-ilāh",
+      "cite": [
+        {
+          "en": "Nicolai Sinai, *Rain-Giver, Bone-Breaker, Score-Settler: Allāh in Pre-Quranic Poetry* (2019), pp. 7–8, 52, 61",
+          "ar": "نيقولاي سيناي، *Rain-Giver, Bone-Breaker, Score-Settler: Allāh in Pre-Quranic Poetry*، 2019، ص 7–8 و52 و61",
+          "url": "https://lockwoodpressonline.com/index.php/ebooks/catalog/download/9/16/4735?inline=1",
+          "source": ""
+        }
+      ],
+      "note": "Christian inscriptions using al-ilah include Zabad (512) and one near Dumat al-Jandal (548/549). The Christian poet 'Adi ibn Zayd swears by 'the lord of Mecca and of the cross'; Sinai argues this lord of Mecca cannot be Hubal. The etymology is widely held but Aziz Al-Azmeh doubts it.",
+      "checked": "https://lockwoodpressonline.com/index.php/ebooks/catalog/download/9/16/4735?inline=1"
+    },
+    {
+      "id": "146-e13",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Arabic Bibles use 'Allah' for the God of the Bible from the first verse, and the Quran tells Jews and Christians that their God and the Muslims' God is one.",
+      "quote": "And our God and your God is one",
+      "quote_ar": "وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَاحِدٌ",
+      "cite": [
+        {
+          "en": "Genesis 1:1 (Arabic Van Dyck translation)",
+          "ar": "التكوين 1: 1 (ترجمة فاندايك)",
+          "url": "https://www.blueletterbible.org/verse/svd/gen/1/1",
+          "source": ""
+        },
+        {
+          "en": "Quran 29:46",
+          "ar": "العنكبوت: 46",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The quotation is from Quran 29:46. The Arabic Van Dyck Bible opens: فِي الْبَدْءِ خَلَقَ اللهُ السَّمَاوَاتِ وَالأَرْضَ.",
+      "checked": "lookup.py, quran 29:46; Genesis 1:1 wording from web search of https://www.blueletterbible.org/verse/svd/gen/1/1"
+    },
+    {
+      "id": "146-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The same pattern is found in the Bible: El was the name of the supreme god of the Canaanite pantheon, and the Hebrew Bible uses El for the God of Israel.",
+      "cite": [
+        {
+          "en": "Encyclopedia article on El (Wikipedia, 'El (deity)')",
+          "ar": "مادة «إيل» في موسوعة ويكيبيديا الإنجليزية",
+          "url": "https://en.wikipedia.org/wiki/El_(deity)",
+          "source": ""
+        }
+      ],
+      "note": "Use only as a parallel: a shared divine name does not by itself settle who is being worshipped. It is not an attack on the Bible.",
+      "checked": "https://en.wikipedia.org/wiki/El_(deity)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "146-o1",
+      "objection": "Allah was only the tribal god of the Quraysh, one deity among the many at the Kaaba, and Islam promoted him to be the only one.",
+      "answer": "It is true that the Meccans invoked Allah, probably as patron of their sanctuary, and worshipped others beside him. But he was not merely one local idol: they held him to be the creator above the rest, the name appears centuries earlier and far from Mecca, and Christians used it or its long form for their God. The Quran did keep the name, and said that the worship given to others beside him was false.",
+      "evidence": [
+        "146-e1",
+        "146-e2",
+        "146-e9",
+        "146-e11",
+        "146-e12"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 33–34",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 33–34",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "146-a1"
+      ]
+    },
+    {
+      "id": "146-o2",
+      "objection": "Allah was really Hubal, the chief idol inside the Kaaba (sometimes called a moon god), under another name.",
+      "answer": "The reports keep them apart: at Uhud Hubal is invoked against Allah, and a pre-Islamic Christian oath by the 'lord of Mecca' is best read as Allah, not Hubal. Some scholars have suggested that Allah and Hubal were one, or that Allah took over a sanctuary that was first Hubal's; Sinai calls the latter uncertain and says Hubal may as easily have been added later.",
+      "evidence": [
+        "146-e5",
+        "146-e12",
+        "146-e6"
+      ],
+      "cite": [
+        {
+          "en": "Nicolai Sinai, *Rain-Giver, Bone-Breaker, Score-Settler: Allāh in Pre-Quranic Poetry* (2019), p. 58",
+          "ar": "نيقولاي سيناي، *Rain-Giver, Bone-Breaker, Score-Settler: Allāh in Pre-Quranic Poetry*، 2019، ص 58",
+          "url": "https://lockwoodpressonline.com/index.php/ebooks/catalog/download/9/16/4735?inline=1",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "146-o3",
+      "objection": "Pagans already said 'Allah' and even named their sons 'Abd Allah, the Prophet's father among them, so Islam borrowed a pagan god.",
+      "answer": "The premise is true and the Quran itself says it. The conclusion does not follow. The pagans, Christians and Muslims used the word for the supreme creator; what Islam disputed was the partners, daughters and intermediaries attached to him.",
+      "evidence": [
+        "146-e1",
+        "146-e7",
+        "146-e10",
+        "146-e13",
+        "146-e4"
+      ]
+    },
+    {
+      "id": "146-o4",
+      "objection": "The oldest inscriptions show Allah as just one god in a list, so the earliest Allah was a pagan deity and the idea of one God came later.",
+      "answer": "Some inscriptions do list him beside other gods without ranking him first. That shows how some Arabs used the name, not where the idea began; the material is thin and scholars read it in different ways. Muslims hold on the basis of revelation that monotheism came first, but these inscriptions do not prove it. The Hebrew Bible's use of El, also a Canaanite god's name, shows why a name's history does not settle the question.",
+      "evidence": [
+        "146-e11",
+        "146-e3",
+        "146-e14",
+        "146-e10"
+      ]
+    },
+    {
+      "id": "146-o5",
+      "objection": "Islam kept the pagan shrine and its pilgrimage, so it kept the pagan god of the shrine.",
+      "answer": "Islam kept the sanctuary and rites it traces to Abraham and removed the idols and the partners. Whether that account of the rites is right is a question of its own, taken up in the answer on the Hajj.",
+      "evidence": [
+        "146-e3",
+        "146-e6",
+        "146-e8",
+        "146-e4"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "146-q1",
+      "text": "Pre-Islamic polytheists did use the name Allah, for a high god alongside whom they worshipped other beings. Islam does not deny this; its criticism is aimed at it.",
+      "must_keep": true
+    },
+    {
+      "id": "146-q2",
+      "text": "The earliest inscriptions sometimes set Allah among other gods with no sign that he ranked above them; they do not show an original monotheism.",
+      "must_keep": true
+    },
+    {
+      "id": "146-q3",
+      "text": "That Abraham taught pure monotheism at this sanctuary and idolatry crept in later rests on the Quran and Islamic tradition, not on independent historical evidence.",
+      "must_keep": true
+    },
+    {
+      "id": "146-q4",
+      "text": "Historians do not all agree on Allah's place before Islam: Aziz Al-Azmeh denies that he was already worshipped as a transcendent creator (Sinai disagrees), and Christian Robin places Hubal at the head of the Quraysh's own gods.",
+      "must_keep": false
+    },
+    {
+      "id": "146-q5",
+      "text": "The history of a name shows neither that Islam is true nor that it is false; whether there is one God has to be argued on other grounds.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 145,
+      "why": "whether the rites of Hajj are left over from paganism"
+    },
+    {
+      "article": 1,
+      "why": "What is Islam?"
+    },
+    {
+      "article": 22,
+      "why": "What does Islam say about Jesus?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Nicolai Sinai, *Rain-Giver, Bone-Breaker, Score-Settler: Allāh in Pre-Quranic Poetry* (2019)",
+      "ar": "نيقولاي سيناي، *Rain-Giver, Bone-Breaker, Score-Settler: Allāh in Pre-Quranic Poetry*، 2019",
+      "url": "https://lockwoodpressonline.com/index.php/ebooks/catalog/download/9/16/4735?inline=1",
+      "source": ""
+    }
+  ]
+}

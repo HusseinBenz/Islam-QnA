@@ -1,0 +1,137 @@
+{
+  "id": 44,
+  "question": "Which basics of Islamic studies help with difficult questions?",
+  "question_ar": "ما أساسيات العلوم الإسلامية التي تساعد على فهم الأسئلة الصعبة؟",
+  "opposing_view": {
+    "claim": "Technical study is not needed: a verse or a hadith says what it says, and anyone can read it and judge. The specialist disciplines only complicate matters or give scholars a way to explain away awkward texts.",
+    "fair_concern": "Ordinary people should be able to understand their own scripture and should not be asked to defer to experts without reasons.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "044-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an expects a group from each section of the community to gain understanding of the religion and pass it on to their people.",
+      "quote": "It is not for the believers to go out all at once. Why should not a group from every section of them stay behind to gain understanding of the religion, and warn their people when they return?",
+      "quote_ar": "وَمَا كَانَ الْمُؤْمِنُونَ لِيَنفِرُوا كَافَّةً ۚ فَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْهِمْ",
+      "cite": [{"en": "Quran 9:122", "ar": "التوبة: 122"}],
+      "note": "The words 'stay behind' are one reading and are not in the Arabic. Al-Tabari prefers the view that the group which goes out on campaign is the one that gains understanding. Either way some from each group acquire it and teach the rest, so do not build on which group stays.",
+      "checked": "lookup.py, quran 9:122; https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-al-tabari/9/122.json"
+    },
+    {
+      "id": "044-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet praised understanding of the religion as a sign of God's goodwill.",
+      "quote": "When God wishes good for someone, He gives him understanding of the religion",
+      "quote_ar": "من يرد الله به خيرًا يفقهه في الدين",
+      "cite": [{"en": "Sahih al-Bukhari 71", "ar": "صحيح البخاري 71", "url": "https://sunnah.com/bukhari:71", "source": "bukhari-sahih"}],
+      "checked": "lookup.py, bukhari:71"
+    },
+    {
+      "id": "044-e3",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Before choosing between a verse, a jurist's saying and a hadith that seem to conflict, one has to know what each is: revelation or interpretation, general rule or exception, sound report or weak one.",
+      "cite": []
+    },
+    {
+      "id": "044-e4",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Creed ('aqida) sets out belief about God, prophethood, revelation and the afterlife with its evidence, and helps tell a foundation from a secondary opinion; law (fiqh) covers worship, family, trade and the like and shows that many disputed 'Islamic rules' are matters of recognised scholarly disagreement.",
+      "cite": []
+    },
+    {
+      "id": "044-e5",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Legal theory (usul al-fiqh) studies general and specific wording, absolute and qualified statements, abrogation, analogy and consensus; a verse quoted alone may be qualified by another verse or a hadith, and this field explains how they are put together.",
+      "cite": []
+    },
+    {
+      "id": "044-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Hadith criticism studies how reports were passed on and graded; Ibn al-Salah's handbook set out the categories sound, good, weak and fabricated that later scholars used, so not every quoted hadith has equal weight.",
+      "cite": [{"en": "Ibn al-Salah, *Ma'rifat Anwa' 'Ulum al-Hadith*", "ar": "ابن الصلاح، *معرفة أنواع علوم الحديث*", "url": "", "source": "ibn-salah-muqaddima"}]
+    },
+    {
+      "id": "044-e7",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "Al-Shatibi argued that the law can be understood only according to the way the Arabs used their language, so some grammar and rhetoric help.",
+      "cite": [{"en": "Al-Shatibi, *Al-Muwafaqat*, on understanding the law through Arabic usage", "ar": "الشاطبي، *الموافقات*، في فهم الشريعة على معهود العرب", "url": "", "source": "shatibi-muwafaqat"}],
+      "note": "Examples in the original: why God uses 'We', and questions about a verse's grammar."
+    },
+    {
+      "id": "044-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari reports from Ibn 'Abbas that commentary is of four kinds: what the Arabs understand from their language, what no one may be excused for not knowing, what only scholars know, and what only God knows.",
+      "quote_ar": "وجه تعرفه العرب من كلامها، وتفسير لا يعذر أحد بجهالته، وتفسير يعلمه العلماء، وتفسير لا يعلمه إلا الله",
+      "cite": [{"en": "Al-Tabari, *Jami' al-Bayan*, introduction", "ar": "الطبري، *جامع البيان*، المقدمة", "url": "", "source": "tabari-tafsir"}],
+      "note": "This belongs to the sciences of the Qur'an ('ulum al-Qur'an): the history of revelation and compilation, occasions of revelation, readings and principles of commentary."
+    },
+    {
+      "id": "044-e9",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Ibn Khaldun's Muqaddima surveys how the Islamic sciences developed and is still a good map of how they relate to one another.",
+      "cite": [{"en": "Ibn Khaldun, *Al-Muqaddima*, the chapters on the sciences", "ar": "ابن خلدون، *المقدمة*، فصول العلوم", "url": "", "source": "ibn-khaldun-muqaddima"}]
+    },
+    {
+      "id": "044-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A good introduction to a field answers four questions first: what it studies, why Muslims study it, what supports its basic assumptions, and what is lost if it is ignored.",
+      "cite": [],
+      "note": "Examples given: why trust the methods of hadith scholars, and what happens when verses on war are read without the rules of context and specification. Afterwards a student is ready for a classic manual and later a debated question; short courses, recorded lectures and a teacher who answers questions are good starting points."
+    },
+    {
+      "id": "044-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Knowing a ruling is different from knowing why scholars hold it and how to answer a challenge to it, so even those raised in the tradition gain from learning to explain its foundations.",
+      "cite": []
+    }
+  ],
+  "objections": [
+    {
+      "id": "044-o1",
+      "objection": "God's book and the Prophet's words are clear enough. Why should a person need six technical subjects before being allowed to understand them?",
+      "answer": "Nobody has to master them before reading. The saying al-Tabari reports allows that some of the Qur'an is understood from the language and some is such that no one is excused for not knowing it. It also holds that some is known only to scholars. Short introductions are meant to show which kind of statement one is dealing with.",
+      "evidence": ["044-e3", "044-e8", "044-e10"],
+      "cite": []
+    },
+    {
+      "id": "044-o2",
+      "objection": "Rules about abrogation, restriction and weak chains are a toolkit for explaining away whatever text is embarrassing.",
+      "answer": "The tools can qualify a text, and they also stop a reader from resting on an isolated verse or a weak report. Because the categories are set out in handbooks, a particular use of them can be checked and disputed. That a tool exists does not show that every use of it is sound.",
+      "evidence": ["044-e5", "044-e6"],
+      "cite": []
+    },
+    {
+      "id": "044-o3",
+      "objection": "These fields assume what they should prove: why trust the methods of hadith scholars, or any of the rest?",
+      "answer": "It is a fair question and one every introduction ought to take up. This answer names it as something to ask of each field and does not itself make the case for hadith methods; the answers on how reports are graded and how transmitters were assessed go further.",
+      "evidence": ["044-e10", "044-e6"],
+      "cite": []
+    }
+  ],
+  "qualifiers": [
+    {"id": "044-q1", "text": "Short introductions help a new question find its place; they do not make a reader a specialist or settle debated questions by themselves.", "must_keep": true},
+    {"id": "044-q2", "text": "Many rulings people argue about are matters of recognised disagreement among scholars.", "must_keep": true},
+    {"id": "044-q3", "text": "Commentators differ on which group in 9:122 gains the understanding.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 51, "why": "why the Qur'an uses 'We' for God, an example of the value of Arabic"},
+    {"article": 69, "why": "a question about a verse's grammar"},
+    {"article": 101, "why": "how hadith scholars decide whether a report is sound"},
+    {"article": 98, "why": "how transmitters were assessed"}
+  ],
+  "further_reading": [
+    {"en": "'Amir Bahjat's lecture series *Tanbih al-Faqih* and *Al-Tariq ila Usul al-Fiqh*", "ar": "سلسلتا عامر بهجت *تنبيه الفقيه* و*الطريق إلى أصول الفقه*", "url": "", "source": ""}
+  ]
+}

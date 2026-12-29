@@ -1,0 +1,471 @@
+{
+  "id": 127,
+  "question": "Did Muhammad ﷺ recite the \"Satanic verses\"?",
+  "question_ar": "هل نطق النبي محمد ﷺ بما يسمى «الآيات الشيطانية»؟",
+  "opposing_view": {
+    "claim": "Longing to win over his tribe, Muhammad recited words approving the intercession of the goddesses al-Lat, al-'Uzza and Manat, then withdrew them when rebuked; early and devout Muslims recorded this themselves, so later denials do not erase it.",
+    "fair_concern": "Anyone asked to trust a revelation is entitled to know whether it was ever mistaken, and whether believers face awkward reports in their own books openly.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 78–83",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 78–83",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "127-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "127-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "As the Qur'an stands, the passage that names the three goddesses dismisses them as names invented by the pagans, with no authority from God.",
+      "quote": "They are not but [mere] names you have named them - you and your forefathers - for which Allāh has sent down no authority.",
+      "quote_ar": "إِنْ هِيَ إِلَّا أَسْمَاءٌ سَمَّيْتُمُوهَا أَنتُمْ وَآبَاؤُكُم مَّا أَنزَلَ اللَّهُ بِهَا مِن سُلْطَانٍ",
+      "cite": [
+        {
+          "en": "Quran 53:19-23",
+          "ar": "النجم: 19-23"
+        }
+      ],
+      "note": "The alleged words are said to have followed verse 20. Verse 26 adds that even angels' intercession avails nothing without God's permission. No text of the Qur'an contains the alleged words.",
+      "checked": "lookup.py, quran 53:1-30"
+    },
+    {
+      "id": "127-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The most authentic collections report that the Prophet prostrated at the end of Surat al-Najm in Mecca and that Muslims and pagans prostrated with him; they say nothing about any praise of the goddesses.",
+      "quote": "The Prophet (ﷺ) performed a prostration when he finished reciting Surat-an-Najm, and all the Muslims and pagans and Jinns and human beings prostrated along with him",
+      "quote_ar": "سَجَدَ النَّبِيُّ صلى الله عليه وسلم بِالنَّجْمِ وَسَجَدَ مَعَهُ الْمُسْلِمُونَ وَالْمُشْرِكُونَ وَالْجِنُّ وَالإِنْسُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4862",
+          "ar": "صحيح البخاري 4862",
+          "url": "https://sunnah.com/bukhari:4862",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4863",
+          "ar": "صحيح البخاري 4863",
+          "url": "https://sunnah.com/bukhari:4863",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 576",
+          "ar": "صحيح مسلم 576",
+          "url": "https://sunnah.com/muslim:576",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The reports do not say why the pagans prostrated. The sura ends with a command to prostrate to God.",
+      "checked": "lookup.py, bukhari:4862, bukhari:4863, muslim:576, quran 53:1-30"
+    },
+    {
+      "id": "127-e3",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The story is in early Muslim sources: al-Tabari reports it through several chains, with Satan casting the words onto the Prophet's tongue and God then removing them.",
+      "quote": "those are the high-flying cranes / whose intercession is to be hoped for",
+      "quote_ar": "تلك الغرانيق العلى, وإن شفاعتهن لترتجى",
+      "cite": [
+        {
+          "en": "al-Tabari, *Commentary*, on Quran 22:52",
+          "ar": "تفسير الطبري، الحج: 52",
+          "url": "https://quran.com/22:52",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "Chains go back to Muhammad ibn Ka'b al-Qurazi (one of them through Ibn Ishaq), Abu al-'Aliya, Sa'id ibn Jubayr, al-Zuhri's report from Abu Bakr ibn 'Abd al-Rahman, al-Dahhak, and a family chain to Ibn Abbas. Some add that emigrants in Abyssinia heard that Quraysh had accepted Islam and came back. English wording of the alleged words is Nicolai Sinai's translation.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/22:52; https://almuslih.org/wp-content/uploads/2024/10/Sinai-N-An-Interpretation-of-Surat-al-Najm.pdf (p. 10, translation)"
+    },
+    {
+      "id": "127-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir found that every chain of the story stops short of an eyewitness, and he saw no sound connected one.",
+      "quote": "All its chains are mursal, and I have not seen it with a sound connected chain.",
+      "quote_ar": "ولكنها من طرق كلها مرسلة ، ولم أرها مسندة من وجه صحيح",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Commentary*, on Quran 22:52",
+          "ar": "تفسير ابن كثير، الحج: 52",
+          "url": "https://quran.com/22:52",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "English is a translation of the Arabic. A mursal report is one from a later generation that skips the link to the Prophet's time. Ibn Kathir quotes al-Bazzar: only one route runs back to Ibn Abbas, its narrator was unsure of that link, only Umayya ibn Khalid, himself a trustworthy narrator, connected it, and it is otherwise known through al-Kalbi, a narrator Qadi Iyad calls too weak and dishonest to quote. Al-Nahhas called al-Waqidi's version rejected and broken (quoted by al-Qurtubi).",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/22:52; https://api.quran.com/api/v4/tafsirs/90/by_ayah/22:52"
+    },
+    {
+      "id": "127-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A line of classical scholars rejected the story, among them Qadi Iyad, Ibn al-Arabi and al-Qurtubi, who wrote that none of the reports about it is sound; al-Albani later wrote a treatise against it.",
+      "quote": "No compiler of authentic reports recorded this report, nor did any trustworthy narrator transmit it with a sound, connected chain.",
+      "quote_ar": "هذا حديث لم يخرجه أحد من أهل الصحة ، ولا رواه بسند سليم متصل ثقة",
+      "cite": [
+        {
+          "en": "al-Qurtubi, *Commentary*, on Quran 22:52 (quoting Qadi Iyad's *al-Shifa*)",
+          "ar": "تفسير القرطبي، الحج: 52 (نقلًا عن *الشفا* للقاضي عياض)",
+          "url": "https://quran.com/22:52",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "The English quote is a translation of Iyad's Arabic. Al-Qurtubi's own words: none of the reports is sound (وليس منها شيء يصح). Al-Albani's treatise is *Nasb al-Majaniq*.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/22:52; https://islamqa.info/ar/answers/103304"
+    },
+    {
+      "id": "127-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Other leading Muslim scholars held that something of the kind happened: al-Tabari reported it, Ibn Taymiyya called it the well-known view of early and later scholars that the words passed the Prophet's tongue and God abrogated them, and Ibn Hajar held that the many chains show the story has a basis.",
+      "quote_ar": "كثرة الطرق تدل على أن للقصة أصلا",
+      "cite": [
+        {
+          "en": "Ibn Hajar, *Fath al-Bari*, 8/439",
+          "ar": "ابن حجر، *فتح الباري*، 8/439",
+          "url": "https://islamqa.info/ar/answers/103304",
+          "source": "ibn-hajar-fath"
+        },
+        {
+          "en": "Ibn Taymiyya, *Majmu' al-Fatawa*, 10/290",
+          "ar": "ابن تيمية، *مجموع الفتاوى*، 10/290",
+          "url": "https://islamqa.info/ar/answers/103304",
+          "source": "ibn-taymiyya-majmu"
+        },
+        {
+          "en": "Ibn Taymiyya, *Minhaj al-Sunna*, 2/243",
+          "ar": "ابن تيمية، *منهاج السنة*، 2/243",
+          "url": "https://islamqa.info/ar/answers/103304"
+        }
+      ],
+      "note": "Ibn Hajar also says three of the chains, though mursal, have narrators who meet the standard of the two Sahihs. These scholars did not doubt the Prophet's prophethood: for them God's protection means he was not left in error. Whether Ibn Hajar took the words to have been spoken by the Prophet himself was not checked; do not say he did.",
+      "checked": "https://islamqa.info/ar/answers/103304; https://api.quran.com/api/v4/tafsirs/15/by_ayah/22:52"
+    },
+    {
+      "id": "127-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Several Western historians, among them William Muir, W. Montgomery Watt and Maxime Rodinson, leaned towards accepting the incident on the ground that Muslims would not have invented so damaging a story, and Shahab Ahmed argued that the earliest Muslim community accepted it almost universally.",
+      "quote": "it is unthinkable that the story could have been invented later by Muslims or foisted upon them by non-Muslims",
+      "cite": [
+        {
+          "en": "W. Montgomery Watt, *Muhammad at Mecca*, p. 103",
+          "ar": "مونتغمري وات، *محمد في مكة*، ص 103",
+          "url": "",
+          "source": "watt-mecca"
+        },
+        {
+          "en": "Shahab Ahmed, *Before Orthodoxy: The Satanic Verses in Early Islam* (Harvard, 2017)",
+          "ar": "شهاب أحمد، *Before Orthodoxy: The Satanic Verses in Early Islam* (هارفارد، 2017)",
+          "url": "https://readingreligion.org/9780674047426/before-orthodoxy"
+        }
+      ],
+      "note": "The quote is Watt's, as quoted by Sinai. Ahmed studies how the community moved from acceptance to rejection; his subject is what early Muslims believed.",
+      "checked": "https://almuslih.org/wp-content/uploads/2024/10/Sinai-N-An-Interpretation-of-Surat-al-Najm.pdf (p. 10); https://en.wikipedia.org/wiki/Satanic_Verses"
+    },
+    {
+      "id": "127-e8",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The academic historian Nicolai Sinai concludes that the alleged verses are apocryphal: placed in Surat al-Najm they either contradict the lines that follow or sit beside a scathing rebuke of the belief they praise.",
+      "quote": "One must therefore conclude that the gharānīq verses are apocryphal and were not originally part of the sura.",
+      "cite": [
+        {
+          "en": "Nicolai Sinai, \"An Interpretation of Sūrat al-Najm (Q. 53)\", *Journal of Qur'anic Studies* 13.2 (2011), pp. 10–11",
+          "ar": "نيكولاي سيناي، \"An Interpretation of Sūrat al-Najm\"، *Journal of Qur'anic Studies* 13.2 (2011)، ص 10–11",
+          "url": "https://almuslih.org/wp-content/uploads/2024/10/Sinai-N-An-Interpretation-of-Surat-al-Najm.pdf"
+        }
+      ],
+      "note": "Sinai agrees with John Burton that the story arose to explain Quran 22:52. He is not a Muslim apologist: he also holds that verses 23 and 26-32 were added to the sura later, and allows there may be a historical core in that some of the audience proposed such a compromise.",
+      "checked": "https://almuslih.org/wp-content/uploads/2024/10/Sinai-N-An-Interpretation-of-Surat-al-Najm.pdf (pp. 10-11, 20)"
+    },
+    {
+      "id": "127-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The reports disagree on the wording of the alleged lines and on the scene: a gathering of Quraysh, prayer, or repeated recitation, with the words said by slip, by Satan's casting, or in drowsiness.",
+      "cite": [
+        {
+          "en": "al-Tabari, *Commentary*, on Quran 22:52",
+          "ar": "تفسير الطبري، الحج: 52",
+          "url": "https://quran.com/22:52",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "al-Qurtubi, *Commentary*, on Quran 22:52",
+          "ar": "تفسير القرطبي، الحج: 52",
+          "url": "https://quran.com/22:52",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "Variation shows the details are uncertain. By itself it does not prove that nothing happened.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/22:52; https://api.quran.com/api/v4/tafsirs/90/by_ayah/22:52; https://api.quran.com/api/v4/tafsirs/14/by_ayah/22:52"
+    },
+    {
+      "id": "127-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Quran 17:73-75 admits real pressure on the Prophet to say something other than the revelation, but its grammar says God's strengthening kept him from even inclining.",
+      "quote": "And if We had not strengthened you, you would have almost inclined to them a little.",
+      "quote_ar": "وَلَوْلَا أَن ثَبَّتْنَاكَ لَقَدْ كِدتَّ تَرْكَنُ إِلَيْهِمْ شَيْئًا قَلِيلًا",
+      "cite": [
+        {
+          "en": "Quran 17:73-75",
+          "ar": "الإسراء: 73-75"
+        },
+        {
+          "en": "al-Qurtubi, *Commentary*, on Quran 22:52",
+          "ar": "تفسير القرطبي، الحج: 52",
+          "url": "https://quran.com/22:52",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "Al-Qurtubi argues from these verses that the story is unsound. One report in al-Tabari links them to the incident instead.",
+      "checked": "lookup.py, quran 17:73-75; https://api.quran.com/api/v4/tafsirs/90/by_ayah/22:52"
+    },
+    {
+      "id": "127-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Quran 22:52 says Satan casts something into every messenger's recitation or wish and God removes it; the verse names no incident and no words.",
+      "quote": "Satan threw into it [some misunderstanding]. But Allāh abolishes that which Satan throws in; then Allāh makes precise His verses.",
+      "quote_ar": "أَلْقَى الشَّيْطَانُ فِي أُمْنِيَّتِهِ فَيَنسَخُ اللَّهُ مَا يُلْقِي الشَّيْطَانُ ثُمَّ يُحْكِمُ اللَّهُ آيَاتِهِ",
+      "cite": [
+        {
+          "en": "Quran 22:52-53",
+          "ar": "الحج: 52-53"
+        },
+        {
+          "en": "Ibn Kathir, *Commentary*, on Quran 22:52",
+          "ar": "تفسير ابن كثير، الحج: 52",
+          "url": "https://quran.com/22:52",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Most early commentators read 'tamanna' here as reciting or speaking (Ibn Abbas, Mujahid, al-Dahhak; al-Tabari prefers it); others read it as wishing. Surat al-Hajj is usually listed as Medinan, while the story is set in Mecca years before; the dating of single verses is debated, so this is not decisive alone.",
+      "checked": "lookup.py, quran 22:52-53; https://api.quran.com/api/v4/tafsirs/14/by_ayah/22:52; https://api.quran.com/api/v4/tafsirs/15/by_ayah/22:52; https://api.quran.com/api/v4/chapters/22"
+    },
+    {
+      "id": "127-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an repeatedly has the Prophet refuse a compromise on worship or a change to the revelation to satisfy his opponents.",
+      "quote": "They wish that you would soften [in your position], so they would soften [toward you].",
+      "quote_ar": "وَدُّوا لَوْ تُدْهِنُ فَيُدْهِنُونَ",
+      "cite": [
+        {
+          "en": "Quran 68:8-9",
+          "ar": "القلم: 8-9"
+        },
+        {
+          "en": "Quran 10:15",
+          "ar": "يونس: 15"
+        },
+        {
+          "en": "Quran 109:1-6",
+          "ar": "الكافرون: 1-6"
+        },
+        {
+          "en": "Quran 69:44-46",
+          "ar": "الحاقة: 44-46"
+        }
+      ],
+      "note": "Quran 69:44-46 threatens the severest punishment had he made up sayings about God. These are the Qur'an's own testimony.",
+      "checked": "lookup.py, quran 68:8-9, 10:15, 109:1-6, 69:44-46"
+    },
+    {
+      "id": "127-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an records corrections and rebukes of the Prophet himself and keeps them in the text people recite, which is hard to square with a man shaping revelation to suit his wishes.",
+      "cite": [
+        {
+          "en": "Quran 80:1-4",
+          "ar": "عبس: 1-4"
+        },
+        {
+          "en": "Quran 33:37",
+          "ar": "الأحزاب: 37"
+        }
+      ],
+      "note": "This is an inference about his character. It does not by itself decide what happened with Surat al-Najm.",
+      "checked": "lookup.py, quran 80:1-4, 33:37"
+    },
+    {
+      "id": "127-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The 'daughters' line turns the pagans' own standard against them: they ascribed to God the children they were ashamed to have, and the Qur'an elsewhere condemns that shame and the burying of girls alive.",
+      "quote": "And when one of them is informed of [the birth of] a female, his face becomes dark, and he suppresses grief.",
+      "quote_ar": "وَإِذَا بُشِّرَ أَحَدُهُم بِالْأُنثَىٰ ظَلَّ وَجْهُهُ مُسْوَدًّا وَهُوَ كَظِيمٌ",
+      "cite": [
+        {
+          "en": "Quran 16:57-59",
+          "ar": "النحل: 57-59"
+        },
+        {
+          "en": "Quran 81:8-9",
+          "ar": "التكوير: 8-9"
+        },
+        {
+          "en": "Quran 43:16-19",
+          "ar": "الزخرف: 16-19"
+        }
+      ],
+      "note": "16:59 ends: 'Unquestionably, evil is what they decide.' 43:19 rejects calling the angels female and asks whether they witnessed their creation.",
+      "checked": "lookup.py, quran 16:57-59, 81:8-9, 43:16-19"
+    }
+  ],
+  "objections": [
+    {
+      "id": "127-o1",
+      "objection": "Devout early Muslims wrote this down themselves. Believers would never invent a story so damaging to their Prophet, so it must be true, and later denials are only theology protecting itself.",
+      "answer": "It is true that early Muslims transmitted it and that many accepted it; that should be said openly. It is also true that the reports come from people who were not there, that no sound connected chain is known, and that they disagree among themselves. The argument from embarrassment has weight and led Watt and Rodinson to accept the incident, but Sinai replies that early story-telling did not always follow later doctrine, and the text of the sura does not admit the lines. Muslim and academic scholars are divided.",
+      "evidence": [
+        "127-e3",
+        "127-e4",
+        "127-e6",
+        "127-e7",
+        "127-e8",
+        "127-e9"
+      ]
+    },
+    {
+      "id": "127-o2",
+      "objection": "Bukhari himself says the pagans prostrated with Muhammad, and emigrants came back from Abyssinia on hearing that Quraysh had converted. Only praise of their goddesses explains that.",
+      "answer": "The prostration is authentic. The praise is not part of that report: it comes from the separate, disconnected accounts. The authentic reports give no reason for the prostration. The sura ends with a command to prostrate to God, and a powerful recitation is one possible explanation; the story offers another. The rumour of conversion could arise from the prostration itself, so it does not settle what was recited.",
+      "evidence": [
+        "127-e2",
+        "127-e4",
+        "127-e3"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4863",
+          "ar": "صحيح البخاري 4863",
+          "url": "https://sunnah.com/bukhari:4863",
+          "source": "bukhari-sahih"
+        }
+      ]
+    },
+    {
+      "id": "127-o3",
+      "objection": "The Qur'an admits it: 22:52 says Satan threw something into a prophet's recitation, and 17:73 says Muhammad was nearly led to invent something else.",
+      "answer": "22:52 does say Satan interferes and God removes it, and many read it of recitation. It names no words and no occasion, and it can be read of the confusion Satan sows about what a messenger recites or hopes for; verse 53 calls it a trial for diseased hearts. 17:73-75 confirms pressure to compromise but says he was strengthened so that he did not incline. Neither verse on its own establishes the story.",
+      "evidence": [
+        "127-e11",
+        "127-e10",
+        "127-e12"
+      ]
+    },
+    {
+      "id": "127-o4",
+      "objection": "If Satan could once put words in his mouth that he took for revelation, while he longed to reconcile with his tribe, and he then admitted saying what God had not said, how can anyone know the rest is not from Satan or from his own wishes?",
+      "answer": "The words of admission come from the same disconnected reports, so they stand or fall with them. If the story is rejected, the argument loses its footing. If it is accepted, the same accounts say the intrusion was exposed and removed, and the scholars who accept it hold that God never leaves a prophet in error in what he conveys; nothing of the alleged lines remains in the Qur'an. A sceptic may still ask how one knows every such slip was caught. That rests on the wider case for the Qur'an's divine origin, not on this episode. The Qur'an's own refusals of compromise and rebukes of the Prophet count against revelation by wish.",
+      "evidence": [
+        "127-e6",
+        "127-e11",
+        "127-e12",
+        "127-e13",
+        "127-e3"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 79–82",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 79–82",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "127-a2"
+      ]
+    },
+    {
+      "id": "127-o5",
+      "objection": "The Qur'an's answer to the three goddesses is just Arab contempt for daughters: it is absurd for God to have daughters while men get sons, because females are the inferior share.",
+      "answer": "Verses 21-22 argue from the pagans' own values: by their standard the division they made was unfair to the God they claimed to honour. That is not an endorsement of the standard, which the Qur'an condemns when it describes a father's gloom at a daughter and the burying of girls. The direct argument follows: these are names with no authority from God, and no one witnessed the angels being made female.",
+      "evidence": [
+        "127-e14",
+        "127-e1"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 81",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 81",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "127-a3"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "127-q1",
+      "text": "The story is not a non-Muslim invention: it is in early Muslim works such as al-Tabari's, was widely accepted in the first generations of scholarship, and respected scholars including Ibn Taymiyya and Ibn Hajar held it had happened or had a basis, with God removing the words.",
+      "must_keep": true
+    },
+    {
+      "id": "127-q2",
+      "text": "The weakness of the chains does not prove that nothing happened. Ibn Hajar held that several broken chains strengthen one another, and modern historians are divided.",
+      "must_keep": true
+    },
+    {
+      "id": "127-q3",
+      "text": "The Qur'an itself says Satan casts something into a messenger's recitation or wish, and that God removes it.",
+      "must_keep": true
+    },
+    {
+      "id": "127-q4",
+      "text": "Authentic reports do confirm that pagans prostrated after Surat al-Najm, and they do not say why.",
+      "must_keep": true
+    },
+    {
+      "id": "127-q5",
+      "text": "Appeals to the Qur'an's own statements about its protection persuade someone who already has reason to trust it; they are not independent proof.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 128,
+      "why": "whether revelations came to suit his personal wishes"
+    },
+    {
+      "article": 160,
+      "why": "whether other people's words ended up in the Qur'an"
+    },
+    {
+      "article": 16,
+      "why": "the wider case that the Qur'an is from God"
+    },
+    {
+      "article": 130,
+      "why": "Did Muhammad ﷺ think he was possessed when revelation first came?"
+    },
+    {
+      "article": 74,
+      "why": "What does Muhammad's conduct tell us about his claim to prophethood?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Shahab Ahmed, *Before Orthodoxy: The Satanic Verses in Early Islam* (Harvard, 2017)",
+      "ar": "شهاب أحمد، *Before Orthodoxy: The Satanic Verses in Early Islam* (هارفارد، 2017)",
+      "url": "https://readingreligion.org/9780674047426/before-orthodoxy"
+    },
+    {
+      "en": "Muhammad Nasir al-Din al-Albani, *Nasb al-Majaniq* (on the chains of the story)",
+      "ar": "محمد ناصر الدين الألباني، *نصب المجانيق لنسف قصة الغرانيق*",
+      "url": ""
+    }
+  ]
+}

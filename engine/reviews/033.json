@@ -1,0 +1,9 @@
+{
+  "id": 33,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 033-o1", "problem": "Al-Ghazali's judgement is given without its scope. The evidence note says he was writing about people of his time who had heard of the Prophet, so as worded the verdict of unbelief could be read to cover people the message never reached.", "fix": "Write 'In the judgement of al-Ghazali, one scholar writing of people who had heard of the Prophet, ...', trimming elsewhere if the length limit requires it.", "small": true},
+    {"part": "more, 033-o1", "problem": "'a sincere searcher who dies first is pardoned' leaves 'first' without anything to refer to.", "fix": "Write 'a sincere searcher who dies before reaching the full truth is pardoned'.", "small": true}
+  ]
+}

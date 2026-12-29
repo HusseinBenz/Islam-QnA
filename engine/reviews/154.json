@@ -1,0 +1,11 @@
+{
+  "id": 154,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more 154-o7", "problem": "The claim drops the first half of the critic's charge, that the mercy was kept for believers. The reply then says 'on wording the critic is right' about wording the claim never states.", "fix": "Write the claim as: Muhammad's mercy was kept for believers and hardened toward Jews and Christians in Medina.", "small": true},
+    {"part": "more 154-o7", "problem": "'Jurists differ' does not say on what, and 'Aisha raised the Jewess to correct a belief about mourners' weeping' reads oddly and does not say which belief, or that the remark concerns the woman's fate in the grave and not how the mourners were treated.", "fix": "Write 'though jurists differ on whether standing for biers continued'. Then: the remark about the Jewess concerns her fate in the grave; Aisha cites it to correct the idea that the dead are punished for their family's weeping (Sahih al-Bukhari 1289).", "small": true},
+    {"part": "more 154-o8", "problem": "The Wahshi account stops at why he came and does not say what happened when he arrived.", "fix": "Add from the evidence: he was then received, though the Prophet asked him to keep out of his sight.", "small": true},
+    {"part": "more 154-o5", "problem": "'That reckoning' has no clear antecedent after the intervening sentences about uncleanness and food.", "fix": "Write 'the reckoning in the Hereafter'.", "small": true}
+  ]
+}

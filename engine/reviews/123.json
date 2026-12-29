@@ -1,0 +1,10 @@
+{
+  "id": 123,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "core claim, 'owned by nothing but God, who still has duties to Him and to others'", "problem": "'Who' sits next to 'God', so the reader has to go back to see that it means the free person.", "fix": "Write '...and a free person as one owned by nothing but God, though still bound by duties to Him and to others.'", "small": true},
+    {"part": "inoculation, third response paragraph, 'For them this left real room for conscience'", "problem": "'Real' adds weight that the background item 123-e5 does not carry by itself.", "fix": "Write 'For them this left room for conscience'.", "small": true},
+    {"part": "close, 'the Prophet'", "problem": "First mention of the Prophet in this part has no honorific.", "fix": "Write 'the Prophet ﷺ'.", "small": true}
+  ]
+}

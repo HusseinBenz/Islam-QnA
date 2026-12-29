@@ -1,0 +1,442 @@
+{
+  "id": 14,
+  "question": "Why does God ask us to worship Him? Does He need it?",
+  "question_ar": "لماذا يأمرنا الله بعبادته؟ وهل هو محتاج إليها؟",
+  "opposing_view": {
+    "claim": "A God who says He created people to worship Him, and commands their praise and prostration, appears to need that worship, and a being with needs is not perfect.",
+    "fair_concern": "Demanding praise looks like vanity, and no one should bow to a ruler merely because he wants to be flattered.",
+    "cite": [
+      {
+        "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 130–131",
+        "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 130–131 (الترجمة الإنجليزية)",
+        "url": "",
+        "source": "mahmoud-dialogue"
+      }
+    ],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "014-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran states that the need runs one way: people are in need of God, and God is free of need.",
+      "quote": "O mankind, it is you who are in need of Allah, while Allah is the Free of need, the Praiseworthy.",
+      "quote_ar": "يا أيها الناس أنتم الفقراء إلى الله والله هو الغني الحميد",
+      "cite": [
+        {
+          "en": "Quran 35:15",
+          "ar": "سورة فاطر: 15",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, quran 35:15"
+    },
+    {
+      "id": "014-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse that says jinn and people were created to worship God is followed at once by God saying He wants no provision or food from them and is Himself the Provider; Ibn Kathir explains that He created them to command them to worship, not because He needs them.",
+      "quote": "I do not want from them any provision, nor do I want them to feed Me.",
+      "quote_ar": "مَا أُرِيدُ مِنْهُم مِّن رِّزْقٍ وَمَا أُرِيدُ أَن يُطْعِمُونِ",
+      "cite": [
+        {
+          "en": "Quran 51:56–58",
+          "ar": "الذاريات: 56–58",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir*, on Quran 51:56",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، عند الآية 56 من الذاريات",
+          "url": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/51:56",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The quote is 51:57 (Saheeh International). Ibn Kathir's gloss on 51:56 reads: إنما خلقتهم لآمرهم بعبادتي ، لا لاحتياجي إليهم. The verse 51:56 reads: 'And I did not create the jinn and mankind except to worship Me.' Early commentators also read 'to worship Me' as 'to acknowledge My lordship' or 'to know Me'.",
+      "checked": "lookup.py, quran 51:56-58; https://api.quran.com/api/v4/tafsirs/14/by_ayah/51:56"
+    },
+    {
+      "id": "014-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In a sacred hadith God says that the greatest piety of all humans and jinn would add nothing to His dominion, and their greatest wickedness would take nothing from it.",
+      "quote": "O My servants, if the first and the last of you, the humans and the jinn among you, were all as pious as the most pious heart of any one of you, that would not add anything to My dominion. And if they were all as wicked as the most wicked heart, that would not take anything from it",
+      "quote_ar": "يا عبادي لو أن أولكم وآخركم وإنسكم وجنكم كانوا على أتقى قلب رجل واحد منكم ما زاد ذلك في ملكي شيئًا، يا عبادي لو أن أولكم وآخركم وإنسكم وجنكم كانوا على أفجر قلب رجل واحد ما نقص ذلك من ملكي شيئًا",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2577",
+          "ar": "صحيح مسلم 2577",
+          "url": "",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The same hadith says that people will never be able to harm or benefit God.",
+      "checked": "lookup.py, muslim:2577"
+    },
+    {
+      "id": "014-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran says that striving and gratitude are to the benefit of the one who does them, while God needs neither even if everyone on earth refused; yet He is not indifferent, for He does not approve ingratitude and is pleased with gratitude.",
+      "quote": "Whoever strives, strives only for his own soul. Allah is free of need of all the worlds.",
+      "quote_ar": "ومن جاهد فإنما يجاهد لنفسه إن الله لغني عن العالمين",
+      "cite": [
+        {
+          "en": "Quran 29:6",
+          "ar": "سورة العنكبوت: 6",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 31:12",
+          "ar": "لقمان: 12",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 14:8; 39:7",
+          "ar": "إبراهيم: 8، الزمر: 7",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 131–133",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 131–133 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "checked": "lookup.py, quran 29:6, 31:12, 14:8, 39:7"
+    },
+    {
+      "id": "014-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya argued that a person cannot be without something he loves and pursues, so whoever is too proud to worship God ends up serving something else; real freedom and real slavery are those of the heart.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Servitude* (al-'Ubudiyya)",
+          "ar": "ابن تيمية، *العبودية*",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%AF%D9%8A%D8%A9",
+          "source": "ibn-taymiyya-ubudiyya"
+        }
+      ],
+      "note": "Paraphrase, not a quotation. He also defines worship as everything God loves and approves of in word and deed, inward and outward.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%AF%D9%8A%D8%A9"
+    },
+    {
+      "id": "014-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran speaks of a person who takes his own desire as his god, and compares a man owned by quarrelling partners with one who belongs wholly to a single master.",
+      "quote": "Have you seen the one who takes his own desire as his god?",
+      "quote_ar": "أفرأيت من اتخذ إلهه هواه",
+      "cite": [
+        {
+          "en": "Quran 45:23",
+          "ar": "سورة الجاثية: 23",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 39:29",
+          "ar": "الزمر: 29",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 133",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 133 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "The original draws out the point: money, approval, career or desire never say 'enough', whereas worship of God alone frees a person from them. 39:29 is a parable about worshipping one God or many.",
+      "checked": "lookup.py, quran 45:23, 39:29"
+    },
+    {
+      "id": "014-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran describes acts of worship by what they give the worshipper: prayer restrains from wrongdoing and is for remembering God, fasting is for becoming mindful, charity purifies, and remembrance calms the heart.",
+      "quote": "that you may become mindful of God",
+      "quote_ar": "لعلكم تتقون",
+      "cite": [
+        {
+          "en": "Quran 29:45; 20:14",
+          "ar": "العنكبوت: 45، طه: 14",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 2:183",
+          "ar": "البقرة: 183",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 9:103",
+          "ar": "التوبة: 103",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 13:28",
+          "ar": "الرعد: 28",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "29:45 also says the remembrance of God is greater, so worship is not only a means to good conduct. 9:103 is addressed to the Prophet about taking charity.",
+      "checked": "lookup.py, quran 29:45, 20:14, 2:183, 9:103, 13:28"
+    },
+    {
+      "id": "014-e8",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "If sight, mind and life are gifts, thanking the giver is a truthful response to the facts and not a payment He lacks; the Prophet prayed until his feet swelled and explained it as wanting to be a thankful servant.",
+      "cite": [
+        {
+          "en": "Quran 16:78",
+          "ar": "النحل: 78",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 4836",
+          "ar": "صحيح البخاري 4836",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The argument holds if God is in fact the giver.",
+      "checked": "lookup.py, quran 16:78, bukhari:4836"
+    },
+    {
+      "id": "014-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "God answers a small approach from His servant with a greater one.",
+      "quote": "If My servant comes to Me walking, I go to him running",
+      "quote_ar": "وإن أتاني يمشي أتيته هرولة",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7405",
+          "ar": "صحيح البخاري 7405",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:7405"
+    },
+    {
+      "id": "014-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that it is God's right over His servants that they worship Him alone, and that those who do so have His promise not to punish them.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7373",
+          "ar": "صحيح البخاري 7373",
+          "url": "",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Worship is therefore not presented only as something useful to us: it is also owed. A right is not the same as a need.",
+      "checked": "lookup.py, bukhari:7373"
+    },
+    {
+      "id": "014-e11",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "A parent can welcome and ask for a child's gratitude and respect without depending on it, so commanding something does not show that the one commanding needs it.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 143",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 143 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "An analogy only: parents do have emotional needs, so it illustrates and does not prove.",
+      "checked": "page citation taken from the lead in: python engine/evidence.py brief 014"
+    },
+    {
+      "id": "014-e12",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "Love and generosity are not left inside the heart but show themselves in bodily acts, and reverence likewise overflows into kneeling and prostration.",
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 172",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 172 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "Explains why inward respect alone is not the whole of worship; it persuades mainly someone who already accepts God.",
+      "checked": "page citation taken from the lead in: python engine/evidence.py brief 014"
+    },
+    {
+      "id": "014-e13",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "The envoy Rib'i ibn 'Amir is reported to have told the Persian general Rustam that the Muslims were sent to bring people out of servitude to people into the service of God.",
+      "quote_ar": "الله ابتعثنا لنخرج من شاء من عبادة العباد إلى عبادة الله، ومن ضيق الدنيا إلى سعتها",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *The Beginning and the End*",
+          "ar": "ابن كثير، *البداية والنهاية*",
+          "url": "",
+          "source": "ibn-kathir-bidaya"
+        }
+      ],
+      "note": "The report goes back through Sayf ibn 'Umar, whom hadith critics rejected as a narrator, so the wording is not established. It may be quoted only as a saying reported in the histories, never as proof. The setting is a war parley.",
+      "checked": "https://alkulify.com/%D8%A8%D9%8A%D8%A7%D9%86-%D9%83%D8%B0%D8%A8-%D9%82%D8%B5%D8%A9-%D8%B1%D8%A8%D8%B9%D9%8A-%D8%A8%D9%86-%D8%B9%D8%A7%D9%85%D8%B1-%D9%85%D8%B9-%D9%83%D8%B3%D8%B1%D9%89-%D8%A7%D9%84%D9%85%D8%B4%D9%87%D9%88/ (search summary of this and related pages on the chain)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "014-o1",
+      "objection": "God says He created jinn and humans so that they would worship Him. If that is why they exist, He must need their worship.",
+      "answer": "The purpose of a thing is not the same as a need in its maker. The very next verses say God wants nothing from them and is the one who provides, and a sacred hadith says their piety adds nothing to His dominion. The need is on the human side.",
+      "evidence": [
+        "014-e2",
+        "014-e1",
+        "014-e3"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 130–131",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 130–131 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 143",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 143 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "014-a1"
+      ]
+    },
+    {
+      "id": "014-o2",
+      "objection": "Even without needing it, a being who demands to be praised is vain.",
+      "answer": "Vanity is seeking from others a worth one is unsure of or lacks. A God who gains nothing seeks no such thing, and praise of what is truly good is simply accurate. The command turns the person toward what is true and what helps him.",
+      "evidence": [
+        "014-e3",
+        "014-e4",
+        "014-e8",
+        "014-e11"
+      ]
+    },
+    {
+      "id": "014-o3",
+      "objection": "If worship is only for our own good, why is it commanded, and why is anyone held to account for declining a benefit?",
+      "answer": "It is not only for our good. It is also God's right as creator and giver, and the Quran says He does not approve ingratitude. Saying He does not need it is different from saying it does not matter. The question of punishment is treated separately.",
+      "evidence": [
+        "014-e10",
+        "014-e4",
+        "014-e8"
+      ]
+    },
+    {
+      "id": "014-o4",
+      "objection": "I worship nothing and I am not enslaved. Calling every ambition or affection 'worship' just stretches the word.",
+      "answer": "The word is used here in a wide sense: what a person loves, fears and obeys before all else. Many people will recognise such a centre, but not everyone's is destructive, and the point does not show that God exists. It shows that refusing to worship God does not by itself leave a person without masters.",
+      "evidence": [
+        "014-e5",
+        "014-e6"
+      ]
+    },
+    {
+      "id": "014-o5",
+      "objection": "Being God's servant or slave is demeaning.",
+      "answer": "Servitude to one who needs nothing and takes nothing differs from servitude to people, who exploit. The claim of the tradition is that it releases the heart from other masters and that God comes to meet the servant.",
+      "evidence": [
+        "014-e6",
+        "014-e5",
+        "014-e9"
+      ]
+    },
+    {
+      "id": "014-o6",
+      "objection": "A good heart and decent behaviour should be enough. Why bowing, fasting and set prayers?",
+      "answer": "Worship in Islam includes inward states and good conduct, and the set acts are described by what they form in a person. Inward reverence also seeks outward expression. Decency is valued, but it does not on its own acknowledge the giver.",
+      "evidence": [
+        "014-e7",
+        "014-e12",
+        "014-e5",
+        "014-e10"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "014-q1",
+      "text": "Worship is both God's right over His servants and a benefit to them; it should not be reduced to a self-help exercise.",
+      "must_keep": true
+    },
+    {
+      "id": "014-q2",
+      "text": "This answers whether worship implies a need in God. It assumes God exists and has given what we have; it does not prove that.",
+      "must_keep": true
+    },
+    {
+      "id": "014-q3",
+      "text": "Saying God needs nothing does not by itself explain the whole wisdom of why He created beings to worship Him.",
+      "must_keep": false
+    },
+    {
+      "id": "014-q4",
+      "text": "The benefits of worship are not a promise of constant calm or an easy life.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 64,
+      "why": "why a self-sufficient God asks for worship"
+    },
+    {
+      "article": 123,
+      "why": "servitude to God and freedom"
+    },
+    {
+      "article": 13,
+      "why": "the purpose of life"
+    },
+    {
+      "article": 59,
+      "why": "trusting God's wisdom where the reason is not seen"
+    },
+    {
+      "article": 12,
+      "why": "the existence of God, which this answer assumes"
+    },
+    {
+      "article": 173,
+      "why": "Can I believe in God without following a religion?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Bilal Philips, *The Purpose of Creation*",
+      "ar": "بلال فيليبس، *الغاية من الخلق*",
+      "url": "",
+      "source": "philips-purpose"
+    },
+    {
+      "en": "Ibn Taymiyya, *Servitude* (al-'Ubudiyya)",
+      "ar": "ابن تيمية، *العبودية*",
+      "url": "",
+      "source": "ibn-taymiyya-ubudiyya"
+    }
+  ]
+}

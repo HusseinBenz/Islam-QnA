@@ -1,0 +1,9 @@
+{
+  "id": 22,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "core, qualifier, paragraph 2", "problem": "The note on 1 John 5:7 arrives under 'What the honour does not bridge' with nothing before it that used the verse, so a Christian reader may take it for a side blow at the Trinity. It is stated within its proper limit.", "fix": "Introduce it as the limit of one argument Muslims sometimes make about the Trinity, or move it beside the discussion of what Christians read in the Gospels, keeping the sentence that it does not disprove the doctrine.", "small": true},
+    {"part": "inoculation, objection", "problem": "The critic's version also says Jesus will judge by the Qur'an; that clause is left out. 'No religion but Islam' carries most of its force.", "fix": "Add 'rule by your law' or 'judge by your Qur'an' to the objection, or leave as is if no evidence can speak to it.", "small": true}
+  ]
+}

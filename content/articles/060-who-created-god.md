@@ -2,7 +2,7 @@
 id: 60
 order: 60
 question: Who created God?
-summary: The question makes sense for things that begin to exist, and Islam understands God as the uncreated First, who did not begin. The classical argument for God says that what begins has a cause, not that everything has a cause. A chain of dependent causes must rest on something that is not dependent.
+summary: The argument for God does not claim that everything needs a cause. It claims that what begins, or depends on something else, needs one, so a source that does neither is not covered. Some philosophers dispute that rule, and showing the source is God takes further argument.
 created_at: 2026-11-17
 tags:
   - god
@@ -12,50 +12,76 @@ sources:
   - ghazali-iqtisad
   - muslim-sahih
   - bukhari-sahih
+  - abu-dawud-sunan
+  - mahmoud-dialogue
+  - surur-atheism
 ---
 
-"If everything needs a creator, who created God?" It is one of the most common questions about faith, asked by children and philosophers alike. It deserves a real answer, and it has one.
+Grant the believer his starting rule, that things need causes, and follow it honestly. It does not halt at God. It asks what produced Him, then what produced that, without end. The one escape is to say that something can exist with no cause at all.
 
-## Who God is, in Islamic belief
+Once that is allowed, why travel past the universe to find it? The universe is at least there to be seen. Bertrand Russell pressed this in *Why I Am Not a Christian* (1927). A rule should not be applied to everything and then lifted for the single case someone wishes to protect.
 
-The Qur'an describes God as eternal, without beginning:
+The exception can only be judged once the rule is stated exactly. Does it say that whatever exists needs a cause, and if it says something narrower, is there a reason for that line besides keeping God safe?
 
-> *"He is the First and the Last, the Manifest and the Hidden, and He has knowledge of all things."* (Quran 57:3)
+## Which things owe their existence to another
 
-> *"Say: He is God, One. God, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent."* (Quran 112:1–4)
+**The rule covers what begins or depends, so it leads to a source that does neither, and it cannot then be turned on that source.**
 
-The Prophet ﷺ explained the first of these names in a prayer before sleep: *"O God, You are the First, and there is nothing before You. You are the Last, and there is nothing after You"* (Sahih Muslim 2713).
+### 1. A rule about beginnings
 
-So the question "Who created God?" asks who brought into being one who, by definition, was never brought into being. It is like asking who the bachelor's wife is. The question assumes the very thing that is being denied.
+Al-Ghazali's premise reads *"Whatever begins to exist has a cause"* (*al-Iqtisad fi al-I'tiqad*). His reason: when something did not exist, could have stayed that way, and then exists, something must have tipped it into existence.
 
-## Step one: what begins has a cause
+What never passed from nothing to something leaves no such step to explain. Asking who created the uncreated is like asking who the bachelor's wife is.
 
-The argument for God does **not** say "everything that exists has a cause." If it did, the question "Who created God?" would be fair. It says something narrower:
+### 2. More links do not make a foundation
 
-> **Whatever begins to exist has a cause.**
+Couple engineless carriages together for ever. The train is endless and still does not move, because none has motion of its own to pass on.
 
-That is the premise al-Ghazali sets out in *al-Iqtisad fi al-I'tiqad*, and the Qur'an appeals to it: *"Or were they created by nothing, or were they the creators of themselves?"* (52:35). We apply it constantly. Nobody believes a house, a person or a planet popped into existence uncaused. The universe began, so it too needs a cause. A being who **did not** begin is not covered by the premise.
+Ibn Taymiyya argued that a chain whose members each depend on another for existence stays dependent however long it runs. Whatever finally explains it must exist by itself (*Dar' Ta'arud al-'Aql wa-l-Naql*, 3:314–315). So the universe could end the chain only if it relied on nothing.
 
-## Step two: a chain of dependent causes needs a foundation
+Hume held that explaining every member explains the whole. William Rowe replies that this never says why there are any dependent things at all (Reichenbach, *Stanford Encyclopedia of Philosophy*). Here lies a real disagreement.
 
-Suppose someone says: "Fine, but maybe the cause of the universe had its own cause, and that one had another, and so on forever."
+### 3. God was never described as one more link
 
-Ibn Taymiyya discusses this at length in *Dar' Ta'arud al-'Aql wa-l-Naql*. Consider a chain in which **every** member depends on something before it for its existence. Adding more members, even infinitely many, does not change the fact that each one is dependent. A train of carriages, each pulled by the one in front, does not move unless there is an engine. Making the train longer, even endlessly long, does not supply the engine. An infinite chain of borrowers, each borrowing from the one before, never produces the money.
+The Qur'an calls Him *"the First and the Last"* (Quran 57:3), who *"neither begets nor is born"* (Quran 112:1–4). The Prophet ﷺ prayed: *"You are the First, and there is nothing before You"* (Sahih Muslim 2713). A description does not prove He exists. It shows that a maker was never part of the idea.
 
-So whatever ultimately explains the existence of dependent things must itself be **not dependent**: it exists by itself, without beginning, and without needing a cause. This is what Muslims mean by God. Whether the evidence points to this foundation being God, with knowledge, will and power, is the next question. The arguments from [order and providence](article.html?id=58) address it.
+The Prophet also foresaw the question looping, and said to seek refuge in God and stop (Sahih al-Bukhari 3276). Another narration, graded good, first gives words of reply: God is One, unborn and without equal (Sunan Abi Dawud 4722). The stop is for a question still circling after its answer.
 
-## When the question becomes a loop
+**Where the line comes from.** The reason for asking after a cause is also what ends the asking. We ask because a thing that started, or exists only on loan, cannot account for itself. Anything free of both is exempt, whatever its name. Whether the universe is such a thing is what must be argued.
 
-The Prophet ﷺ knew this question could become an intrusive loop rather than an inquiry:
+**What has not been shown.** Had the premise been that everything that exists needs a maker, the critic would be right: God would need one too. Nor does observation prove the premise we do use. It is held as a basic principle of reason, which philosophers such as Hume dispute.
 
-> *"Satan comes to one of you and says, 'Who created this? Who created that?' until he says, 'Who created your Lord?' When he reaches that, let him seek refuge in God and stop."* (Sahih al-Bukhari 3276)
+The argument reaches an uncreated, independent foundation. Whether that is God, with knowledge, will and power, needs further arguments, such as those [from order and providence](article.html?id=58). Physics has not settled whether the universe had a beginning, so nothing here rests on it.
 
-Ibn Taymiyya comments in *Dar'* that the instruction to "stop" fits the reasoning above. A chain of "who made that?" questions has to end in something that was not made. Once it reaches that point, asking the same question again does not reflect a gap in the answer. It reflects a misunderstanding of it. Stopping is the rational response. If the question keeps returning as a source of distress rather than curiosity, see [questions and intrusive thoughts](article.html?id=53).
+Ibn Taymiyya also did not reject every endless series. He allowed successive events with no first, and denied an endless regress of causes that give existence. If the question keeps returning as distress rather than curiosity, it may be an intrusive thought, [treated separately](article.html?id=53).
+
+## Is cause and effect only a habit?
+
+**"Nobody has ever seen one thing cause another. We see one thing follow another and grow used to it. That habit gives you no law that beginnings need causes, and surely none reaching past all experience to the universe as a whole. So no first cause is required."**
+
+Part of this stands: the senses show succession, never the causing itself. It does not follow that things may begin from nothing. Al-Ghazali even held that cotton burning at the touch of fire is a custom God could break (*al-Iqtisad*), though other Muslim scholars call such causes real. His rule about beginnings survived that.
+
+David Hume pressed harder: we can conceive of a thing happening without conceiving its cause, so reason alone cannot supply the rule. Others answer that imagining an uncaused beginning does not show one is possible. Science and daily life keep assuming there is an explanation, so calling something a brute fact should be a last resort (Reichenbach).
+
+The debate is open. Kant and J. L. Mackie held that even a rule valid inside the world cannot be stretched to the world as a whole. No experiment decides this, and the argument does depend on taking the other side.
+
+---
+
+A sceptic is right to hold a rule to its word. Held to its word, this one leaves a question worth pursuing together: whether the world we find can stand on its own.
 
 ## References
 
-- Quran 52:35, 57:3 and 112:1–4.
-- [Sahih Muslim 2713](https://sunnah.com/muslim:2713a), the prayer naming God the First.
+- Quran 57:3, 112:1–4.
+- [Sahih Muslim 2713](https://sunnah.com/muslim:2713a).
+- al-Ghazali, al-Iqtisad fi al-I'tiqad, the argument from origination.
+- Ibn Taymiyya, Dar' Ta'arud al-'Aql wa-l-Naql, 3:314–315.
 - [Sahih al-Bukhari 3276](https://sunnah.com/bukhari:3276).
-- Al-Ghazali, *Al-Iqtisad fi al-I'tiqad*, the argument from origination.
-- Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*, ed. Muhammad Rashad Salim, 3:314–315.
+- [Sunan Abi Dawud 4722](https://sunnah.com/abudawud:4722).
+- al-Ghazali, *Al-Iqtisad fi al-I'tiqad*, the first claim on God's existence.
+- [Bruce Reichenbach, 'Cosmological Argument', *Stanford Encyclopedia of Philosophy*, sections 1 and 5.4](https://plato.stanford.edu/entries/cosmological-argument/).
+- [Bruce Reichenbach, 'Cosmological Argument', *Stanford Encyclopedia of Philosophy*, section 5.4](https://plato.stanford.edu/entries/cosmological-argument/).
+- [Bruce Reichenbach, 'Cosmological Argument', *Stanford Encyclopedia of Philosophy*, section 5.3](https://plato.stanford.edu/entries/cosmological-argument/).
+- [Bertrand Russell, Why I Am Not a Christian (1927), 'The First Cause Argument'](https://humanum.arts.cuhk.edu.hk/humftp/E-text/Russell/why.htm).
+- Mostafa Mahmoud, *Dialogue with an Atheist*, p. 5.
+- Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 177.
+- Further reading: [Bruce Reichenbach, 'Cosmological Argument', *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/cosmological-argument/).

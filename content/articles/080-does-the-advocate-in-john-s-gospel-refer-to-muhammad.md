@@ -2,7 +2,7 @@
 id: 80
 order: 80
 question: Does the Advocate in John's Gospel refer to Muhammad?
-summary: Muslim scholars since Ibn Ishaq in the eighth century have read Jesus' promise of a coming "Advocate" (Paraclete) in John 14–16 as pointing to Muhammad. Several features of the passage invite the comparison. John 14:26 also identifies the Advocate as the Holy Spirit, which is central to the Christian reading. The claim that the original Greek word meant "praised one" has no manuscript support.
+summary: John does not name Muhammad ﷺ, and John 14:26 calls the Advocate the holy Spirit. Muslim scholars argue that other parts of the promise fit the Prophet well, such as one who speaks only what he hears and glorifies Jesus. It is an interpretation to weigh.
 created_at: 2026-11-17
 tags:
   - prophet
@@ -14,55 +14,74 @@ sources:
   - saqqar-bible
 ---
 
-The Qur'an says that earlier scripture foretold Muhammad:
+John does not leave his readers guessing. Jesus names the helper he means: "The Advocate, the holy Spirit that the Father will send in my name." He is speaking to his own disciples, telling them they already know this Spirit and that it will be in them. Acts then shows the Spirit arriving at Pentecost, within weeks.
 
-> *"And when Jesus son of Mary said: O Children of Israel, I am the messenger of God to you, confirming what came before me of the Torah, and bringing good news of a messenger to come after me, whose name is Ahmad."* (Quran 61:6)
+To a Christian, finding Muhammad here means keeping the phrases that suit and stepping over the ones that do not. The worry would be sound for any book. A text should be heard whole, in its own words, and not combed for the person we already hope to meet.
 
-> *"Those who follow the Messenger, the unlettered prophet, whom they find written with them in the Torah and the Gospel."* (Quran 7:157)
+Both sides have the same chapters open, so the test can be a shared one. Which reading explains more of what Jesus says about the one to come, and what does each leave unexplained?
 
-Muslims have long looked to John's Gospel, chapters 14 to 16, where Jesus promises his disciples that after he leaves, a figure called the *paraklētos* will come. The Greek word is usually translated "Advocate," "Helper," "Counsellor" or "Comforter."
+## Can this promise be read of a prophet?
 
-## The passage
+**John 14:26 calls the Advocate the holy Spirit, so any case for Muhammad must rest on what else is said about this helper**, where several details fit him closely.**
 
-Key lines from John (New American Bible translation):
+### 1. A second Advocate
 
-- *"I will ask the Father, and he will give you **another** Advocate to be with you always"* (14:16).
-- *"It is better for you that I go. For if I do not go, the Advocate will not come to you"* (16:7).
-- *"When he comes, the Spirit of truth, he will guide you to all truth. He will not speak on his own, but he will speak what he hears, and will declare to you the things that are coming"* (16:13).
-- *"He will glorify me"* (16:14).
+> *"I will ask the Father, and he will give you another Advocate to be with you always"* (John 14:16)
 
-## Why Muslims have read it as Muhammad
+"Another" points to a helper besides Jesus, and 1 John 2:1 uses the same Greek word, paraklētos, for Jesus himself. Muslims take this to suggest someone of his own kind, a human messenger. The word alone does not prove that the helper is human.
 
-The connection is old. Ibn Ishaq's biography of the Prophet, as preserved by Ibn Hisham, already quotes a Syriac-Palestinian version of John 15 in which the coming figure is called *al-Munhamanna*. Ibn Ishaq explains it as "Muhammad" in Syriac and *al-baraqlitus* in Greek. Ibn Taymiyya in *al-Jawab al-Sahih* and Rahmatullah Kairanawi in *Izhar al-Haqq* developed the argument at length. The main points are these:
+### 2. He says what he hears
 
-- **"Another" Advocate.** The first epistle of John calls Jesus himself a *paraklētos* (1 John 2:1). "Another" suggests someone of the same kind as Jesus, a human messenger.
-- **"He will not speak on his own, but will speak what he hears."** This closely matches the Qur'an's description of Muhammad: *"Nor does he speak from desire. It is only a revelation revealed"* (53:3–4).
-- **"He will declare the things that are coming."** The Qur'an and hadith contain many statements about the future.
-- **"He will glorify me."** The Qur'an honours Jesus as a great prophet, born of a virgin, the Messiah, and clears his mother of slander.
-- **"If I do not go, he will not come."** Muslims ask why the Holy Spirit, which the Gospels describe as already active before and during Jesus' ministry (for example Luke 1:15, 1:41; John 20:22), would need Jesus to depart before coming.
+Jesus says of him: *"He will not speak on his own, but he will speak what he hears, and will declare to you the things that are coming"* (John 16:13). The same verse calls this speaker "the Spirit of truth", so a Muslim reading must account for that title here, as well as "holy Spirit" in 14:26.
 
-## The Christian reading, stated fairly
+The Muslim reply, that "spirit" can be used of an inspired teacher, is weighed below. As for what the speaker does, the Qur'an says Muhammad ﷺ does not speak from desire but conveys revelation (Quran 53:3-4), following the recitation given to him (Quran 75:18). It also speaks of things to come.
 
-A fair comparison must also state what the passage says that supports the traditional Christian reading:
+The next verse adds *"He will glorify me"* (John 16:14). The Qur'an names Jesus the Messiah, born of a virgin (Quran 3:45), and clears his mother of slander (Quran 4:156). Christians, though, mean by "glorify" far more than the honour due from a prophet, and the verse goes on to say the helper takes from what is Jesus'.
 
-- John 14:26 explicitly identifies him: *"The Advocate, the **holy Spirit** that the Father will send in my name."*
-- John 14:17 calls him *"the Spirit of truth, which the world cannot accept, since it neither sees nor knows it. But you know it, because it remains with you, and will be in you."*
-- Christians understand the promise as fulfilled at Pentecost (Acts 2), within weeks of Jesus' departure.
+### 3. An early reading
 
-Muslim writers respond that "Spirit" is used in the Bible for inspired human messengers too (1 John 4:1–3 tells believers to "test the spirits"), and that some phrases may reflect later interpretation. Readers can weigh these arguments.
+Muslims look here because the Qur'an says Jesus brought good news of a messenger after him named Ahmad (Quran 61:6). That verse mentions neither John nor the Advocate, so the link is the work of Muslim scholars.
 
-## A claim to avoid
+They made it early. In the eighth century Ibn Ishaq quoted a form of John 15 and took the coming one, al-Munhamanna, to be Muhammad; Ibn Hisham preserves this in al-Sira al-Nabawiyya. Sean Anthony traces the wording to a Christian Palestinian Aramaic Gospel, adapted in an Islamic direction (Bulletin of SOAS, 2016).
 
-Some popular writers claim that the original Greek word was *periklytos* ("much praised," close in meaning to "Ahmad"), and that it was later changed to *paraklētos*. **No known Greek manuscript of John has *periklytos*.** A claim about the original wording of a text needs manuscript evidence, and this one has none. The stronger Muslim arguments rest on the content of the passage, not on an unattested reading.
+Ibn Taymiyya's al-Jawab al-Sahih later argued the case at length. See also [whether the Bible mentions Muhammad](article.html?id=21).
 
-## How to compare
+**Why these details count.** A promise about someone to come is tested by what he is said to do. Passing on only what he hears and giving Jesus honour can be set beside a historical man, and the Qur'an's account of Muhammad answers to both. That earns the reading a hearing, without closing the case.
 
-Read both passages in full and in context. Separate what follows from the text itself from what depends on a wider interpretation, in both directions. Then ask which reading accounts for more of the passage with fewer assumptions. See also [is Muhammad mentioned in the Bible?](article.html?id=21)
+**What stands against it.** John 14:26 says **holy Spirit** in so many words, and this is central to the Christian reading. John 14 also calls this the Spirit of truth, unseen by the world, who remains with the disciples and will be in them (John 14:17). Christians find the promise kept at Pentecost (Acts 2), and can point out that Jesus says he himself will send this helper from the Father (John 15:26).
+
+John nowhere states that Muhammad is meant. Some arguments also need care. No known Greek manuscript reads periklytos, "much praised", instead of paraklētos, so that theory should not be used. Al-Munhamanna means "comforter", not "praised one", and tying it to Muhammad was Ibn Ishaq's own step.
+
+Nor does it settle much to ask why Jesus had to leave first. John answers that the Spirit was not yet given because Jesus was not yet glorified (John 7:39).
+
+## Promised to the men in the room
+
+**"Look at who is being comforted. Jesus tells his disciples that the helper will be with them always, that they know him, that he will be in them, and that the world cannot see him. A man born centuries later in Arabia, visible to friend and enemy alike, fits none of this."**
+
+These phrases fit the Christian reading more naturally. They sound like a gift to those very disciples, and Acts has it arriving within weeks. A Muslim reading has real explaining to do at this point.
+
+The Muslim reply is that "spirit" can mean an inspired teacher, since 1 John 4:1-3 links testing the spirits with false prophets, and that some phrases may be later interpretation. Weigh it with care. John 14:26 says "holy Spirit", and the reply points to no manuscript that shows a later addition.
+
+The Muslim side can still point to what else is said: a second Advocate who speaks only what he hears, tells of what is coming and glorifies Jesus. These words stand beside the Spirit titles, so each reader has to ask which account covers more of the passage while assuming less.
+
+---
+
+A Muslim's belief that Jesus foretold the Prophet rests on the Qur'an, so it need not force John to say more than he does. Both readers can take these chapters slowly and whole.
 
 ## References
 
-- Quran 7:157, 53:3–4, 61:6 and 75:18.
-- [John 14:16–26](https://bible.usccb.org/bible/john/14) and [John 16:5–14](https://bible.usccb.org/bible/john/16). 1 John 2:1 and 4:1–3. Acts 2.
-- Ibn Hisham, *Al-Sira al-Nabawiyya*, Ibn Ishaq's quotation of John 15 with *al-Munhamanna*.
-- Ibn Taymiyya, *Al-Jawab al-Sahih*. Rahmatullah Kairanawi, *Izhar al-Haqq*.
-- Munqidh al-Saqqar, *Hal Bashsharat al-Kutub bi-Muhammad?*, and his [talk on Muhammad in the Torah and Gospel](https://www.youtube.com/watch?v=KSdXkfGHRAI&t=347s).
+- Quran 3:45, 4:156, 7:157, 53:3-4, 61:6, 75:18.
+- Ibn Hisham, al-Sira al-Nabawiyya, the description of the Messenger from the Gospel.
+- [Sean W. Anthony, ‘Muhammad, Menahem, and the Paraclete’, Bulletin of SOAS (2016)](https://www.cambridge.org/core/product/6B718C0D75F1D4054A928DDC3395C101).
+- [John 14:16](https://bible.usccb.org/bible/john/14).
+- 1 John 2:1.
+- [John 16:13](https://bible.usccb.org/bible/john/16).
+- [John 16:14](https://bible.usccb.org/bible/john/16).
+- [John 14:26](https://bible.usccb.org/bible/john/14).
+- [John 14:17](https://bible.usccb.org/bible/john/14).
+- Acts 2.
+- [John 7:39](https://bible-api.com/john+7:39?translation=web).
+- [1 John 4:1-3](https://bible.usccb.org/bible/1john/4).
+- Ibn Taymiyya, al-Jawab al-Sahih.
+- Rahmatullah Kairanawi, Izhar al-Haqq.
+- Munqidh al-Saqqar, Hal Bashsharat al-Kutub bi-Muhammad?.

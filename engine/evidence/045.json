@@ -1,0 +1,245 @@
+{
+  "id": 45,
+  "question": "What counts as a source of knowledge in Islam?",
+  "question_ar": "ما مصادر المعرفة في التصوّر الإسلامي؟",
+  "opposing_view": {
+    "claim": "Only what can be shown by observation and experiment counts as knowledge; reason without experiment and reports about the past, revelation above all, give opinion at best.",
+    "fair_concern": "People should not be asked to believe things on someone's say-so, and a claim that shapes a whole life ought to be checkable.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "045-e1",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A creed long taught in Sunni schools names three means of knowledge for human beings: sound senses, truthful report and reason.",
+      "quote_ar": "وأسباب العلم للخلق ثلاثة: الحواس السليمة، والخبر الصادق، والعقل",
+      "cite": [
+        {"en": "Najm al-Din al-Nasafi, *Al-'Aqa'id al-Nasafiyya*, opening section on the means of knowledge", "ar": "نجم الدين النسفي، *العقائد النسفية*، أول المتن في أسباب العلم"}
+      ],
+      "note": "This is a theologians' classification, not a verse or a hadith. The Arabic is the creed's wording as the original quotes it."
+    },
+    {
+      "id": "045-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an names hearing, sight and the heart as the gifts people are given after being born knowing nothing, and holds them answerable for following what they have no knowledge of.",
+      "quote": "God brought you out of your mothers' wombs knowing nothing, and gave you hearing, sight and hearts, that you might be grateful",
+      "quote_ar": "وَاللَّهُ أَخْرَجَكُم مِّن بُطُونِ أُمَّهَاتِكُمْ لَا تَعْلَمُونَ شَيْئًا وَجَعَلَ لَكُمُ السَّمْعَ وَالْأَبْصَارَ وَالْأَفْئِدَةَ ۙ لَعَلَّكُمْ تَشْكُرُونَ",
+      "cite": [
+        {"en": "Quran 16:78", "ar": "النحل: 78"},
+        {"en": "Quran 17:36", "ar": "الإسراء: 36"}
+      ],
+      "note": "17:36 in Saheeh International: 'And do not pursue that of which you have no knowledge. Indeed, the hearing, the sight and the heart - about all those [one] will be questioned.' Neither verse lays out a theory of three sources; the link is the scholars' reading.",
+      "checked": "lookup.py, quran 16:78 and 17:36"
+    },
+    {
+      "id": "045-e3",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Different questions need different tools: a thermometer measures heat but cannot test an argument, logic tests whether a conclusion follows but cannot say what happened in Mecca in 610, and a reliable witness can report that but cannot take a temperature.",
+      "cite": [],
+      "note": "Senses give direct contact with the world and science extends them; reason draws conclusions, for example that what begins has a cause and that a contradiction cannot be true; report gives what we did not witness. The three work together and check one another."
+    },
+    {
+      "id": "045-e4",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "Most of what anyone knows, including history, geography and their own date of birth, comes by report, and many independent reporters who could not have colluded can give certainty.",
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 252", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 252 من ملف PDF", "source": "surur-atheism"}
+      ],
+      "note": "This shows that report can give knowledge, not that any given report does. Each miracle or religious report must still be shown to meet the standard.",
+      "checked": "evidence.py brief 45: lead from the book, with its page citation"
+    },
+    {
+      "id": "045-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A report is not to be accepted just because it is brought: the Qur'an orders that news from an unreliable person be investigated before anyone is harmed on the strength of it.",
+      "quote": "if there comes to you a disobedient one with information, investigate",
+      "quote_ar": "إن جاءكم فاسق بنبإ فتبينوا",
+      "cite": [{"en": "Quran 49:6", "ar": "الحجرات: 6"}],
+      "note": "The verse is about news in the community; applying it to the study of transmitted reports is the wider use of the principle.",
+      "checked": "lookup.py, quran 49:6"
+    },
+    {
+      "id": "045-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The rule that only experimentally tested claims are knowledge cannot itself be tested by experiment, so it fails its own standard; it would also throw out history, most of law and much of daily life.",
+      "cite": [],
+      "note": "This defeats the strict rule only, not the modest view that experiment is the best tool for physical questions."
+    },
+    {
+      "id": "045-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya argued at length that sound reason and authentic revelation are both sources of knowledge and never truly conflict, so neither should be set up as the enemy of the other.",
+      "quote_ar": "العقل الصريح لا يعارض النقل الصحيح.",
+      "cite": [
+        {"en": "Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*", "ar": "ابن تيمية، *درء تعارض العقل والنقل*", "source": "ibn-taymiyya-dar"}
+      ],
+      "note": "When the two seem to clash, the rational premise is mistaken, or the report is not authentic, or it has been misunderstood.",
+      "checked": "evidence store, 120-e3"
+    },
+    {
+      "id": "045-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Revelation does not ask for blind trust: the Qur'an invites people to examine it for contradiction and tells claimants to produce their proof, and it is accepted because reason and evidence show the messenger truthful.",
+      "quote": "Do they not reflect upon the Qur'an? Had it been from other than God, they would have found in it much contradiction",
+      "quote_ar": "أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ اللَّهِ لَوَجَدُوا فِيهِ اخْتِلَافًا كَثِيرًا",
+      "cite": [
+        {"en": "Quran 4:82", "ar": "النساء: 82"},
+        {"en": "Quran 2:111", "ar": "البقرة: 111"}
+      ],
+      "note": "2:111 answers a claim by Jews and Christians about who enters Paradise: 'Produce your proof, if you should be truthful.' Freedom from contradiction is one test, not by itself a proof of divine origin.",
+      "checked": "lookup.py, quran 4:82 and 2:111"
+    },
+    {
+      "id": "045-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In a disagreement the Qur'an sends believers back to God and the Messenger, so in Sunni Islam the Qur'an and authentic Sunnah stand above any individual scholar and every interpretation can be checked against them.",
+      "quote": "If you disagree over anything, refer it to God and the Messenger",
+      "quote_ar": "فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ",
+      "cite": [{"en": "Quran 4:59", "ar": "النساء: 59"}],
+      "note": "The verse first commands obedience to God, the Messenger and those in authority. Two tasks remain: authentication (did the Prophet say it?) and interpretation (what does it mean and how does it apply?).",
+      "checked": "lookup.py, quran 4:59"
+    },
+    {
+      "id": "045-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Sunni legal theory treats a verified consensus of the scholars as binding, as al-Ghazali does in al-Mustasfa.",
+      "cite": [
+        {"en": "al-Ghazali, *al-Mustasfa*, pp. 138–140", "ar": "الغزالي، *المستصفى*، ص 138–140", "url": "https://shamela.ws/book/5459/136", "source": "ghazali-mustasfa"}
+      ],
+      "note": "The word is 'verified': claims of consensus can be wrong. See the answers on consensus.",
+      "checked": "evidence store, 103-e7 (https://shamela.ws/book/5459/136, /137, /138)"
+    },
+    {
+      "id": "045-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A qualified judge's own reasoning can be right or wrong: the Prophet ﷺ promised two rewards for striving and getting it right, and one for striving and erring.",
+      "quote": "If a judge gives a verdict according to the best of his knowledge and his verdict is correct",
+      "quote_ar": "إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ",
+      "cite": [
+        {"en": "Sahih al-Bukhari 7352", "ar": "صحيح البخاري 7352", "url": "https://sunnah.com/bukhari:7352", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 1716", "ar": "صحيح مسلم 1716", "url": "https://sunnah.com/muslim:1716", "source": "muslim-sahih"}
+      ],
+      "checked": "lookup.py, bukhari:7352 and muslim:1716"
+    },
+    {
+      "id": "045-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The early scholar al-Hakam ibn Utayba said that everyone's word may be taken or left except the Prophet's ﷺ, as Ibn Abd al-Barr records.",
+      "quote_ar": "ليس أحد من خلق الله إلا يؤخذ من قوله ويترك إلا النبي صلى الله عليه وسلم",
+      "cite": [
+        {"en": "Ibn 'Abd al-Barr, *Jami' Bayan al-'Ilm wa-Fadlih*, saying of al-Hakam ibn 'Utayba", "ar": "ابن عبد البر، *جامع بيان العلم وفضله*، قول الحكم بن عتيبة", "source": "ibn-abd-al-barr-jami"}
+      ],
+      "note": "A similar saying is reported from Mujahid. This corrects the original, which says Ibn Abd al-Barr records the saying attributed to Malik.",
+      "checked": "https://elibana.org/vb/node/14374 (cites the Jami', 2/91, through Shu'ba)"
+    },
+    {
+      "id": "045-e13",
+      "kind": "scholar",
+      "strength": "weak",
+      "claim": "A saying widely attributed to Malik ibn Anas puts the same principle: everyone's word may be accepted or rejected except that of the one in this grave, meaning the Prophet ﷺ.",
+      "quote": "Everyone's word may be accepted or rejected, except the occupant of this grave,",
+      "quote_ar": "كل أحد يؤخذ من قوله ويُترك إلا صاحب هذا القبر",
+      "cite": [],
+      "note": "The attribution is famous but the sources consulted show no chain for this wording from Malik (al-Albani is quoted as saying Ibn Abd al-Hadi authenticated it). Ibn Abd al-Barr records the sense from al-Hakam ibn Utayba, not this wording from Malik. If used, say 'attributed to Malik' and do not say Ibn Abd al-Barr recorded it from him.",
+      "checked": "https://elibana.org/vb/node/14374"
+    },
+    {
+      "id": "045-e14",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "To say that nothing about reality can be known is itself a claim to know something about reality, and doubt presupposes that there is a truth to be uncertain about, so doubt is a stage of inquiry.",
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 103", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 103 من ملف PDF", "source": "surur-atheism"}
+      ],
+      "note": "Decisive only against the global form. A modest agnostic who says the evidence about God is evenly balanced escapes it and must be answered with the evidence.",
+      "checked": "evidence.py brief 45: lead from the book, with its page citation"
+    },
+    {
+      "id": "045-e15",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "If there is a wise Creator who fitted out human life with care, it is reasonable to expect that He would not leave people ignorant of why they exist and what follows death, which gives reason to look for a truthful messenger.",
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 242, 244, 256", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 242, 244, 256 من ملف PDF", "source": "surur-atheism"}
+      ],
+      "note": "An argument from what befits a wise God, not a proof, and it does not show which messenger is true.",
+      "checked": "evidence.py brief 45: lead from the book, with its page citation"
+    }
+  ],
+  "objections": [
+    {
+      "id": "045-o1",
+      "objection": "Nobody can know the truth about God, so the safest and most honest course is to suspend judgement between the believer's arguments and the atheist's.",
+      "answer": "If this means that nothing about God or reality can be known, it claims to know something and so undoes itself. The modest form, that the arguments seem evenly balanced, is a fair position for someone still looking, and is answered only by weighing the arguments. It should be a stage of inquiry: living without God while waiting is still a way of living.",
+      "evidence": ["045-e14", "045-e2", "045-e15"],
+      "cite": [
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 103", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 103 من ملف PDF", "source": "surur-atheism"}
+      ],
+      "allegations": ["045-a1"]
+    },
+    {
+      "id": "045-o2",
+      "objection": "You have only beaten a crude slogan. A careful empiricist just says experiment is far more reliable than anything else, and its record proves it.",
+      "answer": "For physical questions that is right, and Islam's account includes the senses as a source. It does not follow that reason and report give nothing: the judgement that experiment has a good record itself rests on reasoning and on other people's reports.",
+      "evidence": ["045-e3", "045-e6"]
+    },
+    {
+      "id": "045-o3",
+      "objection": "Reports are how legends, forgeries and honest mistakes travel. Testimony cannot carry claims as large as revelation and miracles.",
+      "answer": "Reports can be false, which is why the source, the chain and the number of independent witnesses have to be checked. That report as such can give knowledge does not show that a particular one does; each religious report has to meet the standard.",
+      "evidence": ["045-e4", "045-e5"]
+    },
+    {
+      "id": "045-o4",
+      "objection": "Calling revelation a truthful report is circular: you trust the messenger because of the book and the book because of the messenger.",
+      "answer": "It would be circular if nothing outside the report supported it. The order claimed is that reason and evidence first show the messenger truthful, and then what he reports is accepted. Whether that evidence succeeds is a separate argument, made in the answers on the Qur'an's origin and on prophethood.",
+      "evidence": ["045-e8"]
+    },
+    {
+      "id": "045-o5",
+      "objection": "Once revelation has the last word, reason is only its servant, and the talk of examining evidence is empty.",
+      "answer": "Reason judges the case for the messenger before anything is accepted from him, and it is needed to read the text. On Ibn Taymiyya's account a real clash cannot stand: an argument, an authentication or an interpretation has gone wrong and has to be re-examined. A believer does give an established text great weight, and that should be said plainly.",
+      "evidence": ["045-e7", "045-e8"]
+    },
+    {
+      "id": "045-o6",
+      "objection": "The scholars disagree about almost everything, so 'revelation as understood by scholars' is just opinion with a religious label.",
+      "answer": "Individual reasoning can indeed be wrong, and the tradition says so. What binds is the Qur'an, the established Sunnah and verified consensus; a single scholar's view is weighed by its evidence.",
+      "evidence": ["045-e9", "045-e10", "045-e11", "045-e12"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "045-q1", "text": "Refuting the rule that only experiment counts does not show that any particular report or religious claim is true.", "must_keep": true},
+    {"id": "045-q2", "text": "Revelation's authority depends on showing that the messenger was truthful; this answer names that test and does not carry it out.", "must_keep": true},
+    {"id": "045-q3", "text": "Reports must be authenticated and texts interpreted, and a scholar's view, however respected, can be mistaken.", "must_keep": true},
+    {"id": "045-q4", "text": "The saying about 'the occupant of this grave' is only attributed to Malik.", "must_keep": true},
+    {"id": "045-q5", "text": "The levels of authority described here are those of Sunni legal theory.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 121, "why": "whether science can answer every question"},
+    {"article": 103, "why": "why consensus carries weight"},
+    {"article": 16, "why": "the origin of the Qur'an"},
+    {"article": 19, "why": "the case for prophethood"},
+    {"article": 120, "why": "whether reason has to give way to revelation"},
+    {"article": 97, "why": "whether a report with few transmitters is reliable"},
+    {"article": 12, "why": "the arguments for God's existence"}
+  ],
+  "further_reading": [
+    {"en": "'Abd al-Rahman al-Zunaydi, *Masadir al-Ma'rifa fi al-Fikr al-Dini wa-l-Falsafi*", "ar": "عبد الرحمن الزنيدي، *مصادر المعرفة في الفكر الديني والفلسفي*"},
+    {"en": "'Abd Allah al-Qarni, *Al-Ma'rifa fi al-Islam*", "ar": "عبد الله القرني، *المعرفة في الإسلام*"},
+    {"en": "Fahd al-'Ajlan, *Al-Taslim li-l-Nass al-Shar'i*", "ar": "فهد العجلان، *التسليم للنص الشرعي*"}
+  ]
+}

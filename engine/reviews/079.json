@@ -1,0 +1,11 @@
+{
+  "id": 79,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3", "problem": "The convergence argument says 'different events from different Companions' and names independence as the condition, but does not face that Jabir appears in the trunk, water, food and tree reports. A critic will point to this. The page does show that the trunk, water and food also have a second Companion.", "fix": "Add one sentence: Jabir appears in several of these scenes, but the trunk, water and food each have another Companion as well, while the trees rest on him alone.", "small": true},
+    {"part": "more: 079-o2", "problem": "The bracketed citation reads as if the Stanford Encyclopedia itself concludes that science cannot rule out an act on nature. The evidence says the entry reports this view and also records philosophers who argue miracles are impossible.", "fix": "Say that this is one view discussed in the entry, and that other philosophers recorded there disagree.", "small": true},
+    {"part": "pillar 1", "problem": "'Earlier peoples denied such signs' leaves out that Quran 17:59 gives this as what prevented signs from being sent, which is the wording a critic would press.", "fix": "Write: signs were withheld because earlier peoples denied them (Quran 17:59).", "small": true},
+    {"part": "mirror", "problem": "The third strand of the opposing view, that a lawful universe leaves no room for miracles, is missing here and appears only under the brief claims.", "fix": "Add one clause on the natural-law doubt to the second paragraph.", "small": true}
+  ]
+}

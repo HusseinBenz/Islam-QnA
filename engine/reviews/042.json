@@ -1,0 +1,11 @@
+{
+  "id": 42,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "warrant", "problem": "The sentence 'Knowledge without worship...' is set in italics and quotation marks with no author or source. A reader may take it for a saying of a scholar or a hadith. The evidence (042-e2) is a background observation with no cite.", "fix": "State it as the page's own observation, without quotation marks or italics, keeping 'tends to' and 'not a proof'.", "small": true},
+    {"part": "pillar 3", "problem": "The pivot asks of each habit whether it gives a reason that might be found wanting. This pillar does not say how the acts of the heart meet that test; the admission comes only later, in the qualifier and inoculation.", "fix": "Add one sentence saying that these deepen a faith and give knowledge from within it, but do not by themselves test it.", "small": true},
+    {"part": "close", "problem": "'Wanting a conviction that has been honestly examined is a good thing to want' repeats itself.", "fix": "Write 'A conviction that has been honestly examined is a good thing to want.'", "small": true},
+    {"part": "pillar 4", "problem": "'Later converts', coming straight after Heraclius, suggests that he was a convert too, which the paragraph above denies.", "fix": "Write 'People who came to Islam later often notice...', the wording of 042-e12.", "small": true}
+  ]
+}

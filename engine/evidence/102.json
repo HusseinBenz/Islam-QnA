@@ -1,0 +1,153 @@
+{
+ "id": 102,
+ "question": "What if an authentic hadith seems to contradict another source?",
+ "question_ar": "ماذا أفعل إذا بدا أن حديثًا صحيحًا يعارض دليلًا آخر؟",
+ "opposing_view": {
+  "claim": "Sound hadith sometimes contradict the Qur'an, one another, reason or observation, so either the hadith collections cannot be trusted or believers must force the texts to agree.",
+  "fair_concern": "No one should be asked to believe two things that cannot both be true, or to silence an honest doubt to stay faithful."
+ },
+ "items": [
+  {
+   "id": "102-e1",
+   "kind": "hadith",
+   "strength": "strong",
+   "claim": "Hafsa raised a Qur'anic verse against the Prophet's statement that none of those who pledged under the tree would enter the Fire, and he answered with the verse that follows it: passing over is not entering to be punished.",
+   "quote": "There is none of you but will pass over it",
+   "quote_ar": "وَإِن مِّنكُمْ إِلَّا وَارِدُهَا",
+   "cite": [
+    {"en": "Sahih Muslim 2496", "ar": "صحيح مسلم 2496", "url": "https://sunnah.com/muslim:2496", "source": "muslim-sahih"},
+    {"en": "Quran 19:71-72", "ar": "مريم: 71-72"}
+   ],
+   "note": "The next verse, quoted by the Prophet: \"Then We will save those who feared God\" (ثُمَّ نُنَجِّي الَّذِينَ اتَّقَوا). Muslim's narration is through Umm Mubashshir, who heard the exchange; it says he first rebuked Hafsa before answering.",
+   "checked": "lookup.py, muslim:2496 and quran 19:71-72"
+  },
+  {
+   "id": "102-e2",
+   "kind": "hadith",
+   "strength": "strong",
+   "claim": "Aisha asked how \"whoever is called to account will be punished\" fits the verse about an easy reckoning, and the Prophet explained that the easy reckoning is only the presentation of deeds, while the one interrogated is ruined.",
+   "quote": "Whoever is called to account will be punished.",
+   "quote_ar": "من حوسب عُذّب",
+   "cite": [
+    {"en": "Sahih al-Bukhari 103", "ar": "صحيح البخاري 103", "url": "https://sunnah.com/bukhari:103", "source": "bukhari-sahih"},
+    {"en": "Quran 84:7-8", "ar": "الانشقاق: 7-8"}
+   ],
+   "note": "The same report says Aisha used to ask again about anything she heard and did not understand, until she understood it: questioning was welcomed.",
+   "checked": "lookup.py, bukhari:103 and quran 84:7-8"
+  },
+  {
+   "id": "102-e3",
+   "kind": "hadith",
+   "strength": "strong",
+   "claim": "Companions did not always reconcile: told that Umar and Ibn Umar reported that the dead are punished for their family's weeping, Aisha denied that the Prophet said this of a believer, gave a different wording about an unbeliever, and cited the Qur'an that no one bears another's burden.",
+   "quote": "The Qur'an is sufficient for you (to clear up this point) as Allah has stated: 'No burdened soul will bear another's burden.'",
+   "quote_ar": "وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ",
+   "cite": [
+    {"en": "Sahih al-Bukhari 1288", "ar": "صحيح البخاري 1288", "url": "https://sunnah.com/bukhari:1288", "source": "bukhari-sahih"},
+    {"en": "Quran 35:18", "ar": "فاطر: 18"}
+   ],
+   "note": "This is a Companion testing a report against the Qur'an and concluding it had been conveyed wrongly. Later scholars did not all side with her: many kept Umar's wording and interpreted it. Do not present it as a licence for anyone to reject a report he dislikes.",
+   "checked": "lookup.py, bukhari:1288 and quran 35:18"
+  },
+  {
+   "id": "102-e4",
+   "kind": "scholar",
+   "strength": "strong",
+   "claim": "Legal theorists set out an ordered method for conflicting reports: reconcile them if possible; if not, see whether one abrogated the other; if not, prefer the stronger; and if none of these can be done, suspend acting on either.",
+   "quote_ar": "الجمع إن أمكن . فاعتبار الناسخ والمنسوخ . فالترجيح إن تعين . ثم التوقف عن العمل بأحد الحديثين",
+   "cite": [{"en": "Ibn Hajar, *Nuzhat al-Nazar* (on conflicting hadith)", "ar": "ابن حجر، *نزهة النظر* (مختلف الحديث)", "url": "https://ar.wikisource.org/wiki/%D9%86%D8%B2%D9%87%D8%A9_%D8%A7%D9%84%D9%86%D8%B8%D8%B1", "source": ""}],
+   "note": "Before these steps comes establishing that the report is sound, its best-attested wording, its context, and whether the two statements speak of the same thing (general and specific, different people or circumstances). The original calls this the method on 'conflicting evidence' (ta'arud al-adilla).",
+   "checked": "https://ar.wikisource.org/wiki/%D9%86%D8%B2%D9%87%D8%A9_%D8%A7%D9%84%D9%86%D8%B8%D8%B1"
+  },
+  {
+   "id": "102-e5",
+   "kind": "hadith",
+   "strength": "strong",
+   "claim": "One report both says there is no contagion and orders people to flee from the leper, and another says a sick animal or person should not be brought among healthy ones, so the Prophet's denial came together with commands of precaution.",
+   "quote": "There is no contagion (la 'adwa)... and flee from the leper as you would flee from a lion",
+   "quote_ar": "لا عدوى ... وفرّ من المجذوم كما تفر من الأسد",
+   "cite": [
+    {"en": "Sahih al-Bukhari 5707", "ar": "صحيح البخاري 5707", "url": "https://sunnah.com/bukhari:5707", "source": "bukhari-sahih"},
+    {"en": "Sahih al-Bukhari 5771", "ar": "صحيح البخاري 5771", "url": "https://sunnah.com/bukhari:5771", "source": "bukhari-sahih"}
+   ],
+   "note": "Bukhari gives 5707 in suspended form ('Affan said'), not with his usual direct chain. 5771 records that Abu Hurayra then denied having narrated the first statement (see 102-e7).",
+   "checked": "lookup.py, bukhari:5707 and bukhari:5771"
+  },
+  {
+   "id": "102-e6",
+   "kind": "scholar",
+   "strength": "strong",
+   "claim": "One well-known reconciliation, adopted by Ibn al-Salah following others, is that such diseases do not pass on by their own nature, but God has made contact with the sick a cause of transmission.",
+   "quote_ar": "لا تعدي بطبعها ، لكن الله سبحانه و تعالى جعل مخالطة المريض بها للصحيح سببا لإعدائه مرضه",
+   "cite": [{"en": "Ibn al-Salah, *al-Muqaddima*, as reported in Ibn Hajar, *Nuzhat al-Nazar*", "ar": "ابن الصلاح، *المقدمة*، كما في *نزهة النظر* لابن حجر", "url": "https://ar.wikisource.org/wiki/%D9%86%D8%B2%D9%87%D8%A9_%D8%A7%D9%84%D9%86%D8%B8%D8%B1", "source": "ibn-salah-muqaddima"}],
+   "note": "The original credits this to Ibn Qutayba and later scholars. It could not be confirmed for Ibn Qutayba, so attribute it to Ibn al-Salah. Ibn Hajar preferred another reading: the denial is general, and the command to flee is a precaution so that a person who falls ill by God's decree does not wrongly blame contact and come to believe in contagion. That second reading denies transmission and sits badly with what is now known.",
+   "checked": "https://ar.wikisource.org/wiki/%D9%86%D8%B2%D9%87%D8%A9_%D8%A7%D9%84%D9%86%D8%B8%D8%B1"
+  },
+  {
+   "id": "102-e7",
+   "kind": "hadith",
+   "strength": "strong",
+   "claim": "Abu Hurayra narrated both statements, later stopped narrating 'no contagion' and denied it while keeping the precaution, and his student said he did not know whether Abu Hurayra had forgotten it or considered it abrogated.",
+   "cite": [{"en": "Sahih Muslim 2221", "ar": "صحيح مسلم 2221", "url": "https://sunnah.com/muslim:2221", "source": "muslim-sahih"}],
+   "note": "The statement 'no contagion' is also reported by other Companions, so this does not remove it. The point is that the early community noticed the tension and recorded it.",
+   "checked": "lookup.py, muslim:2221 and bukhari:5771"
+  },
+  {
+   "id": "102-e8",
+   "kind": "scholar",
+   "strength": "strong",
+   "claim": "Scholars wrote whole works on difficult and apparently conflicting reports: al-Shafi'i's Ikhtilaf al-Hadith, Ibn Qutayba's Ta'wil Mukhtalif al-Hadith (a ninth-century reply to critics who said hadith contradict reason or one another) and al-Tahawi's Sharh Mushkil al-Athar.",
+   "cite": [
+    {"en": "al-Shafi'i, *Ikhtilaf al-Hadith*", "ar": "الشافعي، *اختلاف الحديث*", "url": "", "source": "shafii-ikhtilaf"},
+    {"en": "Ibn Qutayba, *Ta'wil Mukhtalif al-Hadith*", "ar": "ابن قتيبة، *تأويل مختلف الحديث*", "url": "", "source": "ibn-qutayba-tawil"},
+    {"en": "al-Tahawi, *Sharh Mushkil al-Athar*", "ar": "الطحاوي، *شرح مشكل الآثار*", "url": "", "source": "tahawi-mushkil"}
+   ]
+  },
+  {
+   "id": "102-e9",
+   "kind": "history",
+   "strength": "background",
+   "claim": "Al-Shafi'i's Ikhtilaf al-Hadith is usually named as the first known work on reconciling reports.",
+   "cite": [{"en": "al-Shafi'i, *Ikhtilaf al-Hadith*", "ar": "الشافعي، *اختلاف الحديث*", "url": "", "source": "shafii-ikhtilaf"}],
+   "note": "Stated by the original without a source for the priority claim."
+  },
+  {
+   "id": "102-e10",
+   "kind": "logic",
+   "strength": "strong",
+   "claim": "A clash with science has to be tested on both sides: what the hadith says in its best wording and context, and what the evidence actually establishes, with what confidence, and whether the claim is an observation or an interpretation of observations.",
+   "cite": [],
+   "note": "Often the conflict lies between one reading of the text and one interpretation of the evidence. 'Often', not always."
+  }
+ ],
+ "objections": [
+  {
+   "id": "102-o1",
+   "objection": "Reconciliation is a way of explaining away any contradiction: with enough ingenuity nothing could ever count against a hadith, so the method proves nothing.",
+   "answer": "Reconciliation is only the first step, used if the two can really both be true. After it come abrogation, preferring the stronger report and, failing those, suspending action on both, so the method can end with a report set aside. The soundness and wording of the report are examined first, Aisha rejected a report as wrongly conveyed, and scholars rejected one another's reconciliations. The risk of a forced reading is real, and an honest reader may leave a question open.",
+   "evidence": ["102-e3", "102-e4", "102-e6"]
+  },
+  {
+   "id": "102-o2",
+   "objection": "The Prophet said there is no contagion. Contagion is a fact, so a hadith in the most trusted collections is simply wrong.",
+   "answer": "The same report orders flight from the leper, and another forbids bringing the sick among the healthy. Ibn al-Salah's reading, that disease has no power of its own but contact is a real cause God has made, fits both statements and observation. Not all scholars read it so: Ibn Hajar kept the denial general, and Abu Hurayra stopped narrating it. The answer depends on which reading is right, and that should be said.",
+   "evidence": ["102-e5", "102-e6", "102-e7"]
+  }
+ ],
+ "qualifiers": [
+  {"id": "102-q1", "text": "Scholars did not all reconcile the contagion reports the same way; Ibn Hajar read the denial as general, which is hard to square with what is known about infection. The reading that contact is a real cause is one established view, not the only one.", "must_keep": true},
+  {"id": "102-q2", "text": "The method does not promise that every difficulty is solved. It allows for suspending judgment, and if a question remains open after honest work it is reasonable to say so and keep looking.", "must_keep": true},
+  {"id": "102-q3", "text": "The order of the steps given here is that of Ibn Hajar and others; not every school of legal theory orders them the same way.", "must_keep": false},
+  {"id": "102-q4", "text": "Judging a report against the Qur'an or reason is work that needs knowledge of its chains, wordings and the rest of the texts; a first impression of conflict is not enough to reject it.", "must_keep": false}
+ ],
+ "links": [
+  {"article": 101, "why": "how a hadith's soundness and wording are established"},
+  {"article": 122, "why": "claims that science and Islam conflict"},
+  {"article": 50, "why": "living with a question that stays open"}
+ ],
+ "further_reading": [
+  {"en": "'Isa al-Na'mi, *Daf' Da'wa al-Mu'arid al-'Aqli 'an al-Ahadith al-Muta'alliqa bi-Masa'il al-I'tiqad*", "ar": "عيسى النعمي، *دفع دعوى المعارض العقلي عن الأحاديث المتعلقة بمسائل الاعتقاد*", "url": "", "source": ""},
+  {"en": "Lutfi ibn Muhammad al-Zughayr, *al-Ta'arud fi al-Hadith al-Nabawi*", "ar": "لطفي بن محمد الزغير، *التعارض في الحديث النبوي*", "url": "", "source": ""},
+  {"en": "Sulayman al-Dubaykhi, *Ahadith al-'Aqida al-Mutawahham Ishkaluha fi al-Sahihayn*", "ar": "سليمان الدبيخي، *أحاديث العقيدة المتوهم إشكالها في الصحيحين*", "url": "", "source": ""}
+ ]
+}

@@ -2,7 +2,7 @@
 id: 40
 order: 40
 question: How can religious teachers welcome hard questions?
-summary: Make it safe to ask, understand the real concern first, and answer at the level the listener needs, with evidence and fairness. The Prophet's own teaching shows this. He asked questions, drew diagrams, reasoned with a young man who asked permission to sin, and never scolded a newcomer for a mistake.
+summary: By teaching as the Prophet ﷺ is reported to have taught, gently and by reasoning with the person. Teachers should also speak at a level the asker can follow and admit what they do not know. Some texts do discourage certain questions, but these should not be turned against a sincere asker.
 created_at: 2026-11-17
 tags:
   - heart
@@ -11,45 +11,72 @@ sources:
   - bukhari-sahih
   - muslim-sahih
   - ahmad-musnad
+  - surur-atheism
 ---
 
-Many young people never voice their questions. They rarely meet a teacher they can approach, every subject is delivered as a lecture, or they expect to be told off for asking. The question does not go away. It simply moves to places where someone else will answer it.
+"Ask me anything," says the teacher. Then someone asks why a good God lets children suffer, or whether a ruling is fair. Out comes a rehearsed reply to an easier question, or a reminder that a believer accepts. The asker takes the hint and keeps the next doubt to himself.
 
-## The Qur'an sets the tone
+On this view the trouble runs deeper than a few impatient teachers. A religion that asks for acceptance will sooner or later treat a hard question as a fault in the person asking. Behind the complaint is a fair demand: an honest doubt deserves a real reply, without shame or a brush-off.
 
-> *"Invite to the way of your Lord with wisdom and good instruction, and argue with them in the way that is best."* (Quran 16:125)
+A warm invitation costs nothing. The test comes when the question is awkward: do Islam's sources give a teacher reasons to stay with it, and where do they tell him to stop?
 
-> *"It was by mercy from God that you were gentle with them. Had you been harsh and hard-hearted, they would have scattered from around you."* (Quran 3:159)
+## What a teacher is given to work with
 
-The second verse is addressed to the Prophet himself. If gentleness was required of him, it is required of every teacher.
+**Islam's sources give a teacher good reason, and a usable method, to take a sincere question seriously, though they do not treat every question alike.**
 
-## How the Prophet taught
+### 1. Gentleness is part of the job
 
-**He asked questions before giving answers.** *"Do you know who the bankrupt one is?"* he asked his Companions, and then corrected their first answer (Sahih Muslim 2581). He asked them which tree resembles a believer and let them think before telling them it was the date palm (Sahih al-Bukhari 61).
+The Qur'an asks for argument *"in the way that is best"* (Quran 16:125). It tells the Prophet that had he been harsh, people would have scattered from around him (Quran 3:159). If he needed gentleness to keep them, a lesser teacher can hardly do without it.
 
-**He used pictures.** He once drew a square in the sand, a line running through it and out beyond it, and small lines along its side. He explained that the square is a person's lifespan, the line beyond it is his hopes, and the small lines are the events that befall him (Sahih al-Bukhari 6417).
+Asking can be honoured too. Abraham asked to see how God gives life, *"only that my heart may be satisfied"*, and was shown (Quran 2:260). Companions who spoke of having thoughts too grave to utter were reassured, not condemned: *"That is the faith manifest"* (Sahih Muslim 132). The report does not say what the thoughts were.
 
-**He reasoned with a young man's temptation instead of rebuking it.** A young man asked his permission to commit fornication, and the people around him began to scold him. The Prophet ﷺ brought him close and asked, *"Would you like it for your mother? Your daughter? Your sister?"* Each time the young man said no, and the Prophet replied that other people do not like it for theirs either. Then he placed his hand on him and prayed for him (Musnad Ahmad 22211).
+### 2. A young man and his scolders
 
-**He did not shame newcomers.** Mu'awiya ibn al-Hakam spoke during prayer without knowing it was forbidden, and the congregation glared at him. Afterwards the Prophet explained the rule calmly. Mu'awiya said: *"I have never seen a teacher before or after him who taught better. By God, he did not scold me, strike me or revile me"* (Sahih Muslim 537).
+A young man asked the Prophet ﷺ for permission to commit fornication, and people rebuked him. The Prophet drew him close and asked whether he would like it for his mother, his daughter, his sister (Musnad Ahmad 22211). Each time the answer was no. Other people, the Prophet replied, do not like it for theirs.
 
-**He spoke to people at their level.** 'Ali ibn Abi Talib advised: *"Speak to people according to what they understand. Do you want God and His Messenger to be denied?"* (Sahih al-Bukhari 127).
+This was no proof of God. It shows a method: start from what the asker already holds and let him reason onward. The Prophet then touched him and prayed for him.
 
-## Five marks of good religious teaching
+He also put questions to his Companions and let them answer before teaching them (Sahih Muslim 2581).
 
-1. **Explain the reasoning**, not only the conclusion. People hold more firmly to what they understand.
-2. **Find out what is actually being asked.** Restate the question and ask, "Have I understood you?" The reply often changes once the question is clear.
-3. **Match examples and depth to the listener.** A twelve-year-old and a philosophy student need different answers to the same question.
-4. **Be fair, even in disagreement.** Represent the other view accurately and give evidence, not just authority.
-5. **Care about the person.** The aim is their good, not winning the exchange.
+### 3. Meeting the listener where they are
 
-## Practical formats
+Ali, the Prophet's Companion, advised speaking to people according to what they understand, so that they are not led to deny God and His Messenger (Sahih al-Bukhari 127). That can mean holding a matter back for now. It gives nobody leave to say what is false.
 
-Open question sessions, where the audience sets the agenda, have proven effective. Public preachers such as Ahmed Deedat and Zakir Naik became known for them. Small study circles, anonymous question boxes and one-to-one conversations each reach people a lecture never will. Teachers also need to know when to say "I don't know, let me find out." The [early scholars](article.html?id=50) considered that a mark of knowledge, not of weakness.
+A twelve-year-old and a philosophy student need different answers. So check first: *"Have I understood you?"* Explain the reasons, state the other view fairly, and care more for the asker than for winning. Haitham Talaat Ali Surur adds that doubts should be settled, not left to pile up.
+
+**Why this reaches the doubter.** The aim is to keep and help a person. A scolding may end the question aloud and leave the doubt where it was, to be taken to whoever will answer it. Gentleness keeps the asker in the room long enough for reasons to be heard.
+
+**Where the welcome has limits.** Not every question is welcomed in every spirit. Some questioning is discouraged, and a person caught in whispered doubts is told to stop and seek refuge in God.
+
+Nor will a teacher always know the answer. He should say *"I don't know, let me find out"*, something the early scholars [counted as part of knowledge](article.html?id=50).
+
+And these reports show how the Prophet taught, not how religious teachers generally teach today. Many people have met scolding instead.
+
+## When the answer is "stop"
+
+**"You chose the warm stories. Your Book says not to ask about things that would distress you. A hadith calls a questioner the worst of offenders. Your Prophet grew angry at questions. And when doubt reaches God himself, the instruction is to seek refuge and stop. The welcome ends exactly where it matters."**
+
+Those texts are real. The verse (Quran 5:101) and the hadith about the questioner (Sahih al-Bukhari 7289) concern the time of revelation, when asking could bring a new ruling or expose something painful.
+
+The point about anger stands. The Prophet ﷺ did grow angry when pressed with questions he disliked (Sahih al-Bukhari 92), so the sources do not show that every question was welcomed.
+
+The harder text concerns a chain of whispered questions ending in "who created God?". The person is told to affirm faith, seek refuge in God and stop (Sahih Muslim 134). That is a real limit, set for someone caught in such a chain.
+
+Being caught in such a chain is different from asking for reasons. The Qur'an records Abraham's request and says to ask when you do not know (Quran 16:43), though that verse's first subject is asking the people of earlier scripture about earlier messengers. A student who wants reasons about God should be given them, not handed this report to end the talk.
+
+---
+
+Someone who brings a hard question is still willing to hear a reply. A teacher can honour that by listening closely, answering what was asked and owning what he does not know.
 
 ## References
 
-- Quran 3:159 and 16:125.
-- [Sahih Muslim 2581](https://sunnah.com/muslim:2581) and [537](https://sunnah.com/muslim:537).
-- [Sahih al-Bukhari 61](https://sunnah.com/bukhari:61), [127](https://sunnah.com/bukhari:127) and [6417](https://sunnah.com/bukhari:6417).
-- Ahmad ibn Hanbal, *Al-Musnad* (al-Risala ed.), no. 22211, the young man who asked permission to sin.
+- Quran 2:260, 3:159, 5:101, 16:43, 16:125.
+- [Sahih Muslim 2581](https://sunnah.com/muslim:2581).
+- [Sahih al-Bukhari 61](https://sunnah.com/bukhari:61).
+- [Musnad Ahmad 22211](https://www.abuaminaelias.com/dailyhadithonline/2014/05/09/zina-adulter-like-sister/).
+- [Sahih al-Bukhari 127](https://sunnah.com/bukhari:127).
+- [Sahih Muslim 132](https://sunnah.com/muslim:132).
+- [Sahih al-Bukhari 7289](https://sunnah.com/bukhari:7289).
+- [Sahih al-Bukhari 92](https://sunnah.com/bukhari:92).
+- [Sahih Muslim 134](https://sunnah.com/muslim:134).
+- Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 142–143, 145–146.

@@ -102,6 +102,7 @@
     "kind_classical": "Classical Islamic scholarship",
     "kind_modern": "Modern Muslim writers",
     "kind_outside": "Historians, academics and outside observers",
+    "kind_critic": "Critics these answers respond to",
     "tags": {
       "basics": "Basics",
       "god": "God & belief",
@@ -224,6 +225,7 @@
     "kind_classical": "من تراث علماء الإسلام",
     "kind_modern": "كتّاب مسلمون معاصرون",
     "kind_outside": "مؤرخون وأكاديميون وشهادات من خارج الإسلام",
+    "kind_critic": "معترضون تجيب عنهم هذه الصفحات",
     "tags": {
       "basics": "الأساسيات",
       "god": "الإيمان بالله",

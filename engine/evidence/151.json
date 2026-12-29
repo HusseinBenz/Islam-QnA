@@ -1,0 +1,434 @@
+{
+  "id": 151,
+  "question": "What do the disconnected letters in the Qur'an mean?",
+  "question_ar": "ما معنى الحروف المقطعة في القرآن؟",
+  "opposing_view": {
+    "claim": "The letters that open some suras, such as Ha Mim or Kaf Ha Ya 'Ayn Sad, carry no meaning and look like a device the Prophet used to impress his listeners.",
+    "fair_concern": "A book that presents itself as clear and as guidance should not ask its readers to accept sounds that tell them nothing, and no one should be moved by mystery for its own sake.",
+    "cite": [
+      {
+        "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 149, 153, 155",
+        "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 149, 153, 155 (الترجمة الإنجليزية)",
+        "url": "",
+        "source": "mahmoud-dialogue"
+      }
+    ],
+    "allegations": [
+      "151-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "151-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Twenty-nine suras open with letters recited by their names, drawing on fourteen letters (half the Arabic alphabet) in fourteen different openings, from a single letter such as Qaf to five such as Kaf Ha Ya 'Ayn Sad.",
+      "cite": [
+        {
+          "en": "Quran 19:1",
+          "ar": "مريم: 1",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 42:1-2",
+          "ar": "الشورى: 1-2",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 50:1",
+          "ar": "ق: 1",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir*, on 2:1",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير البقرة: 1",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir counts the fourteen letters and twenty-nine suras. The sura count was also checked against the first verse of all 114 suras.",
+      "checked": "lookup.py, quran 1:1 to 114:1; https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:1"
+    },
+    {
+      "id": "151-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In twenty-five of the twenty-nine suras, the Book, the Qur'an or revelation is mentioned within the first three verses; the exceptions are suras 19, 29, 30 and 68.",
+      "quote": "Alif, Lām, Rā. These are the verses of the clear Book.",
+      "quote_ar": "الر ۚ تِلْكَ آيَاتُ الْكِتَابِ الْمُبِينِ",
+      "cite": [
+        {
+          "en": "Quran 12:1",
+          "ar": "يوسف: 1",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 2:1-2",
+          "ar": "البقرة: 1-2",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 7:1-2",
+          "ar": "الأعراف: 1-2",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Sura 68 goes on to swear by the pen and what is written, which is close but is not a mention of the Qur'an. Do not say 'every one is followed by the Book'.",
+      "checked": "lookup.py, verses 1 to 3 of each of the twenty-nine suras"
+    },
+    {
+      "id": "151-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A well-known classical explanation is that the letters point to the challenge: the Qur'an is built from the same letters the Arabs spoke with, yet they could not produce its like.",
+      "quote": "These letters were mentioned at the start of the suras in which they occur to show the inimitability of the Qur'an, and that created beings are unable to match it with its like.",
+      "quote_ar": "إنما ذكرت هذه الحروف في أوائل السور التي ذكرت فيها بيانا لإعجاز القرآن ، وأن الخلق عاجزون عن معارضته بمثله",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on 2:1",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير البقرة: 1",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        },
+        {
+          "en": "Al-Qurtubi, *Al-Jami' li-Ahkam al-Qur'an*, on 2:1 (from Qutrub and al-Farra')",
+          "ar": "القرطبي، *الجامع لأحكام القرآن*، تفسير البقرة: 1 (عن قطرب والفراء)",
+          "url": "",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "The English is a plain rendering of Ibn Kathir's report of this view; he treats it as well supported by the way these suras go on to speak of the Qur'an. It is a scholarly inference. No verse says this is what the letters mean.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:1 ; https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:1"
+    },
+    {
+      "id": "151-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an's challenge to produce something like it appears in suras that themselves open with these letters, such as al-Baqara (Alif Lam Mim) and Hud (Alif Lam Ra).",
+      "quote": "Or do they say, \"He invented it\"? Say, \"Then bring ten sūrahs like it that have been invented and call upon [for assistance] whomever you can besides Allāh, if you should be truthful.\"",
+      "quote_ar": "أَمْ يَقُولُونَ افْتَرَاهُ ۖ قُلْ فَأْتُوا بِعَشْرِ سُوَرٍ مِّثْلِهِ مُفْتَرَيَاتٍ وَادْعُوا مَنِ اسْتَطَعْتُم مِّن دُونِ اللَّهِ إِن كُنتُمْ صَادِقِينَ",
+      "cite": [
+        {
+          "en": "Quran 11:13",
+          "ar": "هود: 13",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 2:23",
+          "ar": "البقرة: 23",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The challenge also appears elsewhere. The point is only that it fits the reading in 151-e3.",
+      "checked": "lookup.py, quran 2:23 11:13"
+    },
+    {
+      "id": "151-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Many early authorities held that the meaning of the letters is known to God alone and should not be speculated about; al-Qurtubi reports this from al-Sha'bi and Sufyan al-Thawri, among others, and judges it the sound view.",
+      "quote": "They are God's secret in the Qur'an, and God has a secret in each of His books.",
+      "quote_ar": "هي سر الله في القرآن ، ولله في كل كتاب من كتبه سر",
+      "cite": [
+        {
+          "en": "Al-Qurtubi, *Al-Jami' li-Ahkam al-Qur'an*, on 2:1",
+          "ar": "القرطبي، *الجامع لأحكام القرآن*، تفسير البقرة: 1",
+          "url": "",
+          "source": "qurtubi-tafsir"
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir*, on 2:1",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير البقرة: 1",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Al-Qurtubi also reports it from Abu Bakr and 'Ali, and Ibn Kathir repeats the attribution from him; no chains are given in these places, so do not lean on the caliphs' names.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:1 ; https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:1"
+    },
+    {
+      "id": "151-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says that some of its verses are not plain in their meaning, that believers accept them, and that the 'interpretation' of these is known to God, with a long-standing disagreement over whether those firm in knowledge also know it.",
+      "quote": "And no one knows its [true] interpretation except Allāh. But those firm in knowledge say, \"We believe in it. All [of it] is from our Lord.\"",
+      "quote_ar": "وَمَا يَعْلَمُ تَأْوِيلَهُ إِلَّا اللَّهُ ۗ وَالرَّاسِخُونَ فِي الْعِلْمِ يَقُولُونَ آمَنَّا بِهِ كُلٌّ مِّنْ عِندِ رَبِّنَا",
+      "cite": [
+        {
+          "en": "Quran 3:7",
+          "ar": "آل عمران: 7",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir*, on 3:7",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير آل عمران: 7",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Readers differ over where to pause, so the verse can also be read as 'except God and those firm in knowledge'. That the opening letters are among these verses is one view (Ibn Kathir reports it from Muqatil ibn Hayyan), not an agreed one.",
+      "checked": "lookup.py, quran 3:7 ; https://api.quran.com/api/v4/tafsirs/14/by_ayah/3:7"
+    },
+    {
+      "id": "151-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari held that each letter was set apart so as to point to many meanings at once (names and attributes of God, oaths, names of the suras, openings), and rejected the idea that God would address people with words that carry no benefit or meaning.",
+      "quote": "He meant by each letter of it to point to many meanings, not to a single meaning.",
+      "quote_ar": "أراد بلفظه الدلالة بكل حرف منه على معان كثيرة ، لا على معنى واحد",
+      "cite": [
+        {
+          "en": "Al-Tabari, *Jami' al-Bayan*, on 2:1",
+          "ar": "الطبري، *جامع البيان*، تفسير البقرة: 1",
+          "url": "",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "His argument: had only one meaning been intended, the Messenger would have said so. His list also includes letter-number values, which Ibn Kathir rejects as a way of dating events (151-e14). Related view from Ibn 'Abbas and others: each letter abbreviates a word, as in the old line of poetry where the single letter qaf stands for 'I have stopped'; Ibn Kathir answers that in such poetry the context shows what is left out.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:1 ; https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:1"
+    },
+    {
+      "id": "151-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Another widely held view is that the letters are names of the suras they open; people did refer to a sura by its letters.",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on 2:1",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير البقرة: 1",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        },
+        {
+          "en": "Sahih al-Bukhari 891",
+          "ar": "صحيح البخاري 891",
+          "url": "https://sunnah.com/bukhari:891",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Ibn Kathir reports it from 'Abd al-Rahman ibn Zayd ibn Aslam, and reports al-Zamakhshari's remark that most scholars agree on it. The hadith shows Abu Hurayra naming sura 32 as 'Alif Lam Mim, Tanzil'. It does not say this is all the letters mean.",
+      "checked": "lookup.py, bukhari:891 ; https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:1"
+    },
+    {
+      "id": "151-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that these letters are part of the Book and that reciting each one is rewarded.",
+      "quote": "I do not say that Alif Lam Mim is a letter, but Alif is a letter, Lam is a letter and Mim is a letter",
+      "quote_ar": "لاَ أَقُولُ الم حَرْفٌ وَلَكِنْ أَلِفٌ حَرْفٌ وَلاَمٌ حَرْفٌ وَمِيمٌ حَرْفٌ",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 2910",
+          "ar": "جامع الترمذي 2910",
+          "url": "https://sunnah.com/tirmidhi:2910",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Al-Tirmidhi grades it hasan sahih gharib and notes that some transmitted it as Ibn Mas'ud's own words. The hadith is about the reward of recitation and does not explain what the letters mean.",
+      "checked": "lookup.py, tirmidhi:2910"
+    },
+    {
+      "id": "151-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir sums up the honest position: the letters were not revealed for nothing; if an explanation were authentically reported from the Prophet it would be taken, otherwise one stops, and scholars have not agreed on one meaning.",
+      "quote": "If anything about them is authentically established for us from the infallible one, we will say it; otherwise we stop where we have been made to stop.",
+      "quote_ar": "فإن صح لنا فيها عن المعصوم شيء قلنا به ، وإلا وقفنا حيث وقفنا",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on 2:1",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير البقرة: 1",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "He cites it as the reasoning of 'some' and adds in his own words that scholars did not agree on anything specific: whoever finds one view supported by evidence should follow it, and otherwise should suspend judgement.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:1"
+    },
+    {
+      "id": "151-e11",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Some classical scholars said the letters also caught the ear of opponents who had urged one another not to listen, so that they then heard what followed.",
+      "cite": [
+        {
+          "en": "Al-Tabari, *Jami' al-Bayan*, on 2:1",
+          "ar": "الطبري، *جامع البيان*، تفسير البقرة: 1",
+          "url": "",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Al-Qurtubi, *Al-Jami' li-Ahkam al-Qur'an*, on 2:1",
+          "ar": "القرطبي، *الجامع لأحكام القرآن*، تفسير البقرة: 1",
+          "url": "",
+          "source": "qurtubi-tafsir"
+        },
+        {
+          "en": "Quran 41:26",
+          "ar": "فصلت: 26",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir*, on 2:1",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير البقرة: 1",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir judges this weak: the letters would then be expected in all suras, and al-Baqara and Al 'Imran are Medinan and not addressed to the polytheists. Report it as a view, with that objection.",
+      "checked": "lookup.py, quran 41:26 ; https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:1 ; https://api.quran.com/api/v4/tafsirs/90/by_ayah/2:1 ; https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:1"
+    },
+    {
+      "id": "151-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "That readers do not know, or do not agree on, what something means does not show that it means nothing; the charge of an empty trick needs more than the existence of an unexplained opening.",
+      "cite": [],
+      "note": "This only removes the inference. It does not show what the letters mean."
+    },
+    {
+      "id": "151-e13",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Western academic scholars have not agreed either: proposals include owners' or scribes' initials (Nöldeke's early theory, later revised by him to a mystical reference to a heavenly scripture; Hirschfeld; Massey) and remains of abbreviated basmalas (Bellamy), which Welch judged improbable.",
+      "cite": [
+        {
+          "en": "Nöldeke et al., *The History of the Qur'an* (Brill, 2013), pp. 270–273",
+          "ar": "نولدكه وآخرون، *تاريخ القرآن* (الترجمة الإنجليزية، بريل 2013)، ص 270–273",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Keith Massey, 'A New Investigation into the \"Mystery Letters\" of the Quran', *Arabica* 43 (1996)",
+          "ar": "كيث ماسي، «بحث جديد في الحروف المقطعة»، مجلة *Arabica*، العدد 43 (1996)",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "James A. Bellamy, *Journal of the American Oriental Society* 93 (1973)",
+          "ar": "جيمس بيلامي، *مجلة الجمعية الشرقية الأمريكية* 93 (1973)",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Taken from an encyclopaedia summary, not from the works themselves. Use only to show the question is open in academic study too; do not rest anything on it.",
+      "checked": "https://en.wikipedia.org/wiki/Muqatta%CA%BFat"
+    },
+    {
+      "id": "151-e14",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "The number values or counts of the letters reveal dates of future events or a hidden mathematical code.",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on 2:1",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير البقرة: 1",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Weak: do not use. Ibn Kathir says whoever derives dates from them claims what is not his, and that the report behind it (Jewish leaders calculating the years of the community, through Ibn Ishaq from al-Kalbi) is weak. Modern numerical codes, including those suggested by Mostafa Mahmoud and Rashad Khalifa, should be left out.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/2:1"
+    }
+  ],
+  "objections": [
+    {
+      "id": "151-o1",
+      "objection": "The Qur'an calls itself clear and asks to be reflected on, so letters that nobody can explain are meaningless filler.",
+      "answer": "It is true that no explanation is agreed and none is authentically reported from the Prophet. But not knowing a meaning is not the same as there being none. The Qur'an itself says some of its verses are not plain, though whether these letters are among them is disputed, and classical scholars offered readings that fit the text: names of suras, pointers to the challenge, abbreviations, or a secret kept by God. Al-Tabari expressly denied that any of God's speech is without meaning. The letters also leave the commands and teachings of the suras fully intelligible.",
+      "evidence": [
+        "151-e5",
+        "151-e6",
+        "151-e7",
+        "151-e10",
+        "151-e12"
+      ]
+    },
+    {
+      "id": "151-o2",
+      "objection": "They are a device to impress listeners with an air of mystery.",
+      "answer": "Some classical scholars did say the openings caught the attention of people who refused to listen, so an effect on the ear is not denied; Ibn Kathir rejected even that as the reason. An arresting opening is not in itself a deception. What follows in most of these suras is a statement about the Book itself, and in several a challenge to produce its like, which invites scrutiny. The letters are ordinary letters of the alphabet, said by name; the text attaches no promise of hidden power to them.",
+      "evidence": [
+        "151-e1",
+        "151-e2",
+        "151-e3",
+        "151-e4",
+        "151-e11"
+      ]
+    },
+    {
+      "id": "151-o3",
+      "objection": "Muslims themselves give a dozen different explanations, which shows they are only guessing.",
+      "answer": "The explanations are interpretations, and the careful commentators say so: Ibn Kathir says scholars have not agreed and allows suspending judgement. The disagreement is over what the letters mean, not over whether they belong to the text or how they are recited. Western academics are no more agreed.",
+      "evidence": [
+        "151-e9",
+        "151-e10",
+        "151-e13"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "151-q1",
+      "text": "The meaning of the letters is not settled: no authentic report from the Prophet explains them, and many leading authorities said only God knows.",
+      "must_keep": true
+    },
+    {
+      "id": "151-q2",
+      "text": "The explanation from the challenge is a respected scholarly inference, not something any verse states, and four of the twenty-nine suras do not speak of the Book in their opening verses.",
+      "must_keep": true
+    },
+    {
+      "id": "151-q3",
+      "text": "Some classical Muslim scholars themselves held that the letters served to catch listeners' attention; the disagreement with the critic is over whether that makes them empty or a trick.",
+      "must_keep": true
+    },
+    {
+      "id": "151-q4",
+      "text": "Nothing here supports numerical codes or date calculations from the letters.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 75,
+      "why": "the literary challenge"
+    },
+    {
+      "article": 16,
+      "why": "whether Muhammad authored the Qur'an"
+    },
+    {
+      "article": 105,
+      "why": "what keeps interpretation from being arbitrary"
+    },
+    {
+      "article": 51,
+      "why": "Why does the Quran sometimes say 'We' when God speaks?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn Kathir, *Tafsir*, on 2:1",
+      "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير البقرة: 1",
+      "url": "",
+      "source": "ibn-kathir-tafsir"
+    },
+    {
+      "en": "Al-Tabari, *Jami' al-Bayan*, on 2:1",
+      "ar": "الطبري، *جامع البيان*، تفسير البقرة: 1",
+      "url": "",
+      "source": "tabari-tafsir"
+    }
+  ]
+}

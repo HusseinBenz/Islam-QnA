@@ -1,0 +1,511 @@
+{
+  "id": 166,
+  "question": "Must a Muslim in a non-Muslim country obey its laws?",
+  "question_ar": "هل يلزم المسلم في بلد غير مسلم أن يطيع قوانينه؟",
+  "opposing_view": {
+    "claim": "Sharia is God's law and stands above man-made law, so a Muslim living under non-Muslim rule follows Sharia wherever he can, and where the two conflict the law of the land gives way; any promise to obey it is provisional.",
+    "fair_concern": "Neighbours and fellow citizens need to know that a Muslim's word to keep the law is sincere and that nobody holds a hidden licence to break it.",
+    "cite": [
+      {
+        "en": "cspii.org, “Female Genital Mutilation in Islamic Doctrine”",
+        "ar": "موقع cspii.org، صفحة “Female Genital Mutilation in Islamic Doctrine”",
+        "url": "https://www.cspii.org/methodology/fgm-female-genital-mutilation/female-genital-mutilation-in-islamic-doctrine/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "166-a5"
+    ]
+  },
+  "items": [
+    {
+      "id": "166-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an commands believers to honour contracts and commitments, says they will be questioned about them, and forbids using oaths as a means of deceit because one community is stronger or larger than another.",
+      "quote": "And fulfill [every] commitment. Indeed, the commitment is ever [that about which one will be] questioned.",
+      "quote_ar": "وأوفوا بالعهد إن العهد كان مسئولا",
+      "cite": [
+        {
+          "en": "Quran 17:34",
+          "ar": "الإسراء: 34"
+        },
+        {
+          "en": "Quran 5:1",
+          "ar": "المائدة: 1"
+        },
+        {
+          "en": "Quran 16:91-92",
+          "ar": "النحل: 91-92"
+        }
+      ],
+      "note": "5:1 reads: 'O you who have believed, fulfill [all] contracts' (يا أيها الذين آمنوا أوفوا بالعقود). None of these verses limits the duty to promises made to Muslims.",
+      "checked": "lookup.py, quran 5:1, 17:34, 16:91-92"
+    },
+    {
+      "id": "166-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A treaty with non-Muslims binds even against a call for help from fellow Muslims living outside the Muslim state, and treaty partners who keep faith are to be given their full term.",
+      "quote": "And if they seek help of you for the religion, then you must help, except against a people between yourselves and whom is a treaty.",
+      "quote_ar": "وإن استنصروكم في الدين فعليكم النصر إلا على قوم بينكم وبينهم ميثاق",
+      "cite": [
+        {
+          "en": "Quran 8:72",
+          "ar": "الأنفال: 72"
+        },
+        {
+          "en": "Quran 9:4 and 9:7",
+          "ar": "التوبة: 4 و7"
+        }
+      ],
+      "note": "8:72 speaks of believers who had not emigrated to Medina. 9:4: 'so complete for them their treaty until their term [has ended]'. 9:7: 'So as long as they are upright toward you, be upright toward them.' These concern treaties between communities.",
+      "checked": "lookup.py, quran 8:72, 9:4, 9:7"
+    },
+    {
+      "id": "166-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet held two Muslims to a promise their pagan enemies had taken from them on the road, not to fight at Badr, although he was about to face those enemies.",
+      "quote": "we will fulfil the covenant made with them and seek God's help against them",
+      "quote_ar": "انصرفا نفي لهم بعهدهم ونستعين الله عليهم",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1787",
+          "ar": "صحيح مسلم 1787",
+          "url": "https://sunnah.com/muslim:1787",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The two were Hudhayfa ibn al-Yaman and his father, stopped by Quraysh.",
+      "checked": "lookup.py, muslim:1787"
+    },
+    {
+      "id": "166-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Mu'awiya marched toward Byzantine land while a truce was still running, meaning to strike as it expired; the Companion Amr ibn Abasa called this treachery, citing the Prophet, and Mu'awiya turned back.",
+      "quote_ar": "من كان بينه وبين قوم عهد فلا يحلن عهدا ولا يشدنه حتى يمضي أمده أو ينبذ إليهم على سواء",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 1580",
+          "ar": "جامع الترمذي 1580",
+          "url": "https://sunnah.com/tirmidhi:1580",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sunan Abi Dawud 2759",
+          "ar": "سنن أبي داود 2759",
+          "url": "https://sunnah.com/abudawud:2759",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded hasan sahih by al-Tirmidhi and sahih by al-Albani. Sense of the Arabic: whoever has a covenant with a people must neither undo nor alter it until its term ends, or he openly gives it back to them so both sides stand equal. The English translations on file are loose, so translate from the Arabic.",
+      "checked": "lookup.py, tirmidhi:1580 and abudawud:2759"
+    },
+    {
+      "id": "166-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Treachery is condemned, and its proceeds too: when al-Mughira came to Islam bringing the property of companions he had killed, the Prophet accepted his Islam and refused the property.",
+      "quote": "As regards your Islam, I accept it, but as for the property I do not take anything of it",
+      "quote_ar": "أما الإسلام فأقبل، وأما المال فلست منه في شىء",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2731",
+          "ar": "صحيح البخاري 2731",
+          "url": "https://sunnah.com/bukhari:2731",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3188",
+          "ar": "صحيح البخاري 3188",
+          "url": "https://sunnah.com/bukhari:3188",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Al-Mughira's victims were not Muslims and he was not yet a Muslim when he killed them. Bukhari 3188: 'Every betrayer will have a flag which will be fixed on the Day of Resurrection' (لكل غادر لواء ينصب لغدرته).",
+      "checked": "lookup.py, bukhari:2731 and bukhari:3188"
+    },
+    {
+      "id": "166-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Muslims are bound by the conditions they accept, except a condition that makes the forbidden lawful or the lawful forbidden.",
+      "quote": "the Muslims will be held to their conditions, except the conditions that make the lawful unlawful, or the unlawful lawful",
+      "quote_ar": "والمسلمون على شروطهم إلا شرطا حرم حلالا أو أحل حراما",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 1352",
+          "ar": "جامع الترمذي 1352",
+          "url": "https://sunnah.com/tirmidhi:1352",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sunan Abi Dawud 3594",
+          "ar": "سنن أبي داود 3594",
+          "url": "https://sunnah.com/abudawud:3594",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 2168",
+          "ar": "صحيح البخاري 2168",
+          "url": "https://sunnah.com/bukhari:2168",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Tirmidhi: hasan sahih; al-Albani: sahih. Bukhari 2168, the case of the slave woman Barira, voids 'conditions which are not in Allah's Book'. The condition there was the sellers' demand to keep the patron's tie (wala') that belongs to whoever frees a slave.",
+      "checked": "lookup.py, tirmidhi:1352, abudawud:3594, bukhari:2168"
+    },
+    {
+      "id": "166-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Shafi'i ruled that Muslims who enter a hostile land under safe conduct may neither wrong nor betray its people until they leave or the term ends; the Hanafi manual al-Hidaya likewise forbids a Muslim trader there to touch their lives or property.",
+      "quote": "If Muslims enter enemy territory under safe conduct, the enemy are safe from them until they leave or the term of their safe conduct ends, and they may not wrong them or betray them.",
+      "quote_ar": "إذا دخل قوم من المسلمين بلاد الحرب بأمان، فالعدو منهم آمنون إلى أن يفارقوهم، أو يبلغوا مدة أمانهم، وليس لهم ظلمهم ولا خيانتهم",
+      "cite": [
+        {
+          "en": "al-Shafi'i, al-Umm, 4:263",
+          "ar": "الشافعي، الأم، 4/263"
+        },
+        {
+          "en": "al-Marghinani, al-Hidaya (printed with Nasb al-Raya), 4:304",
+          "ar": "المرغيناني، الهداية (مع نصب الراية)، 4/304"
+        }
+      ],
+      "note": "The English is a direct rendering of the Arabic. Al-Hidaya's reason: by asking for safe conduct the Muslim undertook not to harm them. It makes exceptions (see qualifiers).",
+      "checked": "https://islamqa.info/ar/answers/87532 (al-Umm wording); https://islamqa.info/en/answers/87532 (al-Umm and al-Hidaya)"
+    },
+    {
+      "id": "166-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The Hanbali jurist Ibn Qudama held that safe conduct carries an unspoken promise not to betray the hosts, so cheating them is forbidden and anything taken that way must be returned.",
+      "quote": "Betraying them is forbidden, because they gave him safe conduct on condition that he not betray them and that they be safe from him; even if this is not put into words, it is understood.",
+      "quote_ar": "وأما خيانتهم، فمحرمة؛ لأنهم إنما أعطوه الأمان مشروطا بتركه خيانتهم، وأمنه إياهم من نفسه، وإن لم يكن ذلك مذكورا في اللفظ، فهو معلوم في المعنى",
+      "cite": [
+        {
+          "en": "Ibn Qudama, al-Mughni, Book of Jihad, question 7587 (9:237)",
+          "ar": "ابن قدامة، المغني، كتاب الجهاد، المسألة 7587 (9/237)",
+          "url": "https://www.islamweb.net/ar/library/content/15/6624/%D9%85%D8%B3%D8%A3%D9%84%D8%A9-%D8%AF%D8%AE%D9%84-%D8%A5%D9%84%D9%89-%D8%A3%D8%B1%D8%B6-%D8%A7%D9%84%D8%B9%D8%AF%D9%88-%D8%A8%D8%A3%D9%85%D8%A7%D9%86",
+          "source": "ibn-qudama-mughni"
+        }
+      ],
+      "note": "The English is a direct rendering of the Arabic. He adds that theft or unpaid borrowing from them must be sent back to the owners even after the Muslim has left, and forbids taking interest from them.",
+      "checked": "https://www.islamweb.net/ar/library/content/15/6624/ (al-Mughni, question 7587)"
+    },
+    {
+      "id": "166-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Obedience has a limit: a Muslim obeys what he likes and dislikes, but not an order to sin.",
+      "quote": "as long as his orders involve not one in disobedience (to Allah), but if an act of disobedience (to Allah) is imposed one should not listen to it or obey it",
+      "quote_ar": "ما لم يؤمر بمعصية، فإذا أمر بمعصية فلا سمع ولا طاعة",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7144",
+          "ar": "صحيح البخاري 7144",
+          "url": "https://sunnah.com/bukhari:7144",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1839",
+          "ar": "صحيح مسلم 1839",
+          "url": "https://sunnah.com/muslim:1839",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The hadith concerns a Muslim's own ruler. If even he is not obeyed in sin, no other authority is.",
+      "checked": "lookup.py, bukhari:7144 and muslim:1839"
+    },
+    {
+      "id": "166-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A law that restricts something Islam merely permits does not make a Muslim disobey God by complying; a real clash arises only when a law commands what God forbids or forbids what God requires.",
+      "cite": [
+        {
+          "en": "Quran 4:3",
+          "ar": "النساء: 3"
+        }
+      ],
+      "note": "Example: 4:3 permits up to four wives on condition of justice and itself tells a man who fears injustice to marry only one. Nobody is commanded to marry a second wife, so obeying a ban on polygamy breaks no command.",
+      "checked": "lookup.py, quran 4:3"
+    },
+    {
+      "id": "166-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Islam's concessions under compulsion presuppose the duty they relax: they are limited to what cannot be avoided, and missed fasts are made up.",
+      "quote": "But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him.",
+      "quote_ar": "فمن اضطر غير باغ ولا عاد فلا إثم عليه",
+      "cite": [
+        {
+          "en": "Quran 2:173",
+          "ar": "البقرة: 173"
+        },
+        {
+          "en": "Quran 64:16",
+          "ar": "التغابن: 16"
+        },
+        {
+          "en": "Quran 2:184",
+          "ar": "البقرة: 184"
+        }
+      ],
+      "note": "64:16: 'So fear Allah as much as you are able'. 2:184: the sick or travelling make up the days later. 2:173 is about forbidden food.",
+      "checked": "lookup.py, quran 2:173, 64:16, 2:184"
+    },
+    {
+      "id": "166-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In the Prophet's lifetime a group of Muslims lived for years under the Christian ruler of Abyssinia, some staying on after the move to Medina, and the Prophet honoured them when they came.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3876",
+          "ar": "صحيح البخاري 3876",
+          "url": "https://sunnah.com/bukhari:3876",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "They arrived at the time of Khaybar and he told them: 'You will have (the reward of) two migrations'. This shows residence under non-Muslim rule was accepted; the report does not itself discuss Abyssinian law.",
+      "checked": "lookup.py, bukhari:3876"
+    },
+    {
+      "id": "166-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "In 2011 the Fiqh Council of North America resolved that Islam requires Muslims living as minorities to respect the law of the land, short of disobeying God, and saw no such conflict with the US Constitution.",
+      "quote": "Islamic teachings require respect of the laws of the land where Muslims live as minorities, including the Constitution and the Bill of Rights, so long as there is no conflict with Muslims' obligation for obedience to God. We do not see any such conflict with the US Constitution and Bill of Rights.",
+      "cite": [
+        {
+          "en": "Fiqh Council of North America, Resolution on Being Faithful Muslims and Loyal Americans (2011)",
+          "ar": "مجلس الفقه في أمريكا الشمالية، قرار «مسلمون مخلصون وأمريكيون أوفياء» (2011)",
+          "url": "https://islamicity.org/4501/being-faithful-muslims-and-loyal-americans"
+        }
+      ],
+      "note": "A council's opinion, not binding on all Muslims. The resolution also says the primacy of obedience to God is commonly held by many practising Jews and Christians.",
+      "checked": "https://islamicity.org/4501/being-faithful-muslims-and-loyal-americans"
+    },
+    {
+      "id": "166-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In England and Wales, sharia councils have no legal jurisdiction and their decisions are not legally binding; an independent review found their work is mainly religious divorce, sought mostly by women.",
+      "cite": [
+        {
+          "en": "Independent review into the application of sharia law in England and Wales (Home Office, 2018)",
+          "ar": "المراجعة المستقلة لتطبيق الشريعة في إنجلترا وويلز (وزارة الداخلية البريطانية، 2018)",
+          "url": "https://assets.publishing.service.gov.uk/media/5a750e8040f0b6397f35d531/6.4152_HO_CPFG_Report_into_Sharia_Law_in_the_UK_WEB.pdf"
+        },
+        {
+          "en": "UK Parliament, written statement HLWS432 (1 February 2018)",
+          "ar": "البرلمان البريطاني، بيان كتابي HLWS432 (1 فبراير 2018)",
+          "url": "https://questions-statements.parliament.uk/written-statements/detail/2018-02-01/HLWS432"
+        }
+      ],
+      "note": "About England and Wales only. The review also found discriminatory practices in some cases (see qualifiers).",
+      "checked": "https://questions-statements.parliament.uk/written-statements/detail/2018-02-01/HLWS432; https://assets.publishing.service.gov.uk/media/5a750e8040f0b6397f35d531/6.4152_HO_CPFG_Report_into_Sharia_Law_in_the_UK_WEB.pdf (read through search excerpts)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "166-o1",
+      "objection": "Promises to unbelievers are disposable: the Qur'an announces that treaties with them are renounced, God's rulings override other commitments, and rules can be set aside when jihad requires it.",
+      "answer": "9:1-2 does renounce treaties with polytheists of that time, with four months' notice, but the same passage orders that those who had kept faith be given their full term (9:4, 9:7). 8:58 allows a treaty to be handed back when betrayal is feared, and only openly, so that both sides stand equal. Amr ibn Abasa stopped a ruler from exploiting even a truce about to expire. Deception permitted in actual fighting does not reach people who have given a Muslim safety: the jurists forbid betraying them.",
+      "evidence": [
+        "166-e2",
+        "166-e4",
+        "166-e7",
+        "166-e8"
+      ],
+      "cite": [
+        {
+          "en": "Quran 9:1-2",
+          "ar": "التوبة: 1-2"
+        },
+        {
+          "en": "Quran 8:58",
+          "ar": "الأنفال: 58"
+        }
+      ],
+      "allegations": [
+        "166-a4"
+      ]
+    },
+    {
+      "id": "166-o2",
+      "objection": "The Prophet said any condition not in God's book is void, so a Muslim's oath to a secular constitution or its laws does not bind him.",
+      "answer": "The report is authentic. It was said of a sale whose condition overrode a ruling on who inherits a freed slave's tie of patronage. Another report states the test directly: Muslims keep their conditions unless one permits the forbidden or forbids the permitted. A traffic code, a tax or a visa term is binding under that test; a promise to commit a sin is not.",
+      "evidence": [
+        "166-e6",
+        "166-e1",
+        "166-e9"
+      ]
+    },
+    {
+      "id": "166-o3",
+      "objection": "Sharia is God's law, perfect and permanent; when God and His Messenger decide a matter a Muslim has no choice, even where the host country's law differs on polygamy, child marriage, religious freedom or speech.",
+      "answer": "It is true that a believer puts God's command first (33:36), and the manuals say the source of rulings is God. But keeping covenants is one of those commands, so obeying the law is ordinarily part of obeying God. A ban on a second wife or on an early marriage forbids nothing God requires; a law protecting others' speech or right to leave a religion asks a Muslim to commit no sin. Where a law did order a sin or forbid a duty, he would not comply with that order, and the open course is lawful objection or leaving, not deceit.",
+      "evidence": [
+        "166-e1",
+        "166-e9",
+        "166-e10",
+        "166-e13"
+      ],
+      "cite": [
+        {
+          "en": "Quran 33:36",
+          "ar": "الأحزاب: 36"
+        }
+      ],
+      "allegations": [
+        "166-a3"
+      ]
+    },
+    {
+      "id": "166-o4",
+      "objection": "Sharia is not private devotion but a whole legal and political order covering crime, family, speech, apostasy, women and non-Muslims, so it cannot live with a secular constitution.",
+      "answer": "Sharia does reach well beyond worship, and some classical rules on what a Muslim state does (apostasy, the status of non-Muslims) clash with modern constitutional principles; those are treated in their own answers. The question here is what Sharia asks of a Muslim living under another state's law, and jurists answered it: honour the safety you were granted. A modern scholarly council sees respect for the land's constitution as required, short of sin.",
+      "evidence": [
+        "166-e7",
+        "166-e8",
+        "166-e13"
+      ],
+      "allegations": [
+        "166-a1"
+      ]
+    },
+    {
+      "id": "166-o5",
+      "objection": "The rule of necessity lets a Muslim drop prayer times, fasting, food laws or dress without sin, so requests for religious accommodation are political pressure rather than real obligations.",
+      "answer": "The concessions are real and generous, and they help a Muslim obey laws without sin where no other way exists. They do not show the duty is unreal: each applies only as far as compulsion or inability goes, and a missed fast is still owed. Asking for accommodation through lawful means, and accepting the answer the law gives, is what any citizen with a conscience may do.",
+      "evidence": [
+        "166-e11"
+      ],
+      "allegations": [
+        "166-a2"
+      ]
+    },
+    {
+      "id": "166-o6",
+      "objection": "Mosque councils run a parallel legal system beside the law of the land.",
+      "answer": "In England and Wales such councils have no legal jurisdiction and their rulings do not bind in law; most of their work is religious divorce. The concern is not empty: the government's review found that discriminatory practices occur in some cases and that many couples leave their religious marriage unregistered, which can leave a woman without a civil divorce. Civil law remains the law.",
+      "evidence": [
+        "166-e14"
+      ]
+    },
+    {
+      "id": "166-o7",
+      "objection": "The Qur'an orders Muslims not to obey unbelievers, so they cannot accept non-Muslim law.",
+      "answer": "In 33:1-2 the Prophet is told not to yield to disbelievers and hypocrites but to follow revelation. 25:52 tells him the same and to strive against them with the Qur'an, that is by argument. 6:121 is about eating what was not slaughtered in God's name and being argued into calling it lawful. All three forbid giving up God's command at others' urging; none forbids keeping an agreement, which revelation itself orders.",
+      "evidence": [
+        "166-e1",
+        "166-e3"
+      ],
+      "cite": [
+        {
+          "en": "Quran 33:1-2",
+          "ar": "الأحزاب: 1-2"
+        },
+        {
+          "en": "Quran 25:52",
+          "ar": "الفرقان: 52"
+        },
+        {
+          "en": "Quran 6:121",
+          "ar": "الأنعام: 121"
+        }
+      ]
+    },
+    {
+      "id": "166-o8",
+      "objection": "Safe conduct was for merchants and envoys visiting enemy lands. A Muslim born a citizen signed nothing, and 'obey those in authority among you' means Muslim rulers.",
+      "answer": "Both points have weight. 4:59 speaks of authority 'among you' and is not the basis here. Applying safe conduct to passports and citizenship is a modern analogy, though jurists held that the undertaking binds even when unspoken, because both sides understand it: living openly under a state's protection is taken to include keeping its law. The wider duties of honesty and fair dealing with peaceful neighbours do not depend on any contract.",
+      "evidence": [
+        "166-e8",
+        "166-e13",
+        "166-e1"
+      ],
+      "cite": [
+        {
+          "en": "Quran 4:59",
+          "ar": "النساء: 59"
+        },
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        }
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "166-q1",
+      "text": "The duty is not unlimited: a law that orders a sin, or forbids what God requires, is not obeyed.",
+      "must_keep": true
+    },
+    {
+      "id": "166-q2",
+      "text": "The verse on obeying 'those in authority among you' (4:59) is not by itself a command to obey a non-Muslim state; the case rests on covenant and safe conduct.",
+      "must_keep": true
+    },
+    {
+      "id": "166-q3",
+      "text": "Muslim jurists disagreed about whether one should live under non-Muslim rule at all; some required emigration, especially where religion could not be practised, citing 4:97 and a report disowning Muslims who stay among polytheists (Abu Dawud 2645, whose grading is disputed). Andrew March notes that classical tradition generally discouraged such residence, while finding grounds within it for loyalty to a non-Muslim state.",
+      "must_keep": true
+    },
+    {
+      "id": "166-q4",
+      "text": "The classical rulings on safe conduct were framed for Muslims visiting lands often at war with them; applying them to visas and citizenship is a modern extension by analogy.",
+      "must_keep": true
+    },
+    {
+      "id": "166-q5",
+      "text": "Al-Hidaya makes exceptions: if the host ruler himself breaks faith, by seizing the Muslim's property or imprisoning him, the restriction lapses, and a prisoner of war is not bound as a guest under safe conduct is.",
+      "must_keep": true
+    },
+    {
+      "id": "166-q6",
+      "text": "Abu Hanifa and his student Muhammad al-Shaybani are reported to have allowed a Muslim to take interest, without treachery, from people of a land at war; most jurists, Ibn Qudama among them, rejected this.",
+      "must_keep": false
+    },
+    {
+      "id": "166-q7",
+      "text": "The British review found that discriminatory practices against women do occur in some sharia councils.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 27,
+      "why": "what Sharia is and what it covers"
+    },
+    {
+      "article": 107,
+      "why": "the classical apostasy penalty, a real point of tension with modern law"
+    },
+    {
+      "article": 31,
+      "why": "polygamy as a conditional permission"
+    },
+    {
+      "article": 24,
+      "why": "how Islam views people of other faiths"
+    },
+    {
+      "article": 165,
+      "why": "Does Islam tell Muslims to migrate in order to take over?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Andrew F. March, “Islamic Foundations for a Social Contract in non-Muslim Liberal Democracies”, *American Political Science Review* 101:2 (2007), 235–252",
+      "ar": "أندرو مارش، “Islamic Foundations for a Social Contract in non-Muslim Liberal Democracies”، *American Political Science Review* 101:2 (2007)، 235–252",
+      "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/islamic-foundations-for-a-social-contract-in-nonmuslim-liberal-democracies/283750E1A916AA9118E4F06BE4C90E96"
+    }
+  ]
+}

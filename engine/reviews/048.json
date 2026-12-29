@@ -1,0 +1,8 @@
+{
+  "id": 48,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier, last sentence", "problem": "The must_keep 048-q3 ('A fragile moment is not a failure') appears only as 'None of this makes a fragile moment a failure' at the end of a paragraph about 29:69 and unanswered prayer. It is present, but it reads as a remark on those limits more than as a point of its own.", "fix": "Optionally end with the plain sentence 'A fragile moment is not a failure.'", "small": true}
+  ]
+}

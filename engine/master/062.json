@@ -1,0 +1,87 @@
+{
+  "id": 62,
+  "question": "Does evolution rule out a creator?",
+  "summary": "Evolution describes how living things changed, and that does not by itself show that no creator stands behind it. Nor does this prove God exists. The belief that Adam was created directly rests on revelation, and it differs from the biological account of human ancestry.",
+  "mirror": [
+    "For a long time the fit between a creature and its surroundings looked like a maker's signature. Darwin offered another account: small inherited differences, sifted over vast spans of time, can build what looks planned. Fossils, anatomy and genetics point the same way, and they take in human beings too.",
+    "On this view a creator has no work left to do, and a first man shaped from clay has no place in the story. Behind it lies a sound instinct. Claims about nature should answer to evidence, and faith should not be a licence to wave away well-supported science."
+  ],
+  "pivot": "The thing to test is narrower than the quarrel usually sounds. Does an account of how living things came to differ also tell us that nothing stands behind them?",
+  "core": {
+    "heading": "What a process can and cannot rule out",
+    "claim": "**Evolution is an account of how living things changed and branched, and on its own it cannot tell us that no creator stands behind that history.**",
+    "pillars": [
+      {
+        "lead": "A mechanism answers a different question",
+        "body": [
+          "Three questions get folded into one here. What happened is for science. Whether a natural process shuts God out is for philosophy. What the Qur'an says about Adam is a matter of reading revelation.",
+          "Showing how something works is a different act from showing that nothing is behind it. Biology can trace which forms came from which. That tracing does not say whether the whole sequence was willed, just as [a law of nature](article.html?id=61) does not."
+        ],
+        "evidence": ["062-e1"]
+      },
+      {
+        "lead": "What selection has to start with",
+        "body": [
+          "Variation and selection do not begin from nothing. They take for granted stable laws, a chemistry capable of life, the first systems able to copy themselves and genetic codes that carry information. Selection works with these without explaining them.",
+          "This is no bet that science will never explain how life began. A finished chemical account of that step would again describe how it happened. A case for God should not hang on the gap staying open."
+        ],
+        "evidence": ["062-e2", "062-e1"]
+      },
+      {
+        "lead": "Stages are no rival to God in the Qur'an",
+        "body": [
+          "The Qur'an speaks of God creating people *\"in stages\"* (Quran 71:14) and creating by His decree (Quran 54:49). These verses do not teach that one species descends from another, and they should not be sold as a forecast of Darwin.",
+          "Their bearing here is modest. In this scripture, something can come about step by step and still be God's act. A believer who meets a gradual process has not thereby met a competitor to God."
+        ],
+        "evidence": ["062-e6"]
+      }
+    ],
+    "warrant": {
+      "lead": "The missing step",
+      "body": [
+        "To travel from evolution to atheism you need one more line: whatever happens through a natural process happens without God. Nothing dug from rock or read in a genome supplies it. It is a philosophical position, open to argument, but it cannot borrow the authority of the biology."
+      ]
+    },
+    "qualifier": {
+      "lead": "What this leaves standing",
+      "body": [
+        "Biologists support evolution and common ancestry with real evidence, including observed change in populations (National Academy of Sciences and Institute of Medicine, *Science, Evolution, and Creationism*, 2008). Selection is systematic, so this is no theory of pure chance. Most biologists reject intelligent design as a scientific alternative, and questioning a finding takes scientific evidence.",
+        "Nor has anything here proved that God exists. It removes one reason for saying He does not. The genetic 'Adam' and 'Eve' are not the couple of scripture, and human and chimpanzee DNA are very alike. Neither fact should be denied or bent.",
+        "Adam's direct creation is a matter of revelation, not of biology, and it differs from the biological account of human ancestry. Muslims also differ over how far evolution can be accepted, and their positions are readings of scripture."
+      ],
+      "keeps": ["062-q1", "062-q2", "062-q3", "062-q4", "062-q5"]
+    }
+  },
+  "inoculation": {
+    "heading": "But what about Adam?",
+    "objection": "You have defended a creator in the abstract. Yours made a man from clay, with no parents, while biology says humans share ancestors with apes. Either your scripture is wrong or you must quietly rewrite it.",
+    "response": [
+      "The tension is real. Most Muslim scholars read the Adam passages as direct creation. The Qur'an likens Jesus to Adam, and says of Adam that God *\"created him from dust; then He said to him, 'Be,' and he was\"* (Quran 3:59). Al-Tabari and Ibn Kathir explain that Jesus had no father, while Adam had neither father nor mother.",
+      "Showing that a creator is possible does not settle this either way. It rests on revelation, so someone who does not accept the Qur'an has no biological reason to accept it. A believer who disputes the biology has to do so with biological evidence.",
+      "Muslims do not all stop at the same place. Some modern writers accept evolution for other living things while holding to Adam's special creation. Mostafa Mahmoud went further, reading clay and spirit as stages compatible with gradual development (*Dialogue with an Atheist*, pp. 137–139, 146–147). On the majority reading, the difference with biology remains."
+    ],
+    "evidence": ["062-e3", "062-e7", "062-e11"]
+  },
+  "close": "Claims about the world should answer to evidence, and that is common ground. The evidence has much to say about how life changed, while the question of who, if anyone, stands behind it still has to be argued openly.",
+  "handled": ["062-o1", "062-o5"],
+  "more": [
+    {
+      "objection": "062-o2",
+      "claim": "The genetic 'Adam' and 'Eve' are not your Adam and Eve: many others lived alongside them, and they are dated far apart.",
+      "reply": "Right on the main point. The names mark the most recent ancestors in the unbroken male and female lines, who were neither alone nor a couple, though one 2013 study found their date ranges overlapping (Stanford Medicine). They neither confirm nor date the scriptural pair. Muslim belief in descent from that pair rests on revelation (Quran 4:1; Sahih al-Bukhari 3340).",
+      "evidence": ["062-e12", "062-e9", "062-e10"]
+    },
+    {
+      "objection": "062-o3",
+      "claim": "Humans and chimpanzees share about 98.5 percent of their DNA, which shows common ancestry and leaves no room for a special human creation.",
+      "reply": "The similarity is real. A 2005 comparison found the directly comparable stretches about 99 percent identical (Washington University in St. Louis), and biologists count such patterns as evidence of common ancestry. A percentage alone does not say what a human being is, but that remark does not dispose of the wider pattern. Adam's direct creation is held on the basis of revelation, and it differs from the account of human origins this evidence supports.",
+      "evidence": ["062-e13", "062-e3", "062-e1"]
+    },
+    {
+      "objection": "062-o4",
+      "claim": "Humans are one developed animal among others, differing only by degree, so special dignity, equal rights and religious duty are leftover metaphysics.",
+      "reply": "We do share a material nature with animals: the Qur'an speaks of clay and says every creature was made from water (Quran 32:7–9, 24:45). Denying special worth needs a further premise, that nature is all there is, which biology does not supply. The Qur'an grounds dignity in God's honouring the children of Adam (Quran 17:70). None of this says atheists cannot value people.",
+      "evidence": ["062-e14", "062-e15"]
+    }
+  ]
+}

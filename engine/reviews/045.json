@@ -1,0 +1,10 @@
+{
+  "id": 45,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier", "problem": "The agnostic paragraphs now answer the allegation, but they sit under 'What is still to be shown' with nothing to say why an agnostic enters there.", "fix": "Add a short lead-in, for example 'The case about God is also still open to the agnostic.', or move the reply to 'more' under 045-o1 and drop it from 'handled'.", "small": true},
+    {"part": "warrant", "problem": "'Even the verdict that experiment has a fine record' answers a point about experiment's record that no one on the page has raised, since pillar 2 only calls it the best tool for physical questions.", "fix": "In pillar 2, give the careful empiricist the appeal to experiment's record: 'experiment is the best tool for physical questions, as its record shows'.", "small": true},
+    {"part": "inoculation", "problem": "The sentence beginning 'If they seem to' reads as the page's own ruling, though it is Ibn Taymiyya's account.", "fix": "Write 'On his account, if they seem to, the argument is faulty, the report is unsound or it has been misread.'", "small": true}
+  ]
+}

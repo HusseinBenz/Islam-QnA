@@ -1,0 +1,691 @@
+{
+  "id": 128,
+  "question": "Did revelations come to suit Muhammad's personal wishes?",
+  "question_ar": "هل كان الوحي ينزل على هوى النبي محمد ﷺ؟",
+  "opposing_view": {
+    "claim": "Revelations kept arriving when Muhammad needed them, giving him privileges, settling his household quarrels, licensing his decisions and answering his critics, which is what one would expect if he was their author.",
+    "fair_concern": "A message said to come from God should not bend to the comfort, desire or power of the man who delivers it; anyone is right to be wary of a leader whose revelations favour himself.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 59, 67, 70",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 59، 67، 70",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "128-a11"
+    ]
+  },
+  "items": [
+    {
+      "id": "128-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Qur'an records the Prophet's private fear of what people would say (33:37), and Aisha argued that if he had hidden any of the revelation, he would have hidden that verse.",
+      "quote": "If Muhammad were to conceal anything which was sent to him, he would have certainly concealed this verse",
+      "quote_ar": "وَلَوْ كَانَ مُحَمَّدٌ صلى الله عليه وسلم كَاتِمًا شَيْئًا مِمَّا أُنْزِلَ عَلَيْهِ لَكَتَمَ هَذِهِ الآيَةَ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 177",
+          "ar": "صحيح مسلم 177",
+          "url": "https://sunnah.com/muslim:177a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 7420",
+          "ar": "صحيح البخاري 7420",
+          "url": "https://sunnah.com/bukhari:7420",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The verse says: 'And you feared the people, while Allāh has more right that you fear Him.' The same verse also announces his marriage to Zaynab, which critics read as serving his desire (see answer 129).",
+      "checked": "lookup.py, quran:33:37, muslim:177, bukhari:7420"
+    },
+    {
+      "id": "128-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an openly corrects the Prophet: for excusing men from a campaign (9:43), for taking ransom for captives after Badr (8:67-68), and for turning from a blind man to court a self-satisfied one (80:1-10).",
+      "quote": "Allāh has pardoned you, [O Muḥammad, but] why did you give them permission [to remain behind]?",
+      "quote_ar": "عَفَا اللَّهُ عَنكَ لِمَ أَذِنتَ لَهُمْ",
+      "cite": [
+        {
+          "en": "Quran 9:43, 8:67-68 and 80:1-10",
+          "ar": "التوبة: 43؛ الأنفال: 67-68؛ عبس: 1-10"
+        },
+        {
+          "en": "Sahih Muslim 1763",
+          "ar": "صحيح مسلم 1763",
+          "url": "https://sunnah.com/muslim:1763",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim 1763: at Badr the Prophet preferred Abu Bakr's advice (ransom) to 'Umar's; the next day 'Umar found him and Abu Bakr weeping over the rebuke. The same passage then allows the booty already taken. 80:1-2 reads: 'He frowned and turned away because there came to him the blind man'.",
+      "checked": "lookup.py, quran:9:43, quran:8:67-68, quran:80:1-10, muslim:1763"
+    },
+    {
+      "id": "128-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Revelation refused some of the Prophet's strongest wishes: he could not guide the uncle he loved, was stopped from asking forgiveness for him, and was told the fate of enemies he was praying against was not his to decide.",
+      "quote": "Indeed, [O Muḥammad], you do not guide whom you like, but Allāh guides whom He wills.",
+      "quote_ar": "إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ",
+      "cite": [
+        {
+          "en": "Quran 28:56, 9:113 and 3:128",
+          "ar": "القصص: 56؛ التوبة: 113؛ آل عمران: 128"
+        },
+        {
+          "en": "Sahih al-Bukhari 4675",
+          "ar": "صحيح البخاري 4675",
+          "url": "https://sunnah.com/bukhari:4675",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4069",
+          "ar": "صحيح البخاري 4069",
+          "url": "https://sunnah.com/bukhari:4069",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 4675: at Abu Talib's deathbed the Prophet said he would keep asking forgiveness for him unless forbidden, and 9:113 forbade it. Bukhari 4069: he was invoking a curse on particular opponents in the dawn prayer when 3:128 was revealed.",
+      "checked": "lookup.py, quran:28:56, quran:9:113, quran:3:128, bukhari:4675, bukhari:4069"
+    },
+    {
+      "id": "128-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an threatens the Prophet himself if he should invent anything in God's name, and has him say that he may not change it on his own.",
+      "quote": "And if he [i.e., Muḥammad] had made up about Us some [false] sayings, We would have seized him by the right hand; Then We would have cut from him the aorta.",
+      "quote_ar": "وَلَوْ تَقَوَّلَ عَلَيْنَا بَعْضَ الْأَقَاوِيلِ لَأَخَذْنَا مِنْهُ بِالْيَمِينِ ثُمَّ لَقَطَعْنَا مِنْهُ الْوَتِينَ",
+      "cite": [
+        {
+          "en": "Quran 69:44-46 and 10:15",
+          "ar": "الحاقة: 44-46؛ يونس: 15"
+        }
+      ],
+      "note": "10:15: 'It is not for me to change it on my own accord. I only follow what is revealed to me.' These verses show what the text claims about itself; they do not prove the claim.",
+      "checked": "lookup.py, quran:69:44-47, quran:10:15"
+    },
+    {
+      "id": "128-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When his wife Aisha was slandered and a revelation would have served him most, none came for a month, while he stayed uncertain and his household and community suffered.",
+      "quote": "He had stayed a month without receiving any Divine Inspiration concerning my case.",
+      "quote_ar": "وَقَدْ لَبِثَ شَهْرًا، لاَ يُوحَى إِلَيْهِ فِي شَأْنِي",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4750",
+          "ar": "صحيح البخاري 4750",
+          "url": "https://sunnah.com/bukhari:4750",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The same report says that while revelation delayed he consulted 'Ali and Usama about separating from her, that she noticed less kindness from him, and that he told her: if you are innocent God will clear you, and if you have sinned, ask His forgiveness.",
+      "checked": "lookup.py, bukhari:4750"
+    },
+    {
+      "id": "128-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When the sun was eclipsed on the day his infant son Ibrahim died and people took it as a sign for him, the Prophet denied it.",
+      "quote": "The sun and the moon do not eclipse because of the death or life (i.e. birth) of someone.",
+      "quote_ar": "إِنَّ الشَّمْسَ وَالْقَمَرَ لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1043",
+          "ar": "صحيح البخاري 1043",
+          "url": "https://sunnah.com/bukhari:1043",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "This is his own saying, not a verse. It shows him declining a sign that would have raised his standing.",
+      "checked": "lookup.py, bukhari:1043"
+    },
+    {
+      "id": "128-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Qur'an does give the Prophet things others did not get, and Aisha, on hearing one such verse, told him his Lord was quick to meet his wishes.",
+      "quote": "I feel that your Lord hastens in fulfilling your wishes and desires",
+      "quote_ar": "مَا أُرَى رَبَّكَ إِلاَّ يُسَارِعُ فِي هَوَاكَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4788",
+          "ar": "صحيح البخاري 4788",
+          "url": "https://sunnah.com/bukhari:4788",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1464",
+          "ar": "صحيح مسلم 1464",
+          "url": "https://sunnah.com/muslim:1464a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 33:50-51, 2:144 and 93:5",
+          "ar": "الأحزاب: 50-51؛ البقرة: 144؛ الضحى: 5"
+        }
+      ],
+      "note": "She said this of 33:51, which let him choose the turns of his wives, and admits she was jealous of women who offered themselves to him. 33:50 gives a marriage permission 'only for you, excluding the [other] believers'. 2:144 changes the prayer direction to one 'with which you will be pleased'. A hadith commentary reads her remark to mean that God brings about what he loves without delay. She narrated it herself and stayed his wife and a believer.",
+      "checked": "lookup.py, bukhari:4788, muslim:1464, quran:33:50-51, quran:2:144, quran:93:5; https://hadeethenc.com/ar/browse/hadith/65337"
+    },
+    {
+      "id": "128-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verses on the Prophet's standing have concrete settings (collective work, guests who would not leave, steadfastness under siege), and he forbade inflating his status.",
+      "cite": [
+        {
+          "en": "Quran 24:62, 33:21 and 33:53",
+          "ar": "النور: 62؛ الأحزاب: 21 و53"
+        },
+        {
+          "en": "Sahih al-Bukhari 4791",
+          "ar": "صحيح البخاري 4791",
+          "url": "https://sunnah.com/bukhari:4791",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3445",
+          "ar": "صحيح البخاري 3445",
+          "url": "https://sunnah.com/bukhari:3445",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "24:62 asks believers not to leave a matter of common concern without permission. 33:21 sits in the passage on the siege by the confederates, next to 33:22. Bukhari 4791: guests stayed talking after his wedding meal; 33:53 says this troubled him and he was too shy to tell them. 33:53 also forbids marrying his widows, and 33:6 calls his wives the believers' mothers. Bukhari 3445: 'Do not exaggerate in praising me as the Christians praised the son of Mary, for I am only a Slave.'",
+      "checked": "lookup.py, quran:24:62, quran:33:21-22, quran:33:53, quran:33:6, bukhari:4791, bukhari:3445"
+    },
+    {
+      "id": "128-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "His position also carried burdens and limits: extra night prayer, a ban on further marriages, no charity for his family, no inheritance for his heirs, and a household that could go two months without a cooking fire.",
+      "cite": [
+        {
+          "en": "Quran 73:2, 17:79, 33:52 and 33:28-29",
+          "ar": "المزمل: 2؛ الإسراء: 79؛ الأحزاب: 52 و28-29"
+        },
+        {
+          "en": "Sahih al-Bukhari 4836",
+          "ar": "صحيح البخاري 4836",
+          "url": "https://sunnah.com/bukhari:4836",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1072",
+          "ar": "صحيح مسلم 1072",
+          "url": "https://sunnah.com/muslim:1072a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6727",
+          "ar": "صحيح البخاري 6727",
+          "url": "https://sunnah.com/bukhari:6727",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6459",
+          "ar": "صحيح البخاري 6459",
+          "url": "https://sunnah.com/bukhari:6459",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2916",
+          "ar": "صحيح البخاري 2916",
+          "url": "https://sunnah.com/bukhari:2916",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1478",
+          "ar": "صحيح مسلم 1478",
+          "url": "https://sunnah.com/muslim:1478",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Bukhari 4836: he prayed until his feet swelled. Muslim 1072: charity is not lawful for Muhammad or his family. Bukhari 6727: what prophets leave is charity. Bukhari 2916: he died with his armour pawned for barley. Muslim 1478 and 33:28-29: when his wives asked for more maintenance, they were offered a gracious release or staying with him as things were.",
+      "checked": "lookup.py, quran:73:2, quran:17:79, quran:33:28-29, quran:33:52, bukhari:4836, muslim:1072, bukhari:6727, bukhari:6459, bukhari:2916, muslim:1478"
+    },
+    {
+      "id": "128-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Messenger's fifth of the spoils is named together with relatives, orphans, the needy and travellers, and the Prophet said even that fifth went back to the community.",
+      "quote": "I have no right as much as this of your booty, but only to the fifth. and the fifth is returned to you",
+      "quote_ar": "وَلاَ يَحِلُّ لِي مِنْ غَنَائِمِكُمْ مِثْلُ هَذَا إِلاَّ الْخُمُسَ وَالْخُمُسُ مَرْدُودٌ فِيكُمْ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2755",
+          "ar": "سنن أبي داود 2755",
+          "url": "https://sunnah.com/abudawud:2755",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Quran 8:41 and 8:1",
+          "ar": "الأنفال: 41 و1"
+        },
+        {
+          "en": "Sahih al-Bukhari 2904",
+          "ar": "صحيح البخاري 2904",
+          "url": "https://sunnah.com/bukhari:2904",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3113",
+          "ar": "صحيح البخاري 3113",
+          "url": "https://sunnah.com/bukhari:3113",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 335",
+          "ar": "صحيح البخاري 335",
+          "url": "https://sunnah.com/bukhari:335",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Abu Dawud 2755 is graded sahih. Bukhari 2904: the Banu al-Nadir property was at the Prophet's own disposal; he took his family's yearly upkeep from it and spent the rest on arms and horses. Bukhari 3113: his daughter Fatima, worn out by the hand mill, asked for a servant from the captives, and he gave her words of remembrance instead. Bukhari 335: lawful booty is named among things given to him and not to earlier prophets.",
+      "checked": "lookup.py, abudawud:2755, quran:8:41, quran:8:1, bukhari:2904, bukhari:3113, bukhari:335"
+    },
+    {
+      "id": "128-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Some revelations matched 'Umar's advice, including where 'Umar opposed the Prophet's own choice, and one then went against what 'Umar wanted.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 402",
+          "ar": "صحيح البخاري 402",
+          "url": "https://sunnah.com/bukhari:402",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 146",
+          "ar": "صحيح البخاري 146",
+          "url": "https://sunnah.com/bukhari:146",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1269",
+          "ar": "صحيح البخاري 1269",
+          "url": "https://sunnah.com/bukhari:1269",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4795",
+          "ar": "صحيح البخاري 4795",
+          "url": "https://sunnah.com/bukhari:4795",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 146: 'Umar urged the Prophet to have his wives veiled and he did not; 'Umar called out to Sawda at night in order to bring this about, and the veil verse followed. Bukhari 402: 'Umar says his Lord agreed with him in three things. Bukhari 1269: the Prophet prayed the funeral prayer over 'Abdullah ibn Ubayy despite 'Umar's objection, and 9:84 then forbade it. Bukhari 4795: after the veil, 'Umar again told Sawda she was recognisable; a revelation then allowed the women to go out for their needs. Another report, from Anas (Bukhari 4791), ties the veil verse to the guests at Zaynab's wedding.",
+      "checked": "lookup.py, bukhari:402, bukhari:146, bukhari:1269, bukhari:4795, bukhari:4791, quran:9:84"
+    },
+    {
+      "id": "128-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Sura 66 opens by reproving the Prophet for forbidding himself something lawful to please his wives, and gives a rule on oaths for all believers; reports differ on what the thing was.",
+      "quote": "O Prophet, why do you prohibit [yourself from] what Allāh has made lawful for you, seeking the approval of your wives?",
+      "quote_ar": "يَا أَيُّهَا النَّبِيُّ لِمَ تُحَرِّمُ مَا أَحَلَّ اللَّهُ لَكَ ۖ تَبْتَغِي مَرْضَاتَ أَزْوَاجِكَ",
+      "cite": [
+        {
+          "en": "Quran 66:1-5 and 66:10",
+          "ar": "التحريم: 1-5 و10"
+        },
+        {
+          "en": "Sahih al-Bukhari 5267",
+          "ar": "صحيح البخاري 5267",
+          "url": "https://sunnah.com/bukhari:5267",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan al-Nasa'i 3959",
+          "ar": "سنن النسائي 3959",
+          "url": "https://sunnah.com/nasai:3959"
+        },
+        {
+          "en": "Sahih al-Bukhari 4911",
+          "ar": "صحيح البخاري 4911",
+          "url": "https://sunnah.com/bukhari:4911",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "al-Nawawi, Commentary on Sahih Muslim (quoting al-Qadi 'Iyad)",
+          "ar": "النووي، شرح صحيح مسلم (نقلًا عن القاضي عياض)",
+          "source": "nawawi-sharh-muslim"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir, on 66:1",
+          "ar": "تفسير ابن كثير، التحريم: 1",
+          "source": "ibn-kathir-tafsir"
+        },
+        {
+          "en": "Ibn Hajar, Fath al-Bari, 9:376",
+          "ar": "ابن حجر، فتح الباري، 9/376",
+          "source": "ibn-hajar-fath"
+        }
+      ],
+      "note": "Bukhari 5267 (Aisha): he swore off honey he had been drinking at Zaynab's after Aisha and Hafsa arranged to say he smelled of a gum. Ibn Kathir holds the honey account correct, and al-Qadi 'Iyad is quoted as saying the Mariya story has no sound route. But Nasa'i 3959 (Anas), graded sahih in chain (Ibn Hajar likewise), says it was a slave woman of his whom Aisha and Hafsa pressed him to give up; it does not name her. 66:2 sets the release of oaths for the believers generally, and Ibn 'Abbas applied the passage as a general rule (Bukhari 4911). 66:4-5 warns the two wives, and 66:10 says marriage to a prophet did not save the wives of Noah and Lot.",
+      "checked": "lookup.py, quran:66:1-5, quran:66:10, bukhari:5267, nasai:3959, bukhari:4911; https://islamqa.info/ar/answers/334173 ; https://hadithprophet.com/hadith-49948.html"
+    },
+    {
+      "id": "128-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The war and treaty verses carry conditions and blame as well as permission: a treaty may be dropped only openly, the weak and poor are excused, and defeat is put down to the Muslims' own disobedience.",
+      "quote": "throw [their treaty] back to them, [putting you] on equal terms. Indeed, Allāh does not like traitors.",
+      "quote_ar": "فَانبِذْ إِلَيْهِمْ عَلَىٰ سَوَاءٍ ۚ إِنَّ اللَّهَ لَا يُحِبُّ الْخَائِنِينَ",
+      "cite": [
+        {
+          "en": "Quran 8:58, 9:91-92, 3:152, 59:5, 47:20 and 9:81",
+          "ar": "الأنفال: 58؛ التوبة: 91-92؛ آل عمران: 152؛ الحشر: 5؛ محمد: 20؛ التوبة: 81"
+        },
+        {
+          "en": "Quran 48:1 and 48:18-25",
+          "ar": "الفتح: 1 و18-25"
+        },
+        {
+          "en": "Sahih al-Bukhari 3182",
+          "ar": "صحيح البخاري 3182",
+          "url": "https://sunnah.com/bukhari:3182",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "59:5 approves the cutting of palms after the fact. 9:81 warns those who stayed back and said it was too hot that Hell is hotter. 48:20 does promise much booty. 48:25 gives a reason for holding back at Hudaybiyya: unknown believers in Mecca might have been harmed. Bukhari 3182: 'Umar objected to the truce's terms; the Prophet accepted them first, and Sura al-Fath came afterwards.",
+      "checked": "lookup.py, quran:8:58, quran:9:81, quran:9:91-92, quran:3:152, quran:59:5, quran:47:20, quran:48:1, quran:48:18-20, quran:48:25, bukhari:3182"
+    },
+    {
+      "id": "128-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Sura 111 answered Abu Lahab's curse at the Prophet's first public warning, and 68:10-16 condemns a hostile opponent's conduct without naming him; the Prophet himself was told to bear abuse patiently and is reported never to have avenged a personal wrong.",
+      "cite": [
+        {
+          "en": "Quran 111:1-5 and 68:4-16",
+          "ar": "المسد: 1-5؛ القلم: 4-16"
+        },
+        {
+          "en": "Sahih al-Bukhari 4770",
+          "ar": "صحيح البخاري 4770",
+          "url": "https://sunnah.com/bukhari:4770",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4917",
+          "ar": "صحيح البخاري 4917",
+          "url": "https://sunnah.com/bukhari:4917",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3560",
+          "ar": "صحيح البخاري 3560",
+          "url": "https://sunnah.com/bukhari:3560",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 73:10 and 41:34",
+          "ar": "المزمل: 10؛ فصلت: 34"
+        }
+      ],
+      "note": "68:13 is rendered 'an illegitimate pretender' by Saheeh International; Ibn 'Abbas read the word of a man of Quraysh with a noticeable mark like a sheep's (Bukhari 4917). The same sura says to the Prophet 'you are of a great moral character' (68:4). Bukhari 3560 (Aisha): he did not take revenge for himself.",
+      "checked": "lookup.py, quran:111:1-5, quran:68:4, quran:68:10-16, quran:73:10, quran:41:34, bukhari:4770, bukhari:4917, bukhari:3560"
+    },
+    {
+      "id": "128-e15",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Scottish historian W. Montgomery Watt judged that Muhammad's readiness to suffer for his beliefs and the character of his followers tell against imposture.",
+      "quote": "To suppose Muhammad an impostor raises more problems than it solves",
+      "cite": [
+        {
+          "en": "W. Montgomery Watt, Muhammad at Mecca (1953), p. 52",
+          "ar": "مونتغمري وات، محمد في مكة (1953)، ص 52",
+          "source": "watt-mecca"
+        }
+      ],
+      "note": "This is a judgment on sincerity, not a statement that the Qur'an is from God.",
+      "checked": "https://islamweb.net/en/hajj/article/143317/w-montgomery-watt"
+    },
+    {
+      "id": "128-e16",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Timing alone cannot decide authorship, since a scripture sent in stages to guide a living community would be expected to answer events; the better test is what happens when the Prophet's interest and the text pull apart.",
+      "cite": [
+        {
+          "en": "Quran 25:32-33",
+          "ar": "الفرقان: 32-33"
+        }
+      ],
+      "note": "The Qur'an itself says it was spaced out to strengthen the Prophet's heart and to answer what opponents brought. The test is met by rebukes (e2), refusals (e3), a long silence (e5) and limits on himself (e9); it does not show that every verse ran against his wishes.",
+      "checked": "lookup.py, quran:25:32-33"
+    }
+  ],
+  "objections": [
+    {
+      "id": "128-o1",
+      "objection": "The Qur'an raises his status and serves his convenience: people need his leave to go, his home is protected, no one may marry his widows, he is the model to copy, and even Aisha noticed that his Lord was quick to please him.",
+      "answer": "He did receive rulings others did not, and the privileges should be admitted. But the settings are concrete: leave concerns a shared task, the home rules followed guests he was too shy to dismiss, and the model verse praises steadfastness under siege. He forbade exaggerating his status, and his position brought extra prayer, limits and hardship. The violent reaction of some Muslims to insults says nothing about who wrote the Qur'an.",
+      "evidence": [
+        "128-e7",
+        "128-e8",
+        "128-e9"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 124, 131–132",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 124، 131–132",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "128-a1"
+      ]
+    },
+    {
+      "id": "128-o2",
+      "objection": "Sura 66 is God stepping into a domestic row, to free Muhammad from an oath about honey or a concubine and to threaten his wives with divorce; that is beneath a divine scripture.",
+      "answer": "The passage does concern a household matter, and one sound report says it was about a slave woman, while the two Sahihs give the honey account. Yet it begins by reproving him for giving way to please his wives, draws from it a rule on oaths for everyone, exposes the breaking of a confidence, and ends by saying that closeness to a prophet saves no one.",
+      "evidence": [
+        "128-e12"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 21–24",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 21–24",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "128-a2"
+      ]
+    },
+    {
+      "id": "128-o3",
+      "objection": "The spoils rules enriched him: booty was placed at God's and the Messenger's disposal, he took a fifth, plunder was made lawful for him as for no prophet before, and the Nadir lands fed his household and his wars.",
+      "answer": "These facts are correct: he had a share and control of the Nadir property, which supplied his family's yearly upkeep and arms. The fifth, though, is shared with orphans, the needy and others, he said it went back to the believers, and the record of his household is one of want: pawned armour, no money left behind, nothing for heirs, and wives told to accept this or leave.",
+      "evidence": [
+        "128-e10",
+        "128-e9"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 109, 122",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 109، 122",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "128-a3"
+      ]
+    },
+    {
+      "id": "128-o4",
+      "objection": "Revelations arrived just in time to push reluctant fighters, brand the unwilling as hypocrites, allow a treaty to be dropped, approve felling palms, comfort the defeated and sell the climb-down at Hudaybiyya as a victory with promises of loot.",
+      "answer": "Verses did respond to events, some approved what was done, and the warnings to those who refused to march are severe. But the permission to drop a treaty forbids doing it secretly, the sick and poor are excused, the defeat is blamed on the Muslims, he is rebuked for excusing men too readily, and at Hudaybiyya he accepted unpopular terms before the sura came.",
+      "evidence": [
+        "128-e13",
+        "128-e2",
+        "128-e16"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 104, 111–112, 119–122, 136–139, 154, 156–157",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 104، 111–112، 119–122، 136–139، 154، 156–157",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "128-a4",
+        "128-a6",
+        "128-a13"
+      ]
+    },
+    {
+      "id": "128-o5",
+      "objection": "The veil came from Umar, not God: Muhammad would not act until Umar pointedly recognised Sawda at night, and then a revelation gave Umar what he wanted.",
+      "answer": "The sequence is in al-Bukhari, and Umar himself says his Lord agreed with him. Yet the Prophet had not met the demand on his own authority, a later revelation let the women go out despite Umar's remark, and at other times revelation sided with Umar against what the Prophet had just done. A revelation agreeing with a Companion's advice does not show who authored it, either way.",
+      "evidence": [
+        "128-e11",
+        "128-e2"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Veiling”",
+          "ar": "موقع cspii.org، صفحة “Veiling”",
+          "url": "https://www.cspii.org/methodology/research-reports/veiling/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "128-a5"
+      ]
+    },
+    {
+      "id": "128-o6",
+      "objection": "A book for all humanity is taken up with his private troubles, Zaynab and his wife's reputation; in the slander affair he half believed the rumour, and only after a month did a convenient verse clear her.",
+      "answer": "He did waver, consulted about separating and asked her to repent if she had sinned, and Aisha herself had not expected a recited revelation about her. But a man writing the verses had every reason to clear her on the first day, and waited a month. The passage then sets general law on slander and proof. The verse on Zaynab exposes his own fear of people; the marriage itself is treated in answer 129.",
+      "evidence": [
+        "128-e5",
+        "128-e1"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 62–67, 71",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 62–67، 71",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "128-a7",
+        "128-a9"
+      ]
+    },
+    {
+      "id": "128-o7",
+      "objection": "When people crossed him a revelation cursed them: Abu Lahab and his wife to the Fire, and a mocker called base-born and threatened with branding.",
+      "answer": "The language of both passages is harsh, and should not be softened. Abu Lahab cursed him in public for delivering a warning, and 68:10-16 condemns a list of conduct and a rejection of the message. Against the reading of private spite stand the commands to bear abuse with patience, the verse that stopped him cursing his enemies, and the report that he did not avenge himself.",
+      "evidence": [
+        "128-e14",
+        "128-e3"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 51, 74",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 51، 74",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "128-a8",
+        "128-a10"
+      ]
+    },
+    {
+      "id": "128-o8",
+      "objection": "A shrewd author would include a few rebukes of himself to look honest.",
+      "answer": "It is possible in theory, but it fits poorly with what happened: rebukes over real decisions before his followers, refusal where his feelings ran deepest, a month of silence at his own cost, and a sign for his dead son turned down. This weighs against calculation and for sincerity; sincerity by itself does not prove the revelation true.",
+      "evidence": [
+        "128-e2",
+        "128-e3",
+        "128-e5",
+        "128-e6",
+        "128-e4",
+        "128-e15"
+      ]
+    }
+  ],
+  "set_aside": [
+    {
+      "allegation": "128-a12",
+      "why": "It argues from two episodes that have their own answers: the killing in a sacred month belongs to the answer on the caravan raids (134), and the marriage to Zaynab to the answer on Zaynab (129)."
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "128-q1",
+      "text": "The Qur'an does give the Prophet rulings others did not get, including further marriages, a ban on marrying his widows and a share of spoils, and Aisha remarked that his Lord was quick to meet his wishes.",
+      "must_keep": true
+    },
+    {
+      "id": "128-q2",
+      "text": "On Sura 66 the honey account is in the two Sahihs, but a report graded sound also links it to a slave woman he had sworn off.",
+      "must_keep": true
+    },
+    {
+      "id": "128-q3",
+      "text": "Many revelations did respond to events, and some approved what had already been done or wished, such as the felling of palms or the change of prayer direction.",
+      "must_keep": true
+    },
+    {
+      "id": "128-q4",
+      "text": "In the slander affair he did not declare her innocent before the revelation; he consulted about separating and asked her to repent if she had sinned.",
+      "must_keep": true
+    },
+    {
+      "id": "128-q5",
+      "text": "The wording of Sura 111, of 68:10-16 and of the warnings to those who stayed back from battle is severe.",
+      "must_keep": true
+    },
+    {
+      "id": "128-q6",
+      "text": "These cases count against the picture of a self-serving author, but they do not on their own prove that the Qur'an is from God.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 129,
+      "why": "the marriage to Zaynab"
+    },
+    {
+      "article": 134,
+      "why": "the raids, including the killing in a sacred month"
+    },
+    {
+      "article": 138,
+      "why": "the Treaty of Hudaybiyya"
+    },
+    {
+      "article": 133,
+      "why": "the expulsion of the Banu al-Nadir"
+    },
+    {
+      "article": 86,
+      "why": "How do Islamic sources explain Muhammad's multiple marriages?"
+    },
+    {
+      "article": 74,
+      "why": "What does Muhammad's conduct tell us about his claim to prophethood?"
+    }
+  ],
+  "further_reading": []
+}

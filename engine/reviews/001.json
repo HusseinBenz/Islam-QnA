@@ -1,0 +1,10 @@
+{
+  "id": 1,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "summary", "problem": "'Holding that faith may not be forced' is stated flat. The dispute over how far the compulsion verses reach appears only lower on the page.", "fix": "Attribute it to the text, for example 'while the Qur'an says faith may not be forced', staying within the word limit.", "small": true},
+    {"part": "inoculation, paragraph on replacement", "problem": "'Forced belief does not follow' is backed here only by the reading of 3:85. What the evidence supports cleanly is that a claim to truth is not by itself a licence to compel; the classical dispute is admitted one paragraph later.", "fix": "Write 'Forced belief does not follow from that claim alone.'", "small": true},
+    {"part": "close", "problem": "'Even the Prophet is told that his task is to remind' can read as if that were his only task, while the page itself says he is also told to judge (Quran 5:48).", "fix": "Tie it to belief, for example 'where faith is concerned, even the Prophet is told he is a reminder'.", "small": true}
+  ]
+}

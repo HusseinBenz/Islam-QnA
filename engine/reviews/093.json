@@ -1,0 +1,25 @@
+{
+  "id": 93,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {
+      "part": "pivot and warrant",
+      "problem": "The pivot asks whether the test can return a verdict its user dislikes. The warrant says discomfort is not one of the conditions but never answers the question directly.",
+      "fix": "Add one sentence to the warrant saying that, because the label follows the evidence, a scholar may have to call open a view he holds firmly, or settled a ruling he finds awkward.",
+      "small": true
+    },
+    {
+      "part": "pillar 1, first paragraph",
+      "problem": "'Is it authoritative, is it authentic, and what does it mean?' is set as a quotation with no source. It comes from a logic item, so a reader may wonder whom it quotes.",
+      "fix": "Say the three questions in plain prose, without quotation marks or italics.",
+      "small": true
+    },
+    {
+      "part": "pillar 1, al-Ghazali",
+      "problem": "The page says al-Ghazali leaves theology out of ijtihad but not what follows for theological teachings, which the question also covers. A reader could take it that creed is either all open or outside the test.",
+      "fix": "Add half a sentence saying that his definition, and this answer's account of ijtihad, concern legal rulings only.",
+      "small": true
+    }
+  ]
+}

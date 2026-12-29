@@ -1,0 +1,133 @@
+{
+  "id": 126,
+  "question": "Does quantum physics make a creator unnecessary?",
+  "question_ar": "هل تجعل فيزياء الكم وجود الخالق غير ضروري؟",
+  "opposing_view": {
+    "claim": "Quantum physics shows that things can appear from nothing and happen without a cause, so the universe needs no creator: physical laws are all there is.",
+    "fair_concern": "One should not insert God where careful science has found something surprising, and belief should not depend on denying what experiments show."
+  },
+  "items": [
+    {
+      "id": "126-e1",
+      "kind": "science",
+      "strength": "background",
+      "claim": "Quantum theory often gives probabilities: it may not say when one atom will decay, but it predicts the pattern over many events with great precision, and experiments confirm it.",
+      "quote": "It may not tell you when a particular radioactive atom will decay or where a single electron will land on a screen. It tells you, with great precision, the **pattern** that will emerge over many such events.",
+      "quote_ar": "فقد لا تخبرك متى تتحلل ذرة مشعة بعينها، أو أين يسقط إلكترون مفرد على الشاشة، لكنها تخبرك بدقة كبيرة **بالنمط** الذي يظهر عبر أحداث كثيرة.",
+      "cite": []
+    },
+    {
+      "id": "126-e2",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Bell-inequality experiments, recognised by the 2022 Nobel Prize in Physics, show behaviour that no theory of local hidden variables can reproduce; this is evidence about how physical systems behave.",
+      "quote": "quantum systems behave in ways no theory of local hidden variables can reproduce",
+      "quote_ar": "الأنظمة الكمومية تسلك سلوكًا لا تستطيع أي نظرية للمتغيرات الخفية المحلية أن تحاكيه",
+      "cite": [{"en": "Royal Swedish Academy of Sciences, scientific background to the 2022 Nobel Prize in Physics (Bell inequality experiments)", "ar": "الأكاديمية الملكية السويدية للعلوم، الخلفية العلمية لجائزة نوبل في الفيزياء 2022 (تجارب متباينات بل)", "url": "https://www.nobelprize.org/prizes/physics/2022/advanced-information/"}],
+      "note": "The result rules out local hidden variables only. It does not by itself rule out deterministic theories that are not local, such as Bohmian mechanics."    },
+    {
+      "id": "126-e3",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The quantum vacuum is not nothing: it is the lowest-energy state of fields that exist, obey laws and have measurable properties, so particles appearing in it arise from something.",
+      "quote": "Particles that appear there arise **from** something: a physical state governed by physical laws.",
+      "quote_ar": "والجسيمات التي تظهر فيه تنشأ **من** شيء، أي من حالة فيزيائية تحكمها قوانين فيزيائية.",
+      "cite": []
+    },
+    {
+      "id": "126-e4",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Absolute nothingness means no fields, laws, space, time or potential; quantum physics always begins with something to describe, so it does not address why there is any reality at all.",
+      "quote": "That is a very different starting point from the philosophical idea of **absolute nothingness**: no fields, no laws, no space, no time, no potential of any kind.",
+      "quote_ar": "وهذه نقطة بداية مختلفة جدًا عن **العدم المطلق** بالمعنى الفلسفي: لا حقول ولا قوانين ولا مكان ولا زمان ولا إمكان من أي نوع.",
+      "cite": []
+    },
+    {
+      "id": "126-e5",
+      "kind": "science",
+      "strength": "background",
+      "claim": "Physicists disagree about what quantum theory means: some interpretations are indeterministic, Bohmian mechanics is deterministic, and many-worlds avoids randomness in another way.",
+      "quote": "Indeterminism is one reading, not an established fact about reality.",
+      "quote_ar": "فاللاحتمية قراءة من القراءات، لا حقيقة ثابتة عن الواقع.",
+      "cite": []
+    },
+    {
+      "id": "126-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "An outcome that cannot be predicted is not thereby uncaused: even on indeterministic readings quantum events occur within existing systems, according to laws and probabilities.",
+      "quote": "An outcome that cannot be predicted is still an outcome of something.",
+      "quote_ar": "والنتيجة التي لا يمكن التنبؤ بها تبقى نتيجة لشيء.",
+      "cite": []
+    },
+    {
+      "id": "126-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali's premise is that whatever begins to exist needs a cause for its existence; a probabilistic event inside an existing system does not show that a whole universe could begin with nothing behind it.",
+      "quote": "A probabilistic event within an existing physical system does not show that a whole universe could begin to exist with nothing behind it.",
+      "quote_ar": "والحدث الاحتمالي داخل نظام فيزيائي موجود لا يثبت أن كونًا كاملًا يمكن أن يحدث بلا شيء وراءه.",
+      "cite": [{"en": "Al-Ghazali, *Al-Iqtisad fi al-I'tiqad*", "ar": "الغزالي، *الاقتصاد في الاعتقاد*", "source": "ghazali-iqtisad"}],
+      "note": "The quoted sentence is the answer's application of the premise, not al-Ghazali's words; he did not write about quantum events."
+    },
+    {
+      "id": "126-e8",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Even a successful quantum model of the early universe would leave open why there is a physical reality with those laws and that initial state for the model to describe.",
+      "quote": "why there is a physical reality, with those laws and that initial state, for the model to describe",
+      "quote_ar": "لماذا يوجد واقع فيزيائي، بهذه القوانين وهذه الحالة الابتدائية، ليصفه النموذج؟",
+      "cite": []
+    },
+    {
+      "id": "126-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya holds that the need of what comes to be for something that brings it about is known by reason itself, so describing the world's internal workings does not answer the question.",
+      "cite": [{"en": "Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*", "ar": "ابن تيمية، *درء تعارض العقل والنقل*", "source": "ibn-taymiyya-dar"}],
+      "note": "The second half of the claim is the answer's application; Ibn Taymiyya was not discussing physics. A web search returned summaries of passages in Dar' saying the need of an originated thing for an originator is necessary knowledge; the passages themselves were not opened.",
+      "checked": "original answer; search summary of https://ar.wikisource.org/wiki/درء_تعارض_العقل_والنقل"
+    },
+    {
+      "id": "126-e10",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "Chance is not itself a cause: to put something down to chance records that the causes are unknown or unfixed, and does not supply one.",
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 25", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 25 من ملف PDF", "source": "surur-atheism"}],
+      "note": "Sound only as far as it goes. Quantum probabilities are lawful and precise, not mere ignorance on every interpretation, so do not say physicists simply do not know the causes.",
+      "checked": "engine brief for 126, lead with page citation"
+    }
+  ],
+  "objections": [
+    {
+      "id": "126-o1",
+      "objection": "Physicists observe particles popping into existence from the vacuum, so something can come from nothing and a universe could too.",
+      "answer": "The vacuum in quantum field theory is a physical state of existing fields under laws. What appears in it comes from that state, not from absolute nothingness, so it is no example of a universe arising from nothing.",
+      "evidence": ["126-e3", "126-e4"]
+    },
+    {
+      "id": "126-o2",
+      "objection": "Bell experiments rule out hidden causes, so individual quantum events happen for no reason at all, and the principle that what begins has a cause is false.",
+      "answer": "The experiments rule out local hidden variables, not every deterministic account, and the interpretation is disputed. Even if outcomes are not fixed in advance, they occur within existing systems according to probabilities. The premise at issue concerns things beginning to exist. It is fair to admit that if 'cause' means a prior condition that fixes the outcome, indeterministic readings deny such a cause for single events; the argument needs only that nothing does not produce things.",
+      "evidence": ["126-e2", "126-e5", "126-e6", "126-e7"]
+    },
+    {
+      "id": "126-o3",
+      "objection": "Give physics time: a quantum theory of the early universe will explain its origin and leave God nothing to do.",
+      "answer": "Such a model would be a real achievement, but it would start from an initial state and laws. Why these exist is a further, philosophical question, which needs philosophical argument on either side.",
+      "evidence": ["126-e8", "126-e9"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "126-q1", "text": "Quantum theory is highly successful and its strange results are real; nothing here disputes them, and they are compatible with belief in a Creator without proving one.", "must_keep": true},
+    {"id": "126-q2", "text": "Whether individual quantum events are truly undetermined is disputed. The case for a creator should not rest on determinism turning out to be true.", "must_keep": true},
+    {"id": "126-q3", "text": "Showing that physics does not remove the question of why anything exists does not by itself prove that God is the answer; that is a philosophical argument of its own.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 60, "why": "who created God?"},
+    {"article": 61, "why": "do the laws of nature make a creator unnecessary?"},
+    {"article": 121, "why": "can science answer every question?"}
+  ],
+  "further_reading": []
+}

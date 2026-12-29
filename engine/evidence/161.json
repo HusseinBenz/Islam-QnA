@@ -1,0 +1,445 @@
+{
+  "id": 161,
+  "question": "Was there a mosque in Jerusalem at the time of the Night Journey?",
+  "question_ar": "هل كان في القدس مسجد حين أُسري بالنبي ﷺ؟",
+  "opposing_view": {
+    "claim": "When the Night Journey is said to have happened, no mosque stood in Jerusalem: the Jewish Temple had been destroyed in the year 70 and the al-Aqsa mosque was built generations after Muhammad ﷺ. A Qur'an that sends him to \"the farthest mosque\" therefore speaks of a building that did not exist, or of some other place that later Muslims moved to Jerusalem.",
+    "fair_concern": "A historical claim in scripture should fit what is known about the place at the time, and later buildings and later devotion should not be read back into an earlier text.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "161-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse names the destination as al-Masjid al-Aqsa and marks it by blessed surroundings, a description the Qur'an elsewhere gives to the Holy Land of Abraham, Lot, Solomon and the Children of Israel.",
+      "quote": "Exalted is He who took His Servant [i.e., Prophet Muḥammad (ﷺ)] by night from al-Masjid al-Ḥarām to al-Masjid al-Aqṣā, whose surroundings We have blessed, to show him of Our signs.",
+      "quote_ar": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا",
+      "cite": [
+        {
+          "en": "Quran 17:1",
+          "ar": "الإسراء: 1"
+        },
+        {
+          "en": "Quran 21:71",
+          "ar": "الأنبياء: 71"
+        },
+        {
+          "en": "Quran 21:81",
+          "ar": "الأنبياء: 81"
+        },
+        {
+          "en": "Quran 7:137",
+          "ar": "الأعراف: 137"
+        }
+      ],
+      "note": "The verse does not use the word Jerusalem. 21:71 (Abraham and Lot), 21:81 (Solomon) and 7:137 (the Children of Israel) speak of \"the land which We had blessed\"; 34:18 uses the same idea of its cities. The link is an argument from the Qur'an's own usage, not an explicit naming.",
+      "checked": "lookup.py, quran 17:1, 7:137, 21:71, 21:81, 34:18"
+    },
+    {
+      "id": "161-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A few verses after the Night Journey, the same surah calls the Jerusalem Temple \"the masjid\" and speaks of enemies entering it and destroying, so the Qur'an uses the word for a pre-Islamic sanctuary and is aware that it was ravaged.",
+      "quote": "and to enter the masjid [i.e., the temple in Jerusalem], as they entered it the first time, and to destroy what they had taken over with [total] destruction.",
+      "quote_ar": "وَلِيَدْخُلُوا الْمَسْجِدَ كَمَا دَخَلُوهُ أَوَّلَ مَرَّةٍ وَلِيُتَبِّرُوا مَا عَلَوْا تَتْبِيرًا",
+      "cite": [
+        {
+          "en": "Quran 17:7",
+          "ar": "الإسراء: 7"
+        }
+      ],
+      "note": "The words \"the temple in Jerusalem\" in brackets are the translators' gloss; the Arabic says only \"the masjid\". 17:4 shows the passage is about the Children of Israel. Elsewhere the word is also used for a place of worship set up by people before Islam (18:21).",
+      "checked": "lookup.py, quran 17:4-8 and 18:21"
+    },
+    {
+      "id": "161-e3",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "In Islamic usage a masjid is first a place of prostration, not a particular kind of building: the Prophet ﷺ said the whole earth had been made a masjid for him.",
+      "quote": "The earth has been made for me (and for my followers) a place for praying",
+      "quote_ar": "وَجُعِلَتْ لِيَ الأَرْضُ مَسْجِدًا وَطَهُورًا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 335",
+          "ar": "صحيح البخاري 335",
+          "url": "https://sunnah.com/bukhari:335",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The Arabic word translated \"a place for praying\" is masjid. A building, roof or dome is not part of the meaning.",
+      "checked": "lookup.py, bukhari:335"
+    },
+    {
+      "id": "161-e4",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The historian Suleiman Mourad writes that no mosque or comparable structure stood on the Temple Mount then, so if 17:1 means Jerusalem it cannot mean a building; he adds that at Mecca too \"al-Masjid al-Haram\" means the whole sacred precinct, where no mosque building existed.",
+      "quote": "it could not mean a structure because there was no mosque or structure of any kind that could be called a mosque on the Temple Mount of Jerusalem at that time.",
+      "cite": [
+        {
+          "en": "Suleiman A. Mourad, \"Umayyad Jerusalem: From a Religious Capital to a Religious Town\", ch. 19, p. 396",
+          "ar": "سليمان مراد، «Umayyad Jerusalem: From a Religious Capital to a Religious Town»، الفصل 19، ص 396",
+          "url": "https://sophia.smith.edu/~smourad/SA%20Mourad--Umayyad%20Jerusalem.pdf"
+        }
+      ],
+      "note": "Mourad words this conditionally: \"If one accepts that Qur'an 17:1 indeed refers to the Furthest Mosque as a place in Jerusalem\". He is not himself defending the identification here. He also notes that Muslim sources often use \"the Aqsa Mosque\" for the whole enclosure, not one building.",
+      "checked": "https://sophia.smith.edu/~smourad/SA%20Mourad--Umayyad%20Jerusalem.pdf"
+    },
+    {
+      "id": "161-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Although the Temple was destroyed in 70, its site did not stop being a known holy place: Christian rulers left the Temple Mount in ruins as a sign of judgment, while for Jews the mount and its rock kept the Temple's sanctity.",
+      "quote": "The Temple Mount was left in ruins to commemorate the Israelite sin and punishment.",
+      "cite": [
+        {
+          "en": "Uri Rubin, \"Muhammad's Night Journey (Isra') to al-Masjid al-Aqsa\", al-Qantara 29/1 (2008), p. 153",
+          "ar": "أوري روبن، «Muhammad's Night Journey (Isra') to al-Masjid al-Aqsa»، مجلة القنطرة 29/1 (2008)، ص 153",
+          "url": "https://almuslih.org/wp-content/uploads/Library/Rubin,%20U%20-%20Muhammad%E2%80%99s%20Night%20Journey.pdf"
+        },
+        {
+          "en": "Suleiman A. Mourad, \"Umayyad Jerusalem\", ch. 19",
+          "ar": "سليمان مراد، «Umayyad Jerusalem»، الفصل 19",
+          "url": "https://sophia.smith.edu/~smourad/SA%20Mourad--Umayyad%20Jerusalem.pdf"
+        }
+      ],
+      "note": "Mourad says that between 70 and the Muslim conquest the mount and the rock became enshrined in Jewish religious imagination as holding the Temple's sanctity, and that some Jews came to mourn there. Do not say the site was wholly empty under the Byzantines: archaeologists debate whether there was some Christian activity on it.",
+      "checked": "https://almuslih.org/wp-content/uploads/Library/Rubin,%20U%20-%20Muhammad%E2%80%99s%20Night%20Journey.pdf; https://sophia.smith.edu/~smourad/SA%20Mourad--Umayyad%20Jerusalem.pdf"
+    },
+    {
+      "id": "161-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The buildings seen today are later: Umar, after the conquest around 637, cleared the mount and marked out a spot for prayer, and the Umayyads then built the Dome of the Rock and the al-Aqsa mosque.",
+      "quote": "there is no reason to doubt the story of ʿUmar's visit to Jerusalem when the Muslims captured it around 637, and his efforts to clean the Temple Mount, and identify a spot for communal prayer.",
+      "cite": [
+        {
+          "en": "Suleiman A. Mourad, \"Umayyad Jerusalem\", ch. 19, p. 401",
+          "ar": "سليمان مراد، «Umayyad Jerusalem»، الفصل 19، ص 401",
+          "url": "https://sophia.smith.edu/~smourad/SA%20Mourad--Umayyad%20Jerusalem.pdf"
+        }
+      ],
+      "note": "Mourad dates the start of the mosque now called al-Aqsa to 705, under al-Walid, and holds that any earlier mosque building is speculative for lack of archaeological and contemporary evidence. Others credit Abd al-Malik with beginning it.",
+      "checked": "https://sophia.smith.edu/~smourad/SA%20Mourad--Umayyad%20Jerusalem.pdf"
+    },
+    {
+      "id": "161-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet ﷺ spoke of al-Aqsa as the second masjid set on earth, after al-Masjid al-Haram, which places its sanctity long before any Muslim building.",
+      "quote": "\"Which mosque was first built on the surface of the earth?\" He said, \"Al-Masjid-ul-Haram (in Mecca).\" I said, \"Which was built next?\" He replied, \"The mosque of Al-Aqsa (in Jerusalem) .\" I said, \"What was the period of construction between the two?\" He said, \"Forty years.\"",
+      "quote_ar": "الْمَسْجِدُ الْحَرَامُ … الْمَسْجِدُ الأَقْصَى … أَرْبَعُونَ سَنَةً",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3366",
+          "ar": "صحيح البخاري 3366",
+          "url": "https://sunnah.com/bukhari:3366",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 520",
+          "ar": "صحيح مسلم 520",
+          "url": "https://sunnah.com/muslim:520",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The same report ends by saying that one may pray wherever the time of prayer comes, for it is a masjid. This is a statement of Islamic belief, not independent historical evidence.",
+      "checked": "lookup.py, bukhari:3366 and muslim:520"
+    },
+    {
+      "id": "161-e8",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Classical scholars saw that Abraham and Solomon are about a thousand years apart and answered that the forty years refer to the first laying of the two foundations, while Solomon's work at Jerusalem was a later building.",
+      "cite": [
+        {
+          "en": "Ibn Hajar, Fath al-Bari, on al-Bukhari 3366",
+          "ar": "ابن حجر، فتح الباري، شرح حديث البخاري 3366",
+          "url": "https://hadithanswers.com/al-masjidul-aqsa-the-second-masjid-whose-foundations-were-laid/",
+          "source": "ibn-hajar-fath"
+        },
+        {
+          "en": "Sunan al-Nasa'i 693",
+          "ar": "سنن النسائي 693",
+          "url": "https://sunnah.com/nasai:693"
+        }
+      ],
+      "note": "Fath al-Bari reports the difficulty from Ibn al-Jawzi. Al-Nasa'i 693 (graded sahih by al-Albani) speaks of Solomon building Bayt al-Maqdis. The harmonisation is a reading of the hadith; no archaeology confirms or tests a first foundation forty years after the Kaaba's.",
+      "checked": "https://hadithanswers.com/al-masjidul-aqsa-the-second-masjid-whose-foundations-were-laid/; lookup.py, nasai:693"
+    },
+    {
+      "id": "161-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In the sound collections the destination is Bayt al-Maqdis: when Quraysh disbelieved him, the Prophet ﷺ said, God showed it to him and he described its signs to them.",
+      "quote": "When the people of Quraish did not believe me (i.e. the story of my Night Journey), I stood up in Al-Hijr and Allah displayed Jerusalem in front of me, and I began describing it to them while I was looking at it",
+      "quote_ar": "لَمَّا كَذَّبَنِي قُرَيْشٌ قُمْتُ فِي الْحِجْرِ، فَجَلاَ اللَّهُ لِي بَيْتَ الْمَقْدِسِ، فَطَفِقْتُ أُخْبِرُهُمْ عَنْ آيَاتِهِ وَأَنَا أَنْظُرُ إِلَيْهِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3886",
+          "ar": "صحيح البخاري 3886",
+          "url": "https://sunnah.com/bukhari:3886",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 170",
+          "ar": "صحيح مسلم 170",
+          "url": "https://sunnah.com/muslim:170",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "These narrations do not list which features he described, so they cannot be checked against archaeology.",
+      "checked": "lookup.py, bukhari:3886 and muslim:170"
+    },
+    {
+      "id": "161-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Anas's narration says the Prophet ﷺ came to Bayt al-Maqdis, tethered his mount, entered the masjid and prayed two units there.",
+      "quote": "I mounted it and came to the Temple (Bait Maqdis in Jerusalem), then tethered it to the ring used by the prophets. I entered the mosque and prayed two rak'ahs in it",
+      "quote_ar": "فَرَكِبْتُهُ حَتَّى أَتَيْتُ بَيْتَ الْمَقْدِسِ … فَرَبَطْتُهُ بِالْحَلْقَةِ الَّتِي يَرْبِطُ بِهِ الأَنْبِيَاءُ … ثُمَّ دَخَلْتُ الْمَسْجِدَ فَصَلَّيْتُ فِيهِ رَكْعَتَيْنِ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 162",
+          "ar": "صحيح مسلم 162",
+          "url": "https://sunnah.com/muslim:162",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Not all Companions agreed that he prayed there: Hudhayfa denied it (al-Tirmidhi 3147, graded sound). Ibn Kathir gives precedence to the narrations that affirm it.",
+      "checked": "lookup.py, muslim:162 and tirmidhi:3147; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/17:1"
+    },
+    {
+      "id": "161-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The earliest surviving Qur'an commentaries agree that al-Masjid al-Aqsa is in Jerusalem, and Rubin argues that the Qur'an means the sacred place itself, which outlived the Temple, not a particular building.",
+      "quote": "The earliest tafsir sources are unanimous that the Qur'anic al-Masjid al-Aqsa stands for Jerusalem (Bayt al-Maqdis).",
+      "cite": [
+        {
+          "en": "Uri Rubin, \"Muhammad's Night Journey (Isra') to al-Masjid al-Aqsa\", al-Qantara 29/1 (2008), pp. 147, 154–157",
+          "ar": "أوري روبن، «Muhammad's Night Journey (Isra') to al-Masjid al-Aqsa»، مجلة القنطرة 29/1 (2008)، ص 147، 154–157",
+          "url": "https://almuslih.org/wp-content/uploads/Library/Rubin,%20U%20-%20Muhammad%E2%80%99s%20Night%20Journey.pdf"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir, on 17:1",
+          "ar": "تفسير ابن كثير، الإسراء: 1",
+          "url": "https://quran.com/17:1",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Rubin, a non-Muslim academic, reads the journey as a vision and links it to a late-antique idea of a \"New Jerusalem\"; he is cited for the location, not for the nature of the journey. He reports that many modern scholars, beginning with B. Schrieke, preferred a heavenly sanctuary.",
+      "checked": "https://almuslih.org/wp-content/uploads/Library/Rubin,%20U%20-%20Muhammad%E2%80%99s%20Night%20Journey.pdf; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/17:1"
+    },
+    {
+      "id": "161-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ibn Abbas explained the \"sight\" of 17:60 as something seen with the eye on the night the Prophet ﷺ was taken to Bayt al-Maqdis.",
+      "quote": "The sights which Allah's Messenger (ﷺ) was shown on the Night Journey when he was taken to Bait-ulMaqdis (i.e. Jerusalem) were actual sights, (not dreams).",
+      "quote_ar": "هِيَ رُؤْيَا عَيْنٍ، أُرِيَهَا رَسُولُ اللَّهِ صلى الله عليه وسلم لَيْلَةَ أُسْرِيَ بِهِ إِلَى بَيْتِ الْمَقْدِسِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3888",
+          "ar": "صحيح البخاري 3888",
+          "url": "https://sunnah.com/bukhari:3888",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 17:60",
+          "ar": "الإسراء: 60"
+        }
+      ],
+      "note": "17:60 itself calls it al-ru'ya, a word often used of dreams; the reading \"eye-witnessing\" is Ibn Abbas's explanation.",
+      "checked": "lookup.py, bukhari:3888 and quran 17:60"
+    },
+    {
+      "id": "161-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The report that Aisha said his body never left, and only his spirit travelled, reaches Ibn Ishaq through an unnamed member of Abu Bakr's family, and scholars have judged it unproven.",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, the Night Journey, from Ibn Ishaq",
+          "ar": "ابن هشام، السيرة النبوية، خبر الإسراء عن ابن إسحاق",
+          "url": "https://islamqa.info/api/posts/answer/download/228287?lang=ar",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "Ibn Abd al-Barr said Aisha's denial of a bodily journey is not authentic from her; Alawi al-Saqqaf and Rashid Rida also judged the report weak. A similar report from Mu'awiya is broken too. Some early authorities did hold that the journey was by spirit, so do not say nobody did.",
+      "checked": "https://islamqa.info/api/posts/answer/download/228287?lang=ar"
+    },
+    {
+      "id": "161-e14",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Early reports do not hide the reaction: Quraysh scoffed that he claimed to have gone to Syria and back in one night, some who had prayed with him were shaken and fell away, and Abu Bakr affirmed him.",
+      "quote_ar": "فافتتن ناس كثير كانوا قد صلوا معه",
+      "cite": [
+        {
+          "en": "Ibn Kathir, Tafsir, on 17:1, citing al-Bayhaqi from Sa'id ibn al-Musayyab and Abu Salama",
+          "ar": "تفسير ابن كثير، الإسراء: 1، نقلاً عن البيهقي من رواية سعيد بن المسيب وأبي سلمة",
+          "url": "https://quran.com/17:1",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Sa'id ibn al-Musayyab and Abu Salama were of the generation after the Companions, so these reports are not connected to an eyewitness. That Quraysh disbelieved him is sound (al-Bukhari 3886).",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/17:1"
+    }
+  ],
+  "objections": [
+    {
+      "id": "161-o1",
+      "objection": "There was no mosque to travel to. The Temple had been rubble for over five centuries and the al-Aqsa mosque was not built until long after Muhammad ﷺ, so the Qur'an describes a building that did not exist.",
+      "answer": "The facts about the buildings are right: no Muslim building stood there, and today's mosque and dome are Umayyad. The conclusion does not follow, because masjid means a place of prostration. The same surah calls the Temple \"the masjid\" and speaks of its destruction, and at Mecca \"al-Masjid al-Haram\" also named a sacred precinct with no mosque building. The verse sends him to a holy place, not to a structure.",
+      "evidence": [
+        "161-e2",
+        "161-e3",
+        "161-e4",
+        "161-e5",
+        "161-e6"
+      ]
+    },
+    {
+      "id": "161-o2",
+      "objection": "The Qur'an never says the farthest mosque is in Jerusalem. The identification, and with it Jerusalem's holiness in Islam, depends on later tradition about the Night Journey.",
+      "answer": "It is true that the verse does not name the city. But it describes the place by blessed surroundings, the Qur'an's language for the Holy Land, and the sound hadith collections and the earliest commentaries name Bayt al-Maqdis without rival in Sunni exegesis. Jerusalem's standing also does not rest on the Night Journey alone: the Muslims prayed towards it for sixteen or seventeen months in Medina. Some modern scholars have read the farthest mosque as a heavenly sanctuary, some Shi'i sources place it in heaven, and a small mosque near al-Ji'rana outside Mecca was also called \"the farthest\"; Rubin argues that the verse means the earthly Jerusalem.",
+      "evidence": [
+        "161-e1",
+        "161-e7",
+        "161-e9",
+        "161-e11"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 83–84, 87",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 83–84، 87",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Sahih al-Bukhari 399",
+          "ar": "صحيح البخاري 399",
+          "url": "https://sunnah.com/bukhari:399",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "161-a3"
+      ]
+    },
+    {
+      "id": "161-o3",
+      "objection": "The hadith have him tie his mount to a ring, walk into a mosque and pray, and later describe the place to doubters. That is a standing building, which the site did not have.",
+      "answer": "The reports say he entered \"the masjid\" at Bayt al-Maqdis, a name used for the city and its sanctuary; they do not describe a roof, a dome or a Muslim building. The mount remained a known holy site to Jews and Christians even in its ruin. The sound narrations of his description to Quraysh do not say which features he gave, so they neither confirm nor contradict the archaeology.",
+      "evidence": [
+        "161-e5",
+        "161-e9",
+        "161-e10"
+      ]
+    },
+    {
+      "id": "161-o4",
+      "objection": "The journey was first told as bodily and later scaled back: Aisha herself said his body stayed where it was, the Qur'an calls it a \"vision\", and one narration ends with him waking up.",
+      "answer": "Early Muslims did differ, and a minority spoke of a journey of the spirit. But the report from Aisha has an unnamed link; Ibn Abbas explained the \"vision\" of 17:60 as seen with the eye; and the waking narration is Sharik's (al-Bukhari 7517), whose version Muslim notes has things moved, added and dropped, and which Ibn Kathir calls confused. The majority view is that he travelled awake, in body and soul. Either way, the question of which place is meant is unaffected.",
+      "evidence": [
+        "161-e12",
+        "161-e13"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 86–87",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 86–87",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Sahih al-Bukhari 7517",
+          "ar": "صحيح البخاري 7517",
+          "url": "https://sunnah.com/bukhari:7517",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 162",
+          "ar": "صحيح مسلم 162",
+          "url": "https://sunnah.com/muslim:162",
+          "source": "muslim-sahih"
+        }
+      ],
+      "allegations": [
+        "161-a2"
+      ]
+    },
+    {
+      "id": "161-o5",
+      "objection": "It was not believable even to people at the time: Quraysh mocked it and some Muslims left Islam over it.",
+      "answer": "The reports of mockery are sound and the reports that some fell away are in the early literature; they should be admitted. They show how extraordinary the claim was, and that hearers took it as more than an ordinary dream. They do not by themselves show whether it happened: that depends on whether there are good reasons to accept that he was a prophet.",
+      "evidence": [
+        "161-e9",
+        "161-e14"
+      ],
+      "allegations": [
+        "161-a2"
+      ]
+    },
+    {
+      "id": "161-o6",
+      "objection": "The hadith of the forty years cannot be true: Abraham built the Kaaba and Solomon built the Temple about a thousand years later.",
+      "answer": "Muslim scholars raised this themselves. Their answer is that the forty years separate the first founding of the two sanctuaries, which neither Abraham nor Solomon need have done, and that Solomon built on an already holy place. That is a coherent reading of the words, but it rests on revelation: there is no archaeological evidence for it either way.",
+      "evidence": [
+        "161-e7",
+        "161-e8"
+      ]
+    }
+  ],
+  "set_aside": [
+    {
+      "allegation": "161-a1",
+      "why": "Off the subject. It concerns who may rule Jerusalem today and whether conquered land stays Muslim for ever, not whether there was a place of worship there at the time of the Night Journey. The hadith it cites (al-Bukhari 3176) foretells a conquest and states no rule of permanent title."
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "161-q1",
+      "text": "No mosque building stood in Jerusalem at the time. The al-Aqsa mosque and the Dome of the Rock are later, Umayyad buildings; the word in the verse refers to a sacred place.",
+      "must_keep": true
+    },
+    {
+      "id": "161-q2",
+      "text": "The Qur'an does not name Jerusalem in 17:1. The identification rests on the verse's wording, the hadith and the early commentators, and some modern scholars have read the verse as referring to a heavenly sanctuary.",
+      "must_keep": true
+    },
+    {
+      "id": "161-q3",
+      "text": "Early Muslims differed on details: a minority held the journey was in spirit, and Hudhayfa denied that the Prophet ﷺ prayed at Bayt al-Maqdis.",
+      "must_keep": true
+    },
+    {
+      "id": "161-q4",
+      "text": "This shows that the verse is not an anachronism. It does not by itself prove that the journey took place.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 162,
+      "why": "why Muslims first prayed towards Jerusalem and then towards Mecca"
+    },
+    {
+      "article": 79,
+      "why": "What kinds of evidence are there for Muhammad's reported miracles?"
+    },
+    {
+      "article": 76,
+      "why": "What future events does the Qur'an describe?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Uri Rubin, \"Muhammad's Night Journey (Isra') to al-Masjid al-Aqsa: Aspects of the Earliest Origins of the Islamic Sanctity of Jerusalem\", al-Qantara 29/1 (2008)",
+      "ar": "أوري روبن، «Muhammad's Night Journey (Isra') to al-Masjid al-Aqsa»، مجلة القنطرة 29/1 (2008)",
+      "url": "https://almuslih.org/wp-content/uploads/Library/Rubin,%20U%20-%20Muhammad%E2%80%99s%20Night%20Journey.pdf"
+    }
+  ]
+}

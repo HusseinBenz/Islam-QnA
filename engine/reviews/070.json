@@ -1,0 +1,12 @@
+{
+  "id": 70,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2", "problem": "The 9:3 example never says what is parallel. In the English quotation nothing shows that 'His Messenger' is nominative after an accusative, so the reader has to guess why the verse is there.", "fix": "Say that after anna the name of God is accusative, while 'His Messenger' that follows is nominative, as al-sabi'un is in 5:69.", "small": true},
+    {"part": "mirror, paragraph 2", "problem": "'The instinct is healthy' comes straight after 'what any loyal reader might do', so it seems to praise the loyal reader's instinct and then to contradict itself.", "fix": "Name the instinct, for example: 'The suspicion is healthy: a rule should not be waived because the text is sacred.'", "small": true},
+    {"part": "pillar 1", "problem": "The quoted paraphrase breaks off before the predicate, and the answer nowhere says that the verse promises such people they have nothing to fear. 'Pardon' and 'the promise around it' are left unexplained.", "fix": "Add one sentence: on this reading the others who believe and do good have nothing to fear, and the Sabians likewise.", "small": true},
+    {"part": "pillar 1", "problem": "'These star-worshippers' states an identification of the Sabians in the page's own voice. The evidence gives it only within Ibn 'Ashur's explanation.", "fix": "Write 'the Sabians, whom he takes to be star-worshippers'.", "small": true},
+    {"part": "inoculation", "problem": "The gradings of the 'A'isha report by al-Suyuti and Abu Hayyan are given without any reference, though the bundle offers one with this objection.", "fix": "Cite the source listed under objection 070-o2 (islamqa.info/ar/135752).", "small": true}
+  ]
+}

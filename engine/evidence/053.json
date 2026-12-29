@@ -1,0 +1,183 @@
+{
+  "id": 53,
+  "question": "How do I tell a religious question from an intrusive thought?",
+  "question_ar": "كيف أميّز بين سؤال ديني وخاطر وسواسي؟",
+  "opposing_view": {
+    "claim": "A doubt is a doubt: if a thought against faith keeps coming back, it shows that belief is failing, or it deserves to be argued through until it is settled.",
+    "fair_concern": "An honest person does not want to silence a real question, and someone tormented by a thought wants to know it has not made them a bad believer.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "053-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Companions told the Prophet of thoughts too terrible to speak, and he called this clear faith.",
+      "quote": "We find in ourselves thoughts that each of us considers too terrible to speak of.",
+      "quote_ar": "إنا نجد في أنفسنا ما يتعاظم أحدنا أن يتكلم به",
+      "cite": [{"en": "Sahih Muslim 132", "ar": "صحيح مسلم 132", "url": "https://sunnah.com/muslim:132", "source": "muslim-sahih"}],
+      "note": "His reply: \"That is clear faith\" («ذاك صريح الإيمان»). He first asked, \"Have you really experienced that?\" The report does not say what the thoughts were. Muslim 133 has the similar \"pure faith\" (محض الإيمان) about whispering.",
+      "checked": "lookup.py, muslim:132 and muslim:133"
+    },
+    {
+      "id": "053-e2",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "As al-Nawawi records, what shows faith is the believer's distress at such a thought and the sense that it is too terrible to say, not the thought itself.",
+      "cite": [{"en": "al-Nawawi, Sharh Sahih Muslim, on Sahih Muslim 132", "ar": "النووي، شرح صحيح مسلم، عند الحديث 132", "source": "nawawi-sharh-muslim"}],
+      "note": "Taken from the original; no volume or page is given. A person who did not care would not be troubled."
+    },
+    {
+      "id": "053-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When a man said he would rather be burned to charcoal than voice his thoughts, the Prophet praised God that the devil's effort had been reduced to mere whispering.",
+      "quote": "Praise be to God, who has reduced his plot to mere whispering",
+      "quote_ar": "الحمد لله الذي ردّ كيده إلى الوسوسة",
+      "cite": [{"en": "Sunan Abi Dawud 5112", "ar": "سنن أبي داود 5112", "url": "https://sunnah.com/abudawud:5112", "source": "abu-dawud-sunan"}],
+      "note": "Graded sahih by al-Albani.",
+      "checked": "lookup.py, abudawud:5112"
+    },
+    {
+      "id": "053-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "God pardons what a person's self whispers, so long as it is not acted on or spoken.",
+      "quote": "God has pardoned my community for what their souls whisper to them, so long as they do not act on it or speak of it",
+      "quote_ar": "إن الله تجاوز عن أمتي ما حدّثت به أنفسها، ما لم تعمل أو تتكلم",
+      "cite": [
+        {"en": "Sahih al-Bukhari 5269", "ar": "صحيح البخاري 5269", "url": "https://sunnah.com/bukhari:5269", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 127", "ar": "صحيح مسلم 127", "url": "https://sunnah.com/muslim:127", "source": "muslim-sahih"}
+      ],
+      "checked": "lookup.py, bukhari:5269 and muslim:127"
+    },
+    {
+      "id": "053-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "For the chain of 'who created this?' that ends in 'who created your Lord?', the Prophet's remedy was to seek refuge in God and stop.",
+      "quote": "Satan comes to one of you and says, 'Who created this? Who created that?' until he says, 'Who created your Lord?' When he reaches that, let him seek refuge in God and stop",
+      "quote_ar": "يأتي الشيطان أحدكم فيقول: من خلق كذا؟ من خلق كذا؟ حتى يقول: من خلق ربك؟ فإذا بلغه فليستعذ بالله ولينته",
+      "cite": [
+        {"en": "Sahih al-Bukhari 3276", "ar": "صحيح البخاري 3276", "url": "https://sunnah.com/bukhari:3276", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 134", "ar": "صحيح مسلم 134", "url": "https://sunnah.com/muslim:134a", "source": "muslim-sahih"}
+      ],
+      "note": "Another wording in Muslim 134 adds saying \"I believe in God\". The hadith does not say the question has no answer (see answer 60); it addresses a question that has become a loop.",
+      "checked": "lookup.py, bukhari:3276 and muslim:134"
+    },
+    {
+      "id": "053-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When 'Uthman ibn Abi al-'As complained of whispering that confused his prayer and recitation, the Prophet told him to seek refuge in God from it and spit lightly to his left three times, and he says God removed it.",
+      "cite": [{"en": "Sahih Muslim 2203", "ar": "صحيح مسلم 2203", "url": "https://sunnah.com/muslim:2203", "source": "muslim-sahih"}],
+      "note": "The report concerns distraction in prayer, not doubts about faith as such, and records one man's experience.",
+      "checked": "lookup.py, muslim:2203"
+    },
+    {
+      "id": "053-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When the Companions feared being held to account for what they concealed within themselves (2:284), the verse was followed by the assurance that God burdens no soul beyond its capacity.",
+      "quote": "Allāh does not charge a soul except [with that within] its capacity.",
+      "cite": [
+        {"en": "Sahih Muslim 125", "ar": "صحيح مسلم 125", "url": "https://sunnah.com/muslim:125", "source": "muslim-sahih"},
+        {"en": "Quran 2:286", "ar": "البقرة: 286"}
+      ],
+      "note": "Muslim 125 uses the word 'abrogated' for what followed 2:284.",
+      "checked": "lookup.py, muslim:125 and quran 2:286"
+    },
+    {
+      "id": "053-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A sincere question is not a fault: Abraham asked God to show him how the dead are raised so that his heart might be satisfied, and was answered; believers are told to ask those who know.",
+      "quote": "Yes, but [I ask] only that my heart may be satisfied.",
+      "cite": [
+        {"en": "Quran 2:260", "ar": "البقرة: 260"},
+        {"en": "Quran 16:43", "ar": "النحل: 43"}
+      ],
+      "note": "16:43 is addressed in its context to those who doubted that God sends men as messengers.",
+      "checked": "lookup.py, quran 2:260 and 16:43"
+    },
+    {
+      "id": "053-e9",
+      "kind": "logic",
+      "strength": "background",
+      "claim": "A working guide: a question seeks understanding, is eased for good by an answer and can wait; an intrusion seeks relief from anxiety, is eased for minutes before the urge to check returns, and feels urgent and as if from nowhere.",
+      "cite": [],
+      "note": "The original's own table, with no source and no clinical validation. If it is a question: name the claim and seek a reasoned answer. If an intrusion: let it pass without arguing, seek refuge saying a'udhu billahi min al-shaytan al-rajim, and return to what you were doing."
+    },
+    {
+      "id": "053-e10",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "In obsessive-compulsive disorder, a persistent unwanted thought drives repeated acts or mental acts that relieve anxiety only briefly before the thought returns.",
+      "quote": "The compulsive behaviour temporarily relieves the anxiety, but the obsession and anxiety soon return",
+      "cite": [{"en": "NHS, Symptoms of obsessive compulsive disorder", "ar": "هيئة الخدمات الصحية البريطانية، أعراض الوسواس القهري", "url": "https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/"}],
+      "note": "The page says a GP can prescribe medicine or refer for talking therapy. It does not discuss religious obsessions.",
+      "checked": "https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/"
+    },
+    {
+      "id": "053-e11",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Scrupulosity is a form of OCD with religious or moral obsessions, which can include doubting one's beliefs and repeated reassurance seeking; it is treated chiefly with cognitive behavioural therapy (exposure and response prevention), and with SSRI medication.",
+      "quote": "Scrupulosity is a subtype of obsessive compulsive disorder (OCD) involving religious or moral obsessions.",
+      "cite": [{"en": "International OCD Foundation, What is OCD & Scrupulosity?", "ar": "المؤسسة الدولية للوسواس القهري (IOCDF)، ما الوسواس القهري والتشدد الوسواسي (Scrupulosity)؟", "url": "https://iocdf.org/faith-ocd/what-is-ocd-scrupulosity"}],
+      "note": "The page says treatment aims to separate the disorder from the person's religious and moral values, and that involving religious leaders is optional.",
+      "checked": "https://iocdf.org/faith-ocd/what-is-ocd-scrupulosity"
+    },
+    {
+      "id": "053-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Seeking treatment fits with faith: the Prophet said God sent down no disease without sending down its cure.",
+      "quote": "God has not sent down a disease without sending down its cure",
+      "quote_ar": "ما أنزل الله داءً إلا أنزل له شفاءً",
+      "cite": [{"en": "Sahih al-Bukhari 5678", "ar": "صحيح البخاري 5678", "url": "https://sunnah.com/bukhari:5678", "source": "bukhari-sahih"}],
+      "checked": "lookup.py, bukhari:5678"
+    }
+  ],
+  "objections": [
+    {
+      "id": "053-o1",
+      "objection": "Telling someone to stop is a way of shutting down hard questions so that they are never examined.",
+      "answer": "The instruction is given for a chain that ends at 'who created your Lord?', and it is about stepping out of a loop. It does not declare the question unanswerable, and the question has a reasoned answer elsewhere on this site. Sincere asking is honoured: Abraham asked to satisfy his heart. A question that can be set down, studied and settled should be answered, not suppressed.",
+      "evidence": ["053-e5", "053-e8", "053-e9"],
+      "cite": []
+    },
+    {
+      "id": "053-o2",
+      "objection": "The Qur'an says God will call you to account for what you hide within yourselves (2:284), so these thoughts do count against you.",
+      "answer": "The Companions had the same worry. Muslim 125 reports that the verse troubled them and that what followed it was the assurance that God burdens no soul beyond its capacity; the Prophet also said what the self whispers is pardoned while it is neither acted on nor spoken. A thought that arrives against your will is covered. This is not a statement about a position someone deliberately chooses to hold.",
+      "evidence": ["053-e7", "053-e4"],
+      "cite": [{"en": "Quran 2:284", "ar": "البقرة: 284"}]
+    },
+    {
+      "id": "053-o3",
+      "objection": "Blaming Satan and reciting a refuge formula is no treatment for a mental disorder, and may add guilt and delay real help.",
+      "answer": "The reports give spiritual guidance for whispering and are not a clinical treatment, nor a promise that every case will lift. Where thoughts or rituals take much time, cause serious distress or disrupt life, a doctor or mental-health professional is needed, and the Prophet's words about cures support seeking one. The same reports tell the sufferer the thought is not a sin and is not proof of unbelief.",
+      "evidence": ["053-e10", "053-e11", "053-e12", "053-e1"],
+      "cite": []
+    },
+    {
+      "id": "053-o4",
+      "objection": "If distress is the sign of faith, then a doubt that does not upset me must mean I have lost it.",
+      "answer": "The report was said to people who were troubled, to reassure them. It does not say that a calm question shows unbelief. A question you can examine calmly is what a question looks like, and Abraham's was answered. Nor does anyone need to work up distress to prove anything.",
+      "evidence": ["053-e2", "053-e8"],
+      "cite": []
+    }
+  ],
+  "qualifiers": [
+    {"id": "053-q1", "text": "The test for telling a question from an intrusion is a practical rule of thumb, not a diagnosis, and one person can have both about the same subject.", "must_keep": true},
+    {"id": "053-q2", "text": "If intrusive thoughts or repeated rituals take up much time, cause serious distress or interfere with daily life, see a doctor or qualified mental-health professional; it may be OCD, which is treatable.", "must_keep": true},
+    {"id": "053-q3", "text": "Seeking refuge is not a substitute for treatment, and someone whose thoughts continue has not failed in faith.", "must_keep": false},
+    {"id": "053-q4", "text": "The pardon concerns thoughts that are neither spoken nor acted on; the answer's point is about thoughts that arrive unwilled.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 60, "why": "who created God?"},
+    {"article": 49, "why": "how to check a claim"}
+  ],
+  "further_reading": []
+}

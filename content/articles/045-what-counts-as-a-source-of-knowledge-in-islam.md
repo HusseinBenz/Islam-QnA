@@ -2,7 +2,7 @@
 id: 45
 order: 45
 question: What counts as a source of knowledge in Islam?
-summary: Classical Muslim theologians named three sources of knowledge, namely sound senses, reason and truthful report, and used each for the questions it can answer. In Sunni Islam the Qur'an and authentic Sunnah have an authority no individual scholar has. Every scholar's interpretation can be checked against them.
+summary: A long-taught Sunni creed names three: sound senses, truthful report and reason. Each suits different questions and each needs checking. Revelation comes to us as a report, so its authority depends on showing that the messenger was truthful, a case that has to be examined.
 created_at: 2026-11-17
 tags:
   - basics
@@ -12,47 +12,79 @@ sources:
   - ibn-taymiyya-dar
   - ibn-abd-al-barr-jami
   - ghazali-mustasfa
+  - surur-atheism
 ---
 
-A thermometer can measure temperature, but it cannot tell you whether an argument is valid. Logic can tell you whether a conclusion follows from its premises, but it cannot tell you what happened in Mecca in 610. A reliable witness can tell you that, though a witness cannot measure temperature. Different questions need different tools.
+Show me how to test it, says the strict empiricist, or do not call it knowledge. Experiment can catch its own mistakes. Armchair reasoning cannot, and neither can stories about a past nobody alive has seen. At best they give opinion, and revelation is the boldest story of all.
 
-## The three sources
+The instinct deserves respect. People should not be asked to believe on someone's say-so, and a claim that shapes a whole life ought to be checkable. Someone who holds back until it is checked may simply be refusing to pretend.
 
-A short creed taught for centuries in Sunni schools, *al-'Aqa'id al-Nasafiyya*, opens with this principle: the means of knowledge for people are three. They are **sound senses, truthful report and reason**. The Qur'an points to the same tools: *"God brought you out of your mothers' wombs knowing nothing, and gave you hearing, sight and hearts, that you might be grateful"* (16:78).
+A rule about what we can know has to survive its own demands. Does this one, and if there are other routes to knowledge, what keeps them honest?
 
-- **The senses** give us direct contact with the world: what we see, hear and measure. Science systematically extends them.
-- **Reason** draws conclusions from what we know. It tells us that something which begins must have a cause, that a contradiction cannot be true, and what follows from a set of premises.
-- **Truthful report** (*khabar sadiq*) gives knowledge of what we did not witness. Most of what anyone knows about history, geography, or even their own date of birth comes this way. Revelation, for Muslims, is the most important truthful report, and it is accepted because reason and evidence show that the messenger was truthful.
+## Three routes to knowledge, and their checks
 
-The tools work together. You reason about what an observation shows, and you use independent reports to confirm each other.
+**In Sunni thought the senses, reliable report and reason can all give knowledge, each on the questions that suit it and each open to checking.**
 
-## When a debate is really about evidence
+### 1. What the creed lists
 
-Some disagreements about God are not really about God. They are about which of these sources counts. If someone accepts **only** what can be shown by experiment, then rational arguments and historical testimony will not register at all.
+Najm al-Din al-Nasafi's creed, long taught in Sunni schools, opens by naming sound senses, truthful report and reason (*Al-'Aqa'id al-Nasafiyya*). The Qur'an speaks of human equipment:
 
-It is worth asking two questions about that rule. First, **can the rule itself be shown by experiment?** No laboratory test establishes "only experimentally tested claims are knowledge." The rule is a philosophical claim, so by its own standard it should be rejected. Second, **what else would the rule rule out?** All of history, most of law, and much of everyday life depend on testimony and reasoning, not experiment. Ibn Taymiyya made a related point at length in *Dar' Ta'arud al-'Aql wa-l-Naql*. Sound reason and authentic revelation are both sources of knowledge, and neither should be set up as the enemy of the other. See [can science answer every question?](article.html?id=121)
+> *"God brought you out of your mothers' wombs knowing nothing, and gave you hearing, sight and hearts, that you might be grateful"* (Quran 16:78)
 
-## Revelation and the scholars
+It also says not to pursue what you have no knowledge of, since hearing, sight and heart will be questioned (Quran 17:36). The verses do not set out three sources; connecting them is the scholars' reading.
 
-In Sunni thought, the Qur'an and the authentic Sunnah are God's guidance. Two kinds of work still have to be done. One is **authentication**: is this report really from the Prophet? The other is **interpretation**: what does it mean, and how does it apply? That is why scholarship matters. It also means the standing of a scholar's view depends on its evidence.
+### 2. A test that fails itself
 
-Sunni legal theory therefore distinguishes levels of authority:
+No experiment can show that only experimentally tested claims are knowledge. Applied strictly, the rule would also discard history, most of law and much of daily life.
 
-- the Qur'an and the established Sunnah;
-- a verified **consensus** (*ijma'*) of the scholars, which al-Ghazali's *al-Mustasfa* and other works of legal theory treat as binding (see [why consensus carries weight](article.html?id=103));
-- the reasoning (*ijtihad*) of an individual jurist, which is respected but can be mistaken.
+A careful empiricist may claim less: experiment is the best tool for physical questions. That is right, and the senses are on the list. Yet a thermometer cannot test an argument, and logic cannot say what happened in Mecca in 610. [Science has its own reach](article.html?id=121).
 
-A saying widely attributed to Malik ibn Anas, and recorded by Ibn 'Abd al-Barr, puts this plainly: *"Everyone's word may be accepted or rejected, except the occupant of this grave,"* meaning the Prophet ﷺ. The Qur'an gives the principle itself: *"If you disagree over anything, refer it to God and the Messenger"* (4:59).
+### 3. A report has to earn belief
 
-## Trust is earned by evidence
+Most of what anyone knows arrives by report, down to their date of birth. Haitham Talaat Surur argues that many independent reporters who could not have colluded can give certainty (*Encyclopedia of Responses to Arab Atheists*, PDF p. 252).
 
-None of this asks for blind trust. The Qur'an invites people to examine its claims: *"Do they not reflect upon the Qur'an? Had it been from other than God, they would have found in it much contradiction"* (4:82). It is reasonable to ask *why* a source deserves trust before following its guidance. That is what the questions on [the Qur'an's origin](article.html?id=16) and [the case for prophethood](article.html?id=19) are for.
+No report gets a free pass. *"If there comes to you a disobedient one with information, investigate"* (Quran 49:6). The verse concerns news within a community; the wider lesson is to check the source, since forgeries and honest mistakes travel too.
+
+### 4. An order of authority in religion
+
+> *"If you disagree over anything, refer it to God and the Messenger"* (Quran 4:59)
+
+So the Qur'an and the authentic Sunnah, the Prophet's ﷺ teaching and practice, stand above any scholar. Sunni legal theory also treats [verified consensus](article.html?id=103) as binding (al-Ghazali, *al-Mustasfa*, pp. 138–140).
+
+No single scholar has that standing. The early scholar al-Hakam ibn 'Utayba said that everyone's word may be taken or left except the Prophet's (Ibn 'Abd al-Barr, *Jami' Bayan al-'Ilm wa-Fadlih*). The better-known wording, about "the occupant of this grave", is only attributed to Malik ibn Anas.
+
+**Why one source is not enough.** Each route reaches what the others cannot, and they check one another. Reason also holds that a contradiction cannot be true, so an argument that ends in one has gone wrong somewhere. Even the verdict that experiment has a fine record rests on reasoning and on other people's reports.
+
+**What is still to be shown.** Defeating the narrow rule does not make any particular report or religious claim true. Revelation's authority depends on showing that the messenger was truthful, and this answer names that test without carrying it out. Texts must still be authenticated and interpreted, and a respected scholar can err.
+
+An agnostic may say that the truth about God cannot be known. If that means nothing about God or reality can be known, it claims to know something about them (Surur, PDF p. 103).
+
+If it means the arguments look evenly balanced, that is fair for someone still looking, and only [weighing the arguments](article.html?id=12) can move it. It should remain a stage of inquiry, because living without God while waiting is already a way of living.
+
+## Is this a circle?
+
+**"You believe the messenger because the book vouches for him, and the book because he brought it. Once inside that circle, reason is a servant. Whatever the text says it must accept, and all your talk of checking evidence stops at the door."**
+
+It would be a circle if nothing outside the report supported it. The order claimed is that reason and evidence first show [the messenger truthful](article.html?id=19), and only then is his report accepted. Whether that evidence succeeds is its own argument.
+
+The Qur'an invites scrutiny: *"Do they not reflect upon the Qur'an? Had it been from other than God, they would have found in it much contradiction"* (Quran 4:82). Consistency alone would not prove [a divine origin](article.html?id=16), but it is something a reader can test.
+
+Nor does reason retire afterwards, since the text still has to be understood. Ibn Taymiyya argued that sound reason and authentic revelation never truly clash (*Dar' Ta'arud al-'Aql wa-l-Naql*). If they seem to, the argument is faulty, the report is unsound or it has been misread.
+
+Here the critic has a point: a believer gives an established text great weight, and re-examines an argument that seems to contradict it.
+
+---
+
+Wanting to check before believing is a good habit. It is worth keeping for every source, including the ones we already trust, with the test that fits each.
 
 ## References
 
-- Quran 4:59, 4:82 and 16:78.
+- Quran 2:111, 4:59, 4:82, 16:78, 17:36, 49:6.
 - Najm al-Din al-Nasafi, *Al-'Aqa'id al-Nasafiyya*, opening section on the means of knowledge.
+- Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 103, 252.
 - Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*.
-- Al-Ghazali, *Al-Mustasfa*, on consensus.
-- Ibn 'Abd al-Barr, *Jami' Bayan al-'Ilm wa-Fadlih*, the saying attributed to Malik.
-- Further reading: 'Abd al-Rahman al-Zunaydi, *Masadir al-Ma'rifa fi al-Fikr al-Dini wa-l-Falsafi*. 'Abd Allah al-Qarni, *Al-Ma'rifa fi al-Islam*. Fahd al-'Ajlan, *Al-Taslim li-l-Nass al-Shar'i*.
+- [al-Ghazali, *al-Mustasfa*, pp. 138–140](https://shamela.ws/book/5459/136).
+- Ibn 'Abd al-Barr, *Jami' Bayan al-'Ilm wa-Fadlih*, saying of al-Hakam ibn 'Utayba.
+- Further reading: 'Abd al-Rahman al-Zunaydi, *Masadir al-Ma'rifa fi al-Fikr al-Dini wa-l-Falsafi*.
+- Further reading: 'Abd Allah al-Qarni, *Al-Ma'rifa fi al-Islam*.
+- Further reading: Fahd al-'Ajlan, *Al-Taslim li-l-Nass al-Shar'i*.

@@ -1,0 +1,76 @@
+{
+  "id": 125,
+  "question": "Which classical works do these answers draw on?",
+  "summary": "The Qur'an, the major hadith collections and classical works of commentary, hadith criticism, creed, law and history, with some modern studies. This guide lists the main ones and shows how to follow a reference. They are chiefly Muslim and largely Sunni, so this is not a neutral bibliography.",
+  "mirror": [
+    "Footnotes full of old Arabic names can look like borrowed weight. The conclusion was settled first, a sceptic may say, and the great scholars were lined up behind it afterwards. Most readers will never open these books, and the people who disagree with them are hard to find in such a list.",
+    "Behind the doubt is a fair demand. A reader should be able to test a claim, and should know where a source comes from and what its limits are."
+  ],
+  "pivot": "A list of works is useful only if it helps you check the writer who cites them. Can you find the passage, and can you tell what kind of voice you are hearing when you get there?",
+  "core": {
+    "heading": "What is on the shelf, and how to use it",
+    "claim": "**The answers rest on the Qur'an, the major hadith collections, classical scholarship and some modern studies, cited so that you can go and look.**",
+    "pillars": [
+      {
+        "lead": "Following a reference",
+        "body": [
+          "References are there *\"so that you can check a claim yourself rather than take it on trust\"*. They come in three main forms:",
+          "- **Qur'an:** chapter and verse, such as (Quran 2:256), found in any copy or on quran.com.\n- **Hadith:** collection and number, such as Sahih al-Bukhari 3015, following sunnah.com, where most can be read in Arabic and English.\n- **Classical books:** volume and page, in a named edition where possible, such as Ibn Qudama, al-Mughni, 12:309 (al-Turki ed.).",
+          "Other editions may number hadith or pages differently. In that case, look for the commentary on the same verse or the chapter on the same subject."
+        ],
+        "evidence": ["125-e2", "125-e3", "125-e4"]
+      },
+      {
+        "lead": "The Qur'an and its commentators",
+        "body": [
+          "The Qur'an is quoted directly and read through commentaries (tafsir). Four show the range:",
+          "| Commentary | Why you might open it |\n|---|---|\n| al-Tabari, Jami' al-Bayan | A foundation: early explanations with their chains of narrators |\n| Ibn Kathir, Tafsir al-Qur'an al-'Azim | The most widely read commentary built on transmitted explanations |\n| al-Qurtubi, al-Jami' li-Ahkam al-Qur'an | Legal rulings |\n| Fakhr al-Din al-Razi, Mafatih al-Ghayb | Rational objections |",
+          "- **Also used:** al-Baydawi, Anwar al-Tanzil; al-Mahalli and al-Suyuti, Tafsir al-Jalalayn; al-Alusi, Ruh al-Ma'ani; al-Shawkani, Fath al-Qadir.\n- **Modern:** Ibn 'Ashur, al-Tahrir wa-l-Tanwir; al-Sa'di, Taysir al-Karim al-Rahman; al-Shinqiti, Adwa' al-Bayan.\n- **On verses some readers take to conflict:** al-Shinqiti's short study, Daf' Iham al-Idtirab."
+        ],
+        "evidence": ["125-e5"]
+      },
+      {
+        "lead": "Reports, and how they are weighed",
+        "body": [
+          "- **Collections:** al-Bukhari, Muslim, Abu Dawud, al-Tirmidhi, Ibn Majah and Ahmad's Musnad, along with 'Abd al-Razzaq's Musannaf and the Musnads of al-Tayalisi and al-Bazzar.\n- **Explanations:** Ibn Hajar's Fath al-Bari, al-Nawawi on Sahih Muslim, Ibn Battal on al-Bukhari, and Ibn 'Abd al-Barr's al-Tamhid.",
+          "- **Testing reports:** Ibn al-Salah's Introduction to the Science of Hadith; al-'Ala'i, Jami' al-Tahsil; al-'Uqayli, al-Du'afa'; al-Dhahabi, Siyar A'lam al-Nubala'.\n- **Early writing of hadith:** al-Khatib al-Baghdadi, Taqyid al-'Ilm.\n- **Difficult reports:** al-Shafi'i, Ikhtilaf al-Hadith; Ibn Qutayba, Ta'wil Mukhtalif al-Hadith; al-Tahawi, Sharh Mushkil al-Athar."
+        ],
+        "evidence": ["125-e6", "125-e7"]
+      },
+      {
+        "lead": "Belief, law, history and later studies",
+        "body": [
+          "| Subject | Main works |\n|---|---|\n| Creed, reason, prophethood | Ibn Taymiyya: Dar' Ta'arud al-'Aql wa-l-Naql (reason and revelation), al-Jawab al-Sahih (Christianity and prophethood), al-Nubuwwat, Majmu' al-Fatawa |\n| | al-Ghazali: al-Iqtisad fi al-I'tiqad, al-Munqidh min al-Dalal |\n| | Ibn al-Qayyim: Shifa' al-'Alil (decree and wisdom), al-Da' wa-l-Dawa' (prayer and sin), al-Sawa'iq al-Mursala |\n| | Ibn Abi al-'Izz on the Creed of al-Tahawi; al-Bayhaqi, Dala'il al-Nubuwwa; Ibn Hazm, al-Fasl |\n| Legal theory | al-Shafi'i, Jima' al-'Ilm; Ibn Hazm, al-Ihkam; al-Juwayni, al-Burhan; al-Ghazali, al-Mustasfa |\n| | Abu Ya'la, al-'Udda; al-Mardawi, al-Tahbir; Al Taymiyya, al-Musawwada; al-Shatibi, al-Muwafaqat and al-I'tisam |\n| Law | Ibn Qudama, al-Mughni; Ibn al-Mundhir, al-Ijma'; Ibn al-Qayyim, I'lam al-Muwaqqi'in and Ahkam Ahl al-Dhimma |\n| Life of the Prophet ﷺ | Ibn Hisham, al-Sira al-Nabawiyya (his edition of Ibn Ishaq); Ibn Sa'd, al-Tabaqat al-Kubra |\n| History | al-Tabari, History; Ibn Kathir, al-Bidaya wa-l-Nihaya; Ibn Khaldun, al-Muqaddima; Ibn 'Abd al-Barr, al-Isti'ab (the Companions) |\n| Arabic | Ibn 'Aqil, Commentary on the Alfiyya; Ibn Faris, al-Sahibi |",
+          "Some answers also draw on modern work: Draz, *al-Naba' al-'Azim* and *Dustur al-Akhlaq fi al-Qur'an*; al-A'zami, *Studies in Early Hadith Literature*; al-Siba'i, *al-Sunna wa-Makanatuha*; Kairanawi, *Izhar al-Haqq*; al-Saqqar, *Did the Bible Foretell Muhammad?*; and scientific sources.",
+          "The [bookshelf](library.html) lists each work with the questions that cite it. Its entry for al-Sawa'iq is Ibn al-Mawsili's abridgement."
+        ],
+        "evidence": ["125-e8", "125-e9", "125-e10", "125-e11"]
+      }
+    ],
+    "warrant": {
+      "lead": "What a footnote can do",
+      "body": [
+        "A famous name settles nothing by being printed. A number or a page does something more modest: it shows where the text or the argument can be found. You can then read it in context, compare it and decide whether it was reported fairly."
+      ]
+    },
+    "qualifier": {
+      "lead": "Limits of this list",
+      "body": [
+        "These are the main works, chiefly by Muslim and largely Sunni scholars. The list is **neither complete nor neutral**.",
+        "A reference shows where a claim can be checked and does not replace reading the passage in context. Where scholars disagree, the references usually point to more than one side.",
+        "Further reading is for going deeper and is not a substitute for the primary texts. Serious study is best done [with a qualified teacher](article.html?id=44)."
+      ],
+      "keeps": ["125-q1", "125-q2", "125-q3"]
+    }
+  },
+  "inoculation": {
+    "heading": "Your scholars, your verdict?",
+    "objection": "Nearly all your witnesses are on your own side. Al-Tabari and Ibn Kathir can tell me what Muslims have held. They cannot tell me whether Muslims are right. This is one tradition, mostly one branch of it, vouching for itself.",
+    "response": [
+      "For this guide, that is true. It lists the works of the tradition the answers set out to explain. They are the right place to learn what that tradition says, and they are no independent test of whether it is true.",
+      "So read wider. The bookshelf also lists non-Muslim historians such as W. Montgomery Watt and Thomas Arnold, and works by critics of Islam. Weigh them too, with the same habit of [checking claims for yourself](article.html?id=49): find the passage, then read around it."
+    ],
+    "evidence": ["125-e1", "125-e11", "125-e12"]
+  },
+  "close": "Wanting to test a claim yourself is the right instinct. These references are there to serve it, including when you end up disagreeing."
+}

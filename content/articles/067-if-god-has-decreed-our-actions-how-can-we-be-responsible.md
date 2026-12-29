@@ -2,7 +2,7 @@
 id: 67
 order: 67
 question: If God has decreed our actions, how can we be responsible?
-summary: The Qur'an affirms both that people genuinely will and choose, and that nothing happens outside God's will. Being coerced feels different from choosing, and responsibility attaches to real choice. God's decree includes our decisions as genuine causes, much as it includes fire burning and water quenching. The Prophet's answer to his Companions was "Act, for each is eased toward what he was created for."
+summary: Islam teaches that God has decreed all things, and also that people really choose. Decree is not presented as force. The coerced are excused, and nobody answers for what was beyond their power. How the two fit together is not fully explained, and Muslim schools differ.
 created_at: 2026-11-17
 tags:
   - god
@@ -12,55 +12,109 @@ sources:
   - bukhari-sahih
   - muslim-sahih
   - ibn-taymiyya-majmu
+  - mahmoud-dialogue
+  - abu-dawud-sunan
+  - surur-atheism
 ---
 
-If God already knows and has written everything I will do, am I really choosing? And if I am not, how can I be judged? People have asked this since the Prophet's own time. Islamic theology does not dissolve the mystery completely, but it does give a coherent answer.
+Picture a court where the judge wrote the crime before the accused was born, saw to it that nothing else could happen, and passed sentence. Nobody would call that justice. Calling the script divine decree, the objector says, only changes the name of its author.
 
-## The Qur'an affirms both
+And the texts seem to say it. Each person's place in Paradise or Hell is written (Sahih al-Bukhari 4949). You do not will unless God wills (Quran 76:30). God leads astray whom He wills (Quran 14:4). The instinct behind the protest is sound: no one should be punished for what they could not have helped.
+
+God's decree is not in dispute, since the texts state it plainly. The fair test is whether decree forces anyone, and then the harder question: can an unforced act that God has willed still be justly held against its doer?
+
+## Decreed, yet not forced
+
+**The Qur'an affirms God's decree and a real human choice together, and holds people to account only for what lies within their power.**
+
+### 1. Two wills in one passage
 
 > *"So whoever wills may take a way to his Lord. And you do not will except that God wills."* (Quran 76:29–30)
 
-> *"For whoever among you wills to go straight. And you do not will except that God wills, Lord of the worlds."* (Quran 81:28–29)
+Your willing is affirmed and, in the next line, set inside God's. Elsewhere: *"whoever wills, let him believe, and whoever wills, let him disbelieve"* (Quran 18:29), followed by a warning to wrongdoers. These clash only if a will that God grants cannot be a real will.
 
-> *"And say: The truth is from your Lord, so whoever wills, let him believe, and whoever wills, let him disbelieve."* (Quran 18:29)
+Messengers are sent so that people have no argument against God (Quran 4:165), which presumes that [those the message reaches](article.html?id=23) can respond. When idolaters pleaded that God could have stopped them, the excuse was rejected, without denying that He could have willed otherwise (Quran 6:148–149).
 
-The Qur'an never asks the reader to choose between human will and divine will. It states both, often in the same breath: **people really will, and their willing does not happen outside God's will.**
+### 2. Being pushed is not walking
 
-## Choosing is not the same as being forced
+Being shoved down a staircase is unlike walking down it, and a signature at gunpoint is unlike a free one (Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 13–14).
 
-Everyone knows the difference between being pushed down the stairs and deciding to walk down them, or between signing a contract freely and signing at gunpoint. We do not hold someone responsible for the first, and we do for the second. Islamic law draws exactly this line. A person who is coerced, asleep, a child, or without sound mind is not accountable for what they do in that state.
+Islamic law agrees:
 
-A person's intentions and decisions are part of **how** an action happens. They are what make it *his* action and not merely an event that befell him. That is the basis of responsibility.
+> *"Allah has forgiven my nation for mistakes and forgetfulness, and what they are forced to do"* (Sunan Ibn Majah 2045)
 
-## Decree works through causes, including our choices
+The sleeper, the child and the insane are excused too (Sunan Abi Dawud 4403, whose chain there is disputed). And *"God does not burden a soul beyond its capacity"* (Quran 2:286). Damage done by mistake may still need paying for.
 
-Ibn al-Qayyim's *Shifa' al-'Alil*, devoted entirely to this subject, explains that God's decree does not bypass causes. It includes them. Water quenches thirst and fire burns, and in a theistic account these causes operate within God's will. They are still real causes. The Qur'an's account of Abraham shows that God can suspend an ordinary effect: *"We said: O fire, be coolness and safety upon Abraham"* (21:69). That a miracle is needed to stop fire burning shows that, ordinarily, fire really does burn.
+### 3. A decree that includes causes
 
-In the same way, **a human decision is a real cause within a world God sustains.** God's decree includes the fact that I will choose, what I will choose, and the consequences of my choosing. That does not make the choice less mine. It makes it part of a reality that God knows and wills. Ibn Taymiyya puts it this way in his writings on decree: the servant is truly the doer of his action, and God is its creator.
+Ibn al-Qayyim argues that God's decree includes causes (*Shifa' al-'Alil*). Water and fire are real causes within God's will, and so is a human decision. Ibn Taymiyya states that the servant truly does the act and God creates it (*al-'Aqida al-Wasitiyya*).
 
-## Knowing is not forcing
+Knowing is not pushing. A father may foresee what his son will do without causing it, and God's perfect knowledge is knowledge of what a person will freely do (Mahmoud, p. 12). The decree is hidden as you act, so it cannot be your reason.
 
-God's prior knowledge is knowledge of what I **will freely do**. A teacher who knows a student well may predict exactly how the student will answer an exam question. The prediction does not cause the answer. God's knowledge is perfect rather than a guess, but the same distinction applies. Knowledge follows the reality known. It does not compel it.
+Nor is decree a reason to sit still. A person can misuse it that way. The Prophet ﷺ told his Companions to keep acting (Sahih al-Bukhari 4949). Umar, turning back from a plague, said he was fleeing from God's decree to God's decree (Sahih al-Bukhari 5729).
 
-## The Prophet's practical answer
+**How far this reaches.** These sources treat a decreed act as the doer's own. That does not show that judging it is just.
 
-When the Prophet ﷺ told his Companions that each person's place in Paradise or Hell had been written, they asked: *"Shall we not then rely on what has been written and abandon work?"* He replied:
+The stronger charge needs no force. An unforced act may still be one that could not have gone otherwise, and excusing force and incapacity does not answer that.
 
-> *"Act, for each person is eased toward what he was created for."* He then recited: *"As for he who gives and fears God and believes in the best reward, We will ease him toward ease. But as for he who withholds and considers himself free of need and denies the best reward, We will ease him toward difficulty."* (Sahih al-Bukhari 4949; Sahih Muslim 2647; Quran 92:5–10)
+Whether determinism removes responsibility is long disputed, and compatibilists hold that it does not (*Stanford Encyclopedia of Philosophy*, 'Causal Determinism'). That debate concerns physical causes, so it is only a comparison.
 
-The decree is not a script handed to us in advance. It is hidden from us, and the only way any of us meets it is by choosing and acting.
+**Where the explanation runs out.** The decree is comprehensive: each person's end is written, and nothing happens outside God's will, disbelief included, though God does not approve of it (Quran 39:7). Freedom is real but limited: birth, body and many misfortunes are not chosen.
 
-## Why send messengers?
+The father's foresight answers only the worry about knowledge, not God's willing and creating.
 
-God sent messengers, revealed commands and gave warnings. All of these presuppose that people can respond. *"Messengers bringing good news and warnings, so that people would have no argument against God after the messengers"* (4:165). A God who intended human beings to be puppets would have no reason to argue with them, persuade them and wait for their repentance.
+Muslim schools differ. The Mu'tazila held that humans produce their own acts; al-Ash'ari, that God creates the act and the person acquires it. Ash'ari theologians seem to differ from Ibn Taymiyya over whether created causes, the human will included, really act, though al-Ash'ari's own view is debated. The account of real causes above is that of Ibn Taymiyya and Ibn al-Qayyim.
 
-## What remains
+Islamic theology does not dissolve the whole mystery: how human choice and divine decree fully relate is a question our understanding cannot exhaust.
 
-Islamic theology affirms both truths and admits that the full relationship between human choice and divine decree is among the questions human understanding cannot exhaust. That is not an evasion. It is a recognition that we are creatures asking about the inner workings of the Creator's will. What we can know is enough to live by. Our choices are real, we are responsible for them, and God is just: *"God does not burden a soul beyond its capacity"* (2:286).
+## But who made the will?
+
+**"You have only moved the problem back a step. If God creates my very willing, and leads astray whom He wills, I choose what I was made to choose. Your own hadith says a man can do good until what was written overtakes him. His ending was never his."**
+
+Much of this is in the texts. Nothing is willed outside God's will (Quran 76:30), and a sound hadith does speak of the writing overtaking a person, who then does the deeds of the other side (Sahih al-Bukhari 6594). He still does those deeds.
+
+Other passages put a human turn first: *"And when they deviated, Allāh caused their hearts to deviate"* (Quran 61:5). The guided are given more guidance (Quran 47:17). Another hadith speaks of one who does the deeds of Paradise only as it appears to people (Sahih al-Bukhari 2898).
+
+That weakens the picture of a sincere life overruled at the end. It does not remove the problem, since not every verse names a prior act (Quran 14:4). How my willing is mine when God creates it is the part of your objection that still stands.
+
+---
+
+Blame belongs only where something was in a person's hands, and the Qur'an says as much. How our willing sits inside God's is a question a believer can leave open without giving that up.
+
+## Other claims, answered briefly
+
+**"The doubter in Mostafa Mahmoud's dialogue says talk of free choice is false: nobody chooses their birth, body, country, misfortunes or death, and for some crime looks like the only way out, so judging them is unfair."** (discussed in Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 12–13)
+
+It is true that nobody chooses these things. Yet no one is judged for a birthplace or a body. God charges each person according to what He has given them (Quran 65:7), and the truly helpless are expected to be pardoned (Quran 4:97–99). Hard circumstances bear on how much is asked. They do not show that nothing is in a person's hands.
+
+**"Haitham Surur's book of replies to atheists takes up this argument: every decision is fixed by the earlier state of matter, as in Laplace's picture, so nobody chooses freely and judgement makes no sense."** (discussed in Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 106, 109–110)
+
+That is a philosophical position, not an established result. Whether physics is deterministic is open, and compatibilists argue that responsibility would survive it (*Stanford Encyclopedia of Philosophy*, 'Causal Determinism'). Denying all responsibility would also excuse every injustice. This shows the argument is not decisive; it does not by itself prove free will.
+
+**"The doubter in Mahmoud's dialogue argues that environment, economics and historical laws decide what people do, so the religious picture of free and accountable persons cannot be held."** (discussed in Mostafa Mahmoud, *Dialogue with an Atheist*, p. 21)
+
+Surroundings shape people heavily, and Islam's rules allow for pressure and incapacity. Influence still differs from compulsion, since people in one setting choose differently. The Qur'an does not excuse those who could have left an oppressive setting and stayed, while it expects pardon for those who had no means (Quran 4:97–99).
+
+**"The doubter in Mahmoud's dialogue asks what part a believer's own choice or effort played, if he credits his return to faith wholly to God's grace."** (discussed in Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 16–18)
+
+Gratitude for guidance does not deny the search. The Qur'an speaks of ease for the one who gives, fears God and believes (Quran 92:5–10), and of more guidance for those already on the way (Quran 47:17). In this account the person strives and God enables. Where the first intention comes from remains the hard question.
 
 ## References
 
-- Quran 2:286, 4:165, 18:29, 21:69, 76:29–30, 81:28–29 and 92:5–10.
-- [Sahih al-Bukhari 4949](https://sunnah.com/bukhari:4949) and [Sahih Muslim 2647](https://sunnah.com/muslim:2647a), "Act, for each is eased."
-- Ibn al-Qayyim, *Shifa' al-'Alil fi Masa'il al-Qada' wa-l-Qadar wa-l-Hikma wa-l-Ta'lil*.
-- Ibn Taymiyya, *Majmu' al-Fatawa*, vol. 8, on decree.
+- Quran 2:26, 2:286, 4:97–99, 4:165, 6:148–149, 14:4, 16:35, 16:106, 17:15, 18:29, 47:17, 57:22–23, 61:5, 65:7, 76:29–30, 81:28–29, 92:5–10.
+- Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 11–14, 16–18, 21, 126.
+- [Sunan Ibn Majah 2045](https://sunnah.com/ibnmajah:2045).
+- [Sunan Abi Dawud 4403](https://sunnah.com/abudawud:4403).
+- Ibn al-Qayyim, *Shifa' al-'Alil*.
+- [Ibn Taymiyya, *al-'Aqida al-Wasitiyya*](https://islamqa.info/ar/answers/254408).
+- Ibn Taymiyya, *Majmu' al-Fatawa*, vol. 8.
+- [Sahih al-Bukhari 4949](https://sunnah.com/bukhari:4949).
+- [Sahih Muslim 2647](https://sunnah.com/muslim:2647a).
+- [Sahih al-Bukhari 5729](https://sunnah.com/bukhari:5729).
+- [Sahih Muslim 2664](https://sunnah.com/muslim:2664).
+- [Jami' al-Tirmidhi 2517](https://sunnah.com/tirmidhi:2517).
+- [Stanford Encyclopedia of Philosophy, 'Causation in Arabic and Islamic Thought'](https://plato.stanford.edu/entries/arabic-islamic-causation/).
+- [Stanford Encyclopedia of Philosophy, 'Causal Determinism'](https://plato.stanford.edu/entries/determinism-causal/).
+- Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 106, 109–110, 174.
+- [Sahih al-Bukhari 6594](https://sunnah.com/bukhari:6594).
+- [Sahih al-Bukhari 2898](https://sunnah.com/bukhari:2898).

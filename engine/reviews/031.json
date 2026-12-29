@@ -1,0 +1,9 @@
+{
+  "id": 31,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 031-o1 reply", "problem": "'Islam abolished unions in which paternity was assigned afterwards (Sahih al-Bukhari 5127; Quran 33:5)' places 33:5 as if it abolished those unions. The evidence (031-e8) records 33:5 only for children being called by their fathers; the text it records against marrying a woman who is already married is 4:24.", "fix": "Keep 'Sahih al-Bukhari 5127' after the sentence on abolished unions, and add 'and the Qur'an has children called by their fathers (Quran 33:5)'. If 4:24 is cited as the bar on marrying a married woman, mention its exception for captives.", "small": true},
+    {"part": "inoculation, objection", "problem": "Ali is not identified as Fatima's husband, so a reader new to the story must infer it from the heading, and 'he objected' can be read as Ali.", "fix": "Write 'When Ali, Fatima's husband, sought a second wife, your Prophet objected in public and said that what hurt her hurt him.'", "small": true}
+  ]
+}

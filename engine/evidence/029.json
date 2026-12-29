@@ -1,0 +1,483 @@
+{
+  "id": 29,
+  "question": "What does Islam say about racism?",
+  "question_ar": "ماذا يقول الإسلام عن العنصرية؟",
+  "opposing_view": {
+    "claim": "Islam's talk of equality is only an ideal: its history includes slavery, including of Africans, privileges of lineage and lasting racism in Muslim societies.",
+    "fair_concern": "No one should be ranked by colour or ancestry, and fine words should be judged against how people were actually treated.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "029-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "All people come from one male and one female, peoples and tribes exist so that they may know one another, and nobility before God is by righteousness.",
+      "cite": [
+        {
+          "en": "Quran 49:13",
+          "ar": "الحجرات: 13",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "quote": "O mankind, We created you from a male and a female, and made you into peoples and tribes so that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you.",
+      "quote_ar": "يا أيها الناس إنا خلقناكم من ذكر وأنثى وجعلناكم شعوبا وقبائل لتعارفوا إن أكرمكم عند الله أتقاكم",
+      "note": "Only God fully knows who is most righteous, so no one can read rank off a face or a family.",
+      "checked": "lookup.py, quran 49:13"
+    },
+    {
+      "id": "029-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Differences of language and colour are presented as signs of God, not as defects or ranks.",
+      "cite": [
+        {
+          "en": "Quran 30:22",
+          "ar": "الروم: 22",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "quote": "And among His signs is the creation of the heavens and the earth, and the diversity of your languages and your colours.",
+      "quote_ar": "ومن آياته خلق السماوات والأرض واختلاف ألسنتكم وألوانكم",
+      "checked": "lookup.py, quran 30:22"
+    },
+    {
+      "id": "029-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Qur'an's account the first claim of superiority by origin is Satan's refusal to honour Adam.",
+      "cite": [
+        {
+          "en": "Quran 7:12",
+          "ar": "الأعراف: 12",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "quote": "I am better than him. You created me from fire and him from clay",
+      "quote_ar": "أنا خير منه خلقتني من نار وخلقته من طين",
+      "note": "Calling this the model of racism is an analogy the writer draws; the verse is about Satan and Adam.",
+      "checked": "lookup.py, quran 7:12"
+    },
+    {
+      "id": "029-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In the sermon of the Farewell Pilgrimage the Prophet denied any superiority of Arab over non-Arab or of one skin colour over another, except by righteousness.",
+      "cite": [
+        {
+          "en": "Musnad Ahmad 23489",
+          "ar": "مسند أحمد 23489",
+          "url": "",
+          "source": "ahmad-musnad"
+        }
+      ],
+      "quote": "O people, your Lord is one and your father is one. An Arab has no superiority over a non-Arab, nor a non-Arab over an Arab; a white person has no superiority over a black person, nor a black person over a white person, except by righteousness.",
+      "quote_ar": "يا أيها الناس، ألا إن ربكم واحد، وإن أباكم واحد، ألا لا فضل لعربي على أعجمي، ولا لعجمي على عربي، ولا لأحمر على أسود، ولا أسود على أحمر، إلا بالتقوى.",
+      "note": "Graded sahih by Shu'ayb al-Arna'ut. The Arabic says 'red' and 'black'; the original's English renders 'red' as 'white'.",
+      "checked": "web search, https://en.tohed.com/hadith/musnad-ahmad/23489 and https://www.abuaminaelias.com/dailyhadithonline/2011/12/30/lord-father-adam-one/"
+    },
+    {
+      "id": "029-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet condemned boasting of ancestors, mocking others and rallying by group against group, and warned that pride in lineage would linger among Muslims.",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 5116",
+          "ar": "سنن أبي داود 5116",
+          "url": "https://sunnah.com/abudawud:5116",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih Muslim 2564",
+          "ar": "صحيح مسلم 2564",
+          "url": "https://sunnah.com/muslim:2564",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4905",
+          "ar": "صحيح البخاري 4905",
+          "url": "https://sunnah.com/bukhari:4905",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 934",
+          "ar": "صحيح مسلم 934",
+          "url": "https://sunnah.com/muslim:934",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 49:11",
+          "ar": "الحجرات: 11",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "quote": "Leave it, for it is rotten.",
+      "quote_ar": "دَعُوهَا فَإِنَّهَا مُنْتِنَةٌ",
+      "note": "Said when an Emigrant and a Helper each called his own group (Bukhari 4905). Abu Dawud 5116 (graded hasan): God has removed the pride of pre-Islamic ignorance and boasting of ancestors; all are children of Adam, and Adam is from dust. Muslim 2564: God looks not at faces or wealth but at hearts and deeds. Muslim 934: boasting of descent and reviling lineage are among pre-Islamic habits his community would not abandon.",
+      "checked": "lookup.py, abudawud:5116, muslim:2564, bukhari:4905, muslim:934, quran 49:11"
+    },
+    {
+      "id": "029-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Abu Dharr insulted a man through his mother, the Prophet rebuked him as still carrying pre-Islamic ignorance and told him that those under his authority are his brothers, to be fed and clothed as he is.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 30",
+          "ar": "صحيح البخاري 30",
+          "url": "https://sunnah.com/bukhari:30",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "quote": "You are a man who still has some of the age of ignorance in him",
+      "quote_ar": "إنك امرؤ فيك جاهلية",
+      "note": "The man spoken of as 'under your command' is a slave. The report as given here does not name the insulted man or mention colour.",
+      "checked": "lookup.py, bukhari:30"
+    },
+    {
+      "id": "029-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Bilal, an Abyssinian and a freed slave, was told by the Prophet to give the call to prayer, and Umar called him 'our master'.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 604",
+          "ar": "صحيح البخاري 604",
+          "url": "https://sunnah.com/bukhari:604",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3754",
+          "ar": "صحيح البخاري 3754",
+          "url": "https://sunnah.com/bukhari:3754",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "quote": "Abu Bakr is our chief, and he manumitted our chief",
+      "quote_ar": "أَبُو بَكْرٍ سَيِّدُنَا، وَأَعْتَقَ سَيِّدَنَا",
+      "note": "Also in the original, with no citation of their own: Bilal called the prayer from the roof of the Ka'ba when Mecca was opened, and Salman the Persian and Suhayb 'the Roman' were among the close Companions.",
+      "checked": "lookup.py, bukhari:604, bukhari:3754"
+    },
+    {
+      "id": "029-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet arranged marriages across colour and class: he pressed Fatima bint Qays to marry Usama ibn Zayd, a dark-skinned son of a freed slave, and told a clan to intermarry with Abu Hind, who had cupped him.",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1480",
+          "ar": "صحيح مسلم 1480",
+          "url": "https://sunnah.com/muslim:1480",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2267",
+          "ar": "سنن أبي داود 2267",
+          "url": "https://sunnah.com/abudawud:2267",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sunan Abi Dawud 2102",
+          "ar": "سنن أبي داود 2102",
+          "url": "https://sunnah.com/abudawud:2102",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "quote": "marry Usama b. Zaid",
+      "quote_ar": "انْكِحِي أُسَامَةَ",
+      "note": "Abu Dawud notes under 2267 that Usama was black and Zayd white. Fatima at first disliked the match and later said she was glad of it. Abu Dawud 2102 is graded hasan.",
+      "checked": "lookup.py, muslim:1480, abudawud:2267, abudawud:2102"
+    },
+    {
+      "id": "029-e9",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Shared prayer rows and pilgrim dress put ranks and colours side by side, and seeing the pilgrimage in 1964 changed Malcolm X's view that racism was beyond cure.",
+      "cite": [
+        {
+          "en": "*The Autobiography of Malcolm X*",
+          "ar": "«السيرة الذاتية لمالكوم إكس»",
+          "url": "",
+          "source": "malcolm-autobiography"
+        }
+      ],
+      "quote": "America needs to understand Islam, because this is the one religion that erases from its society the race problem.",
+      "quote_ar": "أمريكا بحاجة إلى أن تفهم الإسلام، لأنه الدين الوحيد الذي يمحو من مجتمعه مشكلة العِرق.",
+      "note": "This is one man's testimony about what he saw. It shows the ideal at work, not that Muslim societies are free of racism."
+    },
+    {
+      "id": "029-e10",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The message is addressed to all mankind, and today most Muslims live outside the Middle East and North Africa, which holds about a fifth of them.",
+      "cite": [
+        {
+          "en": "Quran 34:28",
+          "ar": "سبأ: 28",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Pew Research Center, *Mapping the Global Muslim Population* (2009)",
+          "ar": "مركز بيو للأبحاث، *خريطة السكان المسلمين في العالم* (2009)",
+          "url": "https://www.pewresearch.org/religion/2009/10/07/mapping-the-global-muslim-population10/",
+          "source": ""
+        }
+      ],
+      "note": "The original says Arabs are about a fifth of Muslims. The source found speaks of the region, which includes non-Arabs, so put it as the region.",
+      "checked": "lookup.py, quran 34:28; web search, https://www.pewresearch.org/religion/2009/10/07/mapping-the-global-muslim-population10/markdown"
+    },
+    {
+      "id": "029-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "People are plainly unequal in strength, health, talent and wealth, so equal worth is not read off nature; if each person is created and valued by God, the weak have a claim to equal dignity that the powerful cannot cancel.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 345–346",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 345–346 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "A question of what justifies equality. Do not say that unbelievers cannot value equality or that no secular grounding is possible.",
+      "checked": "engine/evidence.py brief 029 (lead from the book, already read)"
+    },
+    {
+      "id": "029-e12",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "The Qur'an's 'whitened' and 'blackened' faces are about joy and disgrace, not skin: it uses the same darkening for an Arab father's gloom at news of a daughter, and elsewhere contrasts bright, laughing faces with dust-covered ones.",
+      "cite": [
+        {
+          "en": "Quran 3:106–107",
+          "ar": "آل عمران: 106–107",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 16:58",
+          "ar": "النحل: 58",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 80:38–41",
+          "ar": "عبس: 38–41",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "quote": "his face becomes dark",
+      "quote_ar": "ظَلَّ وَجْهُهُ مُسْوَدًّا",
+      "note": "The verse itself ties the darkened faces to disbelief after belief, not to any people.",
+      "checked": "lookup.py, quran 3:106-107, 16:58, 80:38-41"
+    },
+    {
+      "id": "029-e13",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Lineage did enter Sunni law: a sound hadith places rule with Quraysh as long as they uphold the religion, and many jurists counted descent among the things that make a marriage match suitable.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3500",
+          "ar": "صحيح البخاري 3500",
+          "url": "https://sunnah.com/bukhari:3500",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 7140",
+          "ar": "صحيح البخاري 7140",
+          "url": "https://sunnah.com/bukhari:7140",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Ibn Khaldun, *al-Muqaddima*, on the conditions of the caliphate",
+          "ar": "ابن خلدون، *المقدمة*، في شروط الخلافة",
+          "url": "",
+          "source": "ibn-khaldun-muqaddima"
+        },
+        {
+          "en": "Wikipedia, “Kafa'ah”",
+          "ar": "ويكيبيديا، مادة «Kafa'ah»",
+          "url": "https://en.wikipedia.org/wiki/Kafa%27ah",
+          "source": ""
+        }
+      ],
+      "note": "Scholars differ. Many held Quraysh descent a condition; Ibn Khaldun explained it by the tribe's political strength at the time and reports scholars who dropped it. The Malikis give most weight to religion in marriage matching. Do not claim the question was never disputed or that all jurists agreed.",
+      "checked": "lookup.py, bukhari:3500, bukhari:7140; web search, https://www.deoband.org/2010/07/politics/is-it-a-condition-for-the-imam-to-be-from-quraysh/ and https://en.wikipedia.org/wiki/Kafa%27ah"
+    },
+    {
+      "id": "029-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Racial prejudice against black Africans is documented in medieval Muslim societies, and the historian Bernard Lewis links its growth to the way slaves were used by race.",
+      "cite": [
+        {
+          "en": "Bernard Lewis, *Race and Slavery in the Middle East*",
+          "ar": "برنارد لويس، *العِرق والرق في الشرق الأوسط*",
+          "url": "https://sourcebooks.web.fordham.edu/med/lewis1.asp",
+          "source": ""
+        }
+      ],
+      "note": "Lewis also notes that in Islam the believing slave is the brother of the free man, and that slaves and freedmen often rose to high office.",
+      "checked": "https://sourcebooks.web.fordham.edu/med/lewis1.asp"
+    }
+  ],
+  "objections": [
+    {
+      "id": "029-o1",
+      "objection": "A sound hadith speaks of an Abyssinian slave with a head like a raisin: the Prophet's own words mock black people.",
+      "answer": "The report is sound. It orders Muslims to listen and obey even if such a man is put over them, choosing the person his hearers would have ranked lowest, so its force runs against their pride. The description of his head is blunt and a modern reader may hear it as demeaning; it should not be explained away, and it should be read beside the rebuke to Abu Dharr, the honour given to Bilal and the Farewell Sermon.",
+      "evidence": [
+        "029-e4",
+        "029-e6",
+        "029-e7"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7142",
+          "ar": "صحيح البخاري 7142",
+          "url": "https://sunnah.com/bukhari:7142",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 693",
+          "ar": "صحيح البخاري 693",
+          "url": "https://sunnah.com/bukhari:693",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": []
+    },
+    {
+      "id": "029-o2",
+      "objection": "Islam permitted slavery; the Prophet himself bought a man for two black slaves, and Muslim traders carried off Africans for centuries. Talk of equality is empty.",
+      "answer": "These facts are real. A sound report does say he freed a new follower from his master's claim by giving two black slaves for him. Islam regulated slavery and urged freeing and good treatment without abolishing it at once, and Africans were enslaved in Muslim lands in large numbers. What the texts deny is that colour or descent makes anyone lower before God. The wider question of slavery has its own answer.",
+      "evidence": [
+        "029-e6",
+        "029-e7",
+        "029-e14"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 1602",
+          "ar": "صحيح مسلم 1602",
+          "url": "https://sunnah.com/muslim:1602",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Bernard Lewis, *Race and Slavery in the Middle East*",
+          "ar": "برنارد لويس، *العِرق والرق في الشرق الأوسط*",
+          "url": "https://sourcebooks.web.fordham.edu/med/lewis1.asp",
+          "source": ""
+        }
+      ],
+      "allegations": []
+    },
+    {
+      "id": "029-o3",
+      "objection": "Islam kept ethnic privilege: rule was reserved for Quraysh and jurists ranked Arabs above others in marriage.",
+      "answer": "Lineage did play this part in much of Sunni law, and that must be admitted. The Quraysh reports tie rule to upholding the religion, and some scholars read the condition as tied to the political strength of that tribe in its time. Marriage matching was about avoiding disputes and was not agreed in all schools. Neither makes a Qurayshi nobler before God, and the Prophet's own matches crossed these lines.",
+      "evidence": [
+        "029-e13",
+        "029-e1",
+        "029-e8"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3500",
+          "ar": "صحيح البخاري 3500",
+          "url": "https://sunnah.com/bukhari:3500",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": []
+    },
+    {
+      "id": "029-o4",
+      "objection": "The Qur'an links black faces with damnation and white faces with salvation.",
+      "answer": "The wording is in 3:106–107. The Qur'an's own use shows an expression for gloom and joy: it describes a pagan father's face darkening on hearing of a daughter. The darkened faces in 3:106 are those of people who disbelieved after belief, and colours of skin are called a sign of God.",
+      "evidence": [
+        "029-e12",
+        "029-e2"
+      ],
+      "cite": [
+        {
+          "en": "Quran 3:106–107",
+          "ar": "آل عمران: 106–107",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "allegations": []
+    },
+    {
+      "id": "029-o5",
+      "objection": "Whatever the texts say, Muslim societies have been and still are racist, so the claim that Islam removes racism is false.",
+      "answer": "Racism among Muslims, past and present, is real, and the historical record shows prejudice against black Africans. The claim to defend is narrower: the religion's texts condemn it and give the wronged a standard to appeal to. A tradition can have the right principle and many followers who break it, and the Prophet himself warned that pride in descent would linger.",
+      "evidence": [
+        "029-e14",
+        "029-e5",
+        "029-e6",
+        "029-e9"
+      ],
+      "cite": [
+        {
+          "en": "Bernard Lewis, *Race and Slavery in the Middle East*",
+          "ar": "برنارد لويس، *العِرق والرق في الشرق الأوسط*",
+          "url": "https://sourcebooks.web.fordham.edu/med/lewis1.asp",
+          "source": ""
+        }
+      ],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "029-q1",
+      "text": "Muslims are human, and racism can be found among Muslims, as it can among any people. When it appears, it contradicts the religion.",
+      "must_keep": true
+    },
+    {
+      "id": "029-q2",
+      "text": "Islam did not abolish slavery outright, and Africans were among those enslaved in Muslim lands.",
+      "must_keep": true
+    },
+    {
+      "id": "029-q3",
+      "text": "Lineage entered parts of traditional law, in the Quraysh condition for rule and in many jurists' rules on suitability in marriage.",
+      "must_keep": true
+    },
+    {
+      "id": "029-q4",
+      "text": "Prejudice against black people is documented in medieval Muslim societies; the pilgrimage and the prayer rows show an ideal, not a guarantee.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 28,
+      "why": "whether Islam approved of slavery"
+    },
+    {
+      "article": 154,
+      "why": "Does Islam have one morality for Muslims and another for everyone else?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Martin Lings, *Muhammad: His Life Based on the Earliest Sources*",
+      "ar": "مارتن لينغز، *محمد: حياته استنادًا إلى أقدم المصادر*",
+      "url": "",
+      "source": "lings-muhammad"
+    }
+  ]
+}

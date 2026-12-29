@@ -1,0 +1,528 @@
+{
+  "id": 173,
+  "question": "Can I believe in God without following a religion?",
+  "question_ar": "هل يمكنني أن أؤمن بالله دون أن أتبع دينًا؟",
+  "opposing_view": {
+    "claim": "Reason and conscience can bring a person to a Creator, but they give no ground to accept a religion: God may have made the world and its laws and then left it alone, so a thoughtful believer can keep faith in God and need no scripture, prophet or institution. Thomas Paine put it this way: \"I believe in one God, and no more\", and \"My own mind is my own church.\"",
+    "fair_concern": "Nobody should have to accept a claim about God on someone else's say-so, sincere belief and a decent life should count for something, and religions disagree with one another and have sometimes been misused.",
+    "cite": [
+      {
+        "en": "Thomas Paine, *The Age of Reason*, part 1, ch. 1",
+        "ar": "توماس بين، *عصر العقل*، الجزء الأول، الفصل الأول",
+        "url": "https://www.gutenberg.org/cache/epub/3743/pg3743.txt",
+        "source": ""
+      },
+      {
+        "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 104",
+        "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 104 من ملف PDF",
+        "url": "",
+        "source": "surur-atheism"
+      }
+    ],
+    "allegations": [
+      "173-a3"
+    ]
+  },
+  "items": [
+    {
+      "id": "173-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In Islamic teaching the turn to God is part of the nature people are born with, and that same nature is directed toward a religion, not away from one; upbringing and other influences can lead it astray.",
+      "quote": "So direct your face [i.e., self] toward the religion, inclining to truth. [Adhere to] the fiṭrah of Allāh upon which He has created [all] people.",
+      "quote_ar": "فأقم وجهك للدين حنيفا ۚ فطرت الله التي فطر الناس عليها",
+      "cite": [
+        {
+          "en": "Quran 30:30",
+          "ar": "الروم: 30",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 1385",
+          "ar": "صحيح البخاري 1385",
+          "url": "https://sunnah.com/bukhari:1385",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2865",
+          "ar": "صحيح مسلم 2865",
+          "url": "https://sunnah.com/muslim:2865a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Bukhari 1385: every child is born upon the fitrah, then the parents make him a Jew, a Christian or a Magian. Muslim 2865, God speaking: \"I created My servants all inclining to the truth (hunafa'), then devils came to them and led them away from their religion.\" This is a statement of Islamic belief, not an independent proof to someone who does not accept the Qur'an.",
+      "checked": "lookup.py, quran 30:30, bukhari:1385, muslim:2865"
+    },
+    {
+      "id": "173-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an's first audience largely already said that God created the heavens and the earth, and the Qur'an treats that admission as a starting point, not as enough.",
+      "quote": "And if you asked them, \"Who created the heavens and earth?\" they would surely say, \"Allāh.\"",
+      "quote_ar": "ولئن سألتهم من خلق السماوات والأرض ليقولن الله",
+      "cite": [
+        {
+          "en": "Quran 31:25",
+          "ar": "لقمان: 25",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The people addressed worshipped others alongside God, so their case is not identical to that of a modern believer without a religion. The verse ends: \"but most of them do not know.\"",
+      "checked": "lookup.py, quran 31:25"
+    },
+    {
+      "id": "173-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an answers the idea that God would not speak to a human being by saying that it underrates God.",
+      "quote": "And they did not appraise Allāh with true appraisal when they said, \"Allāh did not reveal to a human being anything.\"",
+      "quote_ar": "وما قدروا الله حق قدره إذ قالوا ما أنزل الله على بشر من شيء",
+      "cite": [
+        {
+          "en": "Quran 6:91",
+          "ar": "الأنعام: 91",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The verse goes on to ask who revealed the Scripture that Moses brought. It speaks to people who already knew of earlier revelation.",
+      "checked": "lookup.py, quran 6:91"
+    },
+    {
+      "id": "173-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an links creation to purpose and justice: the world was not made aimlessly, and those who do right and those who spread corruption are not to be treated alike.",
+      "quote": "And We did not create the heaven and the earth and that between them aimlessly. … Or should We treat those who believe and do righteous deeds like corrupters in the land? Or should We treat those who fear Allāh like the wicked?",
+      "quote_ar": "وما خلقنا السماء والأرض وما بينهما باطلا … أم نجعل الذين آمنوا وعملوا الصالحات كالمفسدين في الأرض أم نجعل المتقين كالفجار",
+      "cite": [
+        {
+          "en": "Quran 38:27-28",
+          "ar": "ص: 27-28",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, quran 38:27-28"
+    },
+    {
+      "id": "173-e5",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "If the Creator is wise and just and made beings who can know right from wrong, it is reasonable to expect that He would not leave them without guidance or a reckoning, so that the oppressor and the wronged end the same way; and only He can tell them what follows death.",
+      "cite": [
+        {
+          "en": "Quran 45:21-22",
+          "ar": "الجاثية: 21-22",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 23:115",
+          "ar": "المؤمنون: 115",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 75:36",
+          "ar": "القيامة: 36",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 240, 244",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 240, 244 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "An argument from what befits a wise and just God, not a proof. It works only once wisdom and justice are granted to the Creator. 23:115 asks: \"Then did you think that We created you uselessly and that to Us you would not be returned?\" 75:36: \"Does man think that he will be left neglected?\"",
+      "checked": "lookup.py, quran 45:21-22, 23:115, 75:36"
+    },
+    {
+      "id": "173-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Islam affirms conscience: the soul has been given a sense of wrong and right, and the Prophet pointed to the unease that wrongdoing leaves inside a person.",
+      "quote": "Virtue is a kind disposition and vice is what rankles in your heart and that you disapprove that people should come to know of it",
+      "quote_ar": "البر حسن الخلق والإثم ما حاك في صدرك وكرهت أن يطلع عليه الناس",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2553",
+          "ar": "صحيح مسلم 2553",
+          "url": "https://sunnah.com/muslim:2553a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 91:7-10",
+          "ar": "الشمس: 7-10",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "91:8: God \"inspired it [with discernment of] its wickedness and its righteousness\". 91:9-10 add that a soul can be purified or corrupted, so its sense of right can be strengthened or buried.",
+      "checked": "lookup.py, muslim:2553 and quran 91:7-10"
+    },
+    {
+      "id": "173-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Messengers were sent with clear proofs, a scripture and a standard, so that people could uphold justice together and not each by a private measure.",
+      "quote": "We have already sent Our messengers with clear evidences and sent down with them the Scripture and the balance that the people may maintain [their affairs] in justice.",
+      "quote_ar": "لقد أرسلنا رسلنا بالبينات وأنزلنا معهم الكتاب والميزان ليقوم الناس بالقسط",
+      "cite": [
+        {
+          "en": "Quran 57:25",
+          "ar": "الحديد: 25",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The words \"not each by a private measure\" are a reading of the verse, not its wording.",
+      "checked": "lookup.py, quran 57:25"
+    },
+    {
+      "id": "173-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God's way of guiding people, in the Qur'an, is by sending messengers, so that no one can say afterwards that they were never told.",
+      "quote": "[We sent] messengers as bringers of good tidings and warners so that mankind will have no argument against Allāh after the messengers.",
+      "quote_ar": "رسلا مبشرين ومنذرين لئلا يكون للناس على الله حجة بعد الرسل",
+      "cite": [
+        {
+          "en": "Quran 4:165",
+          "ar": "النساء: 165",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, quran 4:165"
+    },
+    {
+      "id": "173-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim argued that the need to know the Messenger and what he brought is greater than any other need, because only through the messengers can a person know in detail what is good and bad and how to reach lasting happiness.",
+      "quote_ar": "ومن هاهنا تعلم اضطرار العباد فوق كل ضرورة إلى معرفة الرسول وما جاء به",
+      "quote": "From this you know that people's need to know the Messenger and what he brought is beyond every other need.",
+      "cite": [
+        {
+          "en": "Ibn al-Qayyim, *Zad al-Ma'ad*, introduction, section on the need to know the Messenger",
+          "ar": "ابن القيم، *زاد المعاد*، المقدمة، فصل اضطرار العباد إلى معرفة الرسول",
+          "url": "https://www.islamweb.net/ar/library/content/127/7/%D9%81%D8%B5%D9%84-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%AF-%D8%A5%D9%84%D9%89-%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%84",
+          "source": "ibn-qayyim-zad"
+        }
+      ],
+      "note": "The English is our rendering of the Arabic. He writes for believers; it shows the classical position and does not by itself persuade a sceptic.",
+      "checked": "https://www.islamweb.net/ar/library/content/127/7/%D9%81%D8%B5%D9%84-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%AF-%D8%A5%D9%84%D9%89-%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%84"
+    },
+    {
+      "id": "173-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The philosopher of religion Richard Swinburne, writing from a Christian standpoint, argues that if God exists and is perfectly good, it is likely that He would give us a revelation.",
+      "cite": [
+        {
+          "en": "Richard Swinburne, *Revelation: From Metaphor to Analogy*",
+          "ar": "ريتشارد سوينبرن، *Revelation: From Metaphor to Analogy*",
+          "url": "https://academic.oup.com/book/2760",
+          "source": ""
+        }
+      ],
+      "note": "Swinburne uses the argument in support of Christianity. It is cited only for the expectation of some revelation, not for Islam. The wording was checked against a published review of the book, not the book itself, so do not present it as a quotation from Swinburne.",
+      "checked": "https://apologetics315.com/2013/11/book-review-revelation-from-metaphor-to-analogy-by-richard-swinburne/"
+    },
+    {
+      "id": "173-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does not ask anyone to accept a religious claim on say-so: it demands proof from those who make claims, and offers its own book to be examined.",
+      "quote": "Say, \"Produce your proof, if you should be truthful.\"",
+      "quote_ar": "قل هاتوا برهانكم إن كنتم صادقين",
+      "cite": [
+        {
+          "en": "Quran 2:111",
+          "ar": "البقرة: 111",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 4:82",
+          "ar": "النساء: 82",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "2:111 is addressed to a claim about who will enter Paradise. The test offered for the Qur'an itself is at 4:82: had it been from other than God, they would have found much contradiction in it.",
+      "checked": "lookup.py, quran 2:111 and 4:82"
+    },
+    {
+      "id": "173-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Showing that there is a Creator and saying who He is are two steps. A first cause that is itself uncaused and depends on nothing cannot be a physical thing assembled from parts, which rules out an invented monster; choosing among claims of revelation then turns on the messenger, the message and the evidence, and an invention made up as a parody offers none.",
+      "quote": "There is nothing like unto Him",
+      "quote_ar": "ليس كمثله شيء",
+      "cite": [
+        {
+          "en": "Quran 42:11",
+          "ar": "الشورى: 11",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 54",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 54 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "The first step narrows the field but does not by itself select Islam; the second depends on the separate case for prophethood.",
+      "checked": "lookup.py, quran 42:11"
+    },
+    {
+      "id": "173-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says that, as a religion, God accepts Islam, submission to Him as He has revealed it, and nothing else.",
+      "quote": "And whoever desires other than Islām as religion - never will it be accepted from him, and he, in the Hereafter, will be among the losers.",
+      "quote_ar": "ومن يبتغ غير الإسلام دينا فلن يقبل منه وهو في الآخرة من الخاسرين",
+      "cite": [
+        {
+          "en": "Quran 3:85",
+          "ar": "آل عمران: 85",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Read with 17:15: God does not punish until a messenger has been sent. 3:19 states that the religion in God's sight is Islam.",
+      "checked": "lookup.py, quran 3:85, 3:19, 17:15"
+    },
+    {
+      "id": "173-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an rejects a middle way that keeps God while setting aside His messengers, or accepts some messengers and not others.",
+      "quote": "Indeed, those who disbelieve in Allāh and His messengers and wish to discriminate between Allāh and His messengers and say, \"We believe in some and disbelieve in others,\" and wish to adopt a way in between - Those are the disbelievers, truly.",
+      "quote_ar": "إن الذين يكفرون بالله ورسله ويريدون أن يفرقوا بين الله ورسله ويقولون نؤمن ببعض ونكفر ببعض ويريدون أن يتخذوا بين ذلك سبيلا أولئك هم الكافرون حقا",
+      "cite": [
+        {
+          "en": "Quran 4:150-151",
+          "ar": "النساء: 150-151",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The passage speaks to people who had heard the messengers and chose among them. It continues in 4:152 with the reward of those who believe in God and all His messengers.",
+      "checked": "lookup.py, quran 4:150-152"
+    }
+  ],
+  "objections": [
+    {
+      "id": "173-o1",
+      "objection": "Even if the evidence points to a creator, nothing picks out the God of any religion: the creator could as well be a Flying Spaghetti Monster or any other invented being.",
+      "answer": "There is a fair point here: an argument from design or from the universe's beginning does not by itself name the Creator. Bobby Henderson's monster was written in 2005 to protest a proposal to teach intelligent design in Kansas science classes, and it presses exactly that gap. But not every candidate fits. A first cause that is uncaused and depends on nothing cannot be a body made of parts; strip the monster of everything that makes it a created thing and only a joke name is left. Which claim about God is true is then settled by evidence: who brought it, what it teaches and what supports it.",
+      "evidence": [
+        "173-e12",
+        "173-e11"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 54",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 54 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Wikipedia, \"Flying Spaghetti Monster\"",
+          "ar": "ويكيبيديا الإنجليزية، مادة Flying Spaghetti Monster",
+          "url": "https://en.wikipedia.org/wiki/Flying_Spaghetti_Monster",
+          "source": ""
+        }
+      ],
+      "allegations": [
+        "173-a1"
+      ]
+    },
+    {
+      "id": "173-o2",
+      "objection": "A creator may exist, but He is far too great to concern Himself with human affairs, so there is no reason to think He commands, expects worship or sends messengers.",
+      "answer": "Greatness does not imply indifference. A Creator who made minds able to ask why they exist, and a moral sense that cries out for justice, is not lowered by answering them. The Qur'an says that to deny He would reveal anything is to underrate Him, and a world in which wrongdoer and victim end alike sits badly with wisdom and justice. This is an argument about what befits God, not a proof, and it needs those attributes to be granted.",
+      "evidence": [
+        "173-e3",
+        "173-e4",
+        "173-e5",
+        "173-e10"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 126",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 126 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "173-a2"
+      ]
+    },
+    {
+      "id": "173-o3",
+      "objection": "Conscience is enough to guide conduct, so people need no revealed law and no reward or punishment.",
+      "answer": "Conscience is real and Islam affirms it, and many people without a religion act well. But a moral sense can be clouded or buried, and people's consciences disagree. It does not say how to worship God, what follows death, or how wrongs that are never repaid in this life will be set right. Revelation is presented as confirming and completing what conscience knows, not replacing it.",
+      "evidence": [
+        "173-e6",
+        "173-e1",
+        "173-e5",
+        "173-e7",
+        "173-e9"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 239, 241",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 239, 241 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "173-a4"
+      ]
+    },
+    {
+      "id": "173-o4",
+      "objection": "A revelation is a revelation only to the person who receives it; for everyone else it is hearsay that they are not obliged to believe.",
+      "answer": "Paine is right that a report is not the same as receiving the message, and that bare hearsay binds no one. But much of what we reasonably accept comes by report, and the question is whether the report and the one who first brought it can be checked: how the words were passed on, the messenger's character, the content and the signs offered. The Qur'an itself asks for proof. Whether a particular claim passes is the question of prophethood.",
+      "evidence": [
+        "173-e11",
+        "173-e12"
+      ],
+      "cite": [
+        {
+          "en": "Thomas Paine, *The Age of Reason*, part 1, ch. 2",
+          "ar": "توماس بين، *عصر العقل*، الجزء الأول، الفصل الثاني",
+          "url": "https://www.gutenberg.org/cache/epub/3743/pg3743.txt",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "173-o5",
+      "objection": "Religions contradict each other, so there is no honest way to choose one; believing in God and leaving the rest open is the only safe course.",
+      "answer": "Disagreement shows that not all the claims can be right, not that none is. People left to work it out alone have also reached very different pictures of God, so staying outside every religion is itself a position that has to be defended. The honest course is to apply one test to each claim: what it says about God, who brought it, how it was preserved and what evidence it offers.",
+      "evidence": [
+        "173-e11",
+        "173-e12"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 238, 253–254",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 238, 253–254 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ]
+    },
+    {
+      "id": "173-o6",
+      "objection": "Surely sincere belief in God and a good life are enough; the Qur'an itself promises reward to Jews, Christians and Sabians who believe in God and the Last Day and do good.",
+      "answer": "Quran 2:62 does say that. Ibn Kathir reads it of those who followed the messenger of their own time, and reports from Ibn Abbas that 3:85 was revealed after it, meaning that once Muhammad was sent, what is accepted is what agrees with his message. That concerns what is asked of someone the message has reached. God does not punish before sending a messenger, and no one else can judge what has truly reached a particular person or what is in their heart.",
+      "evidence": [
+        "173-e13",
+        "173-e14",
+        "173-e8"
+      ],
+      "cite": [
+        {
+          "en": "Quran 2:62",
+          "ar": "البقرة: 62",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 2:62",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير البقرة: 62",
+          "url": "https://quran.com/2:62/tafsirs/ar-tafsir-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        }
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "173-q1",
+      "text": "The arguments for a Creator do not by themselves show which religion, if any, is true. That step needs the separate case for prophethood and for the Qur'an; this answer shows why the question of religion cannot be set aside, not that it is already settled.",
+      "must_keep": true
+    },
+    {
+      "id": "173-q2",
+      "text": "Islam does not hold that belief in God alone is enough for someone the message has reached: the Qur'an says no religion other than Islam will be accepted (3:85) and counts rejecting God's messengers as disbelief (4:150-151). Nobody may be forced into it (2:256), so a person can hold belief without a religion, but the Qur'an does not call that sufficient.",
+      "must_keep": true
+    },
+    {
+      "id": "173-q3",
+      "text": "God does not punish until a messenger has been sent (17:15). Whether the message has truly reached a particular person, and what becomes of them, is for God to judge.",
+      "must_keep": true
+    },
+    {
+      "id": "173-q4",
+      "text": "That a wise and just God would send guidance is an argument from what befits Him, not a proof. Someone who denies that the first cause is wise or just would need those attributes shown first.",
+      "must_keep": true
+    },
+    {
+      "id": "173-q5",
+      "text": "This does not mean that people without a religion cannot know right from wrong or live decent lives.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 12,
+      "why": "the case that God exists"
+    },
+    {
+      "article": 58,
+      "why": "creation as evidence for God"
+    },
+    {
+      "article": 57,
+      "why": "the fitrah"
+    },
+    {
+      "article": 19,
+      "why": "how to tell whether Muhammad was a prophet"
+    },
+    {
+      "article": 23,
+      "why": "people whom the message never reached"
+    },
+    {
+      "article": 41,
+      "why": "How does Islamic teaching use reason?"
+    },
+    {
+      "article": 120,
+      "why": "Does reason have to give way to revelation?"
+    },
+    {
+      "article": 14,
+      "why": "Why does God ask us to worship Him? Does He need it?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Muhammad Abdullah Draz, *The Qur'an: An Eternal Challenge*",
+      "ar": "محمد عبد الله دراز، *النبأ العظيم*",
+      "url": "",
+      "source": "draz-naba"
+    },
+    {
+      "en": "Hamza Andreas Tzortzis, *The Divine Reality*",
+      "ar": "حمزة أندرياس تزورتزس، *الحقيقة الإلهية*",
+      "url": "",
+      "source": "tzortzis-divine"
+    }
+  ]
+}

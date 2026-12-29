@@ -1,0 +1,575 @@
+{
+  "id": 84,
+  "question": "What happened to Banu Qurayza after the siege of Medina?",
+  "question_ar": "ماذا حدث لبني قريظة بعد حصار المدينة؟",
+  "opposing_view": {
+    "claim": "Muhammad had hundreds of surrendered men of Banu Qurayza beheaded and their women and children enslaved, called the sentence God's judgment, and, since Muslims hold him to be a model for all time, left a precedent that can still be turned against Jews.",
+    "fair_concern": "Mass execution and enslavement are terrible things, and no old episode should ever license harm to people living today.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 128–133",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 128–133",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "084-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an describes the siege of the Trench as a moment of extreme fear and danger for the people of Medina.",
+      "quote": "When they came at you from above you and from below you, and when eyes shifted and hearts reached the throats, and you assumed about God assumptions. There the believers were tested and shaken with a severe shaking.",
+      "quote_ar": "إِذْ جَاءُوكُم مِّن فَوْقِكُمْ وَمِنْ أَسْفَلَ مِنكُمْ وَإِذْ زَاغَتِ الْأَبْصَارُ وَبَلَغَتِ الْقُلُوبُ الْحَنَاجِرَ وَتَظُنُّونَ بِاللَّهِ الظُّنُونَا ۝ هُنَالِكَ ابْتُلِيَ الْمُؤْمِنُونَ وَزُلْزِلُوا زِلْزَالًا شَدِيدًا",
+      "cite": [
+        {
+          "en": "Quran 33:10–11",
+          "ar": "الأحزاب: 10–11",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Year 5 AH / 627. The original gives the coalition as some ten thousand strong."
+    },
+    {
+      "id": "084-e2",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Banu Qurayza were bound by agreement with the Prophet, and according to Ibn Ishaq the exiled Nadir leader Huyayy ibn Akhtab persuaded their leader Ka'b ibn Asad to break it and join the besiegers, which envoys including Sa'd ibn Mu'adh confirmed; they lived behind the Muslim lines.",
+      "cite": [
+        {
+          "en": "Ibn Hisham, Al-Sira al-Nabawiyya, the agreement of Medina and the account of the Trench",
+          "ar": "ابن هشام، السيرة النبوية، صحيفة المدينة وخبر الخندق",
+          "url": "",
+          "source": "ibn-hisham-sira"
+        },
+        {
+          "en": "Sunan Abi Dawud 3004",
+          "ar": "سنن أبي داود 3004",
+          "url": "https://sunnah.com/abudawud:3004",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 3720",
+          "ar": "صحيح البخاري 3720",
+          "url": "https://sunnah.com/bukhari:3720",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Abu Dawud 3004 reports that Qurayza gave a pledge when al-Nadir refused to (graded sahih by al-Albani and al-Arna'ut, weak by Zubair Ali Zai). Bukhari 3720 shows the Prophet sending al-Zubayr for news of Banu Qurayza during the Trench; it does not itself say what they had done. The detail of Huyayy and Ka'b is Ibn Ishaq's.",
+      "checked": "lookup.py, abudawud:3004 and bukhari:3720; Ibn Ishaq as summarised in the original"
+    },
+    {
+      "id": "084-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself gives the reason, that these People of the Book had backed the attacking armies, and states the outcome: some were killed and some taken captive.",
+      "quote": "And He brought down those who supported them among the People of the Book from their fortresses and cast terror into their hearts. A party you killed, and a party you took captive.",
+      "quote_ar": "وَأَنزَلَ الَّذِينَ ظَاهَرُوهُم مِّنْ أَهْلِ الْكِتَابِ مِن صَيَاصِيهِمْ وَقَذَفَ فِي قُلُوبِهِمُ الرُّعْبَ فَرِيقًا تَقْتُلُونَ وَتَأْسِرُونَ فَرِيقًا",
+      "cite": [
+        {
+          "en": "Quran 33:26",
+          "ar": "الأحزاب: 26",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, on 33:26",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير الأحزاب: 26",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The original says Ibn Kathir presents the outcome as the consequence of their breach at the moment of greatest danger. 'Them' is the confederates of 33:25."
+    },
+    {
+      "id": "084-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ibn 'Umar reports that al-Nadir were exiled while Qurayza were allowed to stay and shown favour until they too fought; then their men were killed and their women, children and property distributed, except some who came to the Prophet, were given safety and embraced Islam.",
+      "quote_ar": "فأجلى بني النضير، وأقر قريظة ومن عليهم، حتى حاربت قريظة",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4028",
+          "ar": "صحيح البخاري 4028",
+          "url": "https://sunnah.com/bukhari:4028",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1766",
+          "ar": "صحيح مسلم 1766",
+          "url": "https://sunnah.com/muslim:1766a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The same report ends by saying the Prophet exiled all the Jews of Medina (Banu Qaynuqa', Banu Haritha and every other). Quote it honestly if that point is raised.",
+      "checked": "lookup.py, bukhari:4028 and muslim:1766"
+    },
+    {
+      "id": "084-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "After the coalition left, Qurayza were besieged and surrendered; Sa'd ibn Mu'adh, leader of the Aws who had long been their allies, ruled that the fighting men be executed and the women and children taken captive, and the Prophet approved the ruling.",
+      "quote": "You have judged according to the judgment of God.",
+      "quote_ar": "قضيت بحكم الله",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3043",
+          "ar": "صحيح البخاري 3043",
+          "url": "https://sunnah.com/bukhari:3043",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4121",
+          "ar": "صحيح البخاري 4121",
+          "url": "https://sunnah.com/bukhari:4121",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3804",
+          "ar": "صحيح البخاري 3804",
+          "url": "https://sunnah.com/bukhari:3804",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1768",
+          "ar": "صحيح مسلم 1768",
+          "url": "https://sunnah.com/muslim:1768a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Some narrations have 'the judgment of the King' as an alternative wording. These narrations (Abu Sa'id) say they surrendered on Sa'd's judgment; see e6 for the other version.",
+      "checked": "lookup.py, bukhari:3043, 4121, 3804 and muslim:1768"
+    },
+    {
+      "id": "084-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "'A'isha reports that Gabriel told the Prophet to march on Banu Qurayza as soon as he had laid down his arms, and that they surrendered to the Prophet's own judgment, which he then referred to Sa'd.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4122",
+          "ar": "صحيح البخاري 4122",
+          "url": "https://sunnah.com/bukhari:4122",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1769",
+          "ar": "صحيح مسلم 1769",
+          "url": "https://sunnah.com/muslim:1769a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Ibn Ishaq explains the referral: the Aws pleaded for their former allies, the Prophet asked whether they would accept one of their own as judge, and named Sa'd (Ibn Kathir, al-Bidaya, vol. 4). So it is not certain that the tribe itself picked Sa'd.",
+      "checked": "lookup.py, bukhari:4122 and muslim:1769; https://ar.wikisource.org/wiki/البداية_والنهاية/الجزء_الرابع/فصل_في_غزوة_بني_قريظة"
+    },
+    {
+      "id": "084-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Ibn Ishaq reports that the prisoners were led out in batches and beheaded in trenches dug in the market of Medina on the Prophet's order, and gives 600 or 700 men, noting that the highest estimate was 800 to 900.",
+      "quote_ar": "فخندق بها خنادق، ثم بعث إليهم فضرب أعناقهم في تلك الخنادق",
+      "cite": [
+        {
+          "en": "Ibn Hisham, Al-Sira al-Nabawiyya, the account of Banu Qurayza",
+          "ar": "ابن هشام، السيرة النبوية، خبر بني قريظة",
+          "url": "",
+          "source": "ibn-hisham-sira"
+        },
+        {
+          "en": "Ibn Kathir, al-Bidaya wa'l-Nihaya, vol. 4, the raid on Banu Qurayza",
+          "ar": "ابن كثير، البداية والنهاية، ج 4، غزوة بني قريظة",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9/%D9%81%D8%B5%D9%84_%D9%81%D9%8A_%D8%BA%D8%B2%D9%88%D8%A9_%D8%A8%D9%86%D9%8A_%D9%82%D8%B1%D9%8A%D8%B8%D8%A9",
+          "source": "ibn-kathir-bidaya"
+        }
+      ],
+      "note": "Read in Ibn Kathir's quotation of Ibn Ishaq. Of Huyayy ibn Akhtab the text says 'then he sat down and his head was struck off' (ثم جلس فضربت عنقه), a passive that does not name who struck. Ibn Kathir adds after the figures that Jabir's report gives 400, and leaves the matter to God.",
+      "checked": "https://ar.wikisource.org/wiki/البداية_والنهاية/الجزء_الرابع/فصل_في_غزوة_بني_قريظة"
+    },
+    {
+      "id": "084-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report from the Companion Jabir, graded sound, puts the number of men executed at four hundred.",
+      "quote": "And they were four hundred.",
+      "quote_ar": "وكانوا أربعمائة",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 1582",
+          "ar": "سنن الترمذي 1582",
+          "url": "https://sunnah.com/tirmidhi:1582",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Al-Tirmidhi calls it hasan sahih; al-Albani and Ahmad Shakir grade it sahih. This corrects the original's statement that the hadith collections give no number. The same report has Sa'd, already wounded, praying not to die until his eye was comforted regarding Banu Qurayza.",
+      "checked": "lookup.py, tirmidhi:1582"
+    },
+    {
+      "id": "084-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "'Atiyya al-Qurazi, one of the captives, says those who had reached puberty, judged by pubic hair, were killed and those who had not were spared, as he was.",
+      "quote_ar": "فمن أنبت الشعر قتل ومن لم ينبت لم يقتل",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4404",
+          "ar": "سنن أبي داود 4404",
+          "url": "https://sunnah.com/abudawud:4404",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 1584",
+          "ar": "سنن الترمذي 1584",
+          "url": "https://sunnah.com/tirmidhi:1584",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Graded sahih. Abu Dawud 4405 says his body was uncovered to check. Al-Tirmidhi notes that some scholars, Ahmad and Ishaq among them, take hair growth as the sign of adulthood when age or puberty is otherwise unknown.",
+      "checked": "lookup.py, abudawud:4404, 4405 and tirmidhi:1584"
+    },
+    {
+      "id": "084-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "'A'isha reports that only one woman of Banu Qurayza was executed, for something she had done; Ibn Ishaq says she had thrown the millstone that killed the Muslim Khallad ibn Suwayd.",
+      "quote_ar": "لم يقتل من نسائهم",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2671",
+          "ar": "سنن أبي داود 2671",
+          "url": "https://sunnah.com/abudawud:2671",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Ibn Hisham, Al-Sira al-Nabawiyya, the account of Banu Qurayza",
+          "ar": "ابن هشام، السيرة النبوية، خبر بني قريظة",
+          "url": "",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "Abu Dawud 2671 is graded hasan. The hadith itself says only 'a thing I did' (حدث أحدثته); the millstone comes from Ibn Ishaq.",
+      "checked": "lookup.py, abudawud:2671; Ibn Ishaq as quoted in al-Bidaya, vol. 4 (Wikisource)"
+    },
+    {
+      "id": "084-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Not everyone was treated alike: 'Amr ibn Su'da, who had refused to join the treachery, was let go; a few kinsmen who embraced Islam were safe; and on a Muslim's plea the life, family and property of the elder al-Zubayr ibn Bata were granted to him, though the old man then asked to die with his people and was executed.",
+      "quote_ar": "وكان عمرو قد أبى أن يدخل مع بني قريظة في غدرهم",
+      "cite": [
+        {
+          "en": "Ibn Kathir, al-Bidaya wa'l-Nihaya, vol. 4, the raid on Banu Qurayza",
+          "ar": "ابن كثير، البداية والنهاية، ج 4، غزوة بني قريظة",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9/%D9%81%D8%B5%D9%84_%D9%81%D9%8A_%D8%BA%D8%B2%D9%88%D8%A9_%D8%A8%D9%86%D9%8A_%D9%82%D8%B1%D9%8A%D8%B8%D8%A9",
+          "source": "ibn-kathir-bidaya"
+        },
+        {
+          "en": "Sahih al-Bukhari 4028",
+          "ar": "صحيح البخاري 4028",
+          "url": "https://sunnah.com/bukhari:4028",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "All but the Bukhari point comes from Ibn Ishaq. The three who embraced Islam the night before the surrender were of Banu Hadl, cousins of the tribe rather than members of it.",
+      "checked": "lookup.py, bukhari:4028; https://ar.wikisource.org/wiki/البداية_والنهاية/الجزء_الرابع/فصل_في_غزوة_بني_قريظة"
+    },
+    {
+      "id": "084-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Ibn Ishaq reports that the captives and property were divided among the Muslims, that some captives were sent to Najd and exchanged for horses and weapons, and that the Prophet took one of the women, Rayhana, as his own.",
+      "quote_ar": "بسبايا من بني قريظة إلى نجد، فابتاع بها خيلا وسلاحا",
+      "cite": [
+        {
+          "en": "Ibn Hisham, Al-Sira al-Nabawiyya, the account of Banu Qurayza",
+          "ar": "ابن هشام، السيرة النبوية، خبر بني قريظة",
+          "url": "",
+          "source": "ibn-hisham-sira"
+        },
+        {
+          "en": "Ibn Kathir, al-Bidaya wa'l-Nihaya, vol. 4, the raid on Banu Qurayza",
+          "ar": "ابن كثير، البداية والنهاية، ج 4، غزوة بني قريظة",
+          "url": "",
+          "source": "ibn-kathir-bidaya"
+        }
+      ],
+      "note": "This is uncomfortable and should not be hidden. The same account says Rayhana first refused Islam, later accepted it, and chose to remain his slave rather than be freed and married; other reports on her status differ and were not checked.",
+      "checked": "https://ar.wikisource.org/wiki/البداية_والنهاية/الجزء_الرابع/فصل_في_غزوة_بني_قريظة"
+    },
+    {
+      "id": "084-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical commentators read the episode as law about breaking a covenant and about arbitration: the hadith stands under a chapter on the lawfulness of fighting those who break a pact, and al-Nawawi draws from it that a besieged community may submit to a just judge whose ruling binds.",
+      "quote_ar": "جواز مصالحة أهل قرية أو حصن على حكم حاكم مسلم عدل",
+      "cite": [
+        {
+          "en": "al-Nawawi, Sharh Sahih Muslim, on hadith 1768",
+          "ar": "النووي، شرح صحيح مسلم، شرح الحديث 1768",
+          "url": "https://hadithprophet.com/hadith-50568.html",
+          "source": "nawawi-sharh-muslim"
+        }
+      ],
+      "note": "The chapter heading is باب جواز قتال من نقض العهد. The category is covenant-breakers at war, not Jews as such; but it is a general legal rule, so the episode did have a legal afterlife.",
+      "checked": "https://hadithprophet.com/hadith-50568.html"
+    },
+    {
+      "id": "084-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an holds no one answerable for another's wrong, and the Prophet warned that killing a person under covenant bars the killer from Paradise, so a judgment on one group's act in one war gives no licence against anyone else.",
+      "quote": "no bearer of burdens will bear the burden of another",
+      "quote_ar": "وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ",
+      "cite": [
+        {
+          "en": "Quran 6:164",
+          "ar": "الأنعام: 164",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 3166",
+          "ar": "صحيح البخاري 3166",
+          "url": "https://sunnah.com/bukhari:3166",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Modern Jews are not Banu Qurayza. The original adds that Jewish communities continued to live under Muslim rule for centuries.",
+      "checked": "lookup.py, quran 6:164 and bukhari:3166"
+    },
+    {
+      "id": "084-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Jews were still living and dealing in and around Medina at the end of the Prophet's life: he died with his armour pledged to a Jew for barley.",
+      "quote": "died while his (iron) armor was mortgaged to a Jew for thirty Sas of barley",
+      "quote_ar": "توفي رسول الله صلى الله عليه وسلم ودرعه مرهونة عند يهودي",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2916",
+          "ar": "صحيح البخاري 2916",
+          "url": "https://sunnah.com/bukhari:2916",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:2916"
+    },
+    {
+      "id": "084-e16",
+      "kind": "scripture",
+      "strength": "weak",
+      "claim": "Some writers note that Sa'd's ruling resembles the Hebrew Bible's law for a besieged city that refuses terms.",
+      "cite": [
+        {
+          "en": "Deuteronomy 20:10–14",
+          "ar": "سفر التثنية 20:10–14",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Weak: no early source cited here says Sa'd applied the Torah, the passage concerns cities offered peace before a siege, and a parallel does not show the ruling was right. It can only be mentioned as a later comparison, never as the reason."
+    }
+  ],
+  "objections": [
+    {
+      "id": "084-o1",
+      "objection": "This was a massacre that Muhammad himself ordered and oversaw: an attack he said Gabriel commanded, hundreds of surrendered men beheaded in batches into trenches, women and children enslaved, and the sentence declared to be God's own.",
+      "answer": "Most of the facts stand. The march on Qurayza follows Gabriel's command in Bukhari and Muslim; the Prophet approved Sa'd's sentence as God's judgment; it was carried out on his authority, and the captives were distributed. What the sources add is that it followed a siege and surrender after a breach of agreement in a war for the city's survival, that the sentence was pronounced by the leader of the tribe's old allies, and that some were spared. That he struck off heads with his own hand is not shown: the wording about Huyayy is passive. The numbers range from 400 in a sound hadith to 800 or 900 in the highest estimate Ibn Ishaq knew of.",
+      "evidence": [
+        "084-e2",
+        "084-e3",
+        "084-e5",
+        "084-e6",
+        "084-e7",
+        "084-e8",
+        "084-e11",
+        "084-e12"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 128–131",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 128–131",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "cspii.org, “Violent Jihad”",
+          "ar": "موقع cspii.org، صفحة “Violent Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/violent-jihad/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "084-a2"
+      ]
+    },
+    {
+      "id": "084-o2",
+      "objection": "Even boys were killed: adulthood was decided by looking for pubic hair.",
+      "answer": "The report is sound and should be admitted: the line was drawn at physical puberty, checked in that way, and those not yet mature were spared. Puberty can come well before today's age of adulthood, so some of those executed may have been what we would call adolescents. The test shows an attempt to exclude children as that society defined them; it does not remove the difficulty.",
+      "evidence": [
+        "084-e9"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 130",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 130",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "084-a4"
+      ]
+    },
+    {
+      "id": "084-o3",
+      "objection": "Qurayza was the last step in eliminating the Jews of Medina: within about four years no free Jew remained, and the last tribe's men were killed, its women sold and its children taken.",
+      "answer": "The three main tribes were indeed removed, and Ibn 'Umar's report says the Prophet exiled the Jews of Medina. The same report places each removal after conflict and says Qurayza had at first been left in place and shown favour. But it is not right that no Jew remained: the Prophet died with his armour pledged to a Jew. The fate of Qurayza's women and children is as harsh as the objection says.",
+      "evidence": [
+        "084-e4",
+        "084-e12",
+        "084-e15"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Political Islam in numbers”",
+          "ar": "موقع cspii.org، صفحة “Political Islam in numbers”",
+          "url": "https://www.cspii.org/learn-political-islam/articles/statistical-islam/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "084-a3"
+      ]
+    },
+    {
+      "id": "084-o4",
+      "objection": "Treachery and seventh-century custom cannot excuse it, because Muslims hold Muhammad to be a model for all time, so Qurayza remains a precedent against Jews today; denying or shrinking the event does not work against the hadith.",
+      "answer": "He is right that the event cannot be denied and that Muslims take the Prophet as their model (33:21, a verse that stands within the account of this very siege). But following a model means following him in like circumstances. The ruling answered a particular group's act in a particular war; jurists who drew law from it drew law about covenant-breakers and arbitration, not about Jews as a people. No one bears another's guilt, killing a person under covenant is a grave sin, and slogans or threats that turn Qurayza against living Jews have no support in that ruling.",
+      "evidence": [
+        "084-e3",
+        "084-e13",
+        "084-e14",
+        "084-e15"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 132–133, 143",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 132–133, 143",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "084-a1"
+      ]
+    },
+    {
+      "id": "084-o5",
+      "objection": "The judge was no neutral arbiter: he had been wounded in that war, had prayed to live to see Qurayza's end, and was proposed by the Prophet.",
+      "answer": "This has real support. A sound report records Sa'd's prayer, and 'A'isha's and Ibn Ishaq's accounts say the Prophet referred the case to him. Against it, Sa'd led the Aws, the tribe's old allies, whose own people pleaded for leniency. The case rests on the gravity of the breach, not on the judge being detached.",
+      "evidence": [
+        "084-e5",
+        "084-e6",
+        "084-e8"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "084-o6",
+      "objection": "Qurayza hardly fought anyone, so they were killed for what they might have done.",
+      "answer": "The accounts describe a breach and alignment with the besiegers more than any great battle, since the coalition withdrew first. The Qur'an says they backed the attackers and Ibn 'Umar says they fought; to the defenders, an armed ally of the enemy behind their lines was a mortal threat. How far Qurayza acted on the alliance is less fully reported than the fact of it.",
+      "evidence": [
+        "084-e2",
+        "084-e3",
+        "084-e4"
+      ],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "084-q1",
+      "text": "The event is not a legend that can be dismissed: the Qur'an, Bukhari and Muslim record the killing of the men and the captivity of the rest, and the Prophet approved the ruling as God's judgment and it was carried out under his authority.",
+      "must_keep": true
+    },
+    {
+      "id": "084-q2",
+      "text": "'Fighting men' was defined by physical puberty, so it may include youths who would not be counted adults today.",
+      "must_keep": true
+    },
+    {
+      "id": "084-q3",
+      "text": "Women and children were enslaved and distributed; Ibn Ishaq says some were traded in Najd for horses and weapons and that the Prophet took one woman, Rayhana. One woman was executed.",
+      "must_keep": true
+    },
+    {
+      "id": "084-q4",
+      "text": "The number is uncertain: a sound hadith says 400, Ibn Ishaq says 600 to 700, others up to 800 or 900. Do not say the hadith collections give no number.",
+      "must_keep": true
+    },
+    {
+      "id": "084-q5",
+      "text": "Do not present the tribe as having freely chosen a neutral judge: reports differ on whether they submitted to Sa'd or to the Prophet, who referred them to Sa'd, and Sa'd had been wounded in that war.",
+      "must_keep": true
+    },
+    {
+      "id": "084-q6",
+      "text": "The episode was not a rule about Jews as such, but jurists did draw general rules from it about those who break a covenant in war.",
+      "must_keep": true
+    },
+    {
+      "id": "084-q7",
+      "text": "The sources explain the context, the legal reasoning and the conduct of the parties. They do not remove the severity of collective execution and captivity, and a reader may still need to evaluate it morally.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 20,
+      "why": "how the Prophet treated his enemies"
+    },
+    {
+      "article": 92,
+      "why": "the limits Islamic law places on fighting"
+    },
+    {
+      "article": 132,
+      "why": "What happened at Khaybar, and was Kinana tortured?"
+    },
+    {
+      "article": 133,
+      "why": "Why were the Banu Qaynuqa and Banu al-Nadir expelled from Medina?"
+    },
+    {
+      "article": 144,
+      "why": "Does Islam teach hatred of Jews?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "W. N. Arafat, \"New Light on the Story of Banu Qurayza and the Jews of Medina,\" *Journal of the Royal Asiatic Society* (1976): doubts the large figures and the later narrative",
+      "ar": "وليد عرفات، «ضوء جديد على قصة بني قريظة ويهود المدينة»، *مجلة الجمعية الآسيوية الملكية* (1976، بالإنجليزية): يشكك في الأعداد الكبيرة وفي الرواية المتأخرة",
+      "url": "",
+      "source": ""
+    },
+    {
+      "en": "M. J. Kister, \"The Massacre of the Banu Qurayza: A Re-examination of a Tradition,\" *Jerusalem Studies in Arabic and Islam* 8 (1986): replies to Arafat and defends the account",
+      "ar": "م. ج. كستر، «مذبحة بني قريظة: إعادة فحص لرواية»، *دراسات القدس في العربية والإسلام* 8 (1986، بالإنجليزية): يرد على عرفات ويدافع عن أصل الرواية",
+      "url": "",
+      "source": ""
+    },
+    {
+      "en": "Ibn Hisham, *Al-Sira al-Nabawiyya*, the account of the Trench and Banu Qurayza",
+      "ar": "ابن هشام، *السيرة النبوية*، خبر الخندق وبني قريظة",
+      "url": "",
+      "source": "ibn-hisham-sira"
+    }
+  ]
+}

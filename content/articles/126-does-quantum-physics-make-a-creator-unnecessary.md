@@ -2,7 +2,7 @@
 id: 126
 order: 126
 question: Does quantum physics make a creator unnecessary?
-summary: Quantum physics predicts the behaviour of physical systems with extraordinary accuracy, often in terms of probabilities. Two popular claims go beyond it. One is that quantum events "come from nothing". The other is that physical laws are all there is. Quantum models start from physical states and laws, which is not the philosophical idea of absolute nothingness, and whether physics is all there is remains a philosophical question.
+summary: Quantum physics has found real surprises, but it always starts from something: fields, states and laws. It shows no universe arising from absolute nothing, and it does not say why anything exists. That question takes philosophical argument, so physics alone does not remove a creator or prove one.
 created_at: 2026-11-17
 tags:
   - science
@@ -12,36 +12,56 @@ sources:
   - ghazali-iqtisad
 ---
 
-Quantum physics is one of the most successful theories ever devised. It is also strange, and its strangeness is sometimes used to argue that the universe needs no cause. It is worth separating what the physics shows from what is being claimed on its behalf.
+Common sense said that every event has a cause and that nothing comes from nothing. Then physics looked closely and found atoms decaying at moments that quantum theory will not name, and particles turning up in empty space. If nature does this unaided, why should the universe need anyone to start it? Physical laws are all there is.
 
-## What quantum physics does
+A sound habit of mind lies behind this. God should not be slipped into whatever science finds surprising, and a faith that survives only by denying experiments is not worth much.
 
-Quantum theory often describes events in terms of **probabilities**. It may not tell you when a particular radioactive atom will decay or where a single electron will land on a screen. It tells you, with great precision, the **pattern** that will emerge over many such events. Experiments test those predicted patterns across many measurements and confirm them again and again.
+Much hangs on the word "nothing". Has quantum theory shown anything arising with no field, law or state behind it, and could it say why there is a reality for it to describe?
 
-Experiments on "Bell inequalities," recognised by the 2022 Nobel Prize in Physics, showed that quantum systems behave in ways no theory of local hidden variables can reproduce. This is evidence about **how physical systems behave**. It is remarkable, and it is fully compatible with belief in a Creator.
+## What quantum theory starts with
 
-## Claim 1: "Quantum events come from nothing"
+**Quantum physics describes how an existing physical reality behaves, so its surprises do not show that a reality can arise from nothing, or why there is one.**
 
-When someone says particles "pop into existence from nothing," ask what *nothing* means in that explanation. In quantum field theory the "vacuum" is not nothing. It is the lowest-energy state of quantum fields that exist, obey laws, and have measurable properties. Particles that appear there arise **from** something: a physical state governed by physical laws.
+### 1. A vacuum is still something
 
-That is a very different starting point from the philosophical idea of **absolute nothingness**: no fields, no laws, no space, no time, no potential of any kind. The classical argument for God concerns that question: why there is any reality at all ([see who created God?](article.html?id=60)). Quantum physics does not address it, because it always begins with something to describe.
+In quantum field theory, the vacuum is the lowest-energy state of fields. Those fields exist, obey laws and have measurable properties. A particle that appears there comes out of a physical state.
 
-## Claim 2: "Quantum events have no cause"
+Absolute nothingness is a far barer idea, with no fields, laws, space, time or potential of any kind. Quantum theory never begins there. It always has something to describe.
 
-Quantum indeterminacy means that some individual outcomes are not fixed in advance by prior physical conditions. Does that mean things happen without any cause?
+### 2. Unpredictable and uncaused differ
 
-- **The interpretation is disputed.** Physicists disagree about what quantum theory means. Some interpretations are indeterministic. Others, such as Bohmian mechanics, are fully deterministic. Many-worlds interpretations avoid randomness in another way. Indeterminism is one reading, not an established fact about reality.
-- **Unpredictable is not uncaused.** Even on indeterministic readings, quantum events occur **within** existing systems, according to laws and probabilities. An outcome that cannot be predicted is still an outcome of something.
-- **The principle at stake is about beginnings.** Al-Ghazali's premise was that whatever *begins to exist* needs a cause for its existence. A probabilistic event within an existing physical system does not show that a whole universe could begin to exist with nothing behind it.
+The theory may not say when one atom will decay, yet it predicts the pattern across many with great precision. Bell experiments show behaviour that no theory of local hidden variables can reproduce (Royal Swedish Academy of Sciences, background to the 2022 Nobel Prize in Physics).
 
-## The further question remains
+That excludes one kind of hidden explanation. It leaves open deterministic accounts that are not local, such as Bohmian mechanics. Even where chance is taken as real, the decay happens to an existing atom, according to laws and probabilities.
 
-Suppose a quantum model of the early universe someday succeeds in explaining how our cosmos developed from an initial state. That would be a great achievement. Even so, there would remain room to ask **why there is a physical reality, with those laws and that initial state, for the model to describe**. Ibn Taymiyya's *Dar' Ta'arud al-'Aql wa-l-Naql* argues that this kind of question belongs to reason's first principles, and that no description of the world's internal workings can answer it ([see laws of nature](article.html?id=61)).
+### 3. An older question about beginnings
 
-In short, quantum physics tells us a great deal about **how** physical reality behaves at its smallest scales. Whether physical reality is **all there is**, and why it exists at all, are philosophical questions, and they need philosophical arguments. See also [can science answer every question?](article.html?id=121)
+Al-Ghazali's premise was that whatever begins to exist needs a cause (*al-Iqtisad fi al-I'tiqad*). He did not write about quantum events. Still, an unpredictable event inside a system is a different case from a whole universe beginning with nothing behind it.
+
+Ibn Taymiyya held that reason itself knows that what comes to be needs something to bring it about (*Dar' Ta'arud al-'Aql wa-l-Naql*). If he is right, describing the world's inner workings, however finely, does not meet that need.
+
+**Why a better theory would not close it.** A physical theory explains how one state of things follows from another under laws. Suppose a quantum model of the early universe succeeds. That would be a real achievement. It would still begin with an initial state and laws, and so take for granted the very thing being asked about: why a reality with those features exists at all. A like question arises about [the laws of nature](article.html?id=61).
+
+**What the physics leaves undecided.** Quantum theory is highly successful and its strange results are real. They are compatible with belief in a Creator, and they do not prove one.
+
+Whether single events are truly undetermined is disputed, and the case for a creator should not wait on determinism winning.
+
+Nor does an open question about existence make God its answer by default. Showing that takes a philosophical argument of its own, which has to face [who created God](article.html?id=60).
+
+## When nothing fixes the moment
+
+**"You have quietly shrunk the word "cause". On an indeterministic reading, nothing settles why this atom decays now rather than later. That is an event without a cause. If your principle survives only by counting the atom and its odds as one, it now says so little that a universe could slip past it."**
+
+Part of this stands. If a cause means a prior condition that fixes the outcome, then indeterministic readings deny such a cause for single events. Those readings are contested among physicists, but a believer should not stake the argument on their being false.
+
+What the argument needs is that nothing does not produce things. The decaying atom is no counterexample, since there is an atom, a law and a probability. A universe beginning from absolute nothing would have none of these to draw on.
+
+---
+
+A believer loses nothing by letting the experiments say all they have to say. Why there is anything for them to study is still worth asking, and worth arguing honestly.
 
 ## References
 
 - [Royal Swedish Academy of Sciences, scientific background to the 2022 Nobel Prize in Physics (Bell inequality experiments)](https://www.nobelprize.org/prizes/physics/2022/advanced-information/).
-- Al-Ghazali, *Al-Iqtisad fi al-I'tiqad*, the premise that what begins has a cause.
+- Al-Ghazali, *Al-Iqtisad fi al-I'tiqad*.
 - Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*.

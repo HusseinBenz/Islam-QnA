@@ -1,0 +1,71 @@
+{
+  "id": 122,
+  "question": "How should we read claims that science and Islam conflict?",
+  "summary": "One at a time, testing both sides. Ask how well the finding is established and how surely the text says what it is claimed to say, then whether they clash over the same thing. Some readings turn out wrong, established findings cannot be waved away, and unsettled questions stay open.",
+  "mirror": [
+    "Science makes claims that can fail, and lives with the result. Religion speaks about the earth, the sky and human beings, and when measurement goes the other way, the words turn out to have meant something else all along. A text that is only proved right in hindsight never risked anything. So where the two still differ, back the side that has shown it can be corrected.",
+    "Beneath this lies a standard worth keeping. Beliefs about the world should answer to evidence, and nobody should move the goalposts to protect what they already hold. Without that rule, any belief could be made to survive."
+  ],
+  "pivot": "A fair test must be able to go against the believer. What would count as a real collision between a finding and a text?",
+  "core": {
+    "heading": "What a real collision needs",
+    "claim": "**A conflict is real only when an established finding and a soundly understood text say incompatible things about the same matter.**",
+    "pillars": [
+      {
+        "lead": "Weigh each claim first",
+        "body": [
+          "An observation, a well-confirmed theory and a leading hypothesis differ in weight. That only matter exists is philosophy, as is the claim that [science can answer everything](article.html?id=121). Religious claims are graded too: a clear verse outranks one scholar's reading of an ambiguous one.",
+          "Then ask whether both speak of the same thing in the same respect. One may describe how something looks and the other how it works, which is the question with [the sun setting in a spring](article.html?id=71).",
+          "Ibn Taymiyya held that certain knowledge cannot clash with authentic revelation correctly understood (*Dar' Ta'arud al-'Aql wa-l-Naql*). An apparent clash means the finding is not established, or the text is not authentic, or it has been misread."
+        ],
+        "evidence": ["122-e3", "122-e4", "122-e5", "122-e6", "122-e9"]
+      },
+      {
+        "lead": "What the ether teaches",
+        "body": [
+          "Leading physics assumed light needed a medium, the ether. In 1887 Michelson and Morley tried to measure the earth's motion through it and found almost none of the expected effect (*American Journal of Science*, pp. 333–345). Einstein's special relativity of 1905 explained light without it, while older equations still serve for bridges and orbits.",
+          "A believer who had found the ether in a verse would now be stranded. Al-Shatibi had warned against claiming that the Qur'an contains every science, or reading into it what its first Arab hearers could not have understood (*al-Muwafaqat*). Critics err the other way, forcing a verse against usage and context."
+        ],
+        "evidence": ["122-e1", "122-e2", "122-e7", "122-e8"]
+      },
+      {
+        "lead": "Position, size and age",
+        "body": [
+          "Critics say a tiny, very old earth, far from any centre, discredits religion's picture of our place. Yet age, size and place are measurements. Human worth and duty to a Maker do not follow from them.",
+          "> *\"The creation of the heavens and earth is greater than the creation of mankind, but most of the people do not know.\"* (Quran 40:57)",
+          "The verse is arguing for resurrection, yet worth plainly need not follow size. It comes from honour and a trust (Quran 17:70 and 33:72). People do have a special role: what is in the heavens and earth serves them (Quran 45:13).",
+          "Dennis Danielson argues that in Copernicus's Europe the centre was the lowest place, so moving the earth raised it, though many Christian theologians first thought this contrary to scripture. On age, Ibn al-Qayyim rejected the report giving the world seven thousand years because it would date the Hour (*al-Manar al-Munif*). Al-Tabari and some later writers accepted figures of this kind."
+        ],
+        "evidence": ["122-e11", "122-e12", "122-e13", "122-e14", "122-e15"]
+      }
+    ],
+    "warrant": {
+      "lead": "Why one rule serves both sides",
+      "body": [
+        "A clash needs two firm claims about one thing. While a finding is still a hypothesis, or a reading is only one possible reading, there is no collision yet, whichever side presses it.",
+        "So the test binds the critic who forces a verse, and the believer who forces a theory into one or waves a finding away. Nor can a believer treat observation as the enemy: the Qur'an finds signs in the heavens and earth (Quran 3:190) and says to observe how creation began (Quran 29:20)."
+      ]
+    },
+    "qualifier": {
+      "lead": "What the method cannot do",
+      "body": [
+        "That established knowledge and sound revelation never conflict is a theological position. No experiment proves it, and each case still takes work on both sides. Where the evidence on either side is incomplete, [leave the question open](article.html?id=50).",
+        "Science is our best method for studying nature. That it corrects itself is its strength and no licence to drop findings one dislikes. Nor should the past be tidied: Muslim astronomers before modern times worked with an earth-centred model, the picture of their age."
+      ],
+      "keeps": ["122-q1", "122-q2", "122-q3", "122-q4"]
+    }
+  },
+  "inoculation": {
+    "heading": "A rule that cannot lose?",
+    "objection": "When a finding agrees with your text, you celebrate. When it disagrees, the finding is tentative, or the report is weak, or the verse was always figurative. A method that can absorb any result is testing nothing. You have built the moving goalposts into the rules.",
+    "response": [
+      "Part of this stands. A Muslim who holds the principle will not conclude from one hard case that revelation is false. He will go back and examine both sides, and that confidence comes from faith.",
+      "A particular reading can still lose. A verse may have been misread or a report may be inauthentic, while an established finding stays put. Nor may the believer wave a finding away because science sometimes changes; doubt about any theory has to be earned by evidence.",
+      "Agreeable findings get the same test. Reading the latest theory into a verse that does not clearly say it is also a mistake, one al-Shatibi warned against. If the theory changes, the supposed miracle falls with it.",
+      "Against rescue after the fact, ask what the wording, the context and the classical commentators already allowed. A meaning that first appears when it is needed deserves suspicion. The verses on [the earth being spread out](article.html?id=72) can be put to that test."
+    ],
+    "evidence": ["122-e5", "122-e6", "122-e2", "122-e3", "122-e7", "122-e8"]
+  },
+  "close": "Beliefs about nature should answer to evidence, and the Qur'an asks its readers to look. Where looking has not yet settled a question, the honest thing is to say so.",
+  "handled": ["122-o1"]
+}

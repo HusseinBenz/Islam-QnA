@@ -1,0 +1,89 @@
+{
+  "id": 9,
+  "question": "Why do Muslims pray five times a day?",
+  "summary": "Muslims hold that God commanded five daily prayers. The Qur'an says God needs nothing from anyone, and that prayer is for remembering Him and restrains wrongdoing. The body joins because sincere reverence seeks expression. The number comes from the Prophet's teaching; the Qur'an speaks only of set times.",
+  "mirror": [
+    "A God who reads every heart has no use for a timetable. He cannot be short of praise, and he gains nothing from a forehead pressed to the floor. If reverence is real, it lives inside a person and shows in how they treat a neighbour, whatever the clock says.",
+    "Routine can also hollow worship out. Words repeated for years turn into habit, and visible piety can become a performance. The instinct underneath is a good one: what a person is should count for more than what he is seen to do."
+  ],
+  "pivot": "If God needs nothing, the prayers have to be for something else. What could fixed hours and a bowed body do for the one praying that good intentions alone would not?",
+  "core": {
+    "heading": "What the five appointments are for",
+    "claim": "**Muslims pray five times because they hold that God commanded it, for the good of those who pray and not to supply anything He lacks.**",
+    "pillars": [
+      {
+        "lead": "Where the number comes from",
+        "body": [
+          "Prayer stands right after the declaration of faith among the five foundations of Islam (Sahih al-Bukhari 8). The Qur'an ties it to the clock: *\"Indeed, prayer has been decreed upon the believers a decree of specified times.\"* (Quran 4:103).",
+          "The figure itself appears in the account of the Prophet's ﷺ night ascension, where fifty daily prayers were reduced to five, each counted as ten (Sahih Muslim 162). So the first answer to \"why five?\" is that Muslims understand this to be what God asked."
+        ],
+        "evidence": ["009-e1", "009-e2", "009-e3"]
+      },
+      {
+        "lead": "Who gains from it",
+        "body": [
+          "> *\"O mankind, you are those in need of Allāh, while Allāh is the Free of need, the Praiseworthy.\"* (Quran 35:15)",
+          "What the worshipper is given is remembrance of God (Quran 20:14), and a restraint: *\"Indeed, prayer prohibits immorality and wrongdoing\"* (Quran 29:45).",
+          "The Prophet ﷺ compared the five to a river at your door in which you bathe five times a day, asking whether any dirt would remain. Through them God wipes away sins (Sahih al-Bukhari 528), provided the major ones are avoided (Sahih Muslim 233)."
+        ],
+        "evidence": ["009-e7", "009-e4", "009-e5"]
+      },
+      {
+        "lead": "Why the body is asked too",
+        "body": [
+          "Love that never does anything is hard to believe in, and so is generosity that stays a warm feeling. Mostafa Mahmoud argues that reverence is no different: when sincere, it overflows into kneeling and prostration (*Dialogue with an Atheist*, p. 172).",
+          "Islam puts the heart first without cutting it loose from conduct, for God *\"looks to your heart and to your deeds\"* (Sahih Muslim 2564). The lowest posture is also called the closest: *\"The nearest a servant comes to his Lord is when he is prostrating himself\"* (Sahih Muslim 482).",
+          "The form bends to the person. Someone unable to stand prays sitting, or lying on his side (Sahih al-Bukhari 1117), and someone in danger may pray on foot or riding (Quran 2:239)."
+        ],
+        "evidence": ["009-e8", "009-e9", "009-e6"]
+      }
+    ],
+    "warrant": {
+      "lead": "Why a timetable is not beside the point",
+      "body": [
+        "Since God needs nothing, the hours and postures cannot be a payment to Him. Their stated work is on the person, who is brought back to God again and again, whether or not the mood has arrived. Someone whose faith [feels fragile](article.html?id=48) may need that most."
+      ]
+    },
+    "qualifier": {
+      "lead": "Where the case has limits",
+      "body": [
+        "The Qur'an speaks of set times and never states the number five; that rests on the Prophet's teaching. Talk of rhythm, calm or cleansing reflects on the wisdom of the command without proving it had to be five. Prayer does not automatically make anyone good, and the promised forgiveness depends on avoiding major sins.",
+        "Some facts around the prayer should be granted too. Most Muslims are not native Arabic speakers, many recite without understanding every word, and the prevailing rule keeps the Qur'an in prayer in Arabic. The call to prayer is a public statement of Muslim belief, and in Muslim-ruled lands it was often called openly while other communities' bells were restricted. The Prophet's mosque served public and military affairs as well as worship."
+      ],
+      "keeps": ["009-q1", "009-q2", "009-q3", "009-q4", "009-q5"]
+    }
+  },
+  "inoculation": {
+    "heading": "Then why so little to show for it?",
+    "objection": "Judge it by the fruit. Your verse says prayer forbids wrongdoing, yet some who never miss one still lie, cheat their partners in business and mistreat their families. Either the prayer does not work, or it was never about character, and we are back to empty ritual.",
+    "response": [
+      "The observation is sound. Praying does not by itself make anyone good, and a person can pass through every posture with his mind somewhere else.",
+      "The verse states the restraint without a condition. Muslims read it with the purpose of prayer given in Quran 20:14, remembrance of God: on that reading the restraint belongs to prayer that does that work, and is no guarantee about everyone seen bowing.",
+      "Nor is it a receipt that settles every debt. Forgiveness through the five prayers assumes that major sins are avoided (Sahih Muslim 233), and God looks at deeds as well as hearts, so prostration gives cheating no cover.",
+      "Some of the challenge stays with the worshipper. If years of prayer leave him no more honest, something is missing in how he prays or in what he does afterwards, and others are entitled to notice."
+    ],
+    "evidence": ["009-e4", "009-e5", "009-e9"]
+  },
+  "close": "The fear that worship may turn into show is one a believer has reason to share. A fair test of the five prayers is what a person carries with him when he gets up from them.",
+  "handled": ["009-o1", "009-o2"],
+  "more": [
+    {
+      "objection": "009-o3",
+      "claim": "Worship and scripture are locked into Arabic, so most Muslims, who do not speak it, have only a dim idea of what their texts say, and their peacefulness does not show that the texts are peaceful.",
+      "reply": "Much of this is true: most Muslims are not Arabic speakers, and many follow the recitation only partly. Islam does not treat that as the ideal, since the Qur'an was sent to be understood and reflected on (Quran 12:2; 38:29). Translations and commentaries exist, and even in the Prophet's ﷺ day a translator read Heraclius his letter, Qur'anic verse included (Sahih al-Bukhari 7541). What the texts teach must be judged from the texts and how they are read.",
+      "evidence": ["009-e10", "009-e11"]
+    },
+    {
+      "objection": "009-o4",
+      "claim": "The call to prayer is no neutral summons: broadcast over a neighbourhood, it announces that Islam's God is greatest and Muhammad is His messenger, a public claim of supremacy.",
+      "reply": "It is a public declaration of belief, and it has marked places as Muslim, sometimes while church bells were restricted, as in the Pact of Umar (many historians doubt it goes back to that caliph). Its words name no other faith, invite to prayer and place no threat or demand on non-Muslims (Sunan Abi Dawud 499). Loudspeakers are no part of the rite; Saudi Arabia limited their outside use in 2021 (Al Jazeera, 1 June 2021), and local law may fairly regulate volume.",
+      "evidence": ["009-e12", "009-e13", "009-e14"]
+    },
+    {
+      "objection": "009-o5",
+      "claim": "Muhammad's Medina precedent makes the mosque a political, judicial and military centre, with courts and sentences, delegations, war preparation, arms, captives and armed prayer (Quran 4:102), and every mosque is meant to reproduce it.",
+      "reply": "The history is largely right: a captive and a display of spears are recorded in his mosque (Sahih al-Bukhari 462, 454). Cases were heard there, and there he ordered a man who confessed to be stoned (Sahih al-Bukhari 7167). That was done at the prayer ground (Sahih al-Bukhari 6820); in another case two were stoned beside the mosque (Sahih al-Bukhari 1329). Jurists forbid such punishments inside. The stated purpose is worship (Sahih Muslim 285), past public use binds no mosque today, and Quran 4:102 instructs soldiers facing an enemy.",
+      "evidence": ["009-e15", "009-e16"]
+    }
+  ]
+}

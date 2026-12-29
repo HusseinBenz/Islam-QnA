@@ -1,0 +1,10 @@
+{
+  "id": 28,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 028-o5", "problem": "The bundle's objection adds that Muslims kept slaves for some thirteen centuries afterwards, and its answer says that in much of Muslim history the direction was not followed. 'Nor did Muslims always follow that direction' is milder than that. The qualifier's 'slave trades ran in Muslim lands for centuries' keeps the fact on the page.", "fix": "Write that in much of Muslim history that direction was not followed.", "small": true},
+    {"part": "inoculation, second paragraph", "problem": "The menstrual-cycle limit rests on Sunan Abi Dawud 2157, which the evidence records as graded sahih by al-Albani and weak by Zubair Ali Zai; the page does not say so.", "fix": "Note the difference in grading beside the citation.", "small": true},
+    {"part": "more, 028-o4", "problem": "The claim speaks of women and children, but for Banu Qurayza the reply names only children. The qualifier already states that women and children were enslaved there.", "fix": "Write that Banu Qurayza's women and children were taken captive, if the Bukhari 4121 wording recorded in the evidence allows it.", "small": true}
+  ]
+}

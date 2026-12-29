@@ -1,0 +1,10 @@
+{
+  "id": 165,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 165-o4, reply", "problem": "'That does not settle the fighting clause' is followed by no statement of which way the remaining duty points, and 'includes a ruler's call to arms, not a settler's mission' does not exclude anything.", "fix": "After the sentence on Mecca, add the bundle's point that what remains is leaving a place where one cannot practise the religion, a move away from pressure and not into it. End with: 'The call to march in that report is a ruler's call to arms, not a settler's mission.' Trim elsewhere to stay within the word limit.", "small": true},
+    {"part": "inoculation, response, paragraph 4", "problem": "'Applied today, which the texts themselves do not do' is hard to follow.", "fix": "Write, for example: 'The texts do not mention visas, but by modern application a visa, residence or citizenship is such a commitment...'", "small": true},
+    {"part": "qualifier, third paragraph", "problem": "165-q4 says no group 'has ever had' such ambitions; the text says only 'has'.", "fix": "Write 'has or has had ambitions of the kind the critic describes'.", "small": true}
+  ]
+}

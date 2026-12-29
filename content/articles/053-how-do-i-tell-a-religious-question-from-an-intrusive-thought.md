@@ -2,7 +2,7 @@
 id: 53
 order: 53
 question: How do I tell a religious question from an intrusive thought?
-summary: A question you want to understand benefits from a careful answer. A distressing thought that keeps returning however often you check it needs a different kind of care. The Prophet reassured Companions troubled by such thoughts, told them to seek refuge in God and stop, and taught that God does not hold people to account for passing thoughts.
+summary: Ask what the thought wants. A question seeks understanding, can wait, and is settled by a good answer. An intrusive thought seeks relief from anxiety, feels urgent and soon returns. An unwilled thought is not proof of unbelief. If such thoughts disrupt your life, see a doctor.
 created_at: 2026-11-17
 tags:
   - heart
@@ -10,55 +10,83 @@ tags:
 sources:
   - muslim-sahih
   - bukhari-sahih
-  - abu-dawud-sunan
   - nawawi-sharh-muslim
 ---
 
-Some thoughts about faith are **questions**. You are curious or puzzled, and an answer helps. Others are **intrusions**. They arrive uninvited, often during prayer or at quiet moments, feel urgent and disturbing, and come back however many times you answer them. The two can feel similar, but they need different responses.
+A doubt is a doubt. If the same thought against God keeps returning, something in you is not persuaded, and calling it a disorder or a whisper looks like a way of not listening. An honest person stays with it and argues it through until it is settled.
 
-## The Companions experienced this too
+The person suffering may hold a harsher form of this: a mind that truly believed would not keep producing such things. Both rest on something decent. Nobody should silence a real question to stay comfortable, and someone in torment needs to know whether it makes them a bad believer.
 
-Intrusive thoughts about faith are not new, and they are not a sign that something is wrong with your belief. Some of the Prophet's Companions came to him and said: *"We find in ourselves thoughts that each of us considers too terrible to speak of."* He asked, *"Have you really experienced that?"* They said yes. He replied: *"That is clear faith"* (Sahih Muslim 132).
+So it matters how such thoughts behave. When one is answered, does it stay answered, and is what brings it back a wish to understand or a need to feel safe?
 
-The scholars explained this, as al-Nawawi records in his commentary on Muslim. The **distress** a believer feels at such a thought, and the sense that it is too terrible to say, are evidence of faith, not of its absence. A person who did not care would not be troubled.
+## What the thought wants from you
 
-Another report describes a man who said he had thoughts he would rather be burned to ashes than speak. The Prophet ﷺ said: *"Praise be to God, who has reduced his plot to mere whispering"* (Sunan Abi Dawud 5112).
+**Judge a thought by whether it seeks understanding or relief from fear, and do not read an unwilled one as proof that your faith has failed.**
 
-## Passing thoughts are not sins
+### 1. Watch what happens after an answer
 
-The Prophet ﷺ said: *"God has pardoned my community for what their souls whisper to them, so long as they do not act on it or speak of it"* (Sahih al-Bukhari 5269; Sahih Muslim 127). A thought that arrives against your will says little about what you believe or want. You are not accountable for it.
+| | A question | An intrusion |
+|---|---|---|
+| What it seeks | Understanding | Relief from anxiety |
+| After an answer | Eased for good | Eased for minutes, then the urge to check returns |
+| How it feels | It can wait | Urgent, as if from nowhere |
 
-## The prophetic response: refuge, and stop
+The second pattern resembles what the NHS describes in obsessive compulsive disorder: *"The compulsive behaviour temporarily relieves the anxiety, but the obsession and anxiety soon return"* (NHS, *Symptoms of obsessive compulsive disorder*). It has a religious form, which can include doubting one's beliefs and seeking reassurance again and again (International OCD Foundation).
 
-The Prophet ﷺ described a recurring chain of questions: *"Satan comes to one of you and says, 'Who created this? Who created that?' until he says, 'Who created your Lord?' When he reaches that, let him seek refuge in God and stop"* (Sahih al-Bukhari 3276; Sahih Muslim 134).
+With a question, name the claim and [check it properly](article.html?id=49). With an intrusion, let it pass without arguing, say *a'udhu billahi min al-shaytan al-rajim* (I seek refuge in God from the accursed Satan), and return to what you were doing.
 
-Note what this guidance does **not** say. It does not say the question has no answer (it does: see [who created God?](article.html?id=60)). It says that when a question has become a **loop**, the remedy is to step out of it, not to answer it yet again.
+### 2. A terrible thought is not a verdict on you
 
-When 'Uthman ibn Abi al-'As complained that distracting thoughts confused his prayer and recitation, the Prophet ﷺ told him to seek refuge in God from them and to spit lightly to his left three times. 'Uthman said he did so, and God took it away from him (Sahih Muslim 2203).
+Some Companions brought this to the Prophet ﷺ:
 
-## How to tell which you have
+> *"We find in ourselves thoughts that each of us considers too terrible to speak of."* (Sahih Muslim 132)
 
-| A question | An intrusive thought |
-|---|---|
-| You want to understand something | You want the anxiety to go away |
-| An answer brings lasting relief | An answer brings relief for minutes, then the urge to check again |
-| You can put it aside and return later | It feels urgent and hard to set aside |
-| It came from a book, conversation or observation | It seems to arrive from nowhere, often at quiet or sacred moments |
+He answered, *"That is clear faith"*. As al-Nawawi explains, the sign of faith is the distress and the sense that this cannot be said, not the thought itself (*Sharh Sahih Muslim*, on 132). This comforted troubled people. It does not say that a doubt you can examine calmly shows unbelief.
 
-**If it is a question:** name the claim, and look for a reasoned answer ([how to check a claim](article.html?id=49)).
+He also said that God has pardoned what souls whisper, so long as people do not act on it or speak of it (Sahih al-Bukhari 5269). And when the Companions feared being held to account for what they hid within (Quran 2:284), there followed the assurance that God charges no soul beyond its capacity (2:286; Sahih Muslim 125).
 
-**If it is an intrusion:** let the thought pass without arguing with it. Seek refuge in God, saying *a'udhu billahi min al-shaytan al-rajim*, and return to what you were doing. Re-checking and re-arguing tend to feed the loop.
+### 3. A loop gets a stop, a question gets an answer
 
-## When to seek professional help
+> *"Satan comes to one of you and says, 'Who created this? Who created that?' until he says, 'Who created your Lord?' When he reaches that, let him seek refuge in God and stop"* (Sahih al-Bukhari 3276)
 
-If intrusive thoughts or repeated rituals take up a lot of time, cause serious distress or interfere with daily life, speak to a doctor or a qualified mental-health professional. This pattern can be part of obsessive-compulsive disorder (OCD), which can focus on religion and is treatable. Seeking treatment is fully consistent with faith. The Prophet ﷺ said: *"God has not sent down a disease without sending down its cure"* (Sahih al-Bukhari 5678).
+This addresses a question that has become a chain going round. It does not say there is nothing to answer, and [who created God](article.html?id=60) can be reasoned about.
+
+Sincere asking is received differently. Abraham asked to be shown how the dead are raised, *"only that my heart may be satisfied"* (Quran 2:260), and he was answered. Doubters of God's messengers were told to ask those who know (Quran 16:43).
+
+**Why one response will not do for both.** If a dreadful thought were itself unbelief, reassurance would be a strange reply to it. If every returning thought were owed another round of argument, nobody should be told to stop. The two behave differently, so they are met differently.
+
+**What this test cannot tell you.** The table is a practical rule of thumb without clinical validation. It is not a diagnosis, and one person can have both a real question and an intrusion about the same subject.
+
+**If intrusive thoughts or repeated rituals take up much time,** cause serious distress or interfere with daily life, see a doctor or qualified mental-health professional. It may be OCD, which is treatable.
+
+Seeking refuge is not a substitute for treatment, and if your thoughts continue you have not failed in faith. The pardon concerns what is neither spoken nor acted on. The point here is about thoughts that arrive unwilled, not a position someone chooses to hold.
+
+None of this need keep you from asking for help. The Companions told the Prophet ﷺ that they had such thoughts, and he reassured them.
+
+## Is this a polite way to dodge doubt?
+
+**"How convenient for a believer. Any doubt that will not leave can be filed as whispering, met with a formula and dropped. If the person is ill, reciting words is no treatment, may add guilt when the thought returns, and delays real help. If the person is well, you have told them to stop looking."**
+
+Used that way, the reports would do both harms. Yet the instruction to stop is tied to a particular chain of questions. One that can be set down, studied and settled should be answered, and filing it away as a whisper would go against the welcome Abraham's question received.
+
+As for illness, the reports give spiritual guidance. They are not clinical treatment and do not promise that every case will lift. Scrupulosity, the religious or moral form of OCD, is treated chiefly with cognitive behavioural therapy (exposure and response prevention) and with SSRI medication (International OCD Foundation). A GP can prescribe or refer you for talking therapy (NHS).
+
+Getting that help sits within faith: *"God has not sent down a disease without sending down its cure"* (Sahih al-Bukhari 5678). The foundation adds that treatment aims to separate the disorder from a person's religious values, and that involving a religious leader is optional.
+
+---
+
+A real question deserves a real answer, and a tormented person deserves relief without being judged for the torment. If you cannot tell which you are facing, a doctor is a sound person to ask.
 
 ## References
 
-- [Sahih Muslim 132](https://sunnah.com/muslim:132), "That is clear faith," with al-Nawawi's commentary.
-- [Sunan Abi Dawud 5112](https://sunnah.com/abudawud:5112).
-- [Sahih al-Bukhari 5269](https://sunnah.com/bukhari:5269) and [Sahih Muslim 127](https://sunnah.com/muslim:127), passing thoughts are pardoned.
-- [Sahih al-Bukhari 3276](https://sunnah.com/bukhari:3276) and [Sahih Muslim 134](https://sunnah.com/muslim:134a), seek refuge and stop.
-- [Sahih Muslim 2203](https://sunnah.com/muslim:2203), 'Uthman ibn Abi al-'As.
-- [Sahih al-Bukhari 5678](https://sunnah.com/bukhari:5678), every disease has a cure.
+- Quran 2:260, 2:286, 16:43.
+- [Sahih Muslim 132](https://sunnah.com/muslim:132).
+- al-Nawawi, Sharh Sahih Muslim, on Sahih Muslim 132.
+- [Sahih al-Bukhari 5269](https://sunnah.com/bukhari:5269).
+- [Sahih Muslim 127](https://sunnah.com/muslim:127).
+- [Sahih al-Bukhari 3276](https://sunnah.com/bukhari:3276).
+- [Sahih Muslim 134](https://sunnah.com/muslim:134a).
+- [Sahih Muslim 125](https://sunnah.com/muslim:125).
 - [NHS, Symptoms of obsessive compulsive disorder](https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/).
+- [International OCD Foundation, What is OCD & Scrupulosity?](https://iocdf.org/faith-ocd/what-is-ocd-scrupulosity).
+- [Sahih al-Bukhari 5678](https://sunnah.com/bukhari:5678).

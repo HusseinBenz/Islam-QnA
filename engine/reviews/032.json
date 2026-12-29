@@ -1,0 +1,9 @@
+{
+  "id": 32,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3, the sister and half-brother example", "problem": "The sister 'takes the other half', but the text never says that the daughter takes the first half, although 032-e11 states that a lone daughter takes half.", "fix": "Write 'the daughter takes half, and on the majority view the sister, being closer through both parents, takes the other half'.", "small": true},
+    {"part": "inoculation, first paragraph", "problem": "'Much narrower' is slightly stronger than the evidence, which says only that a sister's claim on a brother is narrower and disputed.", "fix": "Drop 'much'.", "small": true}
+  ]
+}

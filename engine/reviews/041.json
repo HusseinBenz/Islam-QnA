@@ -1,0 +1,11 @@
+{
+  "id": 41,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3 and qualifier (041-o1, change)", "problem": "The mirror says change has nowhere to come from. The answer to that is only implied by the judge hadith, which sits under 'A teacher who asked questions' and ends on honest error.", "fix": "Say in one sentence that a qualified judge's fresh effort, with room to err, is a place within the law where rulings are reasoned out and not only repeated, while some matters remain settled.", "small": true},
+    {"part": "more, 041-o2, reply", "problem": "'Those who keep the wording' does not say who they are or what others do. The later theologians who reinterpret (al-Razi among them, in 041-e14) are only implied. Al-Tabari's support for the knowledge reading also loses the note that he gives weight to a report from the Prophet.", "fix": "Name the early approach as Ibn Kathir describes it, and add that some later theologians, al-Razi among them, reinterpret the wording or leave its meaning to God.", "small": true},
+    {"part": "pillar 2, fourth paragraph", "problem": "'A secular person can still oppose injustice' now follows without a link, since the question of what follows from denying an afterlife is no longer posed.", "fix": "Write 'This does not mean that someone who denies an afterlife cannot oppose injustice.'", "small": true},
+    {"part": "warrant, last sentence", "problem": "'Nor the arguments on how we know God exists' reads awkwardly, the link text being run into the sentence.", "fix": "Write 'nor any arguments, such as those for [God's existence](article.html?id=12)'.", "small": true}
+  ]
+}

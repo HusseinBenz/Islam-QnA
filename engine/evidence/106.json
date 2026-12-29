@@ -1,0 +1,527 @@
+{
+  "id": 106,
+  "question": "Why did classical Sunni jurists prescribe stoning in cases of adultery?",
+  "question_ar": "لماذا قرر فقهاء أهل السنة المتقدمون الرجم في بعض حالات الزنا؟",
+  "opposing_view": {
+    "claim": "Stoning for adultery is a harsh, pre-medieval penalty firmly part of sharia: the Qur'an orders only flogging, but Muhammad carried out stoning himself and jurists kept it, and it can fall hardest on women, whom pregnancy exposes.",
+    "fair_concern": "A punishment should not be cruel, out of proportion to the wrong, or able to destroy an innocent person.",
+    "cite": [
+      {
+        "en": "Quran 24:2",
+        "ar": "النور: 2"
+      },
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 174–175",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 174–175",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "106-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "106-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an's stated penalty for zina is a hundred lashes; it does not mention stoning.",
+      "quote": "The woman and the man guilty of zina, flog each of them with a hundred lashes.",
+      "quote_ar": "الزَّانِيَةُ وَالزَّانِي فَاجْلِدُوا كُلَّ وَاحِدٍ مِّنْهُمَا مِائَةَ جَلْدَةٍ",
+      "cite": [
+        {
+          "en": "Quran 24:2",
+          "ar": "النور: 2"
+        }
+      ]
+    },
+    {
+      "id": "106-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Jurists relied on the Prophet's reported words and cases: a hadith assigning lashes and stoning to the previously married, and the stoning of Ma'iz, a woman of Ghamid and a woman of Juhayna, who confessed.",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1690",
+          "ar": "صحيح مسلم 1690",
+          "url": "https://sunnah.com/muslim:1690a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1695 and 1696",
+          "ar": "صحيح مسلم 1695 و1696",
+          "url": "https://sunnah.com/muslim:1695a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "1690 names flogging with stoning; do not say the jurists all combined them.",
+      "checked": "lookup.py, muslim:1690, muslim:1695, muslim:1696"
+    },
+    {
+      "id": "106-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "'Umar declared from the pulpit that stoning was part of what God revealed, that the Prophet had applied it, and that it applies to the married on proof by witnesses, pregnancy or confession.",
+      "quote": "if he is already married and the crime is proved by witnesses or pregnancy or confession",
+      "quote_ar": "إِذَا قَامَتِ الْبَيِّنَةُ، أَوْ كَانَ الْحَمْلُ أَوْ الاِعْتِرَافُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6829",
+          "ar": "صحيح البخاري 6829",
+          "url": "https://sunnah.com/bukhari:6829",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1691",
+          "ar": "صحيح مسلم 1691",
+          "url": "https://sunnah.com/muslim:1691a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "'Umar speaks of a 'verse of stoning' that is not in the written Qur'an.",
+      "checked": "lookup.py, bukhari:6829, muslim:1691"
+    },
+    {
+      "id": "106-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "All four Sunni schools held that the Sunnah specifies 24:2: flogging is for the never married, stoning for the muhsan (free, adult, sane, with a consummated lawful marriage); only Kharijites and some Mu'tazila dissented early on.",
+      "cite": [
+        {
+          "en": "Ibn Qudama, al-Mughni, 12:309 (al-Turki ed.)",
+          "ar": "ابن قدامة، المغني، 12/309 (طبعة التركي)",
+          "source": "ibn-qudama-mughni"
+        },
+        {
+          "en": "Ibn 'Abd al-Barr, al-Tamhid, 23:121",
+          "ar": "ابن عبد البر، التمهيد، 23/121",
+          "source": "ibn-abd-al-barr-tamhid"
+        },
+        {
+          "en": "Ibn Battal, Sharh Sahih al-Bukhari, 8:431",
+          "ar": "ابن بطال، شرح صحيح البخاري، 8/431",
+          "source": "ibn-battal-sharh"
+        }
+      ],
+      "note": "The schools did not agree on every condition of ihsan: Abu Hanifa and Malik also required the person to be Muslim (see 106-o5). Do not say all four apply stoning to non-Muslims."
+    },
+    {
+      "id": "106-e5",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "In 4:25 'muhsanat' is contrasted with enslaved women and means free women, so half their punishment is half the divisible penalty, fifty lashes, and the verse does not address stoning.",
+      "quote_ar": "فَعَلَيْهِنَّ نِصْفُ مَا عَلَى الْمُحْصَنَاتِ مِنَ الْعَذَابِ",
+      "cite": [
+        {
+          "en": "Quran 4:25",
+          "ar": "النساء: 25"
+        }
+      ]
+    },
+    {
+      "id": "106-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Proof by testimony needs four upright witnesses to the act itself, and an accuser without them is given eighty lashes.",
+      "cite": [
+        {
+          "en": "Quran 24:4 and 24:13",
+          "ar": "النور: 4 و13"
+        }
+      ]
+    },
+    {
+      "id": "106-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A confession must be voluntary and may be withdrawn even during the punishment, and genuine doubt averts the penalty; how often it must be made is disputed, the Hanafis and Hanbalis requiring four confessions and the Malikis and Shafi'is accepting one; when Ma'iz fled and was killed, the Prophet asked why they had not let him be.",
+      "cite": [
+        {
+          "en": "Ibn Qudama, al-Mughni",
+          "ar": "ابن قدامة، المغني",
+          "source": "ibn-qudama-mughni"
+        },
+        {
+          "en": "Sunan Abi Dawud 4419",
+          "ar": "سنن أبي داود 4419",
+          "url": "https://sunnah.com/abudawud:4419",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "4419 is graded sahih by al-Albani. Do not say a confession had to be repeated as a rule of all the schools. The split on the number is from al-Jaziri, al-Fiqh 'ala al-Madhahib al-Arba'a, 5:77.",
+      "checked": "lookup.py, abudawud:4419; https://shamela.ws/book/9849/1895 and https://shamela.ws/book/1149/9720 (number of confessions)"
+    },
+    {
+      "id": "106-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet discouraged Ma'iz's confession: he turned him away, asked whether he was mad or drunk, and suggested he might only have kissed or touched.",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1695",
+          "ar": "صحيح مسلم 1695",
+          "url": "https://sunnah.com/muslim:1695a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6824",
+          "ar": "صحيح البخاري 6824",
+          "url": "https://sunnah.com/bukhari:6824",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Private sins were to be concealed and repented of. Openly committed offences were treated differently."
+    },
+    {
+      "id": "106-e9",
+      "kind": "hadith",
+      "strength": "weak",
+      "claim": "The Prophet told the man who urged Ma'iz to confess that covering him would have been better.",
+      "quote": "If you had covered him with your garment, it would have been better for you",
+      "quote_ar": "لو سترته بثوبك كان خيرًا لك",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4377",
+          "ar": "سنن أبي داود 4377",
+          "url": "https://sunnah.com/abudawud:4377",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Grading disputed: al-Albani grades it da'if, Zubair Ali Zai calls the chain hasan. 106-e8 makes the point on firmer ground.",
+      "checked": "lookup.py, abudawud:4377"
+    },
+    {
+      "id": "106-e10",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Classical scholars read the severity as a deterrent marking the gravity of betraying a marriage and its effect on lineage, family and trust, comparing the grave penalties for armed robbery.",
+      "cite": [
+        {
+          "en": "Quran 5:33",
+          "ar": "المائدة: 33"
+        }
+      ],
+      "note": "The original names no particular scholar for this."
+    },
+    {
+      "id": "106-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The penalty was very rarely carried out: Jonathan Brown reports only one stoning for adultery in about five hundred years of Ottoman rule in Constantinople.",
+      "cite": [
+        {
+          "en": "Jonathan Brown, Stoning and Hand Cutting, Yaqeen Institute",
+          "ar": "جوناثان براون، Stoning and Hand Cutting، معهد يقين",
+          "url": "https://yaqeeninstitute.org/read/paper/stoning-and-hand-cutting-understanding-the-hudud-and-the-shariah-in-islam"
+        }
+      ],
+      "note": "One city's record; it says nothing about killings outside courts. The same paper reports four executions by stoning in Saudi Arabia between 1981 and 1992.",
+      "checked": "https://yaqeeninstitute.org/read/paper/stoning-and-hand-cutting-understanding-the-hudud-and-the-shariah-in-islam"
+    },
+    {
+      "id": "106-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Jews brought to the Prophet a man and a woman of theirs who had committed adultery; he asked what the Torah prescribed, the verse of stoning was found under the reader's hand, and he ordered both stoned; Ibn 'Umar saw the man bend over the woman to shield her from the stones.",
+      "quote": "I saw the man bending over the woman so as to protect her from the stones",
+      "quote_ar": "فَرَأَيْتُ الرَّجُلَ يَحْنِي عَلَى الْمَرْأَةِ يَقِيهَا الْحِجَارَةَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6841",
+          "ar": "صحيح البخاري 6841",
+          "url": "https://sunnah.com/bukhari:6841",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1699",
+          "ar": "صحيح مسلم 1699",
+          "url": "https://sunnah.com/muslim:1699a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Uncomfortable and sound; the critic reports it correctly. These reports mention no confession.",
+      "checked": "lookup.py, bukhari:6841, bukhari:6819, muslim:1699"
+    },
+    {
+      "id": "106-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In al-Bara's report a Jewish scholar says the Torah prescribes stoning, but that his people had dropped it for flogging and face-blackening because they spared their nobles and punished only the weak; the Prophet then said he was the first to revive that command.",
+      "quote": "O Allah, I am the first to revive Thy command when they had made it dead",
+      "quote_ar": "اللَّهُمَّ إِنِّي أَوَّلُ مَنْ أَحْيَا أَمْرَكَ إِذْ أَمَاتُوهُ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1700",
+          "ar": "صحيح مسلم 1700",
+          "url": "https://sunnah.com/muslim:1700a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The stated complaint is unequal application of their own law. The report does not say the penalty is mild or merciful.",
+      "checked": "lookup.py, muslim:1700, abudawud:4448"
+    },
+    {
+      "id": "106-e14",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The Hebrew Bible makes death the penalty for adultery and prescribes stoning for a betrothed woman and the man with her; the story in John where Jesus says the sinless should cast the first stone is in a passage that the earliest manuscripts do not contain.",
+      "quote": "The earliest manuscripts do not include 7:53–8:11.",
+      "cite": [
+        {
+          "en": "Leviticus 20:10; Deuteronomy 22:22–24",
+          "ar": "اللاويين 20: 10؛ التثنية 22: 22–24",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+20%3A10%3B+Deuteronomy+22%3A22-24&version=ESV"
+        },
+        {
+          "en": "John 7:53–8:11 (ESV editors' note)",
+          "ar": "يوحنا 7: 53 – 8: 11 (حاشية محرري النسخة الإنجليزية ESV)",
+          "url": "https://www.biblegateway.com/passage/?search=John+7%3A53-8%3A11&version=ESV"
+        }
+      ],
+      "note": "The quoted words are the ESV editors' heading. Leviticus 20:10 and Deuteronomy 22:22 say the pair shall die without naming the method; stoning is named in 22:23-24 for the betrothed. This answers the contrast, not whether the penalty is right. Many Christians still accept the story as true.",
+      "checked": "https://www.biblegateway.com/passage/?search=Leviticus+20%3A10%3B+Deuteronomy+22%3A22-24%3B+John+7%3A53-8%3A11&version=ESV"
+    },
+    {
+      "id": "106-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "4:15 orders that women against whom four witnesses testify to immorality be confined to houses until death or until God ordains another way, and 4:16 orders that the two who commit it be punished and left alone if they repent.",
+      "quote": "confine them [i.e., the guilty women] to houses until death takes them or Allāh ordains for them [another] way.",
+      "quote_ar": "فَأَمْسِكُوهُنَّ فِي الْبُيُوتِ حَتَّىٰ يَتَوَفَّاهُنَّ الْمَوْتُ أَوْ يَجْعَلَ اللَّهُ لَهُنَّ سَبِيلًا",
+      "cite": [
+        {
+          "en": "Quran 4:15–16",
+          "ar": "النساء: 15–16"
+        }
+      ],
+      "note": "4:15 names women only. Commentators differ on whom 4:16 means; Mujahid read it of two men.",
+      "checked": "lookup.py, quran 4:15-16; https://quran.com/4:15/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "id": "106-e16",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The confinement of 4:15 was provisional by its own wording: Ibn Kathir says it was the rule at the start of Islam until God replaced it with flogging or stoning, and the Prophet announced that God had now ordained the promised way.",
+      "quote": "Allah has ordained a way for those (women).",
+      "quote_ar": "قَدْ جَعَلَ اللَّهُ لَهُنَّ سَبِيلاً",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1690",
+          "ar": "صحيح مسلم 1690",
+          "url": "https://sunnah.com/muslim:1690a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim on Quran 4:15",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير النساء: 15",
+          "url": "https://quran.com/4:15/tafsirs/en-tafisr-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The 'way' replaced confinement with another punishment, not with no punishment.",
+      "checked": "lookup.py, muslim:1690; https://quran.com/4:15/tafsirs/en-tafisr-ibn-kathir"
+    }
+  ],
+  "objections": [
+    {
+      "id": "106-o1",
+      "objection": "4:25 halves the penalty of the 'muhsanat'; death cannot be halved, so their penalty must be flogging.",
+      "answer": "In the same verse 'muhsanat' means free women as against enslaved women. The half refers to the divisible penalty, fifty lashes, and leaves stoning untouched.",
+      "evidence": [
+        "106-e5"
+      ]
+    },
+    {
+      "id": "106-o2",
+      "objection": "Perhaps the stonings came before 24:2, which then replaced them; a Companion said he did not know which came first.",
+      "answer": "Ibn Abi Awfa did say so. Defenders answer that Abu Hurayra, who accepted Islam in 7 AH, after the surah, narrates a stoning, and that 'Umar affirmed the ruling after the Prophet's death.",
+      "evidence": [
+        "106-e3"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6813",
+          "ar": "صحيح البخاري 6813",
+          "url": "https://sunnah.com/bukhari:6813",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1691",
+          "ar": "صحيح مسلم 1691",
+          "url": "https://sunnah.com/muslim:1691a",
+          "source": "muslim-sahih"
+        }
+      ]
+    },
+    {
+      "id": "106-o3",
+      "objection": "If pregnancy counts as proof, women, including rape victims, bear a risk men do not.",
+      "answer": "Most jurists held that pregnancy alone does not establish the offence. The Maliki school did treat an unmarried woman's pregnancy as grounds unless she showed marriage or coercion, and the concern is serious there.",
+      "evidence": [
+        "106-e3",
+        "106-e7"
+      ],
+      "cite": [
+        {
+          "en": "IslamOnline, 'Pregnancy a sole proof for zina?'",
+          "ar": "إسلام أون لاين، هل الحمل وحده دليل على الزنا؟",
+          "url": "https://fiqh.islamonline.net/en/pregnancy-a-sole-proof-for-zina/"
+        }
+      ]
+    },
+    {
+      "id": "106-o4",
+      "objection": "A death penalty that is not in the Qur'an need not be accepted.",
+      "answer": "Classical Sunni law holds that the Sunnah can specify a Qur'anic rule. Some modern scholars disagree here: Muhammad Abu Zahra doubted the reports, and Mustafa al-Zarqa held stoning to be a discretionary penalty that may be dropped. Theirs is a modern minority view.",
+      "evidence": [
+        "106-e1",
+        "106-e4"
+      ],
+      "cite": [
+        {
+          "en": "Jonathan Brown, Stoning and Hand Cutting, Yaqeen Institute",
+          "ar": "جوناثان براون، Stoning and Hand Cutting، معهد يقين",
+          "url": "https://yaqeeninstitute.org/read/paper/stoning-and-hand-cutting-understanding-the-hudud-and-the-shariah-in-islam"
+        }
+      ]
+    },
+    {
+      "id": "106-o5",
+      "objection": "Muhammad accused the Jews of hiding stoning in their Torah, claimed to be reviving a neglected divine law, and had a couple stoned, so this is no later invention of jurists.",
+      "answer": "The facts are right and sound: he ordered it, and said he was the first to revive the command. The reports give the setting: the Jews brought the case to him, he judged it by their own book, and in al-Bara's report their scholar says they had dropped stoning because nobles were spared while the weak were punished. That shows a concern for one law for all, not that the penalty is light. Jurists also differed on what the case proves for others: Abu Hanifa and Malik made being Muslim a condition for stoning, and Abu Hanifa's school explains this case as judgment by the Torah that was later superseded.",
+      "evidence": [
+        "106-e12",
+        "106-e13",
+        "106-e4"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6841",
+          "ar": "صحيح البخاري 6841",
+          "url": "https://sunnah.com/bukhari:6841",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1700",
+          "ar": "صحيح مسلم 1700",
+          "url": "https://sunnah.com/muslim:1700a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "IslamWeb, fatwa 323245, 'Hadd of zina with regards to non-Muslims'",
+          "ar": "إسلام ويب، الفتوى 323245 (بالإنجليزية)",
+          "url": "https://islamweb.net/en/fatwa/323245/Hadd-of-zina-with-regards-to-non-Muslims"
+        }
+      ],
+      "allegations": [
+        "106-a2"
+      ]
+    },
+    {
+      "id": "106-o6",
+      "objection": "Jesus would not let sinners cast stones; Muhammad had them cast. The harshness stands in sharp contrast and has shaped Muslim practice ever since.",
+      "answer": "The appeal to mercy is serious, and the Prophet did order stonings. But the contrast is narrower than it looks: the Torah that Christians hold as scripture makes adultery a capital offence, and the story of the first stone is absent from the earliest manuscripts of John. The reports also show mercy before judgment: the Prophet turned a confessor away repeatedly. In practice the ruling stayed in the law books but was very rarely carried out, though not never, including in modern times.",
+      "evidence": [
+        "106-e14",
+        "106-e8",
+        "106-e11"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 102",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 102",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Jonathan Brown, Stoning and Hand Cutting, Yaqeen Institute",
+          "ar": "جوناثان براون، Stoning and Hand Cutting، معهد يقين",
+          "url": "https://yaqeeninstitute.org/read/paper/stoning-and-hand-cutting-understanding-the-hudud-and-the-shariah-in-islam"
+        }
+      ],
+      "allegations": [
+        "106-a2"
+      ]
+    },
+    {
+      "id": "106-o7",
+      "objection": "The Qur'an itself orders women found guilty of lewdness to be shut in their houses until they die, a cruel penalty aimed at women.",
+      "answer": "4:15 does say this, and it names women. It requires four witnesses, and the same sentence makes it provisional: until death or until God ordains another way. Commentators such as Ibn Kathir hold that it was the early rule and was replaced, the Prophet saying that God had now ordained the way. So it is not law in classical Sunni jurisprudence, but what replaced it was flogging for some and stoning for others, which is not milder in every case.",
+      "evidence": [
+        "106-e15",
+        "106-e16",
+        "106-e1"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 174",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 174",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Sahih Muslim 1690",
+          "ar": "صحيح مسلم 1690",
+          "url": "https://sunnah.com/muslim:1690a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "allegations": [
+        "106-a3"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "106-q1",
+      "text": "Explaining the reasoning does not dissolve the ethical question. Many people, including many Muslims, find the penalty extremely hard, and its severity is central to the modern debate.",
+      "must_keep": true
+    },
+    {
+      "id": "106-q2",
+      "text": "The barrier of four witnesses did not make the penalty impossible: people were stoned on their own confession, and pregnancy was counted as proof in 'Umar's statement and the Maliki school.",
+      "must_keep": true
+    },
+    {
+      "id": "106-q3",
+      "text": "Only a legitimate court could apply such a penalty, never an individual or a mob.",
+      "must_keep": true
+    },
+    {
+      "id": "106-q4",
+      "text": "The critic is right that the Prophet ordered stonings, including of a Jewish man and woman, that classical Sunni law held firmly to the penalty, and that the Qur'an's verse of lashes did not by itself remove it in that law. The reports on the Jewish couple mention no confession in al-Bukhari and Muslim, so not every case is described as resting on one.",
+      "must_keep": true
+    },
+    {
+      "id": "106-q5",
+      "text": "4:15 did order the confinement of women until death or until God ordained another way; classical commentators treat it as a superseded early rule.",
+      "must_keep": true
+    },
+    {
+      "id": "106-q6",
+      "text": "Rare is not the same as never: the penalty has been carried out in modern times, for example four stonings reported in Saudi Arabia between 1981 and 1992.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 94,
+      "why": "how the Sunnah can specify a Qur'anic rule"
+    },
+    {
+      "article": 103,
+      "why": "why consensus matters"
+    },
+    {
+      "article": 105,
+      "why": "can texts mean anything?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Sa'd al-Marsafi, *Shubuhat Hawla Ahadith al-Rajm wa-Radduha*",
+      "ar": "سعد المرصفي، *شبهات حول أحاديث الرجم وردها*"
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "id": 155,
+  "question": "Did later verses of war cancel the verses of peace?",
+  "question_ar": "هل نسخت آيات القتال المتأخرة آيات السلم؟",
+  "opposing_view": {
+    "claim": "The Qur'an holds tolerant verses beside violent ones, and its own doctrine of abrogation lets the later word replace the earlier. The later, Medinan verses of war are therefore the ones in force, and quoting the peaceful verses does not show what Islam teaches.",
+    "fair_concern": "A reader wants to know which verses Muslims actually act on. Quoting gentle verses while keeping quiet about a doctrine that might cancel them would be misleading.",
+    "cite": [
+      {
+        "en": "cspii.org, “Dualism”",
+        "ar": "موقع cspii.org، صفحة “Dualism”",
+        "url": "https://www.cspii.org/learn-political-islam/articles/dualism/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "155-a3"
+    ]
+  },
+  "items": [
+    {
+      "id": "155-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does speak of abrogation: a verse may be replaced by one better than it or similar to it.",
+      "quote": "We do not abrogate a verse or cause it to be forgotten except that We bring forth [one] better than it or similar to it.",
+      "quote_ar": "ما ننسخ من آية أو ننسها نأت بخير منها أو مثلها",
+      "cite": [
+        {
+          "en": "Quran 2:106",
+          "ar": "البقرة: 106"
+        }
+      ],
+      "note": "So the question is not whether abrogation can happen but whether it happened to the verses of peace. The verse does not say which verses are affected, and it does not mention war.",
+      "checked": "lookup.py, quran 2:106"
+    },
+    {
+      "id": "155-e2",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Several early authorities said that the verses of fighting, above all in Surat al-Tawba, abrogated verses of peace and restraint, including 2:190, 8:61 and 60:8.",
+      "cite": [
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 2:190 and 60:8",
+          "ar": "الطبري، جامع البيان، تفسير البقرة: 190 والممتحنة: 8",
+          "url": "https://quran.com/60:8/tafsirs/ar-tafsir-al-tabari",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir, on 8:61",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير الأنفال: 61",
+          "url": "https://quran.com/8:61/tafsirs/ar-tafsir-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "al-Tabari names al-Rabi' and Ibn Zayd for 2:190, and Qatada and Ibn Zayd for 60:8. Ibn Kathir reports the view on 8:61 from Ibn Abbas, Mujahid and others. This is a real classical position, not a modern invention by critics. The early generations also used 'abrogation' for more than outright cancellation, but do not rest the reply on that point: these reports speak of fighting replacing restraint.",
+      "checked": "https://quran.com/2:190/tafsirs/ar-tafsir-al-tabari; https://quran.com/60:8/tafsirs/ar-tafsir-al-tabari; https://quran.com/8:61/tafsirs/ar-tafsir-ibn-kathir"
+    },
+    {
+      "id": "155-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "al-Tabari's rule is that one text abrogates another only when it cancels its ruling so that the two cannot both apply, and that claiming abrogation without proof is arbitrary.",
+      "quote_ar": "لأن دعوى المدَّعي نَسْخَ آية يحتمل أن تكون غيرَ منسوخة، بغير دلالة على صحة دعواه، تحكُّم",
+      "cite": [
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 2:190 and 2:256",
+          "ar": "الطبري، جامع البيان، تفسير البقرة: 190 و256",
+          "url": "https://quran.com/2:190/tafsirs/ar-tafsir-al-tabari",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "Sense of the Arabic: to claim that a verse which may well not be abrogated has been abrogated, with no proof of the claim, is mere arbitrary assertion. On 2:256 he states the test: the abrogating text is one that negates the other's ruling so that the two cannot be joined; a general wording with a narrower meaning is not abrogation at all.",
+      "checked": "https://quran.com/2:190/tafsirs/ar-tafsir-al-tabari; https://quran.com/2:256/tafsirs/ar-tafsir-al-tabari"
+    },
+    {
+      "id": "155-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse ordering Muslims to fight those who fight them also forbids transgression; Umar ibn Abd al-Aziz held that it still protects women, children and those who do not take up arms, and al-Tabari preferred his view to the claim that it was abrogated.",
+      "quote": "Fight in the way of Allāh those who fight against you but do not transgress. Indeed, Allāh does not like transgressors.",
+      "quote_ar": "وقاتلوا في سبيل الله الذين يقاتلونكم ولا تعتدوا إن الله لا يحب المعتدين",
+      "cite": [
+        {
+          "en": "Quran 2:190",
+          "ar": "البقرة: 190"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 2:190",
+          "ar": "الطبري، جامع البيان، تفسير البقرة: 190",
+          "url": "https://quran.com/2:190/tafsirs/ar-tafsir-al-tabari",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "al-Tabari reads the surviving ruling as a limit on whom may be killed. In the same passage he says Muslims call to the faith those who turn away 'with hands and tongues' until they accept it, or pay jizya if they are People of the Book. So do not present his view as 'only self-defence'.",
+      "checked": "lookup.py, quran 2:190; https://quran.com/2:190/tafsirs/ar-tafsir-al-tabari"
+    },
+    {
+      "id": "155-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Muslims are not forbidden to be good and just to those who do not fight them over religion or drive them from their homes; al-Tabari applies this to people of every religion and rejects the claim that it was abrogated.",
+      "quote": "Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them. Indeed, Allāh loves those who act justly.",
+      "quote_ar": "لا ينهاكم الله عن الذين لم يقاتلوكم في الدين ولم يخرجوكم من دياركم أن تبروهم وتقسطوا إليهم إن الله يحب المقسطين",
+      "cite": [
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 60:8",
+          "ar": "الطبري، جامع البيان، تفسير الممتحنة: 8",
+          "url": "https://quran.com/60:8/tafsirs/ar-tafsir-al-tabari",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "A Medinan verse. The next verse (60:9) forbids alliance with those who fight Muslims and expel them. al-Tabari's words on the claim of abrogation: 'there is no meaning to the saying of whoever said it is abrogated' (ولا معنى لقول من قال: ذلك منسوخ). He adds the limit that such kindness must not give an enemy at war intelligence or weapons.",
+      "checked": "lookup.py, quran 60:8-9; https://quran.com/60:8/tafsirs/ar-tafsir-al-tabari"
+    },
+    {
+      "id": "155-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir rejects the claim that the command to accept peace (8:61) was abrogated: fighting is commanded when it is possible, a truce is allowed when the enemy is strong, as at Hudaybiyya, so the two do not clash.",
+      "quote_ar": "فلا منافاة ولا نسخ ولا تخصيص",
+      "cite": [
+        {
+          "en": "Quran 8:61",
+          "ar": "الأنفال: 61"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir, on 8:61",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير الأنفال: 61",
+          "url": "https://quran.com/8:61/tafsirs/ar-tafsir-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "8:61 reads: 'And if they incline to peace, then incline to it [also] and rely upon Allāh.' Ibn Kathir's reason keeps the peace verse alive but ties it to circumstances, including Muslim weakness. Say both halves.",
+      "checked": "lookup.py, quran 8:61; https://quran.com/8:61/tafsirs/ar-tafsir-ibn-kathir"
+    },
+    {
+      "id": "155-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "'No compulsion in religion' is itself a Medinan verse, revealed according to Ibn Abbas when the Banu al-Nadir were expelled and some of the Ansar wanted to keep their Jewish-raised children; al-Tabari denies that the permission to fight abrogated it.",
+      "quote": "There shall be no compulsion in [acceptance of] the religion. The right course has become distinct from the wrong.",
+      "quote_ar": "لا إكراه في الدين قد تبين الرشد من الغي",
+      "cite": [
+        {
+          "en": "Quran 2:256",
+          "ar": "البقرة: 256"
+        },
+        {
+          "en": "Sunan Abi Dawud 2682",
+          "ar": "سنن أبي داود 2682",
+          "url": "https://sunnah.com/abudawud:2682",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 2:256",
+          "ar": "الطبري، جامع البيان، تفسير البقرة: 256",
+          "url": "https://quran.com/2:256/tafsirs/ar-tafsir-al-tabari",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "The report is graded sahih by al-Albani. Important limit: al-Tabari reads the verse as covering People of the Book, Magians and others from whom jizya may be accepted, not the Arab idol worshippers or apostates. Others, such as Zayd ibn Aslam, held it was abrogated.",
+      "checked": "lookup.py, quran 2:256 and abudawud:2682; https://quran.com/2:256/tafsirs/ar-tafsir-al-tabari"
+    },
+    {
+      "id": "155-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A Medinan passage says that if opponents withdraw, do not fight and offer peace, God has given the believers no way against them.",
+      "quote": "So if they remove themselves from you and do not fight you and offer you peace, then Allāh has not made for you a cause [for fighting] against them.",
+      "quote_ar": "فإن اعتزلوكم فلم يقاتلوكم وألقوا إليكم السلم فما جعل الله لكم عليهم سبيلا",
+      "cite": [
+        {
+          "en": "Quran 4:90",
+          "ar": "النساء: 90"
+        }
+      ],
+      "note": "The next verse (4:91) orders fighting those who keep returning to hostility and do not hold back their hands. The passage concerns particular groups in a time of war.",
+      "checked": "lookup.py, quran 4:90-91"
+    },
+    {
+      "id": "155-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The so-called sword verse commands killing and capturing the polytheists after the sacred months, and stops only if they repent, pray and give zakat.",
+      "quote": "And when the inviolable months have passed, then kill the polytheists wherever you find them",
+      "quote_ar": "فإذا انسلخ الأشهر الحرم فاقتلوا المشركين حيث وجدتموهم",
+      "cite": [
+        {
+          "en": "Quran 9:5",
+          "ar": "التوبة: 5"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir, on 9:5",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير التوبة: 5",
+          "url": "https://quran.com/9:5/tafsirs/ar-tafsir-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The hard part must not be softened. Ibn Kathir calls the wording general and says it was meant to press the polytheists to 'death or Islam'. He also records that al-Dahhak said it ended every treaty with the polytheists, while al-Dahhak and al-Suddi held that it was itself abrogated on the matter of captives by 47:4, and Qatada held the reverse. Claims of abrogation ran in several directions.",
+      "checked": "lookup.py, quran 9:5; https://quran.com/9:5/tafsirs/ar-tafsir-ibn-kathir"
+    },
+    {
+      "id": "155-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The same passage orders that treaties kept by the other side be honoured, that a polytheist who asks protection be given it and escorted to safety, and it names broken oaths and first attack as grounds for fighting.",
+      "quote": "Would you not fight against a people who broke their oaths and determined to expel the Messenger, and they had begun [the attack upon] you the first time?",
+      "quote_ar": "ألا تقاتلون قوما نكثوا أيمانهم وهموا بإخراج الرسول وهم بدءوكم أول مرة",
+      "cite": [
+        {
+          "en": "Quran 9:13",
+          "ar": "التوبة: 13"
+        },
+        {
+          "en": "Quran 9:4",
+          "ar": "التوبة: 4"
+        },
+        {
+          "en": "Quran 9:6",
+          "ar": "التوبة: 6"
+        },
+        {
+          "en": "Quran 9:7",
+          "ar": "التوبة: 7"
+        }
+      ],
+      "note": "9:4 exempts polytheists who kept their treaty, until its term ends; 9:7: 'So as long as they are upright toward you, be upright toward them.' These stand on both sides of 9:5. The exemption in 9:4 is for a fixed term, not for ever.",
+      "checked": "lookup.py, quran 9:4-7 and 9:13"
+    },
+    {
+      "id": "155-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The first permission to fight was given to people who were being fought and had been wronged and driven from their homes, and it names the protection of monasteries, churches, synagogues and mosques.",
+      "quote": "Permission [to fight] has been given to those who are being fought, because they were wronged.",
+      "quote_ar": "أذن للذين يقاتلون بأنهم ظلموا",
+      "cite": [
+        {
+          "en": "Quran 22:39-40",
+          "ar": "الحج: 39-40"
+        }
+      ],
+      "note": "This marks a real change after the Hijra: fighting, not allowed in Mecca, was now allowed.",
+      "checked": "lookup.py, quran 22:39-40"
+    },
+    {
+      "id": "155-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Aisha explains that revelation came in stages: first Paradise and the Fire, and, once people had embraced Islam, the lawful and the unlawful, because people would not have accepted the prohibitions at the outset.",
+      "quote_ar": "حتى إذا ثاب الناس إلى الإسلام نزل الحلال والحرام",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4993",
+          "ar": "صحيح البخاري 4993",
+          "url": "https://sunnah.com/bukhari:4993",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Sense of the Arabic: when people had turned to Islam, the lawful and unlawful were revealed. It explains the change of subject and style between Mecca and Medina. It speaks of law in general, not of war.",
+      "checked": "lookup.py, bukhari:4993"
+    },
+    {
+      "id": "155-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In a late Medinan sura the Prophet is told he may judge between Jews who come to him or turn away, the People of the Gospel are told to judge by their scripture, and the difference of religious communities is described as something God willed as a test.",
+      "quote": "To each of you We prescribed a law and a method. Had Allāh willed, He would have made you one nation [united in religion], but [He intended] to test you in what He has given you; so race to [all that is] good.",
+      "quote_ar": "لكل جعلنا منكم شرعة ومنهاجا ولو شاء الله لجعلكم أمة واحدة ولكن ليبلوكم في ما آتاكم فاستبقوا الخيرات",
+      "cite": [
+        {
+          "en": "Quran 5:48",
+          "ar": "المائدة: 48"
+        },
+        {
+          "en": "Quran 5:42-47",
+          "ar": "المائدة: 42-47"
+        }
+      ],
+      "note": "The same verse and 5:49 order the Prophet to judge by what God revealed and not to follow others' desires, and the Qur'an is called a criterion over earlier scripture. The passage does not say all religions are equally true.",
+      "checked": "lookup.py, quran 5:42-43 and 5:47-50"
+    },
+    {
+      "id": "155-e14",
+      "kind": "history",
+      "strength": "background",
+      "claim": "The non-Muslim historian Reuven Firestone questions the neat classical sequence from patience to unrestricted war, and suggests that the Qur'an as we have it may contain differing positions on fighting that do not form a single progression.",
+      "cite": [
+        {
+          "en": "Reuven Firestone, Jihad: The Origin of Holy War in Islam (Oxford University Press, 1999)",
+          "ar": "روبن فايرستون، Jihad: The Origin of Holy War in Islam (مطبعة جامعة أكسفورد، 1999)",
+          "url": "https://academic.oup.com/book/8985"
+        }
+      ],
+      "note": "Known here through reviews, not the book itself. His explanation is that the differences reflect disagreement within the early community, which a Muslim would not accept. Use him only for the point that the staged theory is an interpretation laid over the text, not something the text states.",
+      "checked": "https://www.oocities.org/clintonbennett/Reviews/Jihad.html"
+    },
+    {
+      "id": "155-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "At the end of his life, after the war verses, the Prophet's armour was pledged to a Jew for barley: peaceful dealing with non-Muslims went on.",
+      "quote_ar": "توفي رسول الله صلى الله عليه وسلم ودرعه مرهونة عند يهودي",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2916",
+          "ar": "صحيح البخاري 2916",
+          "url": "https://sunnah.com/bukhari:2916",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Sense: the Messenger of God died while his armour was pledged to a Jew. It shows ordinary dealing, not equality of political status.",
+      "checked": "lookup.py, bukhari:2916"
+    },
+    {
+      "id": "155-e16",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Ibn Umar reports that the Banu al-Nadir and Qurayza fought the Prophet: the Nadir were exiled, the Qurayza were at first left in place and, after they fought again, their men were killed; the Jews of Medina were exiled. The Jews of Khaybar were left to work the land for half its produce until Umar removed them.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4028",
+          "ar": "صحيح البخاري 4028",
+          "url": "https://sunnah.com/bukhari:4028",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2338",
+          "ar": "صحيح البخاري 2338",
+          "url": "https://sunnah.com/bukhari:2338",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The reports give political and military causes, not refusal to convert. The Prophet's word to Khaybar was 'We will let you stay on this condition, as long as we wish', so their stay was at the Muslims' discretion.",
+      "checked": "lookup.py, bukhari:4028 and bukhari:2338"
+    },
+    {
+      "id": "155-e17",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an places the replacing and confirming of rulings within God's prior knowledge: with Him is the Mother of the Book, and He knows best what He sends down.",
+      "quote": "Allāh eliminates what He wills or confirms, and with Him is the Mother of the Book.",
+      "quote_ar": "يمحو الله ما يشاء ويثبت وعنده أم الكتاب",
+      "cite": [
+        {
+          "en": "Quran 13:39",
+          "ar": "الرعد: 39"
+        },
+        {
+          "en": "Quran 16:101",
+          "ar": "النحل: 101"
+        }
+      ],
+      "note": "16:101 answers opponents who called the Prophet an inventor when one verse was put in place of another. 13:39 is read by commentators in more than one way, not only as abrogation of verses.",
+      "checked": "lookup.py, quran 13:39 and 16:101"
+    }
+  ],
+  "objections": [
+    {
+      "id": "155-o1",
+      "objection": "There are two Qurans: a spiritual one in Mecca and a political, militant one in Medina. The Prophet turned from warner into ruler, the revelations changed with him, and the later phase dominates.",
+      "answer": "Part of this is true. After the Hijra the Muslims formed a community with its own law, fighting was permitted for the first time, and the suras turn to legislation. But revelation in stages is what the tradition itself says, and 'Medinan' does not mean 'war': 'no compulsion', the offer of peace in 4:90, acceptance of peace in 8:61, kindness to non-belligerents in 60:8 and the passage on religious diversity in 5:48 are all Medinan. How many words the biography or the Medinan suras give to war does not settle which rulings bind; that depends on what each passage says and to whom.",
+      "evidence": [
+        "155-e11",
+        "155-e12",
+        "155-e7",
+        "155-e8",
+        "155-e5"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Teaching and Religion vs Politics and Jihad in the Sira”",
+          "ar": "موقع cspii.org، صفحة “Teaching and Religion vs Politics and Jihad in the Sira”",
+          "url": "https://www.cspii.org/methodology/statistical-analysis-political-islam/amount-text-sira-devoted-topic/",
+          "source": "cspii"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 89–90",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 89–90",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "155-a1",
+        "155-a2"
+      ]
+    },
+    {
+      "id": "155-o2",
+      "objection": "Your own classical authorities say the sword verse cancelled the peaceful ones. Apologists quote verses that Muslim scholars long ago declared dead.",
+      "answer": "Some early authorities did say so, and it should be admitted. Others disputed it: al-Tabari rejected the abrogation of 2:190, 2:256 and 60:8 and demanded proof that two rulings could not both apply, and Ibn Kathir rejected the abrogation of 8:61. The sword verse sits in a passage that keeps treaties and grants asylum, so it need not cancel rulings about people who are not fighting. What these commentators defend is not pacifism: several of them also taught offensive war under conditions.",
+      "evidence": [
+        "155-e2",
+        "155-e3",
+        "155-e4",
+        "155-e5",
+        "155-e6",
+        "155-e9",
+        "155-e10",
+        "155-e14"
+      ],
+      "allegations": [
+        "155-a3"
+      ]
+    },
+    {
+      "id": "155-o3",
+      "objection": "'No compulsion in religion' was never a call for equal and peaceful coexistence, even in the Prophet's lifetime, as the fate of the Jews of Arabia shows.",
+      "answer": "The verse is about not forcing anyone to accept the faith; it does not promise equal political status. The expulsions and the killing of the men of Qurayza happened, and the reports tie them to fighting and broken peace, not to refusal to convert. The Jews of Khaybar stayed on the land, Umar removed them later, and the Prophet was dealing with a Jew in his last days. Whether each of those political acts was just is a separate question, treated in the answers on those events.",
+      "evidence": [
+        "155-e7",
+        "155-e15",
+        "155-e16"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 100",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 100",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "155-a5"
+      ]
+    },
+    {
+      "id": "155-o4",
+      "objection": "Qur'an 5:48 is no charter of pluralism: the passage orders judgement by God's revelation and warns against following others' desires, so it is about obedience to divine law.",
+      "answer": "The critic is right that the passage commands the Prophet to judge by revelation and treats the Qur'an as the criterion over earlier scripture; it is not a modern doctrine of equal standing for all systems. It also lets him decline to judge between Jews who come to him, asks why they come when they have the Torah, tells the People of the Gospel to judge by their scripture, and says God could have made one community but did not. That supports living with religious difference, not the claim that all religions are equally true.",
+      "evidence": [
+        "155-e13"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “How the Media Defends Sharia: From Doctrine to Personal Stories”",
+          "ar": "موقع cspii.org، صفحة “How the Media Defends Sharia: From Doctrine to Personal Stories”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/how-the-media-defends-sharia-from-doctrine-to-personal-stories/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "155-a4"
+      ]
+    },
+    {
+      "id": "155-o5",
+      "objection": "If God erases and confirms what He pleases, He seems to make mistakes and correct Himself as people do.",
+      "answer": "Correction implies not knowing what was coming. The Qur'an puts the change inside God's knowledge: with Him is the Mother of the Book, and He knows best what He sends down. A ruling given for a stage and then replaced, as a doctor changes treatment as planned, is not an error; Aisha describes exactly such a staged giving of law. This answers the charge of inconsistency; it does not by itself prove the revelation is from God.",
+      "evidence": [
+        "155-e17",
+        "155-e1",
+        "155-e12"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 130",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 130 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "155-a6"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "155-q1",
+      "text": "Abrogation is a Qur'anic idea, and a real line of early and classical authorities held that the verses of fighting abrogated verses of peace and restraint. The answer must not say that no scholar ever held this.",
+      "must_keep": true
+    },
+    {
+      "id": "155-q2",
+      "text": "Rejecting abrogation did not make classical war doctrine purely defensive. al-Tabari limits 'no compulsion' to those from whom jizya may be accepted, holding that Arab idol worshippers and apostates were compelled, and he and Ibn Kathir allow or require fighting beyond self-defence in some conditions.",
+      "must_keep": true
+    },
+    {
+      "id": "155-q3",
+      "text": "There is a real change between Mecca and Medina: fighting was forbidden in Mecca and permitted, then commanded, in Medina.",
+      "must_keep": true
+    },
+    {
+      "id": "155-q4",
+      "text": "This answer shows that the verses of peace were not all cancelled. It does not by itself settle when war is permitted, on which Muslim scholars still differ.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 26,
+      "why": "the sword verse in its context"
+    },
+    {
+      "article": 136,
+      "why": "whether Islam commands war until the whole world submits"
+    },
+    {
+      "article": 137,
+      "why": "jizya and dhimmi status"
+    },
+    {
+      "article": 92,
+      "why": "the limits on fighting"
+    },
+    {
+      "article": 133,
+      "why": "the expulsion of the Banu Qaynuqa and Banu al-Nadir"
+    },
+    {
+      "article": 156,
+      "why": "how much of the Qur'an is about unbelievers and jihad"
+    },
+    {
+      "article": 25,
+      "why": "Was Islam spread by the sword?"
+    }
+  ],
+  "further_reading": []
+}

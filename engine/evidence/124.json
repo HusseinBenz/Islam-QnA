@@ -1,0 +1,583 @@
+{
+  "id": 124,
+  "question": "How does Islam treat sincere questions, private belief and public speech?",
+  "question_ar": "كيف يتعامل الإسلام مع السؤال الصادق والاعتقاد الخاص والتعبير العلني؟",
+  "opposing_view": {
+    "claim": "Islam forbids probing or criticising God, the Prophet and their rulings, backs this with severe penalties, and so silences both the Muslim who doubts and the non-Muslim who objects.",
+    "fair_concern": "People should be able to ask, doubt, disagree and argue about a religion without fear for their safety.",
+    "cite": [
+      {
+        "en": "cspii.org, “Islamophobia”",
+        "ar": "موقع cspii.org، صفحة “Islamophobia”",
+        "url": "https://www.cspii.org/methodology/research-reports/islamophobia/",
+        "source": "cspii"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "124-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an records Abraham asking God to show him how the dead are raised, and God answers him and does not punish the question.",
+      "quote": "And when Abraham said, 'My Lord, show me how You give life to the dead.' He said, 'Have you not believed?' He said, 'Yes, but so that my heart may be reassured.'",
+      "quote_ar": "وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ أَرِنِي كَيْفَ تُحْيِي الْمَوْتَىٰ ۖ قَالَ أَوَلَمْ تُؤْمِن ۖ قَالَ بَلَىٰ وَلَٰكِن لِّيَطْمَئِنَّ قَلْبِي",
+      "cite": [
+        {
+          "en": "Quran 2:260",
+          "ar": "البقرة: 260"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, on 2:260",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير البقرة: 260",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir: Abraham was not doubting God's power; he sought the reassurance of seeing."
+    },
+    {
+      "id": "124-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Angels and prophets put searching questions to God, and the Qur'an directs the Prophet, should he be in doubt, to ask those who read the earlier Scripture.",
+      "quote": "If you are in doubt about what We have revealed to you, then ask those who have been reading the Scripture before you",
+      "quote_ar": "فَإِن كُنتَ فِي شَكٍّ مِّمَّا أَنزَلْنَا إِلَيْكَ فَاسْأَلِ الَّذِينَ يَقْرَءُونَ الْكِتَابَ مِن قَبْلِكَ",
+      "cite": [
+        {
+          "en": "Quran 10:94",
+          "ar": "يونس: 94"
+        },
+        {
+          "en": "Quran 2:30",
+          "ar": "البقرة: 30"
+        },
+        {
+          "en": "Quran 7:143",
+          "ar": "الأعراف: 143"
+        }
+      ],
+      "note": "2:30 is the angels' question about placing on earth one who will cause corruption; 7:143 is Moses asking to see God (the request was not granted). 10:94 is a conditional address; do not say the Prophet in fact doubted."
+    },
+    {
+      "id": "124-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Aisha kept asking until she understood, even where the Prophet's words seemed to her to conflict with a verse, and he answered her; Companions who brought thoughts too grave to voice were told that this was clear faith.",
+      "quote": "That is the faith manifest",
+      "quote_ar": "ذَاكَ صَرِيحُ الإِيمَانِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 103",
+          "ar": "صحيح البخاري 103",
+          "url": "https://sunnah.com/bukhari:103",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 132",
+          "ar": "صحيح مسلم 132",
+          "url": "https://sunnah.com/muslim:132",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "In Muslim 132 what is praised is finding the thought too terrible to say, as commentators usually explain it, not the doubt itself.",
+      "checked": "lookup.py, bukhari:103 and muslim:132"
+    },
+    {
+      "id": "124-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet rebuked Usama for killing a man who had declared faith, on the ground that he could not see into the man's heart.",
+      "quote": "Did you split open his heart to know?",
+      "quote_ar": "أفلا شققت عن قلبه حتى تعلم؟",
+      "cite": [
+        {
+          "en": "Sahih Muslim 96",
+          "ar": "صحيح مسلم 96",
+          "url": "https://sunnah.com/muslim:96a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The case protects someone who professes Islam. It does not by itself settle what may be done about open unbelief.",
+      "checked": "lookup.py, muslim:96"
+    },
+    {
+      "id": "124-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Umar asked to kill Abd Allah ibn Ubayy after a seditious remark, the Prophet refused.",
+      "quote": "Leave him, lest people say that Muhammad kills his companions",
+      "quote_ar": "دعه، لا يتحدث الناس أن محمدًا يقتل أصحابه",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4905",
+          "ar": "صحيح البخاري 4905",
+          "url": "https://sunnah.com/bukhari:4905",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The reason the Prophet gives here is how the killing would look. Do not turn it into a stated principle of free speech.",
+      "checked": "lookup.py, bukhari:4905"
+    },
+    {
+      "id": "124-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A man told the Prophet to his face to be just and the Prophet stopped Umar from killing him; when a creditor spoke rudely to him he told his Companions to leave the man, because one owed a right may speak.",
+      "quote": "Leave him, for the creditor (i.e. owner of a right) has the right to speak.",
+      "quote_ar": "دَعُوهُ فَإِنَّ لِصَاحِبِ الْحَقِّ مَقَالاً",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2306",
+          "ar": "صحيح البخاري 2306",
+          "url": "https://sunnah.com/bukhari:2306",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6933",
+          "ar": "صحيح البخاري 6933",
+          "url": "https://sunnah.com/bukhari:6933",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 6933 goes on to condemn the man's future companions as leaving the religion, and says Ali later fought them. The restraint was not approval of what he said.",
+      "checked": "lookup.py, bukhari:2306 and bukhari:6933"
+    },
+    {
+      "id": "124-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an tells the Prophet to argue in the best manner, tells believers to do the same with the People of the Scripture, and answers a rival religious claim by asking for proof.",
+      "quote": "Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best.",
+      "quote_ar": "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ ۖ وَجَادِلْهُم بِالَّتِي هِيَ أَحْسَنُ",
+      "cite": [
+        {
+          "en": "Quran 16:125",
+          "ar": "النحل: 125"
+        },
+        {
+          "en": "Quran 29:46",
+          "ar": "العنكبوت: 46"
+        },
+        {
+          "en": "Quran 2:111",
+          "ar": "البقرة: 111"
+        }
+      ],
+      "note": "Argument presupposes that the other side speaks. 29:46 excepts those among them who commit injustice. 2:111 says: produce your proof, if you are truthful.",
+      "checked": "lookup.py, quran 16:125, 29:46, 2:111"
+    },
+    {
+      "id": "124-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The command not to ask about things that would distress you was tied to the time of revelation, and the reports of its occasion speak of a man asking who his father was and of people questioning the Prophet in mockery.",
+      "quote": "do not ask about things which, if they are shown to you, will distress you.",
+      "quote_ar": "لَا تَسْأَلُوا عَنْ أَشْيَاءَ إِن تُبْدَ لَكُمْ تَسُؤْكُمْ",
+      "cite": [
+        {
+          "en": "Quran 5:101",
+          "ar": "المائدة: 101"
+        },
+        {
+          "en": "Sahih al-Bukhari 4621 and 4622",
+          "ar": "صحيح البخاري 4621 و4622",
+          "url": "https://sunnah.com/bukhari:4622",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 7289",
+          "ar": "صحيح البخاري 7289",
+          "url": "https://sunnah.com/bukhari:7289",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 12",
+          "ar": "صحيح مسلم 12",
+          "url": "https://sunnah.com/muslim:12a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Bukhari 7289 warns against asking in a way that gets something forbidden that had been allowed. Muslim 12: Anas says the Companions were forbidden to ask the Prophet about things and were glad when a sensible Bedouin came and asked, among other things, whether God had really sent him; the Prophet answered each question. So there was a real restraint on the Companions' questioning.",
+      "checked": "lookup.py, quran 5:101, bukhari:4621, bukhari:4622, bukhari:7289, muslim:12"
+    },
+    {
+      "id": "124-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Believers are not free to set aside a matter God and His Messenger have decided, yet Barira could ask whether the Prophet was commanding or only interceding, and on hearing it was intercession she declined.",
+      "quote": "It is not for a believing man or a believing woman, when Allāh and His Messenger have decided a matter, that they should [thereafter] have any choice about their affair.",
+      "quote_ar": "وَمَا كَانَ لِمُؤْمِنٍ وَلَا مُؤْمِنَةٍ إِذَا قَضَى اللَّهُ وَرَسُولُهُ أَمْرًا أَن يَكُونَ لَهُمُ الْخِيَرَةُ مِنْ أَمْرِهِمْ",
+      "cite": [
+        {
+          "en": "Quran 33:36",
+          "ar": "الأحزاب: 36"
+        },
+        {
+          "en": "Sahih al-Bukhari 5283",
+          "ar": "صحيح البخاري 5283",
+          "url": "https://sunnah.com/bukhari:5283",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "33:36 is about obeying a decision and is addressed to believers. It does restrict a believer's choice; it says nothing about what an outsider may ask or argue.",
+      "checked": "lookup.py, quran 33:36 and bukhari:5283"
+    },
+    {
+      "id": "124-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical law let non-Muslim communities keep their religion, places of worship and religious law in personal matters, while commonly restricting public proselytising among Muslims, public display of some religious symbols and public insult of Islam or the Prophet.",
+      "cite": [
+        {
+          "en": "Ibn al-Qayyim, Ahkam Ahl al-Dhimma",
+          "ar": "ابن القيم، أحكام أهل الذمة",
+          "source": "ibn-qayyim-ahkam-dhimma"
+        }
+      ],
+      "note": "The original gives no page. These are juristic rules; actual practice depended on place, period and arrangement. The original also says classical scholars distinguished an honest inquirer from someone publicly spreading doubts, without a citation. The 'Pact of Umar' is a text attributed to the caliph Umar that sets terms for non-Muslim communities under Muslim rule; its date is debated (https://en.wikipedia.org/wiki/Pact_of_Umar)."
+    },
+    {
+      "id": "124-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "On insulting the Prophet, Ibn Taymiyya quotes Ibn al-Mundhir that the generality of scholars agreed the penalty is death, naming Malik, al-Layth, Ahmad, Ishaq and al-Shafi'i, while it was reported from Abu Hanifa that a non-Muslim subject is not killed for it, because the unbelief he already holds is graver.",
+      "quote_ar": "أجمع عوام أهل العلم على أن حد من سب النبي القتل",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, al-Sarim al-Maslul 'ala Shatim al-Rasul, first question (quoting Ibn al-Mundhir)",
+          "ar": "ابن تيمية، الصارم المسلول على شاتم الرسول، المسألة الأولى (نقلًا عن ابن المنذر)",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B5%D8%A7%D8%B1%D9%85_%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%88%D9%84_%D8%B9%D9%84%D9%89_%D8%B4%D8%A7%D8%AA%D9%85_%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%84"
+        }
+      ],
+      "note": "This concerns reviling (sabb), which jurists treat separately from asking or arguing. Whether repentance removes the penalty is also disputed among jurists.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B5%D8%A7%D8%B1%D9%85_%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%88%D9%84_%D8%B9%D9%84%D9%89_%D8%B4%D8%A7%D8%AA%D9%85_%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%84"
+    },
+    {
+      "id": "124-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report graded sahih says that when a blind man killed his slave woman for repeatedly reviling the Prophet, the Prophet declared that no retaliation or compensation was due for her.",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4361",
+          "ar": "سنن أبي داود 4361",
+          "url": "https://sunnah.com/abudawud:4361",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "This is evidence for the critic and the jurists, not for freedom of speech. Include it honestly if the penalty is discussed.",
+      "checked": "lookup.py, abudawud:4361 (graded sahih by al-Albani)"
+    },
+    {
+      "id": "124-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Prophet gave his shirt to shroud Ibn Ubayy and prayed over him despite Umar's objection; then came the command not to pray the funeral prayer over such people.",
+      "quote": "And do not pray [the funeral prayer, O Muḥammad], over any of them who has died - ever - or stand at his grave.",
+      "quote_ar": "وَلَا تُصَلِّ عَلَىٰ أَحَدٍ مِّنْهُم مَّاتَ أَبَدًا وَلَا تَقُمْ عَلَىٰ قَبْرِهِ",
+      "cite": [
+        {
+          "en": "Quran 9:84",
+          "ar": "التوبة: 84"
+        },
+        {
+          "en": "Sahih al-Bukhari 1269",
+          "ar": "صحيح البخاري 1269",
+          "url": "https://sunnah.com/bukhari:1269",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1366",
+          "ar": "صحيح البخاري 1366",
+          "url": "https://sunnah.com/bukhari:1366",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The verse gives its reason: they disbelieved in God and His Messenger and died so. It concerns a rite of prayer for the dead whom revelation had identified. Bukhari 1366 has the Prophet saying that had he known more than seventy requests would win forgiveness, he would have made more.",
+      "checked": "lookup.py, quran 9:84, bukhari:1269, bukhari:1366"
+    },
+    {
+      "id": "124-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet stood for a Jew's funeral procession, visited a sick Jewish boy, and the Qur'an permits kindness and justice to those who do not fight the Muslims over religion.",
+      "quote": "Is it not a living being (soul)?",
+      "quote_ar": "أَلَيْسَتْ نَفْسًا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1312",
+          "ar": "صحيح البخاري 1312",
+          "url": "https://sunnah.com/bukhari:1312",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1356",
+          "ar": "صحيح البخاري 1356",
+          "url": "https://sunnah.com/bukhari:1356",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        }
+      ],
+      "note": "In Bukhari 1356 the Prophet also invited the boy to Islam. Kindness in life does not cancel the rule against praying for forgiveness for one who died in unbelief (9:113).",
+      "checked": "lookup.py, bukhari:1312, bukhari:1356, quran 60:8, 9:113"
+    },
+    {
+      "id": "124-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an condemns the hypocrites severely but expressly excepts those who repent and reform, and offers repentance even to those who plotted.",
+      "quote": "Except for those who repent, correct themselves, hold fast to Allāh, and are sincere in their religion for Allāh, for those will be with the believers.",
+      "quote_ar": "إِلَّا الَّذِينَ تَابُوا وَأَصْلَحُوا وَاعْتَصَمُوا بِاللَّهِ وَأَخْلَصُوا دِينَهُمْ لِلَّهِ فَأُولَٰئِكَ مَعَ الْمُؤْمِنِينَ",
+      "cite": [
+        {
+          "en": "Quran 4:145-146",
+          "ar": "النساء: 145-146"
+        },
+        {
+          "en": "Quran 9:74",
+          "ar": "التوبة: 74"
+        },
+        {
+          "en": "Quran 63:6",
+          "ar": "المنافقون: 6"
+        }
+      ],
+      "note": "63:6 says God will not forgive them whether or not forgiveness is asked for them; read with 4:146 this is about those who persist. 9:74 speaks of people who had 'planned that which they were not to attain' and still says repentance is better for them, with a warning of punishment in this world and the next if they turn away.",
+      "checked": "lookup.py, quran 4:145-146, 9:74, 63:6"
+    },
+    {
+      "id": "124-e16",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says the Mosque of Harm was built to cause harm, unbelief and division and as a post for one who had already warred against God and His Messenger; Ibn Kathir identifies him as Abu Amir, who had sought a Roman army against Medina, and reports that the Prophet sent men to demolish and burn it.",
+      "quote": "a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before",
+      "quote_ar": "مَسْجِدًا ضِرَارًا وَكُفْرًا وَتَفْرِيقًا بَيْنَ الْمُؤْمِنِينَ وَإِرْصَادًا لِّمَنْ حَارَبَ اللَّهَ وَرَسُولَهُ مِن قَبْلُ",
+      "cite": [
+        {
+          "en": "Quran 9:107",
+          "ar": "التوبة: 107"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, on 9:107",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير التوبة: 107",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/9:107",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Abu Amir's plan and the burning come from the exegetical and biographical reports (Ali ibn Abi Talha from Ibn Abbas; Ibn Ishaq from al-Zuhri and others, who were not eyewitnesses), not from the verse or the two Sahih collections.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/9:107; lookup.py, quran 9:107"
+    },
+    {
+      "id": "124-e17",
+      "kind": "history",
+      "strength": "background",
+      "claim": "In Ibn Ishaq's account the Prophet ordered a group of hypocrites, who had been listening to the Muslims and mocking them and their religion, to be put out of the mosque, and they were removed roughly.",
+      "quote_ar": "فأمر بهم رسول الله صلى الله عليه وسلم فأخرجوا من المسجد إخراجا عنيفا",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, on the removal of the hypocrites from the mosque",
+          "ar": "ابن هشام، السيرة النبوية، خبر إخراج المنافقين من المسجد",
+          "url": "https://ar.wikisource.org/wiki/%D8%B5%D9%81%D8%AD%D8%A9:%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9_%D9%84%D8%A7%D8%A8%D9%86_%D9%87%D8%B4%D8%A7%D9%85.pdf/362",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "The same account says Umara ibn Hazm dragged Zayd ibn Amr out by the beard and struck him. A biographical report, not a graded hadith; Ibn Ishaq gives no chain for it. The order is in the account as Ibn Kathir reproduces it in al-Bidaya wa-l-Nihaya.",
+      "checked": "web search of https://ar.wikisource.org/wiki/%D8%B5%D9%81%D8%AD%D8%A9:%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9_%D9%84%D8%A7%D8%A8%D9%86_%D9%87%D8%B4%D8%A7%D9%85.pdf/362 and /363; https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB/%D9%81%D8%B5%D9%84_%D9%81%D9%8A_%D8%A5%D8%B3%D9%84%D8%A7%D9%85_%D8%A8%D8%B9%D8%B6_%D8%A3%D8%AD%D8%A8%D8%A7%D8%B1_%D9%8A%D9%87%D9%88%D8%AF_%D9%86%D9%81%D8%A7%D9%82%D8%A7"
+    }
+  ],
+  "objections": [
+    {
+      "id": "124-o1",
+      "objection": "Islam's own texts forbid probing: believers are told not to ask about things that would distress them, and to have no choice once God and His Messenger have decided.",
+      "answer": "Both verses exist and both set limits. 5:101 speaks of the time of revelation, when a question could bring a new burden or an unwelcome disclosure, and the reports tie it to idle or mocking questions; Anas says it did make Companions wary of asking. 33:36 requires a believer to obey a settled decision. Neither forbids seeking to understand: Abraham asked, Aisha asked until she understood, and Barira asked whether she was being commanded at all.",
+      "evidence": [
+        "124-e8",
+        "124-e9",
+        "124-e1",
+        "124-e3"
+      ],
+      "allegations": [
+        "124-a1"
+      ]
+    },
+    {
+      "id": "124-o2",
+      "objection": "Whatever may be asked, criticising God or Muhammad carries the severest penalties, including death, and that is why many Muslim states have blasphemy laws.",
+      "answer": "The core fact is right and must be said: most classical jurists held that reviling the Prophet is punishable by death, with a reported Hanafi exception for non-Muslim subjects, and Abu Dawud 4361 is one of the reports relied on. Many Muslim-majority states have blasphemy laws: Pew found them in 18 of 20 countries of the Middle East and North Africa in 2019. Such laws are not confined to Muslim countries. Reviling is not the same as asking or arguing, though the line between them has not always been respected. The critic's Bukhari 6922 is about leaving Islam, which has its own answer. A rule on slander concerns how one speaks of another person (the hadith defining backbiting, Muslim 2589, speaks of 'your brother') and is not the law on blasphemy. The charge about the word 'Islamophobia' is outside this answer.",
+      "evidence": [
+        "124-e11",
+        "124-e12",
+        "124-e6"
+      ],
+      "cite": [
+        {
+          "en": "Pew Research Center, blasphemy laws in 2019 (published 2022)",
+          "ar": "مركز بيو للأبحاث، قوانين ازدراء الأديان في 2019 (نشر 2022)",
+          "url": "https://www.pewresearch.org/short-reads/2022/01/25/four-in-ten-countries-and-territories-worldwide-had-blasphemy-laws-in-2019-2/"
+        },
+        {
+          "en": "Sahih al-Bukhari 6922",
+          "ar": "صحيح البخاري 6922",
+          "url": "https://sunnah.com/bukhari:6922",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2589",
+          "ar": "صحيح مسلم 2589",
+          "url": "https://sunnah.com/muslim:2589",
+          "source": "muslim-sahih"
+        }
+      ],
+      "allegations": [
+        "124-a1"
+      ]
+    },
+    {
+      "id": "124-o3",
+      "objection": "A non-Muslim is not even allowed to dispute the Qur'an or the Sunna, so Islam can never be challenged.",
+      "answer": "As stated this is too broad: the Qur'an itself quotes objections, orders argument in the best manner and asks opponents for their proof. What classical law did restrict was public advocacy against Islam and public insult by protected non-Muslims, and those restrictions were real and could be severe.",
+      "evidence": [
+        "124-e7",
+        "124-e10",
+        "124-e11"
+      ],
+      "allegations": [
+        "124-a6"
+      ]
+    },
+    {
+      "id": "124-o4",
+      "objection": "God rebuked Muhammad's mercy towards an opponent and forbade him to pray for such people, so the last word is to withhold mercy from those who reject Islam.",
+      "answer": "The facts are as reported: he prayed over Ibn Ubayy and was then forbidden to pray for such people, and Muslims do not ask forgiveness for one known to have died in unbelief. That is a limit on a religious rite and on intercession after death. It is not a command to treat the living without mercy: the hypocrites were left alive among the Muslims, and the Prophet stood for a Jew's funeral. Ordinary Muslims cannot see hearts, so the funeral prayer is offered for those who outwardly professed Islam.",
+      "evidence": [
+        "124-e13",
+        "124-e14",
+        "124-e4"
+      ],
+      "cite": [
+        {
+          "en": "Quran 9:80 and 9:113",
+          "ar": "التوبة: 80 و113"
+        }
+      ],
+      "allegations": [
+        "124-a2"
+      ]
+    },
+    {
+      "id": "124-o5",
+      "objection": "Dissent in Medina met fierce denunciation and force: the hypocrites were declared beyond forgiveness and some were thrown violently out of the mosque on Muhammad's order.",
+      "answer": "The denunciation is in the Qur'an (2:8-15; 63) and is severe, but it is aimed at feigned faith and intrigue and leaves repentance open. Ibn Ishaq does report a rough expulsion from the mosque, of men said to be mocking the worshippers and their religion; the account has the Prophet ordering it. That was force, and should not be denied. The same people were not put to death for what they privately held, including their leader.",
+      "evidence": [
+        "124-e15",
+        "124-e17",
+        "124-e5"
+      ],
+      "cite": [
+        {
+          "en": "Quran 2:8-15 and 63:1-8",
+          "ar": "البقرة: 8-15، والمنافقون: 1-8"
+        }
+      ],
+      "allegations": [
+        "124-a3"
+      ]
+    },
+    {
+      "id": "124-o6",
+      "objection": "Muhammad had a mosque built by other Muslims burned down because it opposed his authority.",
+      "answer": "He did have it destroyed, according to the reports. The Qur'an gives more than opposition as the ground: harm, unbelief, splitting the community, and a base for a man who had already made war on it; the exegetes say he was seeking a Roman army. It was treated as a hostile outpost under the cover of worship, not as a place where people had merely disagreed. The account of who he was comes from reports outside the verse.",
+      "evidence": [
+        "124-e16"
+      ],
+      "allegations": [
+        "124-a4"
+      ]
+    }
+  ],
+  "set_aside": [
+    {
+      "allegation": "124-a5",
+      "why": "The succession and the Sunni-Shi'i split are not about questions, private belief or public speech; it is off the subject of this answer."
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "124-q1",
+      "text": "Classical law did limit public speech and practice: it commonly restricted proselytising among Muslims, public display of some religious symbols and public insult of Islam or the Prophet.",
+      "must_keep": true
+    },
+    {
+      "id": "124-q2",
+      "text": "Most classical jurists prescribed death for reviling the Prophet, and classical law also prescribed death for apostasy; several Muslim-majority states punish blasphemy today.",
+      "must_keep": true
+    },
+    {
+      "id": "124-q3",
+      "text": "These are claims about classical law and its interpretation. Many Muslim scholars hold them today; others discuss how they apply in modern states with different constitutional arrangements and religiously mixed citizenries.",
+      "must_keep": true
+    },
+    {
+      "id": "124-q4",
+      "text": "History varied: the exact rights of communities, and how strictly rules were enforced, need evidence about the specific place, period and legal arrangement, and historians debate when documents such as the 'Pact of Umar', a text attributed to the caliph Umar that sets terms for non-Muslim communities under Muslim rule, took their final form.",
+      "must_keep": true
+    },
+    {
+      "id": "124-q5",
+      "text": "Modern societies also limit speech, through laws against incitement, defamation and hate speech, but these differ from classical Islamic law in what they protect and why.",
+      "must_keep": true
+    },
+    {
+      "id": "124-q6",
+      "text": "The welcome given to sincere questions is not unlimited: the Qur'an restrained certain questioning during revelation, and it condemns mockery and the hypocrites in strong terms.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 40,
+      "why": "how teachers and parents can welcome hard questions"
+    },
+    {
+      "article": 53,
+      "why": "troubling thoughts and intrusive doubts"
+    },
+    {
+      "article": 123,
+      "why": "what freedom means in Islam"
+    },
+    {
+      "article": 107,
+      "why": "the classical penalty for apostasy"
+    },
+    {
+      "article": 131,
+      "why": "Did Muhammad ﷺ have poets and critics killed?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Sultan al-'Umayri, *Fada'at al-Hurriyya fi al-Islam*",
+      "ar": "سلطان العميري، *فضاءات الحرية في الإسلام*"
+    },
+    {
+      "en": "Fahd al-'Ajlan, *Al-Hurriyyat al-Siyasiyya al-Mu'asira fi Daw' Fiqh al-Sahaba*",
+      "ar": "فهد العجلان، *الحريات السياسية المعاصرة في ضوء فقه الصحابة*"
+    },
+    {
+      "en": "'Ali Hamza al-'Umari, *Afaq al-Hurriyya*",
+      "ar": "علي حمزة العمري، *آفاق الحرية*"
+    },
+    {
+      "en": "Ibrahim al-Huqayl, *Al-Istidlal al-Khati' bi-l-Qur'an wa-l-Sunna 'ala Qadaya al-Hurriyya*",
+      "ar": "إبراهيم الحقيل، *الاستدلال الخاطئ بالقرآن والسنة على قضايا الحرية*"
+    },
+    {
+      "en": "'Abd al-'Aziz al-Humaydi, *Mafahim al-Hurriyya wa-Tatbiqatuha fi al-Din wa-l-Nafs wa-l-Mal*",
+      "ar": "عبد العزيز الحميدي، *مفاهيم الحرية وتطبيقاتها في الدين والنفس والمال*"
+    }
+  ]
+}

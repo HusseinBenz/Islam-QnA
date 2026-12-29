@@ -1,0 +1,11 @@
+{
+  "id": 122,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2, last sentence", "problem": "'Critics err the other way' charges critics as a class. 122-e7 describes two opposite mistakes, and its note says some believers force conflicts too.", "fix": "Write 'The opposite mistake is to force a conflict by reading a verse against usage and context.'", "small": true},
+    {"part": "inoculation, response, first paragraph", "problem": "'Will not conclude from one hard case' can be read as leaving open that several would, which the principle does not allow. 'That confidence comes from faith' carries the admission, but less plainly than it could.", "fix": "Write 'will not conclude from a hard case that revelation is false' and, if wanted, add that the principle itself is not what is being tested.", "small": true},
+    {"part": "pillar 3, after the quotation", "problem": "'The verse is arguing for resurrection, yet worth plainly need not follow size' is hard to follow, and 'plainly' asserts where the point should be shown.", "fix": "Write 'The verse is arguing for resurrection. Still, it shows that the Qur'an never rested human standing on being the largest thing made.'", "small": true},
+    {"part": "pillar 3, last paragraph", "problem": "The reader is not told what the seven-thousand-year report shows about a very old earth, or why dating the Hour is a ground for rejecting it.", "fix": "Say that Ibn al-Qayyim rejected it because it would make known the time of the Hour, which the Qur'an rules out, so a young earth is not a settled teaching, while noting that al-Tabari and some later writers accepted such figures.", "small": true}
+  ]
+}

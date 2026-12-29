@@ -1,0 +1,9 @@
+{
+  "id": 57,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation response, third paragraph", "problem": "'So this step is debated' has no step to point to: the paragraph does not say that conscience is being used to argue for God.", "fix": "Write 'so whether morality points to God is debated'.", "small": true},
+    {"part": "pillar 1, 30:30", "problem": "The verse's tie between the fitrah and the upright religion is left out, and appears only later through Ibn Taymiyya's view.", "fix": "Optionally add that the same verse calls this the upright religion.", "small": true}
+  ]
+}

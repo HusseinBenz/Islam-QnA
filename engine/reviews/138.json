@@ -1,0 +1,10 @@
+{
+  "id": 138,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 138-o1", "problem": "The reply admits he kept Umm Kulthum but does not itself say why that was not the first breach. The main defence, the 'no man' wording, sits only in the core qualifier, so a reader of this entry alone misses it.", "fix": "Add one sentence: some narrations word the clause as 'no man' (Sahih al-Bukhari 2731, Abu Dawud 2765), while on the 'no one' wording of al-Bukhari 2711 the verse took women out of a general clause.", "small": true},
+    {"part": "pillar 2", "problem": "A space is missing in 'said:*\"Allah has made you'.", "fix": "Write 'said: *\"Allah has made you'.", "small": true},
+    {"part": "pillar 3 / qualifier (138-q6)", "problem": "q6 is listed in keeps, but the text never says that the answer does not settle which treaties chapter 9 ended.", "fix": "Add that half-sentence after 'ended some treaties, with four months' notice', or drop q6 from keeps.", "small": true}
+  ]
+}

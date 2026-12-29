@@ -1,0 +1,582 @@
+{
+  "id": 142,
+  "question": "What does Islam say about female captives and concubines?",
+  "question_ar": "ماذا يقول الإسلام في السبايا وملك اليمين؟",
+  "opposing_view": {
+    "claim": "The Qur'an lets a man have sex with women he owns, including women captured in war, without marriage, without any limit on number and without asking their consent. That is sanctioned rape, and Muhammad himself had concubines.",
+    "fair_concern": "A woman who has lost her home and family and is in another person's power cannot freely say no, and no one should ever be treated as a prize.",
+    "cite": [
+      {
+        "en": "cspii.org, “What the books leave out australian university academics”",
+        "ar": "موقع cspii.org، صفحة “What the books leave out australian university academics”",
+        "url": "https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/",
+        "source": "cspii"
+      },
+      {
+        "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 61",
+        "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 61 (الترجمة الإنجليزية)",
+        "url": "",
+        "source": "mahmoud-dialogue"
+      }
+    ],
+    "allegations": [
+      "142-a5",
+      "142-a7"
+    ]
+  },
+  "items": [
+    {
+      "id": "142-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does permit a man sexual relations with a woman he owns, as well as with his wife, and says he is not blamed for it.",
+      "quote": "Except from their wives or those their right hands possess, for indeed, they will not be blamed",
+      "quote_ar": "إِلَّا عَلَىٰ أَزْوَاجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَانُهُمْ فَإِنَّهُمْ غَيْرُ مَلُومِينَ",
+      "cite": [
+        {
+          "en": "Quran 23:5-6",
+          "ar": "المؤمنون: 5-6"
+        },
+        {
+          "en": "Quran 70:29-30",
+          "ar": "المعارج: 29-30"
+        }
+      ],
+      "note": "This is the plain text and the answer must say so. Outside marriage and ownership, sex is forbidden (the next verse in each passage calls whoever seeks beyond this a transgressor).",
+      "checked": "lookup.py, quran 23:5-6 and 70:29-30"
+    },
+    {
+      "id": "142-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Married women are forbidden, except captives: the Companions at Awtas held back because the captive women had husbands, and the verse made them lawful once their waiting period had ended.",
+      "quote": "And [also prohibited to you are all] married women except those your right hands possess.",
+      "quote_ar": "وَالْمُحْصَنَاتُ مِنَ النِّسَاءِ إِلَّا مَا مَلَكَتْ أَيْمَانُكُمْ",
+      "cite": [
+        {
+          "en": "Quran 4:24",
+          "ar": "النساء: 24"
+        },
+        {
+          "en": "Sahih Muslim 1456",
+          "ar": "صحيح مسلم 1456",
+          "url": "https://sunnah.com/muslim:1456",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Abu Sa'id al-Khudri narrates the occasion. The hesitation shows the men did not take it as self-evident; the answer they received was permission after the waiting period.",
+      "checked": "lookup.py, quran 4:24 and muslim:1456"
+    },
+    {
+      "id": "142-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "On the campaign against Banu al-Mustaliq, men who had taken captive women, and also hoped to ransom them, asked the Prophet about withdrawal; he answered that withdrawal would not prevent any child God had decreed, and is not reported to have forbidden the intercourse.",
+      "quote": "we desired them, for we were suffering from the absence of our wives, (but at the same time) we also desired ransom for them",
+      "quote_ar": "فَطَالَتْ عَلَيْنَا الْعُزْبَةُ وَرَغِبْنَا فِي الْفِدَاءِ فَأَرَدْنَا أَنْ نَسْتَمْتِعَ وَنَعْزِلَ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1438",
+          "ar": "صحيح مسلم 1438",
+          "url": "https://sunnah.com/muslim:1438",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2542",
+          "ar": "صحيح البخاري 2542",
+          "url": "https://sunnah.com/bukhari:2542",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The report is sound and uncomfortable. Nothing in it mentions the women's wishes. Ransom is mentioned because a woman who bore a child could not later be sold or ransomed in the same way.",
+      "checked": "lookup.py, muslim:1438 and bukhari:2542"
+    },
+    {
+      "id": "142-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A captive woman could not be approached on capture: a pregnant woman not until she had given birth, and any other not until she had had one menstrual period.",
+      "quote": "There must be no intercourse with pregnant woman till she gives birth to her child or with the one who is not pregnant till she has had one menstrual period",
+      "quote_ar": "لاَ تُوطَأُ حَامِلٌ حَتَّى تَضَعَ وَلاَ غَيْرُ ذَاتِ حَمْلٍ حَتَّى تَحِيضَ حَيْضَةً",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2157",
+          "ar": "سنن أبي داود 2157",
+          "url": "https://sunnah.com/abudawud:2157",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sunan Abi Dawud 2158",
+          "ar": "سنن أبي داود 2158",
+          "url": "https://sunnah.com/abudawud:2158",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "2157 is graded sahih by al-Albani and weak by Zubair Ali Zai; 2158 is graded hasan. The rule's stated concern is pregnancy and lineage. It is not a consent rule and should not be presented as one.",
+      "checked": "lookup.py, abudawud:2157 and abudawud:2158"
+    },
+    {
+      "id": "142-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an directs believers to marry slave women, with their people's permission and a bridal gift paid to them, and to marry off their male and female slaves who are single.",
+      "quote": "So marry them with the permission of their people and give them their due compensation [i.e., mahr] according to what is acceptable.",
+      "quote_ar": "فَانكِحُوهُنَّ بِإِذْنِ أَهْلِهِنَّ وَآتُوهُنَّ أُجُورَهُنَّ بِالْمَعْرُوفِ",
+      "cite": [
+        {
+          "en": "Quran 4:25",
+          "ar": "النساء: 25"
+        },
+        {
+          "en": "Quran 24:32",
+          "ar": "النور: 32"
+        }
+      ],
+      "note": "4:25 is about marrying another person's slave woman by a man who cannot afford a free wife. It does not require an owner to marry his own.",
+      "checked": "lookup.py, quran 4:25 and 24:32"
+    },
+    {
+      "id": "142-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an forbids forcing slave women into prostitution, forgives the woman so forced, and tells owners to accept a contract by which a slave buys freedom and to help pay it.",
+      "quote": "And do not compel your slave girls to prostitution, if they desire chastity, to seek [thereby] the temporary interests of worldly life.",
+      "quote_ar": "وَلَا تُكْرِهُوا فَتَيَاتِكُمْ عَلَى الْبِغَاءِ إِنْ أَرَدْنَ تَحَصُّنًا لِّتَبْتَغُوا عَرَضَ الْحَيَاةِ الدُّنْيَا",
+      "cite": [
+        {
+          "en": "Quran 24:33",
+          "ar": "النور: 33"
+        }
+      ],
+      "note": "The verse is about hiring a slave woman out to others, not about her owner's own relations with her. Do not stretch it into a general consent rule.",
+      "checked": "lookup.py, quran 24:33"
+    },
+    {
+      "id": "142-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Under the caliph Umar, a state-owned male slave who forced a captive slave girl from the public share of war gains was flogged and banished, and she was not punished because she had been forced.",
+      "quote": "'Umar flogged him according to the law, and exiled him, but he did not flog the female slave",
+      "quote_ar": "فَجَلَدَهُ عُمَرُ الْحَدَّ وَنَفَاهُ، وَلَمْ يَجْلِدِ الْوَلِيدَةَ مِنْ أَجْلِ أَنَّهُ اسْتَكْرَهَهَا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6949",
+          "ar": "صحيح البخاري 6949",
+          "url": "https://sunnah.com/bukhari:6949",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Shows a captive woman was not free for any man to take, and that forcing her was a crime. The man was not her owner, so it says nothing about an owner.",
+      "checked": "lookup.py, bukhari:6949"
+    },
+    {
+      "id": "142-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet promised a double reward to a man who educates his slave woman, treats her well, frees her and marries her.",
+      "quote": "He who has a slave-girl and educates and treats her nicely and then manumits and marries her, will get a double reward",
+      "quote_ar": "مَنْ كَانَتْ لَهُ جَارِيَةٌ فَعَالَهَا، فَأَحْسَنَ إِلَيْهَا ثُمَّ أَعْتَقَهَا وَتَزَوَّجَهَا، كَانَ لَهُ أَجْرَانِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2544",
+          "ar": "صحيح البخاري 2544",
+          "url": "https://sunnah.com/bukhari:2544",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:2544"
+    },
+    {
+      "id": "142-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Among the Prophet's last words was a warning to fear God regarding those one's right hand possesses, and he taught that the atonement for slapping or beating a slave is to set the slave free.",
+      "quote": "Prayer, prayer; fear Allah about those whom your right hands possess",
+      "quote_ar": "الصَّلاَةَ الصَّلاَةَ اتَّقُوا اللَّهَ فِيمَا مَلَكَتْ أَيْمَانُكُمْ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 5156",
+          "ar": "سنن أبي داود 5156",
+          "url": "https://sunnah.com/abudawud:5156",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih Muslim 1657",
+          "ar": "صحيح مسلم 1657",
+          "url": "https://sunnah.com/muslim:1657",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Abu Dawud 5156 is graded sahih by al-Albani. 'Those your right hands possess' covers male and female slaves.",
+      "checked": "lookup.py, abudawud:5156 and muslim:1657"
+    },
+    {
+      "id": "142-e10",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Umar ruled that a slave woman who bears her master's child may not be sold, given away or inherited, and becomes free when he dies.",
+      "quote": "If a slave-girl gives birth to a child by her master, he must not sell her, give her away, or bequeath her. He enjoys her and when he dies she is free",
+      "quote_ar": "أَيُّمَا وَلِيدَةٍ وَلَدَتْ مِنْ سَيِّدِهَا فَإِنَّهُ لاَ يَبِيعُهَا وَلاَ يَهَبُهَا وَلاَ يُوَرِّثُهَا وَهُوَ يَسْتَمْتِعُ بِهَا فَإِذَا مَاتَ فَهِيَ حُرَّةٌ",
+      "cite": [
+        {
+          "en": "Muwatta Malik 1468",
+          "ar": "موطأ مالك 1468",
+          "url": "https://sunnah.com/malik:1468",
+          "source": ""
+        },
+        {
+          "en": "Sunan Abi Dawud 3954",
+          "ar": "سنن أبي داود 3954",
+          "url": "https://sunnah.com/abudawud:3954",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Abu Dawud 3954 (graded sahih) has Jabir saying such mothers were still sold in the time of the Prophet and Abu Bakr until Umar forbade it. So the protection is securely Umar's ruling. The number 1468 is lookup.py's numbering.",
+      "checked": "lookup.py, malik:1468 and abudawud:3954"
+    },
+    {
+      "id": "142-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Captives could be released: the Qur'an names release as a favour or for ransom, the Prophet returned the Hawazin captives after asking his men to give them up, and after he freed and married Juwayriya of Banu al-Mustaliq his Companions freed a hundred families of her people.",
+      "quote": "either [confer] favor afterwards or ransom [them] until the war lays down its burdens",
+      "quote_ar": "فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً حَتَّىٰ تَضَعَ الْحَرْبُ أَوْزَارَهَا",
+      "cite": [
+        {
+          "en": "Quran 47:4",
+          "ar": "محمد: 4"
+        },
+        {
+          "en": "Sahih al-Bukhari 2540",
+          "ar": "صحيح البخاري 2540",
+          "url": "https://sunnah.com/bukhari:2540",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 3931",
+          "ar": "سنن أبي داود 3931",
+          "url": "https://sunnah.com/abudawud:3931",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Abu Dawud 3931 is graded hasan. 47:4 does not mention enslavement, but the Prophet and the jurists did not read it as ruling enslavement out.",
+      "checked": "lookup.py, quran 47:4, bukhari:2540 and abudawud:3931"
+    },
+    {
+      "id": "142-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical Islamic law did not require a slave woman's consent for her owner's intercourse; what protection she had came under the rule against causing harm, so that a master who injured her could be made to free her.",
+      "quote": "In the case of the slave-concubine, consent was irrelevant because of the master's ownership",
+      "cite": [
+        {
+          "en": "Jonathan Brown, *Slavery and Islam*",
+          "ar": "Jonathan Brown, *Slavery and Islam*",
+          "url": "",
+          "source": "brown-slavery"
+        },
+        {
+          "en": "Kecia Ali, “Concubinage and Consent”, *International Journal of Middle East Studies* 49 (2017), pp. 148–152",
+          "ar": "كيشا علي، “Concubinage and Consent”، *International Journal of Middle East Studies* 49 (2017)، ص 148–152",
+          "url": "https://doi.org/10.1017/S0020743816001203",
+          "source": ""
+        }
+      ],
+      "note": "Two Western Muslim/academic specialists. Ali reports she knows of no early Sunni legal text requiring the owner to obtain consent; some modern writers argue otherwise (for example Tamara Sonn states concubines could not be forced). Brown also argues the institution should be left behind. The quotation was read through Wikiquote, not the printed book.",
+      "checked": "https://en.wikiquote.org/wiki/Jonathan_A._C._Brown; https://en.wikipedia.org/wiki/Islamic_views_on_concubinage"
+    },
+    {
+      "id": "142-e13",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The sources report that the Prophet himself had a concubine: a sound report speaks of a slave woman with whom he had relations, and classical writers name Mariya the Copt, mother of his son Ibrahim, and Rayhana of Banu Qurayza.",
+      "quote": "the Messenger of Allah had a female slave with whom he had intercourse",
+      "quote_ar": "أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَتْ لَهُ أَمَةٌ يَطَؤُهَا",
+      "cite": [
+        {
+          "en": "Sunan al-Nasa'i 3959",
+          "ar": "سنن النسائي 3959",
+          "url": "https://sunnah.com/nasai:3959",
+          "source": ""
+        },
+        {
+          "en": "Sahih Muslim 2771",
+          "ar": "صحيح مسلم 2771",
+          "url": "https://sunnah.com/muslim:2771",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Ibn al-Qayyim, *Zad al-Ma'ad* 1/114",
+          "ar": "ابن القيم، *زاد المعاد* 1/114",
+          "url": "",
+          "source": "ibn-qayyim-zad"
+        },
+        {
+          "en": "Ibn Hajar, *al-Isaba*, entry 11203 (Rayhana)",
+          "ar": "ابن حجر، *الإصابة*، ترجمة 11203 (ريحانة)",
+          "url": "https://shamela.ws/book/9767/4059",
+          "source": ""
+        }
+      ],
+      "note": "Nasa'i 3959 (sound chain) and Muslim 2771 do not name the woman. Rayhana: Ibn Ishaq says she at first refused Islam, then declined marriage, asking to remain his property as easier for them both, and he let her be; Ibn Sa'd, through al-Waqidi (weak), says he freed and married her. Some say Mariya too was freed and married; others dispute it. Zad al-Ma'ad (quoting Abu Ubayda's list of four) was read through Wikipedia.",
+      "checked": "lookup.py, nasai:3959 and muslim:2771; https://shamela.ws/book/9767/4059; https://en.wikipedia.org/wiki/Rayhana_bint_Zayd; https://en.wikipedia.org/wiki/Islamic_views_on_concubinage"
+    },
+    {
+      "id": "142-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Safiyya was taken captive at Khaybar after her husband had been killed; the Prophet freed her, made her freedom her bridal gift, and consummated the marriage only after her menstrual period had ended.",
+      "quote": "The Prophet (ﷺ) then manumitted her and married her.",
+      "quote_ar": "فَأَعْتَقَهَا النَّبِيُّ صلى الله عليه وسلم وَتَزَوَّجَهَا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 371",
+          "ar": "صحيح البخاري 371",
+          "url": "https://sunnah.com/bukhari:371",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4211",
+          "ar": "صحيح البخاري 4211",
+          "url": "https://sunnah.com/bukhari:4211",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "371 also records that Dihya was told to take a slave girl, and after Safiyya was taken back, another one. Answer 85 treats the marriage in full.",
+      "checked": "lookup.py, bukhari:371 and bukhari:4211"
+    },
+    {
+      "id": "142-e15",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "In 2014 more than a hundred Muslim scholars told ISIS that after a century of Muslim consensus on the prohibition of slavery it had violated that consensus by taking women as concubines.",
+      "quote": "After a century of Muslim consensus on the prohibition of slavery, you have violated this; you have taken women as concubines and thus revived strife and sedition (fitnah), and corruption and lewdness on the earth.",
+      "cite": [
+        {
+          "en": "Open Letter to al-Baghdadi (2014), point 12",
+          "ar": "الرسالة المفتوحة إلى البغدادي (2014)، البند 12",
+          "url": "https://www.livingislam.org/m/_olb/olb12_e.html",
+          "source": ""
+        }
+      ],
+      "note": "The same point says one of Islam's aims is to abolish slavery.",
+      "checked": "https://www.livingislam.org/m/_olb/olb12_e.html"
+    },
+    {
+      "id": "142-e16",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "Some modern Muslim writers, among them Muhammad Asad, read the Qur'an as allowing sexual relations only within marriage, including with 'those your right hands possess'.",
+      "cite": [
+        {
+          "en": "Muhammad Asad, *The Message of the Qur'an*",
+          "ar": "محمد أسد، *رسالة القرآن*",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "A minority modern reading, against the classical consensus and the hadith on captives. Mention only as a view, never as what Islamic law held. Read at second hand.",
+      "checked": "https://en.wikipedia.org/wiki/Islamic_views_on_concubinage"
+    }
+  ],
+  "objections": [
+    {
+      "id": "142-o1",
+      "objection": "Companions had sex with women of Banu al-Mustaliq whom they still hoped to ransom; nobody asked the women, and the Prophet objected to nothing, only remarking on withdrawal. That is rape with prophetic approval.",
+      "answer": "The report is authentic, and it does not record the women's consent. Classical law did not make an owner obtain it; it protected the woman from harm, imposed a waiting period, and punished others who forced her. The hadith should not be explained away. What can be said is that captivity was a legal status of that world with duties attached, that it had exits (ransom, release, contract, freedom through childbirth) and that these very captives were later freed in large numbers. Modern Muslims hold that no woman may be put in that status today.",
+      "evidence": [
+        "142-e3",
+        "142-e4",
+        "142-e7",
+        "142-e11",
+        "142-e12"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 133–134",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 133–134",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "142-a1"
+      ]
+    },
+    {
+      "id": "142-o2",
+      "objection": "The Qur'an even makes married women lawful once they are captured, so capture tears up a woman's marriage and hands her to her captor.",
+      "answer": "That is what the verse and the report of its revelation say, and classical jurists held that captivity can end the earlier marriage. It was not immediate: a waiting period came first, and a pregnant woman could not be approached until she gave birth. Separating a mother from her child was forbidden in the hadith (Tirmidhi 1283), which shows limits but does not remove the hardship.",
+      "evidence": [
+        "142-e2",
+        "142-e4"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 1456",
+          "ar": "صحيح مسلم 1456",
+          "url": "https://sunnah.com/muslim:1456",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 1283",
+          "ar": "جامع الترمذي 1283",
+          "url": "https://sunnah.com/tirmidhi:1283",
+          "source": "tirmidhi-jami"
+        }
+      ]
+    },
+    {
+      "id": "142-o3",
+      "objection": "A man could have as many slave women as he owned, blamelessly and outside marriage, while a woman had no such right.",
+      "answer": "True: the Qur'an sets no number for concubines, and the permission belonged to male owners. It confined sex to marriage or ownership, forbade hiring slave women out, encouraged marrying them and freeing them, and gave a child born of the union free and legitimate standing, with the mother freed at the master's death. These restrain the practice; they do not make it symmetrical or equal.",
+      "evidence": [
+        "142-e1",
+        "142-e5",
+        "142-e6",
+        "142-e8",
+        "142-e10"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Sexual Behavior”",
+          "ar": "موقع cspii.org، صفحة “Sexual Behavior”",
+          "url": "https://www.cspii.org/methodology/research-reports/sexual-behaviour/",
+          "source": "cspii"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 173",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 173",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "142-a3"
+      ]
+    },
+    {
+      "id": "142-o4",
+      "objection": "Muhammad himself kept concubines, a Christian Copt and a Jewish captive who refused marriage, and his example makes the practice lawful for ever.",
+      "answer": "The sources do report concubinage in his household, and that is not to be denied. Mariya bore him a son; reports differ on whether either woman was later freed and married. Ibn Ishaq says Rayhana, offered marriage, asked to remain as she was. A choice made in captivity is not a free modern choice. His example showed the permission; it also showed freeing and marrying captives. The permission depended on slavery existing, which Muslim states have since abolished.",
+      "evidence": [
+        "142-e13",
+        "142-e11",
+        "142-e15"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Veiling”",
+          "ar": "موقع cspii.org، صفحة “Veiling”",
+          "url": "https://www.cspii.org/methodology/research-reports/veiling/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "142-a2"
+      ]
+    },
+    {
+      "id": "142-o5",
+      "objection": "Fighters may take the wives of men they have just killed, and the Prophet did so with Safiyya.",
+      "answer": "Safiyya's husband had been killed and she was taken captive. The Prophet freed her and married her as a free woman, after her period had ended. That answers claims of haste and of concubinage in her case; it does not show what alternatives she had. See the answer on Safiyya.",
+      "evidence": [
+        "142-e14",
+        "142-e4"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Violent Jihad”",
+          "ar": "موقع cspii.org، صفحة “Violent Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/violent-jihad/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "142-a6"
+      ]
+    },
+    {
+      "id": "142-o6",
+      "objection": "This is still a live licence: captured non-Muslim women, married or not, may be kept, sold and raped as a reward of jihad and a weapon against their people, and armed groups have acted on it.",
+      "answer": "Groups such as ISIS have claimed this. Scholars across the Muslim world rejected it, citing a century of consensus against slavery, and Muslim states are bound by anti-slavery conventions. The classical rules concerned captives of lawful war, not civilians seized by militias. It should be admitted that the old permission is in the texts, which is why the consensus has to be stated plainly.",
+      "evidence": [
+        "142-e15",
+        "142-e11"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Sexual Behavior”",
+          "ar": "موقع cspii.org، صفحة “Sexual Behavior”",
+          "url": "https://www.cspii.org/methodology/research-reports/sexual-behaviour/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "142-a4"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "142-q1",
+      "text": "The Qur'an and authentic hadith do permit a man sexual relations with a woman he owns, including a war captive, without marriage.",
+      "must_keep": true
+    },
+    {
+      "id": "142-q2",
+      "text": "Classical law did not require the slave woman's consent. By the standard of consent we hold today this cannot be called free, and the protections (waiting period, no harm, freedom through childbirth) do not change that.",
+      "must_keep": true
+    },
+    {
+      "id": "142-q3",
+      "text": "Capture could end a captive woman's earlier marriage, and no number was set for concubines.",
+      "must_keep": true
+    },
+    {
+      "id": "142-q4",
+      "text": "The sources report that the Prophet himself had at least one concubine.",
+      "must_keep": true
+    },
+    {
+      "id": "142-q5",
+      "text": "No verse repeals the permission. The ban rests on abolition and later scholarly consensus; some thinkers put it that the conditions for slavery no longer exist, and violent groups reject the consensus.",
+      "must_keep": true
+    },
+    {
+      "id": "142-q6",
+      "text": "Muslim societies kept slave concubines for centuries, and slaves were often acquired by raids and trade the law did not allow.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 28,
+      "why": "slavery as a whole and its abolition"
+    },
+    {
+      "article": 85,
+      "why": "the marriage to Safiyya"
+    },
+    {
+      "article": 86,
+      "why": "the Prophet's marriages"
+    },
+    {
+      "article": 92,
+      "why": "limits on fighting and treatment of captives"
+    },
+    {
+      "article": 84,
+      "why": "Banu Qurayza, from whom Rayhana was taken"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Jonathan Brown, *Slavery and Islam*",
+      "ar": "Jonathan Brown, *Slavery and Islam*",
+      "url": "",
+      "source": "brown-slavery"
+    }
+  ]
+}

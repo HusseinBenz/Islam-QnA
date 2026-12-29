@@ -1,0 +1,230 @@
+{
+  "id": 59,
+  "question": "Why do Muslims trust God's wisdom when they cannot see a reason?",
+  "question_ar": "لماذا يثق المسلمون بحكمة الله عندما لا يظهر لهم سبب ما حدث؟",
+  "opposing_view": {
+    "claim": "Appealing to a hidden wisdom lets a believer accept anything: whatever happens or is commanded, however cruel it looks, can be excused by saying that God knows better.",
+    "fair_concern": "People should not be asked to switch off their conscience or their questions, least of all when someone is being harmed or is grieving.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "059-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Trust in a hidden reason rests on prior reasons for trusting: someone who has good grounds to think a machine's maker is highly skilled does not conclude that a part is pointless because he cannot tell what it does.",
+      "quote": "Established knowledge guides your judgment when some details are unknown.",
+      "quote_ar": "فالعلم الثابت يوجّه حكمك حين تجهل بعض التفاصيل.",
+      "cite": [],
+      "note": "The starting points in the original are reasons to believe in God, His wisdom as seen in creation, the limits of human knowledge and the trustworthiness of the prophets. The analogy shows that the inference is reasonable if the starting points hold; it does not prove them, and a machine part does no one harm."
+    },
+    {
+      "id": "059-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an states that human beings were not created without purpose and will return to God, so this life is not the whole account.",
+      "quote": "Did you think that We created you without purpose, and that you would not be returned to Us?",
+      "quote_ar": "أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَاكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ",
+      "cite": [
+        {"en": "Quran 23:115", "ar": "المؤمنون: 115", "url": "https://quran.com/23/115"}
+      ],
+      "note": "The order of creation, from the cell to the planets, is the original's reason for saying the Maker knows what He is doing."
+    },
+    {
+      "id": "059-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim argued at length that all God's acts have wise purposes, even where we cannot see them, and that pure evil is not ascribed to God: what is bad in one respect serves some good.",
+      "quote_ar": "وَالْخَيْرُ كُلُّهُ فِي يَدَيْكَ وَالشَّرُّ لَيْسَ إِلَيْكَ",
+      "cite": [
+        {"en": "Ibn al-Qayyim, *Shifa' al-'Alil*", "ar": "ابن القيم، *شفاء العليل*", "source": "ibn-qayyim-shifa"},
+        {"en": "Sahih Muslim 771", "ar": "صحيح مسلم 771", "url": "https://sunnah.com/muslim:771a", "source": "muslim-sahih"},
+        {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 130–131", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 130–131 من ملف PDF", "source": "surur-atheism"},
+        {"en": "*Mawsu'at al-Firaq al-Muntasiba lil-Islam* (group of authors), section on wisdom and purpose in God's acts", "ar": "مجموعة من المؤلفين، *موسوعة الفرق المنتسبة للإسلام*، مبحث الحكمة والتعليل في أفعال الله", "url": "https://shamela.ws/book/32150/576"}
+      ],
+      "note": "The Arabic quote is from the Prophet's night prayer (Muslim 771): all good is in Your hands and evil is not ascribed to You. Theologians disagreed: the Ash'aris denied that God's acts are done for a purpose, lest He seem to need it; the Mu'tazila held they must be; Ibn al-Qayyim affirmed wise purposes. Do not turn 'pure evil is not ascribed to God' into 'no suffering is really bad'.",
+      "checked": "lookup.py, muslim:771; https://shamela.ws/book/32150/576; lead from the brief (Surur, PDF pp. 130–131)"
+    },
+    {
+      "id": "059-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Human knowledge is small, so not seeing a reason now is weak ground for saying there is none.",
+      "quote": "And you have not been given of knowledge except a little",
+      "quote_ar": "وَمَا أُوتِيتُم مِّنَ الْعِلْمِ إِلَّا قَلِيلًا",
+      "cite": [
+        {"en": "Quran 17:85", "ar": "الإسراء: 85", "url": "https://quran.com/17/85"}
+      ],
+      "note": "The verse is said about the soul (ruh). The original adds that explanations once thought certain have often been revised. This makes a hidden reason possible; it does not show that one exists."
+    },
+    {
+      "id": "059-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the story of Moses and al-Khidr, three acts that looked wrong or pointless to a prophet (damaging a boat, killing a boy, repairing a wall unpaid) had reasons he could not see, and al-Khidr said he had not acted on his own.",
+      "quote": "I did it not of my own accord",
+      "quote_ar": "وَمَا فَعَلْتُهُ عَنْ أَمْرِي",
+      "cite": [
+        {"en": "Quran 18:65-82", "ar": "الكهف: 65-82", "url": "https://quran.com/18/65-82"}
+      ],
+      "note": "The boat was spared from a king seizing sound ships; the boy would have burdened his believing parents with transgression and disbelief; the wall hid a treasure belonging to two orphans. 18:68 asks: 'how can you have patience for what you do not encompass in knowledge?' Moses objected each time on what he knew.",
+      "checked": "lookup.py, quran 18:65-69, 18:79-82"
+    },
+    {
+      "id": "059-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "What people dislike may be good for them and what they love may be bad for them, and commentators such as Ibn Kathir draw from al-Khidr's story that God's decree can be better than what a person would have chosen.",
+      "quote": "Perhaps you dislike something while it is good for you, and perhaps you love something while it is bad for you. God knows, and you do not know",
+      "quote_ar": "وَعَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ ۖ وَعَسَىٰ أَن تُحِبُّوا شَيْئًا وَهُوَ شَرٌّ لَّكُمْ ۗ وَاللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ",
+      "cite": [
+        {"en": "Quran 2:216", "ar": "البقرة: 216", "url": "https://quran.com/2/216"},
+        {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 18:65-82", "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير الكهف: 65-82", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "2:216 begins with fighting being prescribed although it is disliked. On 18:80 Ibn Kathir quotes Qatada: the parents rejoiced at the boy's birth and grieved at his death, yet had he lived he would have been their ruin.",
+      "checked": "lookup.py, quran 2:216; https://api.quran.com/api/v4/tafsirs/14/by_ayah/18:80"
+    },
+    {
+      "id": "059-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Trust does not mean hiding pain: the Prophet wept when his infant son Ibrahim died, and called his tears mercy.",
+      "quote": "The eye weeps and the heart grieves, but we say only what pleases our Lord. We are saddened by your parting, O Ibrahim",
+      "quote_ar": "إن العين تدمع، والقلب يحزن، ولا نقول إلا ما يرضي ربنا، وإنا بفراقك يا إبراهيم لمحزونون",
+      "cite": [
+        {"en": "Sahih al-Bukhari 1303", "ar": "صحيح البخاري 1303", "url": "https://sunnah.com/bukhari:1303", "source": "bukhari-sahih"}
+      ],
+      "checked": "lookup.py, bukhari:1303"
+    },
+    {
+      "id": "059-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Qur'an's account of Abraham's sacrifice the son is not killed: once both had submitted, God called to Abraham, described the event as a clear trial and ransomed the son.",
+      "quote": "Indeed, this was the clear trial. And We ransomed him with a great sacrifice,",
+      "quote_ar": "إِنَّ هَٰذَا لَهُوَ الْبَلَاءُ الْمُبِينُ وَفَدَيْنَاهُ بِذِبْحٍ عَظِيمٍ",
+      "cite": [
+        {"en": "Quran 37:99-111", "ar": "الصافات: 99-111", "url": "https://quran.com/37/99-111"}
+      ],
+      "note": "The command came in a dream, and Abraham told his son and asked what he thought; the son answered, 'do as you are commanded' (37:102). The son had been prayed for (37:100). The passage does not name him; Ibn Kathir takes him to be Ismail.",
+      "checked": "lookup.py, quran 37:99-111"
+    },
+    {
+      "id": "059-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir explains that the aim of the command from the start was to reward Abraham for his patience and resolve, not the death of the son, and notes that legal theorists cite the story to show God may withdraw a command before it is carried out.",
+      "quote_ar": "وإنما كان المقصود من شرعه أولا إثابة الخليل على الصبر على ذبح ولده وعزمه على ذلك",
+      "cite": [
+        {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 37:105", "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير الصافات: 105", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "He says some Mu'tazila disagreed about withdrawing a command before it can be carried out. Mostafa Mahmoud (p. 163) reads the test as freeing Abraham's heart from an overriding attachment to the son of his old age.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/37:105"
+    },
+    {
+      "id": "059-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Neither story licenses anyone to harm a child: killing one's children is forbidden, prophethood has ended, and Ibn Abbas told a man who asked about killing children that the Prophet did not kill them and neither should he, unless he knew what al-Khidr knew.",
+      "quote": "The Messenger of Allah (ﷺ) used not to kill the children, so thou shouldst not kill them unless you could know what Khadir had known about the child he killed …",
+      "quote_ar": "وَإِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم لَمْ يَكُنْ يَقْتُلُ الصِّبْيَانَ فَلاَ تَقْتُلِ الصِّبْيَانَ إِلاَّ أَنْ تَكُونَ تَعْلَمُ مَا عَلِمَ الْخَضِرُ مِنَ الصَّبِيِّ الَّذِي قَتَلَ",
+      "cite": [
+        {"en": "Sahih Muslim 1812", "ar": "صحيح مسلم 1812", "url": "https://sunnah.com/muslim:1812b", "source": "muslim-sahih"},
+        {"en": "Quran 17:31", "ar": "الإسراء: 31", "url": "https://quran.com/17/31"},
+        {"en": "Quran 33:40", "ar": "الأحزاب: 40", "url": "https://quran.com/33/40"},
+        {"en": "Sahih al-Bukhari 138", "ar": "صحيح البخاري 138", "url": "https://sunnah.com/bukhari:138", "source": "bukhari-sahih"}
+      ],
+      "note": "The question was about children in war; 'unless' points to knowledge nobody has. Bukhari 138 records Ubayd ibn Umayr, a scholar of the generation after the Companions, saying that prophets' dreams are revelation and reciting 37:102. A dream of an ordinary person carries no such authority. 7:28 adds that God does not order immorality.",
+      "checked": "lookup.py, muslim:1812, bukhari:138, quran 17:31, 33:40, 7:28"
+    },
+    {
+      "id": "059-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an records sincere questions to God without condemning the askers: the angels ask why He would place on earth one who sheds blood, and Abraham asks to see how the dead are raised so that his heart may be at rest.",
+      "quote": "Yes, but [I ask] only that my heart may be satisfied.",
+      "quote_ar": "بَلَىٰ وَلَٰكِن لِّيَطْمَئِنَّ قَلْبِي",
+      "cite": [
+        {"en": "Quran 2:260", "ar": "البقرة: 260", "url": "https://quran.com/2/260"},
+        {"en": "Quran 2:30", "ar": "البقرة: 30", "url": "https://quran.com/2/30"},
+        {"en": "Quran 11:74-76", "ar": "هود: 74-76", "url": "https://quran.com/11/74-76"}
+      ],
+      "note": "The angels are answered: 'I know that which you do not know.' In 11:74-76 Abraham pleads for Lot's people, is praised as forbearing, and is then told the decision has been made. 21:23 says God is not questioned about what He does; it speaks of holding Him to account, and these passages show that asking to understand is another matter.",
+      "checked": "lookup.py, quran 2:30, 2:260, 11:74-76, 21:23"
+    },
+    {
+      "id": "059-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Philosophers debate this form of reply under the name 'skeptical theism': that we are poorly placed to judge all the reasons God might have; the leading objection is that it may also cast doubt on our own moral judgments.",
+      "cite": [
+        {"en": "Stanford Encyclopedia of Philosophy, \"Skeptical Theism\", introduction and section 6", "ar": "موسوعة ستانفورد للفلسفة، «التأليه الارتيابي»، المقدمة والقسم 6", "url": "https://plato.stanford.edu/entries/skeptical-theism/"}
+      ],
+      "note": "Section 6 sets out the worries about moral deliberation and obligation, and section 5 the worry about wider skepticism; defenders reply in both. Present it as an open debate.",
+      "checked": "https://plato.stanford.edu/entries/skeptical-theism/"
+    }
+  ],
+  "objections": [
+    {
+      "id": "059-o1",
+      "objection": "A God called merciful and forgiving could not command His own prophet and friend to slaughter his son. If such a command can be excused by hidden wisdom, anything can.",
+      "answer": "The command is in the text and was meant seriously by Abraham and his son. The outcome matters: God did not let the death happen, called it a trial and ransomed the son, and Ibn Kathir holds the death was never the aim. That leaves the harder question of whether such a command may be given at all; the Muslim answer rests on God's authority over life and His knowledge of how it would end, which no human commander has.",
+      "evidence": ["059-e8", "059-e9", "059-e10"],
+      "cite": [
+        {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 163", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 163 (الترجمة الإنجليزية)", "source": "mahmoud-dialogue"}
+      ],
+      "allegations": ["059-a1"]
+    },
+    {
+      "id": "059-o2",
+      "objection": "The example chosen makes things worse: al-Khidr killed a boy for what he had not yet done. That is a licence to kill in God's name.",
+      "answer": "Al-Khidr says he did not act on his own, and the reason given rests on knowledge of a future no one else has. Moses objected, rightly on what he knew, and the law he upheld was not cancelled. Ibn Abbas drew exactly this line when asked about killing children. The story is about the limits of what we see, not a rule to imitate.",
+      "evidence": ["059-e5", "059-e10"]
+    },
+    {
+      "id": "059-o3",
+      "objection": "A claim that survives every possible evidence is empty. If good events show God's wisdom and terrible ones show hidden wisdom, nothing could ever count against it.",
+      "answer": "The appeal to hidden reasons does not carry the case for God; that has to be made first, and it can be examined and could fail. Once someone has good grounds, one unexplained event need not overturn them. Someone who doubts the grounds should test those, not lean on this argument.",
+      "evidence": ["059-e1", "059-e2", "059-e4"]
+    },
+    {
+      "id": "059-o4",
+      "objection": "If God may have reasons we cannot see for any harm, then believers cannot know whether to stop a harm, or even whether a command or promise from God means what it says.",
+      "answer": "Philosophers press this worry and it deserves an answer. For a Muslim, duty does not come from guessing God's hidden plans but from what He has made known: forbidding harm stands whatever He later brings out of an event. That God is truthful is likewise part of what is believed about Him from the start, not a guess about a hidden plan. The wider debate is not closed.",
+      "evidence": ["059-e12", "059-e10", "059-e5"]
+    },
+    {
+      "id": "059-o5",
+      "objection": "Trusting means you are not allowed to ask why; the Qur'an itself says God is not questioned about what He does.",
+      "answer": "Being unable to call God to account is not the same as being forbidden to wonder or grieve. The Qur'an records angels asking why and Abraham asking to see, and the Prophet wept openly for his son.",
+      "evidence": ["059-e11", "059-e7"],
+      "cite": [
+        {"en": "Quran 21:23", "ar": "الأنبياء: 23", "url": "https://quran.com/21/23"}
+      ]
+    },
+    {
+      "id": "059-o6",
+      "objection": "Telling a grieving parent that there is a wisdom in it is cold, and treats real evil as if it were secretly fine.",
+      "answer": "It can be, when said carelessly. The Prophet wept for his own child and called that mercy. A person in loss may ask why, may get no answer, and is owed care and company more than explanations. Saying God has a purpose does not say the loss does not hurt.",
+      "evidence": ["059-e7", "059-e3"]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "059-q1", "text": "This reasoning applies within belief in God. Someone still deciding whether the starting points are sound should examine them first; an appeal to hidden wisdom does not prove them.", "must_keep": true},
+    {"id": "059-q2", "text": "Trust is not pretending not to hurt. A person living through loss may ask why, deserves care and company, and may never learn the answer in this life.", "must_keep": true},
+    {"id": "059-q3", "text": "The commands to Abraham and al-Khidr's killing of the boy are hard, and are not softened by the sources. The reply depends on accepting that God knows outcomes and has authority over life that no human has; a reader who rejects that will not be satisfied by the stories alone.", "must_keep": true},
+    {"id": "059-q4", "text": "Muslim theologians disagreed on how to describe God's wisdom: Ash'aris denied that His acts are done for a purpose, while others, Ibn al-Qayyim among them, affirmed it.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 58, "why": "the arguments from origin, order and providence"},
+    {"article": 57, "why": "the fitrah, the human inclination to know God"},
+    {"article": 74, "why": "why Muslims trust the prophets"},
+    {"article": 65, "why": "suffering and a good God"}
+  ],
+  "further_reading": [
+    {"en": "Ibn al-Qayyim, *Shifa' al-'Alil fi Masa'il al-Qada' wa-l-Qadar wa-l-Hikma wa-l-Ta'lil*", "ar": "ابن القيم، *شفاء العليل في مسائل القضاء والقدر والحكمة والتعليل*", "source": "ibn-qayyim-shifa"},
+    {"en": "Mostafa Mahmoud, *Dialogue with an Atheist*", "ar": "مصطفى محمود، *حوار مع صديقي الملحد*", "source": "mahmoud-dialogue"},
+    {"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*", "source": "surur-atheism"}
+  ]
+}

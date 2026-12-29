@@ -1,0 +1,12 @@
+{
+  "id": 12,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "warrant", "problem": "'What remains did not begin and relies on nothing, so it is no physical thing made of parts' skips a step. This is the step that separates the source from the universe itself, and a sceptic will ask why the independent thing cannot be physical.", "fix": "Supply the link: a thing made of parts relies on those parts, so what relies on nothing is not made of parts.", "small": true},
+    {"part": "pillar 2, last sentence", "problem": "'So asking who created him misses what is claimed' leans on a quotation from the Qur'an. A hostile reader will say a verse cannot settle it. The reason in 012-o1, that the premise never said everything has a cause, is left to the reader.", "fix": "Add before it: the premise is not that everything has a cause, only what begins or depends on something else.", "small": true},
+    {"part": "mirror and pivot", "problem": "The mirror opens with a telescope that finds no signature, and the pivot then dismisses the telescope as the wrong test. A careful sceptic does not expect to see God through a lens, so this reads as an easy target set up to be knocked over.", "fix": "Open the mirror on 'the universe is just there' and Russell, and write the pivot without the telescope.", "small": true},
+    {"part": "inoculation, second paragraph", "problem": "Al-Ghazali's 'light God cast into his breast' is reported accurately and limited to reason's first truths, but offered to someone who doubts God it can look circular.", "fix": "Keep the point that first principles are not reached by an arranged proof, and either drop the light or say that it is not offered as evidence to a sceptic.", "small": true},
+    {"part": "inoculation, third paragraph", "problem": "The objection ends 'I am free to withhold belief', and the reply never says outright that lack of strict proof does not by itself excuse disbelief (012-o4). 'Nor should every doubter be called insincere' is then followed by a ground (17:15) that is about the message reaching a person, not about sincerity.", "fix": "Say that the lack of a strict demonstration does not by itself settle that one may disbelieve. Then say that accountability in the Qur'an depends on the message having reached a person, so no one should judge every doubter.", "small": true}
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": 103,
+  "question": "Why do Sunni jurists give scholarly consensus weight?",
+  "question_ar": "لماذا يحتج الفقهاء من أهل السنة بالإجماع؟",
+  "opposing_view": {
+    "claim": "Consensus is scholars' opinion given the authority of revelation: the Qur'an never names it, its proof texts are stretched or weak, and appealing to it lets earlier majorities close questions that evidence should keep open.",
+    "fair_concern": "No group of people should have its opinion treated as God's word without good grounds, and an honest question should not be shut down by counting heads.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "103-e1",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "In classical Sunni legal theory consensus (ijma') is the agreement of the qualified scholars (mujtahids) of the community, in a given generation, on a religious ruling, and once established it is a binding proof.",
+      "cite": [
+        {"en": "al-Juwayni, *al-Burhan fi Usul al-Fiqh*", "ar": "الجويني، *البرهان في أصول الفقه*", "url": "", "source": "juwayni-burhan"},
+        {"en": "al-Ghazali, *al-Mustasfa*, the chapter on consensus", "ar": "الغزالي، *المستصفى*، باب الإجماع", "url": "", "source": "ghazali-mustasfa"}
+      ],
+      "note": "Definitions differ in detail between legal theorists; this is the wording of the original answer."
+    },
+    {
+      "id": "103-e2",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "A consensus is understood to rest on a foundation in the Qur'an or Sunnah, directly or by inference, so it confirms the meaning of revelation and does not create new religion; Ibn Taymiyya stressed there is no true consensus without a textual basis, even if not every scholar who agreed cited it.",
+      "cite": [{"en": "Ibn Taymiyya, *Majmu' al-Fatawa*, on consensus and its textual basis", "ar": "ابن تيمية، *مجموع الفتاوى*، في الإجماع ومستنده", "url": "", "source": "ibn-taymiyya-majmu"}]
+    },
+    {
+      "id": "103-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an describes the community as a middle community made witnesses over people, which jurists read as a mark of its collective reliability.",
+      "quote": "And thus We have made you a middle community, that you may be witnesses over the people.",
+      "quote_ar": "وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِّتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ",
+      "cite": [{"en": "Quran 2:143", "ar": "البقرة: 143"}],
+      "note": "The verse does not mention consensus; the step to it is an inference, and al-Ghazali counted it too indirect to prove the point on its own."
+    },
+    {
+      "id": "103-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an calls the community the best brought forth, enjoining right and forbidding wrong, which jurists take to imply that it will not as a whole approve a wrong.",
+      "quote": "You are the best community brought forth for mankind. You enjoin what is right and forbid what is wrong.",
+      "quote_ar": "كُنتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ تَأْمُرُونَ بِالْمَعْرُوفِ وَتَنْهَوْنَ عَنِ الْمُنكَرِ",
+      "cite": [{"en": "Quran 3:110", "ar": "آل عمران: 110"}],
+      "note": "Also an inference, not an explicit statement about consensus."
+    },
+    {
+      "id": "103-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an warns whoever opposes the Messenger and follows other than the way of the believers; al-Shafi'i relied on this verse, after long reflection, as the Qur'anic proof of consensus, and Ibn Kathir calls it among the strongest inferences while noting that some found it doubtful.",
+      "quote": "Whoever opposes the Messenger after guidance has become clear to him and follows other than the way of the believers, We will turn him to what he has turned to and drive him into Hell.",
+      "quote_ar": "وَمَن يُشَاقِقِ الرَّسُولَ مِن بَعْدِ مَا تَبَيَّنَ لَهُ الْهُدَىٰ وَيَتَّبِعْ غَيْرَ سَبِيلِ الْمُؤْمِنِينَ نُوَلِّهِ مَا تَوَلَّىٰ وَنُصْلِهِ جَهَنَّمَ",
+      "cite": [
+        {"en": "Quran 4:115", "ar": "النساء: 115"},
+        {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 4:115", "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير النساء 115", "url": "", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "Ibn Kathir also says that departing from the way of the believers may mean opposing a text, or opposing what the community has agreed on where that agreement is known for certain.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/4:115 (Ibn Kathir, Arabic)"
+    },
+    {
+      "id": "103-e6",
+      "kind": "hadith",
+      "strength": "weak",
+      "claim": "A well-known report has the Prophet say that his community will not agree upon error.",
+      "quote": "My community will not agree upon error",
+      "quote_ar": "إن أمتي لا تجتمع على ضلالة",
+      "cite": [{"en": "Sunan Ibn Majah 3950", "ar": "سنن ابن ماجه 3950", "url": "https://sunnah.com/ibnmajah:3950", "source": "ibn-majah-sunan"}],
+      "note": "Weak as a single chain: Ibn Majah 3950 is graded very weak by al-Albani and Shuaib al-Arnaut (it runs through Abu Khalaf al-A'ma). Parallels in Tirmidhi 2167 (which al-Tirmidhi calls unusual, with gradings divided) and Abu Dawud 4253 (graded weak) are also contested. The case for it rests on the reports taken together (103-e7). Quote it only with that said.",
+      "checked": "lookup.py, ibnmajah:3950, tirmidhi:2167, abudawud:4253"
+    },
+    {
+      "id": "103-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali held that no single report that the community is protected from error is mass-transmitted, but that many reports of differing wording and one meaning, accepted and argued from since the Companions, together give knowledge of it.",
+      "quote_ar": "تَظَاهَرَتْ الرِّوَايَةُ عَنْ رَسُولِ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - بِأَلْفَاظٍ مُخْتَلِفَةٍ مَعَ اتِّفَاقِ الْمَعْنَى فِي عِصْمَةِ هَذِهِ الْأُمَّةِ مِنْ الْخَطَأِ",
+      "cite": [{"en": "al-Ghazali, *al-Mustasfa*, pp. 138–140", "ar": "الغزالي، *المستصفى*، ص 138–140", "url": "https://shamela.ws/book/5459/136", "source": "ghazali-mustasfa"}],
+      "note": "His comparison: we know Hatim was generous from many stories, none of which is certain alone. Ibn Kathir likewise notes that some claimed the meaning is mass-transmitted.",
+      "checked": "https://shamela.ws/book/5459/136, /137, /138"
+    },
+    {
+      "id": "103-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A sound report says that a group of the community will not cease to stand openly on the truth until God's command comes; al-Ghazali counts it among the reports that together support consensus.",
+      "quote": "A group of people from my Umma will always remain triumphant on the right path",
+      "quote_ar": "لاَ تَزَالُ طَائِفَةٌ مِنْ أُمَّتِي ظَاهِرِينَ عَلَى الْحَقِّ",
+      "cite": [{"en": "Sahih Muslim 1920", "ar": "صحيح مسلم 1920", "url": "https://sunnah.com/muslim:1920", "source": "muslim-sahih"}],
+      "note": "By itself it says truth will not disappear from the community, not that every agreement is correct.",
+      "checked": "lookup.py, muslim:1920; https://shamela.ws/book/5459/137"
+    },
+    {
+      "id": "103-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali, a defender of consensus, judged that the Qur'anic verses cited for it, including 4:115, do not state the point explicitly, and took the reports from the Prophet as the stronger proof.",
+      "quote_ar": "وَاَلَّذِي نَرَاهُ أَنَّ الْآيَةَ لَيْسَتْ نَصًّا فِي الْغَرَضِ",
+      "cite": [{"en": "al-Ghazali, *al-Mustasfa*, p. 138", "ar": "الغزالي، *المستصفى*، ص 138", "url": "https://shamela.ws/book/5459/136", "source": "ghazali-mustasfa"}],
+      "note": "He reads the apparent meaning of 4:115 as being about standing with the Messenger against those who oppose and fight him.",
+      "checked": "https://shamela.ws/book/5459/136"
+    },
+    {
+      "id": "103-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The earliest generations spoke the Qur'an's Arabic natively, knew the circumstances of revelation, watched the Prophet apply it and passed on the practice of worship, so their shared reading of a clear text is strong evidence of its meaning.",
+      "cite": [],
+      "note": "This shows weight as evidence, not infallibility by itself."
+    },
+    {
+      "id": "103-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A reading that adds a point earlier scholars never discussed may be a real contribution, while one requiring every scholar since the Companions to have misread a clear text carries a very heavy burden of proof.",
+      "cite": [],
+      "note": "This is why debates on well-known rulings, such as the penalty for adultery or apostasy, are partly debates about how established sources have been read."
+    },
+    {
+      "id": "103-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The authority of consensus does not make every claim of consensus true: some writers asserted it when they merely knew of no disagreement, so one must show who agreed, on what question, and how securely it is known; some cases are certain, such as the five daily prayers, and others disputed.",
+      "cite": [],
+      "note": "Imam Ahmad's warning on this is the subject of answer 104."
+    }
+  ],
+  "objections": [
+    {
+      "id": "103-o1",
+      "objection": "The Qur'an never mentions consensus, and 4:115 is about people who turn against the Messenger, not about disagreeing with scholars.",
+      "answer": "No verse names it. Al-Shafi'i and Ibn Kathir read 4:115 as support, since following another way than the believers' is condemned alongside opposing the Messenger. Al-Ghazali, who upheld consensus, agreed the verse is not explicit and relied more on the reports. So the Qur'anic texts are supporting inferences, and it is fair to say so.",
+      "evidence": ["103-e5", "103-e9", "103-e3", "103-e4"]
+    },
+    {
+      "id": "103-o2",
+      "objection": "The hadith that the community will not agree on error is weak, so the whole doctrine rests on nothing sound.",
+      "answer": "The well-known wording is right to be doubted chain by chain: Ibn Majah's is very weak. The argument of al-Ghazali is cumulative: many reports with one meaning, long accepted, including sound ones about a group remaining on the truth. A critic may still judge how far the cumulative case reaches.",
+      "evidence": ["103-e6", "103-e7", "103-e8"]
+    },
+    {
+      "id": "103-o3",
+      "objection": "The argument is circular: a report proves consensus, and agreement that the report is sound proves the report.",
+      "answer": "Al-Ghazali faced this. He says the report is not established by consensus but by what people ordinarily do: generations with differing temperaments and schools would not have accepted, without challenge, an unproven report as the basis for a decisive principle. He reports no open denial of it until al-Nazzam. The force of this depends on that historical premise.",
+      "evidence": ["103-e7"],
+      "cite": [{"en": "al-Ghazali, *al-Mustasfa*, pp. 139–140", "ar": "الغزالي، *المستصفى*، ص 139–140", "url": "https://shamela.ws/book/5459/137", "source": "ghazali-mustasfa"}]
+    },
+    {
+      "id": "103-o4",
+      "objection": "Nobody can know what every scholar of an age thought, so claims of consensus are empty and are used to silence dissent.",
+      "answer": "The danger is real and was recognised inside the tradition: a claim has to be shown, and not knowing of a disagreement is not the same as agreement. It does not follow that no consensus is knowable, as the five daily prayers show.",
+      "evidence": ["103-e12"]
+    },
+    {
+      "id": "103-o5",
+      "objection": "Binding consensus freezes understanding and rules out any new reading.",
+      "answer": "It does not rule out adding what earlier scholars did not discuss. What it resists is a reading that requires all of them to have missed the meaning of a clear text, and it confirms revelation rather than adding to it.",
+      "evidence": ["103-e11", "103-e2", "103-e10"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "103-q1", "text": "The individual chains of 'my community will not agree upon error' have weaknesses, and Ibn Majah's is graded very weak; the case rests on many routes and related reports together.", "must_keep": true},
+    {"id": "103-q2", "text": "The claim is that the community of scholars as a whole will not agree on falsehood, not that any individual scholar is infallible.", "must_keep": true},
+    {"id": "103-q3", "text": "The authority of consensus does not make every claim of consensus true; each must show who agreed, on what, and how securely we know it.", "must_keep": true},
+    {"id": "103-q4", "text": "The Qur'anic verses do not name consensus, and scholars such as al-Ghazali held that they do not prove it explicitly.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 106, "why": "the penalty for adultery, a ruling debated partly through consensus"},
+    {"article": 107, "why": "the apostasy penalty, likewise"},
+    {"article": 104, "why": "Ahmad ibn Hanbal's warning about claiming consensus"}
+  ],
+  "further_reading": [
+    {"en": "al-Ghazali, *al-Mustasfa*, the chapter on consensus", "ar": "الغزالي، *المستصفى*، باب الإجماع", "url": "https://shamela.ws/book/5459/136", "source": "ghazali-mustasfa"},
+    {"en": "al-Juwayni, *al-Burhan fi Usul al-Fiqh*", "ar": "الجويني، *البرهان في أصول الفقه*", "url": "", "source": "juwayni-burhan"}
+  ]
+}

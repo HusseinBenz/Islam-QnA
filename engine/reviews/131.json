@@ -1,0 +1,9 @@
+{
+  "id": 131,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "mirror, second paragraph", "problem": "'A sound conviction: nobody should die for a verse or a jibe' endorses the whole principle in the page's own voice, while the qualifier and inoculation concede a classical death penalty for insult that the page says it cannot erase. A hostile reader can set the two side by side.", "fix": "Call it a serious concern rather than a sound conviction, for example: 'Behind the charge lies a serious concern: that nobody should die for a verse or a jibe, and that whoever holds power must be open to criticism.'", "small": true},
+    {"part": "core, pillar 'The names at Mecca', second paragraph", "problem": "'The biographers name others' is followed first by Ibn Khatal, so a reader cannot tell that the sound reports also record his killing (131-e8 note: Sahih al-Bukhari 1846 and 4286).", "fix": "Optionally say that Ibn Khatal's killing at the Ka'ba is also in Sahih al-Bukhari (1846, 4286), and that his deeds come from the biographers.", "small": true}
+  ]
+}

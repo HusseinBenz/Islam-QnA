@@ -1,0 +1,176 @@
+{
+  "id": 38,
+  "question": "How do media and culture shape religious questions?",
+  "question_ar": "كيف يؤثر الإعلام والثقافة في الأسئلة عن الدين؟",
+  "opposing_view": {
+    "claim": "People question religion because they now see more and know more; putting their questions down to media, fashion or sin explains the doubt away instead of answering it, and religious belief is itself a product of upbringing and culture.",
+    "fair_concern": "A sincere question deserves an answer on its merits, not a diagnosis of the person asking, and believers should be tested by the same standard they apply to others.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "038-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an tells believers to check a report from an unreliable bearer before acting on it, so that no one is harmed through ignorance.",
+      "quote": "If a wrongdoer brings you news, verify it, lest you harm a people out of ignorance",
+      "quote_ar": "إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَن تُصِيبُوا قَوْمًا بِجَهَالَةٍ",
+      "cite": [
+        {"en": "Quran 49:6", "ar": "الحجرات: 6"},
+        {"en": "Quran 17:36", "ar": "الإسراء: 36"}
+      ],
+      "note": "49:6 concerns a report that could lead to harm; extending it to online claims is an application. 17:36: 'do not pursue that of which you have no knowledge', for hearing, sight and heart will be questioned.",
+      "checked": "lookup.py, quran 49:6 and 17:36"
+    },
+    {
+      "id": "038-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Passing on everything one hears is itself a form of falsehood.",
+      "quote": "it is enough of a lie for a person to pass on everything they hear",
+      "quote_ar": "كفى بالمرء كذبًا أن يحدّث بكل ما سمع",
+      "cite": [
+        {"en": "Sahih Muslim, Introduction", "ar": "صحيح مسلم، المقدمة", "source": "muslim-sahih"},
+        {"en": "Sunan Abi Dawud 4992", "ar": "سنن أبي داود 4992", "url": "https://sunnah.com/abudawud:4992", "source": "abu-dawud-sunan"}
+      ],
+      "note": "Abu Dawud's version has 'sin' (إثمًا) in place of 'lie'. It is graded sahih by al-Albani; Abu Dawud notes that only one narrator gives the full chain.",
+      "checked": "lookup.py, abudawud:4992"
+    },
+    {
+      "id": "038-e3",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "A large study of Twitter from 2006 to 2017 found that false news travelled farther, faster and more widely than true news, driven by people rather than bots, probably in part because it was more novel.",
+      "cite": [{"en": "Vosoughi, Roy and Aral, 'The Spread of True and False News Online', *Science* (2018)", "ar": "فوسوغي وروي وأرال، «انتشار الأخبار الصادقة والكاذبة على الإنترنت»، مجلة *Science* (2018)", "url": "https://politics.media.mit.edu/papers/Vosoughi_Science.pdf"}],
+      "note": "About one platform and about fact-checked news, not religious questions. It does not show that controversial or critical claims about religion are false.",
+      "checked": "https://politics.media.mit.edu/papers/Vosoughi_Science.pdf (web search excerpt)"
+    },
+    {
+      "id": "038-e4",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Experiments on narrative persuasion found that the more readers were absorbed in a story, the more their beliefs matched it, and this held largely whether the story was labelled fact or fiction.",
+      "cite": [{"en": "Green and Brock, study of narrative transportation (2000)", "ar": "غرين وبروك، دراسة عن الانغماس في السرد (2000)", "url": "https://gwern.net/docs/www/pdfs.semanticscholar.org/39691cee32e52fbfc33f1a0316aa0d008cb699a4.pdf"}],
+      "note": "Laboratory findings about short narratives; do not stretch them into a claim that films change religious faith.",
+      "checked": "https://gwern.net/docs/www/pdfs.semanticscholar.org/39691cee32e52fbfc33f1a0316aa0d008cb699a4.pdf (web search excerpt)"
+    },
+    {
+      "id": "038-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Repeated wrongdoing can dull the heart's perception, and repentance restores it.",
+      "quote": "No! Rather, what they used to earn has covered their hearts",
+      "quote_ar": "كَلَّا ۖ بَلْ ۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا يَكْسِبُونَ",
+      "cite": [
+        {"en": "Quran 83:14", "ar": "المطففين: 14"},
+        {"en": "Jami' al-Tirmidhi 3334", "ar": "جامع الترمذي 3334", "url": "https://sunnah.com/tirmidhi:3334", "source": "tirmidhi-jami"}
+      ],
+      "note": "Each sin leaves a black spot on the heart; repentance polishes it away. Graded hasan by al-Albani and others, weak by Zubair Ali Zai. In context 83:14 speaks of those who deny the Day of Judgement. It is for self-examination, not for judging why someone else has a question.",
+      "checked": "lookup.py, quran 83:10-14 and tirmidhi:3334"
+    },
+    {
+      "id": "038-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Having troubling thoughts is not itself unbelief: Companions said they found in themselves things too grave to speak, and the Prophet told them that this was clear faith.",
+      "quote": "That is the faith manifest",
+      "quote_ar": "ذاك صريح الإيمان",
+      "cite": [
+        {"en": "Sahih Muslim 132", "ar": "صحيح مسلم 132", "url": "https://sunnah.com/muslim:132", "source": "muslim-sahih"},
+        {"en": "Quran 2:260", "ar": "البقرة: 260"}
+      ],
+      "note": "The thoughts in the hadith are ones the Companions found too grave even to voice; it is not praise for settled denial. In 2:260 Abraham, already believing, asks to be shown how God raises the dead so that his heart may be at rest, and is answered.",
+      "checked": "lookup.py, muslim:132 and quran 2:260"
+    },
+    {
+      "id": "038-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Khaldun observed that the defeated tend to imitate the victor in dress, customs and beliefs, because the soul attributes perfection to whoever overcame it and credits the victory to all the victor's ways.",
+      "quote": "the vanquished are always eager to imitate the victor",
+      "quote_ar": "المغلوب مولع أبدًا بالاقتداء بالغالب",
+      "cite": [{"en": "Ibn Khaldun, *Al-Muqaddima*, ed. al-Darwish (2004), 1:283", "ar": "ابن خلدون، *المقدمة*، تحقيق الدرويش (2004)، 1/283", "source": "ibn-khaldun-muqaddima"}],
+      "note": "A social observation by one historian, not a law without exceptions.",
+      "checked": "web search excerpt of the chapter text, https://ar.wikisource.org (Muqaddima)"
+    },
+    {
+      "id": "038-e8",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The pull of prestige has worked in favour of Muslim culture too: in ninth-century Córdoba the Christian writer Paulus Alvarus complained that young Christians were so taken with Arabic poetry and learning that they neglected Latin and their own scripture.",
+      "cite": [
+        {"en": "Paulus Alvarus, *Indiculus luminosus* (854 CE), §35", "ar": "ألفارو القرطبي، *Indiculus luminosus* (سنة 854م)، الفقرة 35"},
+        {"en": "Sigrid Hunke, *Allah ist ganz anders* (Arabic trans. 1996), p. 42", "ar": "زيغريد هونكه، *الله ليس كذلك*، ترجمة غريب محمد غريب (1996)، ص 42"}
+      ],
+      "note": "Alvarus wrote a polemic against Islam, and some scholars think he overstated the decline of Latin. The complaint shows cultural attraction, not conversion.",
+      "checked": "web search excerpt (Indiculus luminosus §35)"
+    },
+    {
+      "id": "038-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an rebukes holding a belief merely because one's forefathers held it, so inherited belief is put to the same test as borrowed belief.",
+      "quote": "Rather, we will follow that which we found our fathers doing.",
+      "quote_ar": "بَلْ نَتَّبِعُ مَا أَلْفَيْنَا عَلَيْهِ آبَاءَنَا",
+      "cite": [
+        {"en": "Quran 2:170", "ar": "البقرة: 170"},
+        {"en": "Quran 39:18", "ar": "الزمر: 18"}
+      ],
+      "note": "2:170 quotes the reply of those told to follow revelation and asks: even though their fathers understood nothing? 39:18 praises those who listen to what is said and follow the best of it.",
+      "checked": "lookup.py, quran 2:170 and 39:18"
+    },
+    {
+      "id": "038-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Where an idea reached us, and how attractive that place is, is not evidence for or against it. Set the prestige aside and ask whether the idea can be defended on its own terms, and whether one would think the same if it came from a culture one did not admire.",
+      "cite": [],
+      "note": "This applies to ideas from the past and present, from any culture, including one's own."
+    },
+    {
+      "id": "038-e11",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Modern readings of Islam have sometimes been reshaped to fit whichever ideal was dominant, socialist, nationalist or liberal.",
+      "cite": [],
+      "note": "The original gives no examples or source; use only as context."
+    }
+  ],
+  "objections": [
+    {
+      "id": "038-o1",
+      "objection": "Blaming questions on social media, films, foreign study or sin is a way to dismiss them without answering.",
+      "answer": "It would be, if the source of a question were offered as its answer. It is not: how an idea arrived says nothing about whether it is true, and each question still has to be met on its evidence. The remarks about influence, including the one about sin, are for each person, believer included, to ask what is moving them. Having a troubling thought is not itself a fault.",
+      "evidence": ["038-e10", "038-e6", "038-e5"],
+      "allegations": []
+    },
+    {
+      "id": "038-o2",
+      "objection": "Religious belief is absorbed from family and culture too, so by this test believers have no advantage.",
+      "answer": "That is right as far as it goes: upbringing is a channel like any other, and the same test applies to it. The Qur'an itself faults following the forefathers without understanding. Having received a belief from others does not make it false either; what matters is whether it stands on its own.",
+      "evidence": ["038-e9", "038-e10"],
+      "allegations": []
+    },
+    {
+      "id": "038-o3",
+      "objection": "Advice to verify sources and to watch what stories and company do to you is really a way to keep believers away from outside ideas.",
+      "answer": "The advice is not to avoid other people or ideas. Meeting new teachers and ways of life is valuable; the point is to meet them knowing one's own tradition, and to keep company where questions can be asked freely. The verification rule cuts both ways: it applies as much to a claim that flatters religion as to one that attacks it.",
+      "evidence": ["038-e1", "038-e2", "038-e9"],
+      "allegations": []
+    }
+  ],
+  "qualifiers": [
+    {"id": "038-q1", "text": "Influence does not show an idea is false, and none of this is a reason to dismiss anyone's question.", "must_keep": true},
+    {"id": "038-q2", "text": "Stories carrying values is not sinister in itself, since all stories do; and meeting other cultures, teachers and ways of life is valuable.", "must_keep": true},
+    {"id": "038-q3", "text": "The pull of prestige has run in both directions, including towards Muslim culture, and the test applies to ideas from any culture and any age.", "must_keep": true},
+    {"id": "038-q4", "text": "Qur'an 83:14 speaks of those who deny the Day of Judgement; it is not a diagnosis of anyone who asks a question.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 49, "why": "how to check a claim"},
+    {"article": 48, "why": "community and prayer: company one can question freely"}
+  ],
+  "further_reading": [
+    {"en": "Ibrahim al-Sakran, *Sultat al-Thaqafa al-Ghaliba*", "ar": "إبراهيم السكران، *سلطة الثقافة الغالبة*"},
+    {"en": "Abdullah al-'Ujayri, *Yanbu' al-Ghawaya al-Fikriyya*, pp. 19 and 23", "ar": "عبد الله العجيري، *ينبوع الغواية الفكرية*، ص 19 و23"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": 34,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier", "problem": "'Other verses refuse some who disbelieve again and again' does not say what is refused. The force of the textual objection (their repentance is not accepted, they are not forgiven) is left for the reader to guess.", "fix": "Write: 'Other verses say that some who disbelieve again and again will not be forgiven, or will not have their repentance accepted (Quran 3:90, 4:137).'", "small": true},
+    {"part": "more (034-o4)", "problem": "The allegation says no human seems able to be purely sincere towards God. 'Or be sincere enough' turns this into doubt about one's own case, which is a little milder.", "fix": "Write: 'Even a devout believer cannot say whether he will reach Paradise, and nobody seems able to be purely sincere towards God, so the whole effort is uncertain or out of reach.'", "small": true}
+  ]
+}

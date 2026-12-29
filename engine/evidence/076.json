@@ -1,0 +1,431 @@
+{
+  "id": 76,
+  "question": "What future events does the Qur'an describe?",
+  "question_ar": "ما الأحداث المستقبلية التي أخبر عنها القرآن؟",
+  "opposing_view": {
+    "claim": "The so-called predictions are either vague, the sort of thing a shrewd observer could guess, things the believers could bring about themselves, or matched to events after the fact by counting generously.",
+    "fair_concern": "Anyone can seem to foretell the future if the wording is loose and only the hits are counted; a claim of revelation should be held to a stricter test.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "076-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an announced that the Byzantines, just defeated by Persia, would win within a few years (bid', between three and nine).",
+      "quote": "The Romans have been defeated in the nearest land. But they, after their defeat, will overcome within a few years (bid' sinin). To God belongs the command before and after. And on that day the believers will rejoice in the victory of God.",
+      "quote_ar": "غُلِبَتِ الرُّومُ ۝ فِي أَدْنَى الْأَرْضِ وَهُم مِّن بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ ۝ فِي بِضْعِ سِنِينَ ۗ لِلَّهِ الْأَمْرُ مِن قَبْلُ وَمِن بَعْدُ ۚ وَيَوْمَئِذٍ يَفْرَحُ الْمُؤْمِنُونَ ۝ بِنَصْرِ اللَّهِ",
+      "cite": [
+        {
+          "en": "Quran 30:2–5",
+          "ar": "الروم: 2–5"
+        }
+      ],
+      "note": "The chapter is Meccan, so the announcement belongs to the years before the Hijra of 622."
+    },
+    {
+      "id": "076-e2",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Byzantium's position was desperate: the Persians took Jerusalem around 614, reached Chalcedon across from Constantinople, then took Egypt, and Heraclius considered moving the government to Carthage.",
+      "cite": [
+        {
+          "en": "Byzantine–Sasanian War of 602–628 (overview)",
+          "ar": "الحرب البيزنطية الساسانية 602–628 (عرض عام)",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628"
+        }
+      ],
+      "checked": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628"
+    },
+    {
+      "id": "076-e3",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Heraclius beat the Persian general Shahrbaraz in autumn 622 and in 624 marched into Persian territory, defeated Khosrow's army and destroyed a great fire temple; the decisive victory at Nineveh came in 627 and peace soon after.",
+      "cite": [
+        {
+          "en": "Byzantine–Sasanian War of 602–628 (overview)",
+          "ar": "الحرب البيزنطية الساسانية 602–628 (عرض عام)",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628"
+        }
+      ],
+      "note": "The turn of 622–624 is what falls within nine years of a Meccan revelation; 627 may not. The original says specialist historians date some events slightly differently.",
+      "checked": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628"
+    },
+    {
+      "id": "076-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Reports say Abu Bakr wagered with the Meccan polytheists on the prophecy, so it was public before the outcome; he first set too short a term, five years, and the Prophet asked why he had not set it at just under ten, the outer limit of bid'.",
+      "quote_ar": "أَلاَ جَعَلْتَهُ إِلَى دُونِ - قَالَ أُرَاهُ الْعَشْرِ",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 3193",
+          "ar": "جامع الترمذي 3193",
+          "url": "https://sunnah.com/tirmidhi:3193",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Tirmidhi grades it hasan sahih gharib; later graders differ (Shakir sahih, al-Albani weak). A parallel report (3194) gives six years and says Abu Bakr lost that stake before the Byzantines won. It was before wagering was forbidden. The lapsed term was Abu Bakr's, not the Qur'an's.",
+      "checked": "lookup.py, tirmidhi:3193 and tirmidhi:3194"
+    },
+    {
+      "id": "076-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Commentators including al-Tabari and Ibn Kathir connect the believers' rejoicing with the Muslims' own victory at Badr in 624, and the Companion Ibn Mas'ud counted the Byzantine prophecy among things already past.",
+      "cite": [
+        {
+          "en": "Al-Tabari, Jami' al-Bayan on Quran 30:1–6",
+          "ar": "الطبري، جامع البيان، تفسير الروم 1–6",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim on Quran 30:1–6",
+          "ar": "ابن كثير، تفسير القرآن العظيم، تفسير الروم 1–6",
+          "source": "ibn-kathir-tafsir"
+        },
+        {
+          "en": "Sahih al-Bukhari 4774",
+          "ar": "صحيح البخاري 4774",
+          "url": "https://sunnah.com/bukhari:4774",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:4774; the commentators as cited by the original"
+    },
+    {
+      "id": "076-e6",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "A rare variant reads ghalabat, 'the Byzantines have won', and a report links it to Badr; al-Tabari rejects it because the authoritative reciters agree on ghulibat, 'have been defeated'.",
+      "quote_ar": "لإجماع الحجة من القرّاء عليه",
+      "cite": [
+        {
+          "en": "Al-Tabari, Jami' al-Bayan on Quran 30:2",
+          "ar": "الطبري، جامع البيان، تفسير الروم: 2",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3192",
+          "ar": "جامع الترمذي 3192",
+          "url": "https://sunnah.com/tirmidhi:3192",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "The report from Abu Sa'id is graded sahih by al-Albani and Tirmidhi calls it hasan gharib. The reading should be admitted, not hidden.",
+      "checked": "lookup.py, tirmidhi:3192 and tirmidhi:2935; https://api.quran.com/api/v4/tafsirs/15/by_ayah/30:2"
+    },
+    {
+      "id": "076-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A Meccan passage foretold the rout of the Quraysh's host when the Muslims were a persecuted group with no army; Aisha dates the next verse to Mecca, and the Prophet recited it at Badr.",
+      "quote": "Their assembly will be defeated, and they will turn their backs",
+      "quote_ar": "سَيُهْزَمُ الْجَمْعُ وَيُوَلُّونَ الدُّبُرَ",
+      "cite": [
+        {
+          "en": "Quran 54:45",
+          "ar": "القمر: 45"
+        },
+        {
+          "en": "Sahih al-Bukhari 4875",
+          "ar": "صحيح البخاري 4875",
+          "url": "https://sunnah.com/bukhari:4875",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4876",
+          "ar": "صحيح البخاري 4876",
+          "url": "https://sunnah.com/bukhari:4876",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, quran 54:44-45, bukhari:4875 and bukhari:4876"
+    },
+    {
+      "id": "076-e8",
+      "kind": "quran",
+      "strength": "weak",
+      "claim": "After being turned back at Hudaybiya the Muslims were told they would enter the Sacred Mosque in safety, and they did the following year.",
+      "quote": "You will surely enter the Sacred Mosque, if God wills, in safety",
+      "quote_ar": "لَتَدْخُلُنَّ الْمَسْجِدَ الْحَرَامَ إِن شَاءَ اللَّهُ آمِنِينَ",
+      "cite": [
+        {
+          "en": "Quran 48:27",
+          "ar": "الفتح: 27"
+        },
+        {
+          "en": "Sahih al-Bukhari 4252",
+          "ar": "صحيح البخاري 4252",
+          "url": "https://sunnah.com/bukhari:4252",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Weak as a test of foreknowledge: the Hudaybiya treaty itself provided for the visit the next year. It still depended on both sides keeping the treaty.",
+      "checked": "lookup.py, quran 48:27, bukhari:4252 and bukhari:2698"
+    },
+    {
+      "id": "076-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A surah declared that Abu Lahab, the Prophet's uncle and fierce opponent, would enter the Fire; he lived for years afterwards and died an unbeliever without ever professing Islam, even falsely.",
+      "cite": [
+        {
+          "en": "Quran 111:1–3",
+          "ar": "المسد: 1–3"
+        },
+        {
+          "en": "Sahih al-Bukhari 4971",
+          "ar": "صحيح البخاري 4971",
+          "url": "https://sunnah.com/bukhari:4971",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari gives the occasion: his insult when the Prophet first warned his kin. The original says he lived about a decade more.",
+      "checked": "lookup.py, quran 111:1-3 and bukhari:4971"
+    },
+    {
+      "id": "076-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an told the Prophet that God would protect him from people, and Aisha reports that he had been guarded until then and sent the guard away when the verse came.",
+      "quote": "And God will protect you from the people",
+      "quote_ar": "وَاللَّهُ يَعْصِمُكَ مِنَ النَّاسِ",
+      "cite": [
+        {
+          "en": "Quran 5:67",
+          "ar": "المائدة: 67"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3046",
+          "ar": "جامع الترمذي 3046",
+          "url": "https://sunnah.com/tirmidhi:3046",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "The report is graded hasan; Tirmidhi calls it gharib and notes another line without Aisha. See 076-e11 before saying he died a natural death.",
+      "checked": "lookup.py, quran 5:67 and tirmidhi:3046"
+    },
+    {
+      "id": "076-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In his final illness, years after Khaybar, the Prophet said he still felt pain from the poisoned food he had eaten there.",
+      "quote_ar": "مَا أَزَالُ أَجِدُ أَلَمَ الطَّعَامِ الَّذِي أَكَلْتُ بِخَيْبَرَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4428",
+          "ar": "صحيح البخاري 4428",
+          "url": "https://sunnah.com/bukhari:4428",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari gives this report with a suspended chain (wa qala Yunus). The original says he 'died a natural death'; do not repeat that without this. He was not killed by his enemies before completing his message.",
+      "checked": "lookup.py, bukhari:4428"
+    },
+    {
+      "id": "076-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A prediction exposes its speaker to failure; the strongest are specific, made in advance, unlikely at the time and checkable from independent sources, and the Byzantine prophecy is the case that best meets all four.",
+      "cite": [],
+      "note": "The outcome is checkable from non-Muslim history; the date of the announcement rests on Muslim sources."
+    },
+    {
+      "id": "076-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Not every statement about the future is the same kind of evidence: the promise to guard the Qur'an is long-term rather than a dated event, and 22:15, read as God's support for His Messenger, is broader still.",
+      "quote": "Indeed, We have sent down the Reminder, and We will be its guardian",
+      "quote_ar": "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ",
+      "cite": [
+        {
+          "en": "Quran 15:9",
+          "ar": "الحجر: 9"
+        },
+        {
+          "en": "Quran 22:15",
+          "ar": "الحج: 15"
+        }
+      ],
+      "note": "Preservation can be examined through the history of transmission (answer 17)."
+    },
+    {
+      "id": "076-e14",
+      "kind": "quran",
+      "strength": "background",
+      "claim": "The Qur'an also speaks at length of the Hour and what follows, sometimes as already come while telling people not to hasten it; these cannot be checked now and are matters of faith.",
+      "quote": "The command of Allāh is coming, so be not impatient for it.",
+      "quote_ar": "أَتَىٰ أَمْرُ اللَّهِ فَلَا تَسْتَعْجِلُوهُ",
+      "cite": [
+        {
+          "en": "Quran 16:1",
+          "ar": "النحل: 1"
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 110–111",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 110–111 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "The Arabic verb is past ('has come'): the usual explanation is that the past tense marks the certainty of what is coming.",
+      "checked": "lookup.py, quran 16:1"
+    },
+    {
+      "id": "076-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report in al-Bukhari says the Hour will not come until the Muslims fight the Turks, described by their features: a statement about what will happen, with no command in it.",
+      "quote_ar": "لاَ تَقُومُ السَّاعَةُ حَتَّى تُقَاتِلُوا التُّرْكَ صِغَارَ الأَعْيُنِ، حُمْرَ الْوُجُوهِ، ذُلْفَ الأُنُوفِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2928",
+          "ar": "صحيح البخاري 2928",
+          "url": "https://sunnah.com/bukhari:2928",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Do not claim which historical war fulfilled it.",
+      "checked": "lookup.py, bukhari:2928"
+    },
+    {
+      "id": "076-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Another report has the Prophet tell Muslims to leave the Turks alone as long as the Turks leave them alone.",
+      "quote_ar": "وَاتْرُكُوا التُّرْكَ مَا تَرَكُوكُمْ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4302",
+          "ar": "سنن أبي داود 4302",
+          "url": "https://sunnah.com/abudawud:4302",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded hasan by al-Albani; al-Arnaut grades it hasan because of supporting reports.",
+      "checked": "lookup.py, abudawud:4302"
+    }
+  ],
+  "objections": [
+    {
+      "id": "076-o1",
+      "objection": "The count does not work. Jerusalem fell around 614 and the Byzantines did not decisively beat Persia until 627, which is more than nine years.",
+      "answer": "Measured to Nineveh or to the peace, the gap from the fall of Jerusalem is indeed more than nine years. The fulfilment rests on the turn of the war: Heraclius's victory in 622 and his invasion of Persian territory in 624, which the commentators set beside Badr. The exact year of the revelation is not fixed in the evidence here, so the answer should say what is being counted.",
+      "evidence": [
+        "076-e1",
+        "076-e3",
+        "076-e5",
+        "076-e4"
+      ]
+    },
+    {
+      "id": "076-o2",
+      "objection": "The text had no vowels: it can be read as 'the Byzantines have won and will be defeated', and some reports even say the verse came down after their victory.",
+      "answer": "Such a reading is reported, with a report placing the revelation at Badr, and it should be admitted. Al-Tabari rejects it because the authoritative reciters agree on 'have been defeated'. The Qur'an was passed on by recitation, not from the bare letters, and the wager reports presuppose that the Byzantines' defeat came first and their victory was still awaited.",
+      "evidence": [
+        "076-e6",
+        "076-e4",
+        "076-e1"
+      ]
+    },
+    {
+      "id": "076-o3",
+      "objection": "Empires often recover. This was a political guess, and the story of its being made in advance comes only from Muslims.",
+      "answer": "In those years Byzantium was at its lowest: it lost Jerusalem and then Egypt, and its emperor thought of leaving the capital. The term named was short, so failure would have been visible to opponents. Logic cannot rule out a lucky or shrewd guess, and the dating of the announcement does rest on Muslim sources, though the chapter is Meccan and the reports describe a public wager with unbelievers.",
+      "evidence": [
+        "076-e2",
+        "076-e4",
+        "076-e12"
+      ]
+    },
+    {
+      "id": "076-o4",
+      "objection": "'You will enter the Sacred Mosque' predicts nothing: the Muslims had just signed a treaty letting them come the next year.",
+      "answer": "This is correct about the treaty. The verse affirms the Prophet's vision to followers disappointed at being turned back, but it should not be offered as a test of foreknowledge. The rout announced in Mecca and the Byzantine victory do not depend on any agreement.",
+      "evidence": [
+        "076-e8",
+        "076-e7",
+        "076-e1"
+      ]
+    },
+    {
+      "id": "076-o5",
+      "objection": "The promise of protection failed: the Prophet was poisoned at Khaybar and said on his deathbed that he felt it.",
+      "answer": "The report is in al-Bukhari and should not be denied. The poison did not kill him then; he lived some years, finished delivering his message and died in illness. Muslims read the promise as protection from being stopped by his enemies before that was done. A reader may weigh this differently, so it is not the strongest example.",
+      "evidence": [
+        "076-e10",
+        "076-e11"
+      ]
+    },
+    {
+      "id": "076-o6",
+      "objection": "The Prophet's forecasts also mark peoples as targets of war: he named the Turks and described their faces as the people Muslims would fight.",
+      "answer": "The report is in al-Bukhari and does describe the Turks by their features. It is a saying of the Prophet, not of the Qur'an, and it says what will happen before the Hour; it gives no command to attack. Another report tells Muslims to leave the Turks alone as long as the Turks leave them alone, which is the opposite of marking them as a target.",
+      "evidence": [
+        "076-e15",
+        "076-e16"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Violent Jihad”",
+          "ar": "موقع cspii.org، صفحة “Violent Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/violent-jihad/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "076-a1"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "076-q1",
+      "text": "The Byzantine victory falls within 'a few years' when counted to Heraclius's turning of the war in 622–624, not to the end of the war; specialist historians date some events slightly differently.",
+      "must_keep": true
+    },
+    {
+      "id": "076-q2",
+      "text": "Not every statement about the future is the same kind of evidence: 15:9 is a long-term promise and 22:15 is broader still.",
+      "must_keep": true
+    },
+    {
+      "id": "076-q3",
+      "text": "The visit to Mecca foretold in 48:27 was provided for in the Hudaybiya treaty, so it is weak as a prediction.",
+      "must_keep": true
+    },
+    {
+      "id": "076-q4",
+      "text": "The Prophet said in his last illness that he felt the Khaybar poison; do not say flatly that he died a natural death untouched by any attempt on his life.",
+      "must_keep": true
+    },
+    {
+      "id": "076-q5",
+      "text": "The wager reports are graded differently by hadith scholars.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 17,
+      "why": "the history of the Qur'an's preservation"
+    },
+    {
+      "article": 161,
+      "why": "Was there a mosque in Jerusalem at the time of the Night Journey?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Walter E. Kaegi, *Heraclius, Emperor of Byzantium* (Cambridge University Press, 2003)",
+      "ar": "والتر كيغي، *هرقل إمبراطور بيزنطة* (مطبعة جامعة كامبريدج، 2003)"
+    },
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 121–122",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 121–122 (الترجمة الإنجليزية)",
+      "url": "",
+      "source": "mahmoud-dialogue"
+    }
+  ]
+}

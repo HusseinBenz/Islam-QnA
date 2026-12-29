@@ -1,0 +1,12 @@
+{
+  "id": 71,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3", "problem": "The critic's point that the narrator himself says the man reached 'the setting place of the sun', outside the word 'found', is answered only by implication.", "fix": "Say outright: Ibn Kathir reads 'the setting place of the sun' as the farthest land to the west, since the sun's own setting place cannot be reached.", "small": true},
+    {"part": "inoculation response", "problem": "'Whoever accepts the wording has to read it like the verse' is too wide: the page itself says al-Tabari allowed a literal spring.", "fix": "Write 'Whoever accepts the wording and reads the verse as appearance has to read the report the same way.'", "small": true},
+    {"part": "inoculation response", "problem": "Two narrators are named and followed by 'therefore', but the reader is not told why that route counts against the wording.", "fix": "Drop 'therefore' and say that some scholars prefer the agreed wording and point to the route by which the spring wording comes.", "small": true},
+    {"part": "inoculation response", "problem": "The agreed wording is offered as the alternative without saying that its prostration beneath the Throne raises questions of its own, which a hostile reader will notice.", "fix": "Add a short clause saying that this wording raises its own questions and is used here only to show that the spring is absent from it.", "small": true},
+    {"part": "mirror, paragraph 1", "problem": "'Read without help' hints that the objection comes from reading unaided, which begins to answer it.", "fix": "Write 'Read as it stands'.", "small": true}
+  ]
+}

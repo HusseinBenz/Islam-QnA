@@ -1,0 +1,108 @@
+{
+  "id": 135,
+  "question": "Does Islam allow Muslims to lie to non-Muslims?",
+  "summary": "Islam generally forbids lying and treachery, towards non-Muslims too. It does allow some untruths, notably in war, under threat and to protect the innocent, and the Prophet ﷺ let misleading talk be used to kill an enemy. Being non-Muslim is not, by itself, what makes a lie permitted.",
+  "mirror": [
+    "A promise is worth only as much as the speaker believes he owes you. If a faith gives its own people the truth and lets them manage everyone else, then a Christian colleague or a secular government can never tell which kind of speech they are hearing.",
+    "Critics at cspii.org call this dualism, and they have material. The Prophet ﷺ called war deception (Sahih al-Bukhari 3030). He let a man mislead an enemy. Jurists allow lies for good ends. The demand behind the worry is fair: a neighbour's word should mean the same to you as to his own people."
+  ],
+  "pivot": "So the thing to find out is where the line runs. When Islam permits or forbids an untruth, does the listener's religion decide it, or does something else?",
+  "core": {
+    "heading": "Where the line on lying falls",
+    "claim": "**The duty of honesty reaches non-Muslims, and the exceptions turn on war, danger and need more than on the listener's creed.**",
+    "pillars": [
+      {
+        "lead": "One rule of honesty, stated against two",
+        "body": [
+          "Believers are told to speak justly and stand with the truthful (Quran 33:70, 9:119). The Prophet ﷺ taught that habitual lying leads to wickedness and the Fire (Sahih al-Bukhari 6094).",
+          "The Quran also takes up the two-standard idea directly. It faults some People of the Scripture who held that outsiders could be cheated, praises others among them who return what is entrusted, and praises whoever keeps a commitment (Quran 3:75-76).",
+          "Dislike is no excuse either:",
+          "> *\"do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness.\"* (Quran 5:8)"
+        ],
+        "evidence": ["135-e1", "135-e2", "135-e3"]
+      },
+      {
+        "lead": "Pledges to people at war with him",
+        "body": [
+          "Pagan captors once made two Muslims promise not to fight beside the Prophet. Quraysh were then his enemy and Badr was at hand, yet he held the two to it: *\"we will fulfil the covenant made with them and seek God's help against them\"* (Sahih Muslim 1787).",
+          "Where betrayal is feared from a treaty partner, the treaty must be handed back openly, not broken by surprise (Quran 8:58). Abu Sufyan, then leading the Meccan opposition, admitted to Heraclius that the Prophet did not break faith, though he added that he did not know what would happen in the truce then running (Sahih al-Bukhari 7)."
+        ],
+        "evidence": ["135-e4", "135-e5", "135-e12"]
+      },
+      {
+        "lead": "Exceptions drawn by situation",
+        "body": [
+          "One report says *\"it is not lawful to lie except in three cases\"*: war, making peace between people, and between husband and wife (Jami' al-Tirmidhi 1939). None of the three is worded around the listener's religion, though al-Nawawi, writing on war, does speak of deceiving unbelievers.",
+          "Al-Nawawi's examples of a needed lie include hiding a Muslim from a tyrant who means to kill him (*Riyad al-Salihin*). The tyrant's faith is not the test.",
+          "What is called *taqiyya* rests on a concession for danger. Someone forced to renounce faith while his heart holds firm is excused (Quran 16:106), and precaution towards hostile unbelievers is allowed (Quran 3:28). It gives no cover for dealings with a neighbour or employer who threatens nobody."
+        ],
+        "evidence": ["135-e7", "135-e9", "135-e13"]
+      }
+    ],
+    "warrant": {
+      "lead": "Why the wartime cases carry weight",
+      "body": [
+        "A double standard would show most where an outsider is an enemy and a broken word would pay. There the texts still hold a Muslim to his pledge. The permissions that remain are tied to conditions, and an ordinary non-Muslim at peace meets none of them merely by being one."
+      ]
+    },
+    "qualifier": {
+      "lead": "What Islam does permit",
+      "body": [
+        "Not every untruth is forbidden. Besides the three cases, al-Nawawi allows a lie when any legitimate aim can be reached no other way, and requires one when the aim is a duty, such as saving an innocent person. In war he thinks outright lying is allowed, while al-Tabari, as he reports him, permitted only words with a double meaning.",
+        "The Prophet did give leave for misleading speech against Ka'b ibn al-Ashraf, and it was used to kill him. A person under threat may say what is forced out of him. This is Sunni teaching; the wider Shi'i treatment of dissimulation is not examined here. Nor do rules show that every Muslim has kept them."
+      ],
+      "keeps": ["135-q1", "135-q2", "135-q3", "135-q4", "135-q5"]
+    }
+  },
+  "inoculation": {
+    "heading": "A visit to Ka'b",
+    "objection": "Your Prophet let a man lie his way into another man's trust in order to kill him (Sahih al-Bukhari 4037). Your jurists say unbelievers may be deceived in war, and Muslims decide who is at war. An exception that wide can swallow your rule.",
+    "response": [
+      "The event is as hard as it sounds. Muhammad ibn Maslama asked leave to say what he needed, received it, complained that the Prophet ﷺ was burdening them with charity, asked Ka'b for a loan, and later killed him (Sahih Muslim 1801).",
+      "A report says Ka'b had attacked the Prophet in verse and stirred up the Quraysh against him (Sunan Abi Dawud 3000, its grading disputed). On that account this was a wartime ruse against a named enemy. Whether killing by stealth was right is [a further question](article.html?id=131), and the ruse does not answer it.",
+      "The juristic permission is wide, and it names unbelievers. Al-Nawawi writes:",
+      "> *\"The scholars agree that it is permitted to deceive the unbelievers in war in whatever way deception is possible, unless it involves breaking a covenant or a safe-conduct, for that is not lawful.\"* (*Sharh Sahih Muslim*, vol. 12, p. 45)",
+      "So its limits are these: it applies in war, and it stops at covenants and safe-conducts. Killing someone after guaranteeing his life is treachery (Sunan Ibn Majah 2688). A private Muslim cannot turn a ruler's wartime order into a licence of his own."
+    ],
+    "evidence": ["135-e10", "135-e11", "135-e8", "135-e6"]
+  },
+  "close": "A non-Muslim is right to ask that a Muslim's word weigh the same with her as with his own family. A Muslim who cheats her in peacetime cannot claim her religion as his excuse.",
+  "more": [
+    {
+      "objection": "135-o1",
+      "claim": "The Prophet sent other men on similar killing missions that relied on deceit, and later killers have copied the method.",
+      "reply": "A similar report has Abd Allah ibn Unays mislead a man about why he had come, then kill him (Sunan Abi Dawud 1249); scholars differ on its grade. The target is presented as gathering forces for war. These were orders against named enemies in an armed conflict. They give a private person no licence, and treachery stays forbidden (Sunan Abi Dawud 2613).",
+      "evidence": ["135-e6", "135-e10"]
+    },
+    {
+      "objection": "135-o2",
+      "claim": "Muhammad called war deceit and used a new convert to split the enemy alliance by trickery, so jihad licenses lying to non-Muslims.",
+      "reply": "The saying is authentic (Sahih al-Bukhari 3030), and jurists allow ruses against an enemy. The story of the convert, Nu'aym ibn Mas'ud, comes from Ibn Ishaq's biography; its chain was not checked here, and nothing depends on it. The permission belongs to war, not daily life, and may not break a treaty or safe-conduct.",
+      "evidence": ["135-e8", "135-e4"]
+    },
+    {
+      "objection": "135-o3",
+      "claim": "Islamic law permits and even requires lying to non-Muslims to protect Islam's aims or hide unwelcome teachings, as the manual Reliance of the Traveller says.",
+      "reply": "The manual's principle is real, and al-Nawawi teaches it: a lie may be allowed or required to reach a lawful aim otherwise out of reach. His examples are rescuing people or property from an oppressor, Muslim or not. It cannot justify fraud. Nor does it license hiding Islam's teaching, since the Quran condemns concealing revealed guidance (Quran 2:159).",
+      "evidence": ["135-e9", "135-e15"]
+    },
+    {
+      "objection": "135-o4",
+      "claim": "God himself is described in the Quran as scheming, so deceit is a divine quality that believers may copy.",
+      "reply": "The Quran does speak of God planning against those who plot, in words that mirror the plotters' own (Quran 3:54, 8:30, 86:15-16). These verses describe God defeating plots against His messengers. They give no one leave to lie, and believers are told to stand with the truthful (Quran 9:119).",
+      "evidence": ["135-e14", "135-e1"]
+    },
+    {
+      "objection": "135-o5",
+      "claim": "A Muslim's oath does not bind him, because he may drop it whenever he finds something better to do.",
+      "reply": "A hadith does say this of a personal resolve, with a penalty to pay (Sahih al-Bukhari 7146): someone who swore off a good deed should do it anyway. It cancels no contract, treaty or debt. Confirmed oaths may not be broken or used to deceive (Quran 16:91-92), and a knowingly false oath is a major sin (Sahih al-Bukhari 6675).",
+      "evidence": ["135-e16"]
+    },
+    {
+      "objection": "135-o6",
+      "claim": "The doctrine is closed to outsiders: unbelievers are prevented from understanding it, and only scholars hold its knowledge.",
+      "reply": "The Quran does speak of some listeners being kept from understanding (Quran 6:25). They are people who heard the recitation and rejected every sign, so it was not hidden from them. A polytheist asking protection must be allowed to hear it (Quran 9:6). The hadith on knowledge leaving with the scholars warns against rulings by people who lack it (Sahih al-Bukhari 100). How 6:25 fits with human responsibility is a separate theological question.",
+      "evidence": ["135-e15"]
+    }
+  ]
+}

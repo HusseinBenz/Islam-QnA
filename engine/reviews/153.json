@@ -1,0 +1,13 @@
+{
+  "id": 153,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier, second paragraph", "problem": "'Muslims also differ, as on other questions of Sharia: the International Islamic Fiqh Academy's starting point is slaughter without stunning.' It does not say what they differ on, and the clause after the colon gives only one side.", "fix": "Write: 'Muslims also differ on stunning, as on other questions of Sharia: some accept a stun the animal could recover from, while the International Islamic Fiqh Academy's starting point is slaughter without it.'", "small": true},
+    {"part": "core claim and summary", "problem": "'Requires that the animal be spared' and 'command to spare the animal' do not say spared what, and can be read as not killing it.", "fix": "Write 'spared needless suffering' in both places.", "small": true},
+    {"part": "summary", "problem": "'Much halal meat comes from stunned animals' has no place or date. The evidence is a one-week survey of England and Wales and a British report.", "fix": "Write 'in Britain, much halal meat comes from stunned animals'.", "small": true},
+    {"part": "pillar 3", "problem": "The 89% and 95% figures cover all animals, not halal ones, and under this heading may be read as halal figures.", "fix": "Say 'of all animals, halal or not', or keep only the sheep figures.", "small": true},
+    {"part": "inoculation response", "problem": "'By 2003 many halal slaughterhouses had made non-lethal stunning routine' drops that the Welfare Council was reporting on Britain.", "fix": "Add 'in Britain'.", "small": true},
+    {"part": "warrant", "problem": "'Defending a habit' can sound as if those who refuse stunning act from habit only, though the inoculation gives them a scriptural reason.", "fix": "Write 'defending a method is a different thing from keeping the command'.", "small": true}
+  ]
+}

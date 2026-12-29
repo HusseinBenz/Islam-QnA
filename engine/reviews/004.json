@@ -1,0 +1,12 @@
+{
+  "id": 4,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "qualifier, last paragraph", "problem": "'Some Muslim societies do oppress women, against the texts where they deny their rights' is hard to parse: 'they' and 'their' can be read as the texts denying rights.", "fix": "Write 'Some Muslim societies do oppress women, and where they deny rights the texts give, they go against those texts. Not every complaint is about custom.'", "small": true},
+    {"part": "pillar 3, consent", "problem": "'The marriage was rejected' and 'was given the choice' do not say who decided, so the reader cannot tell this was the Prophet's ruling.", "fix": "Write 'and the Prophet ﷺ rejected the marriage'.", "small": true},
+    {"part": "inoculation, response, last sentence", "problem": "'The question has its own answer' follows a sentence about divorce and using a right, so it is unclear which question is meant.", "fix": "Write 'Whether the Qur'an allows a man to hit his wife has [its own answer](article.html?id=139).'", "small": true},
+    {"part": "more, 004-o1", "problem": "'The page does not say' can be taken to mean the page the reader is on.", "fix": "Write 'That source does not say'.", "small": true},
+    {"part": "more, 004-o6", "problem": "The claim names liberty, and the reply sets aside only democracy and other faiths.", "fix": "Write 'Democracy, liberty and other faiths are separate questions.'", "small": true}
+  ]
+}

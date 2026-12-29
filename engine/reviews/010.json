@@ -1,0 +1,10 @@
+{
+  "id": 10,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2, biographies", "problem": "'Armstrong's' appears with no first name, and neither academic account is given a title in the text.", "fix": "Write 'Karen Armstrong's' and, if space allows, name the books as the further reading list does.", "small": true},
+    {"part": "pillar 2, last sentence", "problem": "'Hadith numbers on this site follow sunnah.com' comes right after a description of Sunnah.com, so 'this site' can be read as Sunnah.com itself.", "fix": "Write 'Hadith numbers in these answers follow Sunnah.com'.", "small": true},
+    {"part": "qualifier, first paragraph", "problem": "The admission that much of the list is Muslim is fair, but a reader worried about seeing only the favourable side may notice that the outside accounts offered are biographies and are not presented as critiques.", "fix": "Add one short sentence saying that the list does not set out the case against Islam, and that a reader is free to read it and check its sources in the same way.", "small": true}
+  ]
+}

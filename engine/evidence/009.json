@@ -1,0 +1,540 @@
+{
+  "id": 9,
+  "question": "Why do Muslims pray five times a day?",
+  "question_ar": "لماذا يصلي المسلمون خمس مرات في اليوم؟",
+  "opposing_view": {
+    "claim": "Set prayers with bowing and prostration are empty form: God has no need of them, and if reverence matters, a good heart should be enough without a timetable or bodily movements.",
+    "fair_concern": "Worship should not turn into mechanical habit or outward show; what a person is inside, and how he treats others, is what ought to count.",
+    "cite": [
+      {
+        "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 171",
+        "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 171 (الترجمة الإنجليزية)",
+        "source": "mahmoud-dialogue"
+      }
+    ],
+    "allegations": [
+      "009-a4"
+    ]
+  },
+  "items": [
+    {
+      "id": "009-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Prayer is named straight after the declaration of faith among the five foundations of Islam, and a hadith says it is the first deed a person is asked about on the Day of Resurrection.",
+      "quote": "Islam is based on (the following) five (principles)",
+      "quote_ar": "بني الإسلام على خمس",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 8",
+          "ar": "صحيح البخاري 8",
+          "url": "https://sunnah.com/bukhari:8",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 413",
+          "ar": "جامع الترمذي 413",
+          "url": "https://sunnah.com/tirmidhi:413",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Tirmidhi 413 is graded sahih by al-Albani and Ahmad Shakir; Zubair Ali Zai grades its chain weak.",
+      "checked": "lookup.py, bukhari:8 and tirmidhi:413"
+    },
+    {
+      "id": "009-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The number five comes from God's command, given to the Prophet on the night of his ascension: fifty prayers were reduced to five, each counted as ten.",
+      "quote": "There are five prayers every day and night. O Muhammad, each being credited as ten, so that makes fifty prayers.",
+      "quote_ar": "إنهن خمس صلوات كل يوم وليلة لكل صلاة عشر فذلك خمسون صلاة",
+      "cite": [
+        {
+          "en": "Sahih Muslim 162",
+          "ar": "صحيح مسلم 162",
+          "url": "https://sunnah.com/muslim:162",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The same account is in al-Bukhari and elsewhere. This is the direct answer to 'why five': it was prescribed. The other reasons are reflections on its wisdom.",
+      "checked": "lookup.py, muslim:162"
+    },
+    {
+      "id": "009-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an makes prayer an obligation tied to set times spread across the day and night.",
+      "quote": "Indeed, prayer has been decreed upon the believers a decree of specified times.",
+      "quote_ar": "إن الصلاة كانت على المؤمنين كتابا موقوتا",
+      "cite": [
+        {
+          "en": "Quran 4:103",
+          "ar": "النساء: 103"
+        },
+        {
+          "en": "Quran 17:78",
+          "ar": "الإسراء: 78"
+        },
+        {
+          "en": "Quran 11:114",
+          "ar": "هود: 114"
+        }
+      ],
+      "note": "These verses name times of day; none of them states the number five.",
+      "checked": "lookup.py, quran 4:103, 17:78 and 11:114"
+    },
+    {
+      "id": "009-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an gives the purpose of prayer as remembering God, and says that prayer holds a person back from immorality and wrongdoing.",
+      "quote": "Indeed, prayer prohibits immorality and wrongdoing",
+      "quote_ar": "إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ",
+      "cite": [
+        {
+          "en": "Quran 29:45",
+          "ar": "العنكبوت: 45"
+        },
+        {
+          "en": "Quran 20:14",
+          "ar": "طه: 14"
+        }
+      ],
+      "note": "29:45 goes on: 'and the remembrance of Allāh is greater.' 20:14: 'establish prayer for My remembrance.'",
+      "checked": "lookup.py, quran 29:45 and 20:14"
+    },
+    {
+      "id": "009-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet compared the five prayers to washing five times a day in a river at one's door: through them God wipes away sins, provided major sins are avoided.",
+      "quote": "If there was a river at the door of anyone of you and he took a bath in it five times a day would you notice any dirt on him?",
+      "quote_ar": "أَرَأَيْتُمْ لَوْ أَنَّ نَهَرًا بِبَابِ أَحَدِكُمْ، يَغْتَسِلُ فِيهِ كُلَّ يَوْمٍ خَمْسًا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 528",
+          "ar": "صحيح البخاري 528",
+          "url": "https://sunnah.com/bukhari:528",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 667",
+          "ar": "صحيح مسلم 667",
+          "url": "https://sunnah.com/muslim:667",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih Muslim 233",
+          "ar": "صحيح مسلم 233",
+          "url": "https://sunnah.com/muslim:233",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The condition about major sins is in Muslim 233: the five prayers expiate what is between them 'if major sins are not committed'.",
+      "checked": "lookup.py, bukhari:528, muslim:667 and muslim:233"
+    },
+    {
+      "id": "009-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Prayer is a direct approach to God with no one in between: He says He is near and answers, and the Prophet said a servant is closest to his Lord while prostrating.",
+      "quote": "The nearest a servant comes to his Lord is when he is prostrating himself",
+      "quote_ar": "أقرب ما يكون العبد من ربه وهو ساجد",
+      "cite": [
+        {
+          "en": "Sahih Muslim 482",
+          "ar": "صحيح مسلم 482",
+          "url": "https://sunnah.com/muslim:482",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 2:186",
+          "ar": "البقرة: 186"
+        }
+      ],
+      "checked": "lookup.py, muslim:482 and quran 2:186"
+    },
+    {
+      "id": "009-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Qur'an God gains nothing from worship: He is free of all need, people are the ones in need, and whoever strives does so for his own good.",
+      "quote": "O mankind, you are those in need of Allāh, while Allāh is the Free of need, the Praiseworthy.",
+      "quote_ar": "يا أيها الناس أنتم الفقراء إلى الله ۖ والله هو الغني الحميد",
+      "cite": [
+        {
+          "en": "Quran 35:15",
+          "ar": "فاطر: 15"
+        },
+        {
+          "en": "Quran 29:6",
+          "ar": "العنكبوت: 6"
+        }
+      ],
+      "checked": "lookup.py, quran 35:15 and 29:6"
+    },
+    {
+      "id": "009-e8",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "People do not keep love or generosity purely inside: real love and charity show in acts of the body, and sincere reverence likewise overflows into kneeling and prostration.",
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 172",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 172 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "Mahmoud adds (pp. 171–172) that putting the forehead to the ground while glorifying God breaks false pride; that second point mainly persuades someone who already accepts God.",
+      "checked": "page citation taken from the brief (leads), not looked up separately"
+    },
+    {
+      "id": "009-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Islam agrees that the heart is what counts, but does not separate it from deeds: God looks at hearts and at actions.",
+      "quote": "Verily Allah does not look to your faces and your wealth but He looks to your heart and to your deeds",
+      "quote_ar": "إن الله لا ينظر إلى صوركم وأموالكم ولكن ينظر إلى قلوبكم وأعمالكم",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2564",
+          "ar": "صحيح مسلم 2564",
+          "url": "https://sunnah.com/muslim:2564",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The bodily form also bends to ability: 'Pray while standing and if you can't, pray while sitting and if you cannot do even that, then pray Lying on your side' (Bukhari 1117). A person in fear may pray on foot or riding (Quran 2:239).",
+      "checked": "lookup.py, muslim:2564, bukhari:1117 and quran 2:239"
+    },
+    {
+      "id": "009-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says it was sent in Arabic so that it would be understood and reflected on, and tells believers not to approach prayer drunk until they know what they are saying.",
+      "quote": "Indeed, We have sent it down as an Arabic Qur’ān that you might understand.",
+      "quote_ar": "إنا أنزلناه قرآنا عربيا لعلكم تعقلون",
+      "cite": [
+        {
+          "en": "Quran 12:2",
+          "ar": "يوسف: 2"
+        },
+        {
+          "en": "Quran 38:29",
+          "ar": "ص: 29"
+        },
+        {
+          "en": "Quran 4:43",
+          "ar": "النساء: 43"
+        },
+        {
+          "en": "Quran 14:4",
+          "ar": "إبراهيم: 4"
+        }
+      ],
+      "note": "4:43 is about drunkenness; drawing from it that understanding matters in prayer is a fair inference, not its direct subject. 14:4 says each messenger was sent in the language of his people to make things clear to them: Arabic was the first hearers' language.",
+      "checked": "lookup.py, quran 12:2, 38:29, 4:43 and 14:4"
+    },
+    {
+      "id": "009-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Recitation of the Qur'an in prayer is in Arabic, with limited allowances: a man who could not memorise any Qur'an was given short phrases to say, and Hanafi jurists report that Abu Hanifa once allowed Persian, later adopting his two students' view that this is only for someone unable to use Arabic.",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 832",
+          "ar": "سنن أبي داود 832",
+          "url": "https://sunnah.com/abudawud:832",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "al-Zayla'i, *Tabyin al-Haqa'iq* 1:110–111, as quoted at fatwaqa.com",
+          "ar": "الزيلعي، *تبيين الحقائق* 1/110–111، كما نقله موقع fatwaqa.com",
+          "url": "https://fatwaqa.com/en/fatawa/virtues-and-biography/did-imam-azam-allow-persian-in-salah"
+        }
+      ],
+      "note": "The retraction is reported in the Hanafi books and is not independently confirmed. The phrases in Abu Dawud 832 are themselves Arabic. Translating sacred text for readers was not unknown: Heraclius had the Prophet's letter, with a verse in it, read to him by a translator (Bukhari 7541).",
+      "checked": "lookup.py, abudawud:832 and bukhari:7541; https://fatwaqa.com/en/fatawa/virtues-and-biography/did-imam-azam-allow-persian-in-salah"
+    },
+    {
+      "id": "009-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The call to prayer declares that God is greatest, that there is no god but God and that Muhammad is His messenger, and then invites to prayer and success; it was adopted to tell people the time of prayer, in place of a bell or a horn.",
+      "quote": "Come to pray, come to pray; come to salvation; come to salvation.",
+      "quote_ar": "حَىَّ عَلَى الصَّلاَةِ حَىَّ عَلَى الصَّلاَةِ حَىَّ عَلَى الْفَلاَحِ حَىَّ عَلَى الْفَلاَحِ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 499",
+          "ar": "سنن أبي داود 499",
+          "url": "https://sunnah.com/abudawud:499",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 604",
+          "ar": "صحيح البخاري 604",
+          "url": "https://sunnah.com/bukhari:604",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Its words address no other religion and contain no threat or demand on non-Muslims. Bukhari 604 shows the companions weighing a Christian-style bell and a Jewish-style horn before choosing a human voice.",
+      "checked": "lookup.py, abudawud:499 and bukhari:604"
+    },
+    {
+      "id": "009-e13",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The adhan has also served as a public marker of Muslim presence: the Prophet held back from attacking a people if he heard it, and classical terms for protected non-Muslims, in the text known as the Pact of Umar, restricted the sounding of church bells.",
+      "quote": "We will not sound the bells in our churches, except discretely",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 610",
+          "ar": "صحيح البخاري 610",
+          "url": "https://sunnah.com/bukhari:610",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "The Pact of Umar",
+          "ar": "العهدة العمرية (الشروط العمرية)",
+          "url": "https://en.wikipedia.org/wiki/Pact_of_Umar"
+        }
+      ],
+      "note": "Many historians doubt that the Pact's text goes back to the caliph Umar (Bernard Lewis; Mark Cohen dates the surviving texts to the tenth century or later). Its application varied.",
+      "checked": "lookup.py, bukhari:610; https://en.wikipedia.org/wiki/Pact_of_Umar"
+    },
+    {
+      "id": "009-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Loudspeakers are not part of the rite: in 2021 Saudi Arabia limited mosques' outside speakers to the call to prayer and the iqama, at no more than a third of their volume, after complaints about noise.",
+      "cite": [
+        {
+          "en": "Al Jazeera, “Saudi minister defends volume limit on mosque loudspeakers”, 1 June 2021",
+          "ar": "الجزيرة الإنجليزية، «Saudi minister defends volume limit on mosque loudspeakers»، 1 يونيو 2021",
+          "url": "https://www.aljazeera.com/news/2021/6/1/saudi-minister-defends-volume-limit-on-mosque-loudspeakers"
+        }
+      ],
+      "note": "How loudly the call is broadcast in a given place is a matter for local law and good neighbourliness.",
+      "checked": "https://www.aljazeera.com/news/2021/6/1/saudi-minister-defends-volume-limit-on-mosque-loudspeakers (search summary)"
+    },
+    {
+      "id": "009-e15",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The stated purpose of the mosque is worship: the Prophet said mosques are only for the remembrance of God, prayer and reciting the Qur'an, and the Qur'an says they belong to God.",
+      "quote": "are only for the remembrance of Allah, prayer and the recitation of the Qur'an",
+      "quote_ar": "إنما هي لذكر الله عز وجل والصلاة وقراءة القرآن",
+      "cite": [
+        {
+          "en": "Sahih Muslim 285",
+          "ar": "صحيح مسلم 285",
+          "url": "https://sunnah.com/muslim:285",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 72:18",
+          "ar": "الجن: 18"
+        }
+      ],
+      "note": "Said when a man urinated in the mosque, so the contrast is first with filth; it states what mosques are chiefly for and does not rule out every other use.",
+      "checked": "lookup.py, muslim:285 and quran 72:18"
+    },
+    {
+      "id": "009-e16",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Prophet's mosque was also the community's public hall: a captive was tied there and then released, a wounded man was nursed in a tent in it, Abyssinians played with spears in it, and a man confessed to adultery there, where the Prophet ordered him taken away and stoned; yet the sentence was carried out outside, and a hadith forbids inflicting prescribed punishments inside.",
+      "quote_ar": "نهى رسول الله صلى الله عليه وسلم أن يستقاد في المسجد وأن تنشد فيه الأشعار وأن تقام فيه الحدود",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 462",
+          "ar": "صحيح البخاري 462",
+          "url": "https://sunnah.com/bukhari:462",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 463",
+          "ar": "صحيح البخاري 463",
+          "url": "https://sunnah.com/bukhari:463",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 454",
+          "ar": "صحيح البخاري 454",
+          "url": "https://sunnah.com/bukhari:454",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 7167",
+          "ar": "صحيح البخاري 7167",
+          "url": "https://sunnah.com/bukhari:7167",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 4490",
+          "ar": "سنن أبي داود 4490",
+          "url": "https://sunnah.com/abudawud:4490",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "al-Durar al-Saniyya, *Encyclopaedia of Fiqh*, on prescribed punishments in mosques",
+          "ar": "الدرر السنية، الموسوعة الفقهية، إقامة الحدود في المساجد",
+          "url": "https://dorar.net/feqhia/12611"
+        }
+      ],
+      "note": "Abu Dawud 4490 is graded hasan by al-Albani; Zubair Ali Zai grades it weak. The Fiqh Encyclopaedia reports the four Sunni schools agreeing that such punishments are not carried out in mosques. The confessing man was stoned at the open prayer ground, the musalla (Bukhari 6820), and two Jews convicted of adultery were stoned beside the mosque (Bukhari 1329).",
+      "checked": "lookup.py, bukhari:462, bukhari:463, bukhari:454, bukhari:7167, bukhari:6820, bukhari:1329 and abudawud:4490; https://dorar.net/feqhia/12611 (search summary)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "009-o1",
+      "objection": "An all-knowing God reads the heart. If I am sincere and decent, why should I have to stand, bow and put my face on the ground on a timetable?",
+      "answer": "The heart does come first: God looks at hearts, and at deeds. But the two are not rivals. Love and generosity that never take a bodily form are hard to call real, and reverence is the same. God gains nothing from the movements; the benefit is to the one praying, who is brought back to God through the day. The form also gives way to ability: a sick person prays sitting or lying down.",
+      "evidence": [
+        "009-e9",
+        "009-e8",
+        "009-e7",
+        "009-e4"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 172",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 172 (الترجمة الإنجليزية)",
+          "source": "mahmoud-dialogue"
+        }
+      ]
+    },
+    {
+      "id": "009-o2",
+      "objection": "Plenty of people pray five times a day and still lie, cheat or harm others, so the claim that prayer stops wrongdoing is plainly not borne out.",
+      "answer": "It is true that praying does not by itself make anyone good. The verse states the restraint without a condition; read with 20:14, which gives remembrance of God as the purpose of prayer, the restraint belongs to prayer that does that work and is no guarantee about every worshipper. The promise of forgiveness through the five prayers also comes with a condition, that major sins are avoided.",
+      "evidence": [
+        "009-e4",
+        "009-e5",
+        "009-e9"
+      ]
+    },
+    {
+      "id": "009-o3",
+      "objection": "Islam locks worship and scripture into Arabic, so most Muslims, who do not speak it, recite words they barely understand and have only a dim idea of what their texts say; their peacefulness does not show that the texts are peaceful.",
+      "answer": "Much of the fact is right: most Muslims are not Arabic speakers, the Qur'an recited in prayer is in Arabic, and many understand it only partly. The inference that Islam is content with this does not follow. The Qur'an says it was revealed to be understood and reflected on, and translations and commentaries exist for that. Allowances exist for those who cannot manage the Arabic, though they are limited. What the texts teach has to be judged from the texts and how they are read, not from how much Arabic a given believer knows.",
+      "evidence": [
+        "009-e10",
+        "009-e11"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 7–8",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 7–8",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "009-a2"
+      ]
+    },
+    {
+      "id": "009-o4",
+      "objection": "The call to prayer is no neutral summons. It announces aloud that Islam's God is greatest and Muhammad is His messenger, so broadcasting it over a neighbourhood is a public claim of supremacy.",
+      "answer": "It is a public declaration of the Muslim creed, and it has historically marked a place as Muslim, sometimes while other communities' bells were restricted. Its words, though, say that God is greater than everything and invite people to prayer and success; they name no other faith and place no threat or demand on non-Muslims. Loud amplification is not part of the rite and can rightly be regulated, as Saudi Arabia itself has done.",
+      "evidence": [
+        "009-e12",
+        "009-e13",
+        "009-e14"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “The Burqa Is Not ‘Just Cloth’”",
+          "ar": "موقع cspii.org، صفحة “The Burqa Is Not ‘Just Cloth’”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/the-burqa-is-not-just-cloth/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "009-a3"
+      ]
+    },
+    {
+      "id": "009-o5",
+      "objection": "A mosque is not just a house of prayer. In Medina it was where Muhammad held court, ordered punishments, ran public affairs, received delegations, prepared for war and held captives, and every mosque is meant to copy that.",
+      "answer": "The history is largely right: the Prophet's mosque was the public building of a small community that was also a state at war, and captives, judgments and displays of arms are all recorded there. The punishments are the exception: they were carried out outside, and jurists forbid them inside. The Prophet stated the mosque's purpose as remembrance of God, prayer and the Qur'an. That other business was once done there does not make it a duty of every mosque. The armed prayer of Quran 4:102 is a rule for soldiers facing an enemy; it shows prayer is kept even then, not that mosques are barracks.",
+      "evidence": [
+        "009-e15",
+        "009-e16"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Mosques and Islamic Centers”",
+          "ar": "موقع cspii.org، صفحة “Mosques and Islamic Centers”",
+          "url": "https://www.cspii.org/methodology/research-reports/mosques-and-islamic-centers/",
+          "source": "cspii"
+        },
+        {
+          "en": "cspii.org, “What the books leave out australian university academics”",
+          "ar": "موقع cspii.org، صفحة “What the books leave out australian university academics”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/",
+          "source": "cspii"
+        },
+        {
+          "en": "Quran 4:102",
+          "ar": "النساء: 102"
+        }
+      ],
+      "allegations": [
+        "009-a1"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "009-q1",
+      "text": "The number five is fixed by the Prophet's teaching; the Qur'an speaks of set times without stating the number. Rhythm, peace and purification are reflections on the wisdom of the command, not proof that it had to be five.",
+      "must_keep": true
+    },
+    {
+      "id": "009-q2",
+      "text": "Prayer does not automatically make a person good, and the promise that the five prayers wipe away sins is conditional on avoiding major sins.",
+      "must_keep": true
+    },
+    {
+      "id": "009-q3",
+      "text": "Most Muslims are not native Arabic speakers and many recite without understanding every word; the prevailing rule keeps the Qur'an recited in prayer in Arabic.",
+      "must_keep": true
+    },
+    {
+      "id": "009-q4",
+      "text": "The adhan is a public statement of Muslim belief, and in Muslim-ruled lands it was often called openly while other communities' bells were restricted.",
+      "must_keep": true
+    },
+    {
+      "id": "009-q5",
+      "text": "The Prophet's mosque was used for public and military affairs as well as worship; that part of the critic's account is correct.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 66,
+      "why": "why some prayers seem to go unanswered"
+    },
+    {
+      "article": 48,
+      "why": "community and prayer when faith feels fragile"
+    },
+    {
+      "article": 145,
+      "why": "Are the rites of Hajj left over from paganism?"
+    },
+    {
+      "article": 162,
+      "why": "Why did the direction of prayer change from Jerusalem to Mecca?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 171–172",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 171–172 (الترجمة الإنجليزية)",
+      "source": "mahmoud-dialogue"
+    }
+  ]
+}

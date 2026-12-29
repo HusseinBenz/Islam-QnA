@@ -1,0 +1,207 @@
+{
+  "id": 109,
+  "question": "Do the Companions' mistakes undermine their reliability?",
+  "question_ar": "هل تؤثر أخطاء الصحابة في الثقة بروايتهم؟",
+  "opposing_view": {
+    "claim": "The Companions sinned, quarrelled and even killed one another, so it makes no sense to accept every one of them as a truthful carrier of the Prophet's words without examining each.",
+    "fair_concern": "Nobody should be trusted merely because of a title; a witness's conduct matters, and the standard should be the same for everyone."
+  },
+  "items": [
+    {
+      "id": "109-e1",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Sunni scholars such as al-Ghazali, al-'Ala'i and Ibn Taymiyya distinguish the Companions' integrity as transmitters ('adala) from infallibility ('isma), which belongs to prophets alone; what they deny is that any Companion deliberately invented a saying and ascribed it to the Prophet.",
+      "quote": "Sunni scholarship never claimed the Companions were free of error or sin.",
+      "quote_ar": "لم يدّع علماء أهل السنة قط أن الصحابة معصومون من الخطأ أو الذنب",
+      "cite": [
+        {"en": "al-Ghazali, al-Mustasfa, 1:307", "ar": "الغزالي، المستصفى، 1/307", "source": "ghazali-mustasfa"},
+        {"en": "al-'Ala'i, Jami' al-Tahsil, p. 73", "ar": "العلائي، جامع التحصيل، ص 73", "source": "alai-jami-tahsil"},
+        {"en": "Ibn Taymiyya, Majmu' al-Fatawa, 35:54", "ar": "ابن تيمية، مجموع الفتاوى، 35/54", "source": "ibn-taymiyya-majmu"}
+      ]
+    },
+    {
+      "id": "109-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an anticipates fighting among believers and still calls both sides believers, while ordering that the side which transgresses be resisted.",
+      "quote": "And if two groups of believers fight, make peace between them. But if one of them transgresses against the other, fight the one that transgresses until it returns to the command of God.",
+      "quote_ar": "وَإِن طَائِفَتَانِ مِنَ الْمُؤْمِنِينَ اقْتَتَلُوا فَأَصْلِحُوا بَيْنَهُمَا ۖ فَإِن بَغَتْ إِحْدَاهُمَا عَلَى الْأُخْرَىٰ فَقَاتِلُوا الَّتِي تَبْغِي حَتَّىٰ تَفِيءَ إِلَىٰ أَمْرِ اللَّهِ",
+      "cite": [{"en": "Quran 49:9–10", "ar": "الحجرات: 9–10"}]
+    },
+    {
+      "id": "109-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet spoke of two great groups of Muslims whom al-Hasan would reconcile (as happened in 661), and told 'Ammar that the transgressing group would kill him, as happened at Siffin; the sources record both the shared name and the fault.",
+      "quote": "God will reconcile through him two great groups of Muslims",
+      "quote_ar": "إن ابني هذا سيد، ولعل الله أن يصلح به بين فئتين عظيمتين من المسلمين",
+      "cite": [
+        {"en": "Sahih al-Bukhari 2704", "ar": "صحيح البخاري 2704", "url": "https://sunnah.com/bukhari:2704", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 2916", "ar": "صحيح مسلم 2916", "url": "https://sunnah.com/muslim:2916a", "source": "muslim-sahih"}
+      ],
+      "note": "The 'Ammar report says 'the transgressing group' (الفئة الباغية). Do not soften it.",
+      "checked": "lookup.py, bukhari:2704, muslim:2916"
+    },
+    {
+      "id": "109-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ka'b ibn Malik stayed behind from Tabuk without excuse, told the Prophet the truth while others made false excuses, was ostracised for fifty days until his repentance was accepted, and narrated the story against himself.",
+      "cite": [{"en": "Sahih al-Bukhari 4418", "ar": "صحيح البخاري 4418", "url": "https://sunnah.com/bukhari:4418", "source": "bukhari-sahih"}],
+      "note": "Some of those around the Prophet did give false excuses, per the same story. Someone who tells the truth at his own cost is unlikely to lie for his own gain, but one case does not prove this for everyone.",
+      "checked": "lookup.py, bukhari:4418"
+    },
+    {
+      "id": "109-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Hatib ibn Abi Balta'a secretly wrote to warn Quraysh of the Prophet's march, a grave breach; the letter was intercepted, and the Prophet heard his explanation, accepted that he had told the truth and pointed to his part at Badr.",
+      "cite": [{"en": "Sahih al-Bukhari 3007", "ar": "صحيح البخاري 3007", "url": "https://sunnah.com/bukhari:3007", "source": "bukhari-sahih"}],
+      "checked": "lookup.py, bukhari:3007"
+    },
+    {
+      "id": "109-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A woman of Juhayna confessed a serious sin; after the penalty the Prophet prayed over her and praised the greatness of her repentance, so how a person responds to wrongdoing is part of who they are.",
+      "quote": "her repentance was so great that, if divided among seventy people of Medina, it would suffice them",
+      "quote_ar": "لقد تابت توبة لو قسمت بين سبعين من أهل المدينة لوسعتهم",
+      "cite": [{"en": "Sahih Muslim 1696", "ar": "صحيح مسلم 1696", "url": "https://sunnah.com/muslim:1696a", "source": "muslim-sahih"}],
+      "checked": "lookup.py, muslim:1696"
+    },
+    {
+      "id": "109-e7",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Accusations against particular Companions often come through late or weak chains, sometimes from partisans, so each needs a reliable source, and a reader should test an account they like by the same criteria as one they would prefer to reject.",
+      "quote": "The standard has to be applied **consistently**.",
+      "quote_ar": "والميزان لا بد أن يُطبق **باطراد**",
+      "cite": [],
+      "note": "This cuts both ways: reports praising a Companion must be tested too."
+    },
+    {
+      "id": "109-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Sunni presumption also rests on Qur'anic praise: God is pleased with the first Emigrants and Helpers and those who follow them well, and with the believers who pledged under the tree, knowing what was in their hearts.",
+      "quote": "Certainly was Allāh pleased with the believers when they pledged allegiance to you, [O Muḥammad], under the tree, and He knew what was in their hearts",
+      "quote_ar": "لَّقَدْ رَضِيَ اللَّهُ عَنِ الْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ فَعَلِمَ مَا فِي قُلُوبِهِمْ",
+      "cite": [
+        {"en": "Quran 48:18", "ar": "الفتح: 18"},
+        {"en": "Quran 9:100", "ar": "التوبة: 100"}
+      ],
+      "note": "These verses speak of particular early groups, not of everyone who ever met the Prophet.",
+      "checked": "lookup.py, quran 48:18, 9:100"
+    },
+    {
+      "id": "109-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Companions checked and corrected one another: 'A'isha said Ibn 'Umar had not lied but had forgotten or erred, and 'Umar required Abu Musa to bring a witness for a hadith.",
+      "quote": "He did not tell a lie, but he forgot or made a mistake.",
+      "quote_ar": "أَمَا إِنَّهُ لَمْ يَكْذِبْ وَلَكِنَّهُ نَسِيَ أَوْ أَخْطَأَ",
+      "cite": [
+        {"en": "Sahih Muslim 932", "ar": "صحيح مسلم 932", "url": "https://sunnah.com/muslim:932a", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 6245", "ar": "صحيح البخاري 6245", "url": "https://sunnah.com/bukhari:6245", "source": "bukhari-sahih"}
+      ],
+      "note": "Shows that honesty and accuracy were treated as different questions.",
+      "checked": "lookup.py, muslim:932, bukhari:6245"
+    },
+    {
+      "id": "109-e10",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Al-Bara' ibn 'Azib is reported to have said that not all of them heard every hadith directly, as they had property and work, but people did not lie in those days, and those present informed those absent.",
+      "quote_ar": "ولكن الناس كانوا لا يكذبون يومئذ",
+      "cite": [{"en": "al-Hakim, al-Mustadrak, 1:127, as quoted in Ibn Hajar, al-Isaba, 1:68", "ar": "الحاكم، المستدرك، 1/127، كما في الإصابة لابن حجر، 1/68", "url": "https://shamela.ws/book/9767/62"}],
+      "note": "Al-Hakim graded it sound and al-Dhahabi agreed. It is a Companion's own testimony about the Companions, so it cannot by itself answer a sceptic.",
+      "checked": "https://shamela.ws/book/9767/62"
+    },
+    {
+      "id": "109-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Abu Bakra, flogged when a charge of adultery he testified to lacked four witnesses, is still accepted as a narrator: scholars distinguish testimony from narration and hold that he gave testimony rather than slander, so it was no proof of deliberate lying.",
+      "quote_ar": "والمحدود في الشهادة، لعدم كمال النصاب: تقبل روايته دون شهادته",
+      "cite": [
+        {"en": "al-Shanqiti and al-'Ala'i, as quoted by IslamQA, answer 317554", "ar": "الشنقيطي والعلائي، نقلًا عن الإسلام سؤال وجواب، الفتوى 317554", "url": "https://islamqa.info/ar/answers/317554"}
+      ],
+      "note": "Qur'an 24:4–5 says not to accept the testimony of those who fail to bring four witnesses, with an exception for those who repent. Scholars differ on how far repentance restores testimony.",
+      "checked": "https://islamqa.info/ar/answers/317554; lookup.py, quran 24:4-5"
+    },
+    {
+      "id": "109-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "In the usual definition a Companion is one who met the Prophet believing in him and died a Muslim, which by definition leaves out hypocrites; the Qur'an nonetheless says there were hypocrites around Medina whom the Prophet did not know.",
+      "quote": "You, [O Muḥammad], do not know them, [but] We know them.",
+      "quote_ar": "لَا تَعْلَمُهُمْ ۖ نَحْنُ نَعْلَمُهُمْ",
+      "cite": [
+        {"en": "Ibn Hajar, al-Isaba, introduction", "ar": "ابن حجر، الإصابة، المقدمة", "url": "https://en.wikipedia.org/wiki/Companions_of_the_Prophet"},
+        {"en": "Quran 9:101", "ar": "التوبة: 101"}
+      ],
+      "note": "A definition does not by itself tell us who was a hypocrite; that difficulty should be admitted.",
+      "checked": "https://en.wikipedia.org/wiki/Companions_of_the_Prophet; lookup.py, quran 9:101"
+    },
+    {
+      "id": "109-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an orders believers to investigate a report brought by a disobedient person before acting on it.",
+      "quote": "O you who have believed, if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful.",
+      "quote_ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَن تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ",
+      "cite": [{"en": "Quran 49:6", "ar": "الحجرات: 6"}],
+      "note": "This is the verse a critic uses against accepting narrations from a side that transgressed. The reply is in objection 109-o1.",
+      "checked": "lookup.py, quran 49:6"
+    }
+  ],
+  "objections": [
+    {
+      "id": "109-o1",
+      "objection": "At the Camel and Siffin, Companions killed one another. One side was in the wrong, the Qur'an says to check what a sinner reports, and yet both sides' narrations are accepted.",
+      "answer": "The wrong is not denied: one group is called transgressing. But the Qur'an still calls fighting parties believers, and the question for a narrator is whether he would knowingly ascribe a falsehood to the Prophet. Sunni scholars hold that political error or even serious sin among the Companions did not extend to that. This is a judgment about their character drawn from their record, not a claim that they did no wrong.",
+      "evidence": ["109-e1", "109-e2", "109-e3", "109-e13"]
+    },
+    {
+      "id": "109-o2",
+      "objection": "The case is circular: the evidence that they did not lie comes largely from the Companions themselves.",
+      "answer": "Part of it does, such as al-Bara's statement, and that cannot carry the weight alone. The rest rests on the Qur'an's praise of early groups, which persuades those who accept the Qur'an, and on conduct a historian can weigh: confessions against interest, open mutual correction and requests for witnesses. Outside the Muslim premise it remains a presumption to be tested report by report.",
+      "evidence": ["109-e4", "109-e8", "109-e9", "109-e10"]
+    },
+    {
+      "id": "109-o3",
+      "objection": "The Qur'an says there were hypocrites whom the Prophet himself did not know, so no one can tell which narrators were sincere.",
+      "answer": "The verse does say this. The reply is that hypocrites fall outside the definition of a Companion, and that the widely narrating Companions are known by long records of sacrifice and by being checked against one another. That lowers the worry; it does not give a list of who every hypocrite was.",
+      "evidence": ["109-e12", "109-e9"]
+    },
+    {
+      "id": "109-o4",
+      "objection": "The Prophet said some of his companions would be driven from his Pool because of what they did after him, so his own words undo the presumption.",
+      "answer": "The hadith is authentic and uses the word companions. A narration in al-Bukhari preserves Qabisa's explanation that they were those who apostatised in Abu Bakr's time and were fought by him. Shi'i writers and other critics read it more widely. On the Sunni reading it concerns apostates, who are outside the definition of a Companion, and does not touch those who remained.",
+      "evidence": ["109-e12"],
+      "cite": [
+        {"en": "Sahih al-Bukhari 6576 and 3447", "ar": "صحيح البخاري 6576 و3447", "url": "https://sunnah.com/bukhari:3447", "source": "bukhari-sahih"}
+      ]
+    },
+    {
+      "id": "109-o5",
+      "objection": "Abu Bakra was flogged over an unproven accusation and the Qur'an says never to accept such a person's testimony, yet his hadith are in al-Bukhari.",
+      "answer": "Scholars separate giving testimony in court from narrating, and hold that he was punished because the required number of witnesses was incomplete, not for proven lying. A reader may think the distinction fine, but it is stated openly, and his narrations have been accepted since the generation after the Companions.",
+      "evidence": ["109-e11"]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "109-q1", "text": "The Companions were not infallible. They made serious mistakes, in politics, judgment and personal conduct, including the civil wars.", "must_keep": true},
+    {"id": "109-q2", "text": "This is not a claim that they are beyond criticism.", "must_keep": true},
+    {"id": "109-q3", "text": "Every specific allegation still needs a reliable source, tested by the same standard one applies to reports one would prefer to reject.", "must_keep": true},
+    {"id": "109-q4", "text": "Not lying deliberately does not mean never mistaken; narrators could forget or err.", "must_keep": true},
+    {"id": "109-q5", "text": "The blanket presumption of integrity is the Sunni position; Shi'i scholars and some others assess each Companion individually.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 49, "why": "how to check a report"},
+    {"article": 108, "why": "the Sunni presumption of the Companions' honesty in reporting"}
+  ],
+  "further_reading": []
+}

@@ -1,0 +1,434 @@
+{
+  "id": 150,
+  "question": "Is there any reason to believe we have a soul?",
+  "question_ar": "هل من سبب يدعونا إلى الإيمان بوجود الروح؟",
+  "opposing_view": {
+    "claim": "There is no evidence of a spirit that is more than the body or that outlives it: thought, self and will are what a living brain does, and when the brain dies the person ends.",
+    "fair_concern": "A comforting belief should not be accepted only because it comforts, and what we know about the brain should not be brushed aside.",
+    "cite": [
+      {
+        "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 71",
+        "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 71 (الترجمة الإنجليزية)",
+        "url": "",
+        "source": "mahmoud-dialogue"
+      }
+    ],
+    "allegations": [
+      "150-a6"
+    ]
+  },
+  "items": [
+    {
+      "id": "150-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Each person knows his own experience from the inside, and no description of brain processes has yet explained why those processes are felt at all.",
+      "quote": "The hard problem of consciousness is the problem of explaining why any physical state is conscious rather than nonconscious.",
+      "cite": [
+        {
+          "en": "Internet Encyclopedia of Philosophy, 'The Hard Problem of Consciousness'",
+          "ar": "موسوعة الإنترنت للفلسفة، مادة «المشكلة الصعبة للوعي»",
+          "url": "https://iep.utm.edu/hard-problem-of-conciousness/"
+        }
+      ],
+      "note": "This is a reason to doubt that the physical story is complete, not a proof of a soul. The same article sets out physicalist replies (denying the problem, reducing consciousness) and non-physicalist options that are not a soul (panpsychism, neutral monism).",
+      "checked": "https://iep.utm.edu/hard-problem-of-conciousness/"
+    },
+    {
+      "id": "150-e2",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Philosophers still argue from consciousness that the mental is something over and above the physical, and they also press a serious difficulty against dualism: how something non-physical could move a body.",
+      "cite": [
+        {
+          "en": "Stanford Encyclopedia of Philosophy, 'Dualism'",
+          "ar": "موسوعة ستانفورد للفلسفة، مادة «الثنائية»",
+          "url": "https://plato.stanford.edu/entries/dualism/"
+        }
+      ],
+      "note": "The article notes that the best-known consciousness argument (the 'zombie' argument) establishes only property dualism, that is, mental properties that are not physical ones. It does not by itself establish a separate substance that survives death.",
+      "checked": "https://plato.stanford.edu/entries/dualism/"
+    },
+    {
+      "id": "150-e3",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Stimulating parts of the brain can produce a strong desire to move, and even a false belief of having moved, so intentions and the sense of acting depend on brain activity.",
+      "quote": "led them to experience a powerful desire to move",
+      "cite": [
+        {
+          "en": "British Psychological Society Research Digest, 'In search of the conscious will' (on Desmurget and colleagues, *Science*, 2009)",
+          "ar": "الجمعية البريطانية لعلم النفس، ملخص الأبحاث: «في البحث عن الإرادة الواعية» (عن دراسة ديسمورجيه وزملائه في مجلة *Science* سنة 2009)",
+          "url": "https://www.bps.org.uk/research-digest/search-conscious-will"
+        }
+      ],
+      "note": "This is the critic's strongest kind of evidence; do not hide it. Seven patients were studied in the whole experiment, three of them in the parietal part. It shows dependence on the brain; it does not by itself show that experience is nothing but brain activity.",
+      "checked": "https://www.bps.org.uk/research-digest/search-conscious-will"
+    },
+    {
+      "id": "150-e4",
+      "kind": "science",
+      "strength": "weak",
+      "claim": "Brain stimulation can never produce a sense of willing or deciding, so the mind and will lie outside the brain.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 291–292",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 291–292 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "Do not use. The argument rests on Wilder Penfield's older brain-stimulation observations. A 2009 study found that parietal stimulation did produce a felt desire to move (150-e3).",
+      "checked": "brief, 150-a5; https://www.bps.org.uk/research-digest/search-conscious-will"
+    },
+    {
+      "id": "150-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says that knowledge of the ruh belongs to God and that people have been given only a little of it, so Islam does not claim to explain what it is made of.",
+      "quote": "And they ask you, [O Muḥammad], about the soul. Say, \"The soul is of the affair [i.e., concern] of my Lord. And you [i.e., mankind] have not been given of knowledge except a little.\"",
+      "quote_ar": "وَيَسْأَلُونَكَ عَنِ الرُّوحِ ۖ قُلِ الرُّوحُ مِنْ أَمْرِ رَبِّي وَمَا أُوتِيتُم مِّنَ الْعِلْمِ إِلَّا قَلِيلًا",
+      "cite": [
+        {
+          "en": "Quran 17:85",
+          "ar": "الإسراء: 85"
+        },
+        {
+          "en": "Sahih al-Bukhari 125",
+          "ar": "صحيح البخاري 125",
+          "url": "https://sunnah.com/bukhari:125",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "al-Tabari, *Tafsir*, on Quran 17:85",
+          "ar": "الطبري، *جامع البيان*، تفسير الإسراء: 85",
+          "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya85.html",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "Commentators differ on what al-ruh means here. al-Tabari records that some said it is Gabriel and others an angel; others take it to be the human soul. Say so if the verse is used.",
+      "checked": "lookup.py, quran 17:85 and bukhari:125; https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya85.html"
+    },
+    {
+      "id": "150-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Qur'an a person is more than a body: God takes souls at death and in sleep, keeps those whose death He has decreed and releases the others.",
+      "quote": "Allāh takes the souls at the time of their death, and those that do not die [He takes] during their sleep. Then He keeps those for which He has decreed death and releases the others for a specified term.",
+      "quote_ar": "اللَّهُ يَتَوَفَّى الْأَنفُسَ حِينَ مَوْتِهَا وَالَّتِي لَمْ تَمُتْ فِي مَنَامِهَا ۖ فَيُمْسِكُ الَّتِي قَضَىٰ عَلَيْهَا الْمَوْتَ وَيُرْسِلُ الْأُخْرَىٰ إِلَىٰ أَجَلٍ مُّسَمًّى",
+      "cite": [
+        {
+          "en": "Quran 39:42",
+          "ar": "الزمر: 42"
+        },
+        {
+          "en": "Sahih Muslim 920",
+          "ar": "صحيح مسلم 920",
+          "url": "https://sunnah.com/muslim:920",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The verse uses anfus (plural of nafs). In Sahih Muslim 920 the Prophet, closing a dead Companion's eyes, says that when the ruh is taken the sight follows it. These state Islamic teaching; they persuade a reader only as far as he has reason to trust the revelation.",
+      "checked": "lookup.py, quran 39:42 and muslim:920"
+    },
+    {
+      "id": "150-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an describes the human being as formed from earthly matter and also given a soul by God, along with hearing, sight and understanding.",
+      "quote": "Then He proportioned him and breathed into him from His [created] soul and made for you hearing and vision and hearts [i.e., intellect]; little are you grateful.",
+      "quote_ar": "ثُمَّ سَوَّاهُ وَنَفَخَ فِيهِ مِن رُّوحِهِ ۖ وَجَعَلَ لَكُمُ السَّمْعَ وَالْأَبْصَارَ وَالْأَفْئِدَةَ ۚ قَلِيلًا مَّا تَشْكُرُونَ",
+      "cite": [
+        {
+          "en": "Quran 32:7–9",
+          "ar": "السجدة: 7–9"
+        }
+      ],
+      "note": "'His soul' means a soul God created and honoured by attributing it to Himself, not a part of God.",
+      "checked": "lookup.py, quran 32:7-9"
+    },
+    {
+      "id": "150-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Muslim scholars have disagreed about what the soul is: Ibn Sina held it to be immaterial, Ibn Qayyim held it to be a fine body unlike the visible one, many theologians held material views, and al-Ghazali argued that the philosophers had not proved its immateriality.",
+      "quote": "Nor is there any explicit statement as to whether the soul is immaterial or material.",
+      "cite": [
+        {
+          "en": "Encyclopedia.com, 'Soul: Islamic Concepts'",
+          "ar": "Encyclopedia.com، مادة «النفس: المفاهيم الإسلامية»",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/soul-islamic-concepts"
+        }
+      ],
+      "note": "The quoted sentence is about the Qur'an. A Muslim is therefore not committed to Descartes' kind of dualism.",
+      "checked": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/soul-islamic-concepts"
+    },
+    {
+      "id": "150-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an quotes the view that death and time end everything and answers that those who say it have no knowledge of this, only assumption.",
+      "quote": "And they say, \"There is not but our worldly life; we die and live, and nothing destroys us except time.\" And they have of that no knowledge; they are only assuming.",
+      "quote_ar": "وَقَالُوا مَا هِيَ إِلَّا حَيَاتُنَا الدُّنْيَا نَمُوتُ وَنَحْيَا وَمَا يُهْلِكُنَا إِلَّا الدَّهْرُ ۚ وَمَا لَهُم بِذَٰلِكَ مِنْ عِلْمٍ ۖ إِنْ هُمْ إِلَّا يَظُنُّونَ",
+      "cite": [
+        {
+          "en": "Quran 45:24",
+          "ar": "الجاثية: 24"
+        }
+      ],
+      "checked": "lookup.py, quran 45:24"
+    },
+    {
+      "id": "150-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Against the objection that decayed bones cannot live again, the Qur'an answers that the One who produced them the first time can give them life.",
+      "quote": "Say, \"He will give them life who produced them the first time; and He is, of all creation, Knowing.\"",
+      "quote_ar": "قُلْ يُحْيِيهَا الَّذِي أَنشَأَهَا أَوَّلَ مَرَّةٍ ۖ وَهُوَ بِكُلِّ خَلْقٍ عَلِيمٌ",
+      "cite": [
+        {
+          "en": "Quran 36:78–79",
+          "ar": "يس: 78–79"
+        }
+      ],
+      "note": "The argument works for someone who grants a Creator; see the answer on God's existence.",
+      "checked": "lookup.py, quran 36:78-79"
+    },
+    {
+      "id": "150-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "According to the Qur'an, the dead do not return to this life: behind them is a barrier until the Day they are raised.",
+      "quote": "and behind them is a barrier until the Day they are resurrected.",
+      "quote_ar": "وَمِن وَرَائِهِم بَرْزَخٌ إِلَىٰ يَوْمِ يُبْعَثُونَ",
+      "cite": [
+        {
+          "en": "Quran 23:99–100",
+          "ar": "المؤمنون: 99–100"
+        }
+      ],
+      "note": "This does not say the dead perceive nothing: Sahih al-Bukhari 1338 says a buried person hears the footsteps of those leaving. Neither text gives the living a way to call the dead up.",
+      "checked": "lookup.py, quran 23:99-100 and bukhari:1338"
+    },
+    {
+      "id": "150-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet warned that those who claim hidden knowledge through spirits may repeat one true word, which a jinn snatched, mixed with a hundred lies.",
+      "quote": "The foreteller then mixes with that word one hundred lies",
+      "quote_ar": "فَيَخْلِطُونَ مَعَهَا مِائَةَ كَذْبَةٍ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5762",
+          "ar": "صحيح البخاري 5762",
+          "url": "https://sunnah.com/bukhari:5762",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The report is about fortune-tellers (kuhhan). Applying it to séances is an inference. It also presupposes belief in jinn.",
+      "checked": "lookup.py, bukhari:5762"
+    },
+    {
+      "id": "150-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Islam teaches that the human soul is given a sense of right and wrong which a person can then nurture or corrupt.",
+      "quote": "And inspired it [with discernment of] its wickedness and its righteousness,",
+      "quote_ar": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَاهَا",
+      "cite": [
+        {
+          "en": "Quran 91:7–10",
+          "ar": "الشمس: 7–10"
+        },
+        {
+          "en": "Sahih Muslim 2553",
+          "ar": "صحيح مسلم 2553",
+          "url": "https://sunnah.com/muslim:2553",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1385",
+          "ar": "صحيح البخاري 1385",
+          "url": "https://sunnah.com/bukhari:1385",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Muslim 2553: sin is what unsettles you inside and what you would hate people to find out. Bukhari 1385: every child is born on the fitra and the parents turn him to another religion, so Islam itself grants that upbringing shapes people.",
+      "checked": "lookup.py, quran 91:7-10, muslim:2553 and bukhari:1385"
+    },
+    {
+      "id": "150-e14",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Showing that society teaches and shapes a moral sense does not by itself show that nothing is really right or wrong, just as learning arithmetic at school does not make sums a social invention.",
+      "cite": [],
+      "note": "Also: variation in some standards does not show that all standards vary. This answers the debunking step only; it does not prove that conscience comes from God."
+    }
+  ],
+  "objections": [
+    {
+      "id": "150-o1",
+      "objection": "Matter comes first. Mind, self and will are what highly organised brains do; change the brain and you change the person, so there is nothing left over to call a soul.",
+      "answer": "The dependence is real and should be granted: stimulation can even produce the urge to act. But dependence is not the same as identity, and why brain activity is experienced at all remains disputed. That leaves room for a soul; it does not prove one. The older claim that stimulation never produces a will should not be used.",
+      "evidence": [
+        "150-e3",
+        "150-e1",
+        "150-e2",
+        "150-e8"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 41",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 41 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 291–292",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 291–292 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "150-a4",
+        "150-a5"
+      ]
+    },
+    {
+      "id": "150-o2",
+      "objection": "Science has explained one mental function after another. Calling the rest a soul only fills a gap that will close.",
+      "answer": "It may be that more is explained, and the case for the soul should not rest on a gap. The difficulty philosophers point to is that explaining what the brain does is a different question from explaining why it is felt; they disagree whether that difference will last. A Muslim's belief in the soul rests on revelation, with these considerations as support.",
+      "evidence": [
+        "150-e1",
+        "150-e5"
+      ],
+      "cite": []
+    },
+    {
+      "id": "150-o3",
+      "objection": "If the soul is not physical, how could it move an arm or be damaged by a blow to the head?",
+      "answer": "This is a serious difficulty for one kind of dualism. Islam is not tied to that kind: scholars such as Ibn Qayyim held the soul to be a fine body, and the Qur'an leaves its nature largely unexplained.",
+      "evidence": [
+        "150-e2",
+        "150-e8",
+        "150-e5"
+      ],
+      "cite": []
+    },
+    {
+      "id": "150-o4",
+      "objection": "Conscience is no God-given faculty. It is produced by society, its standards shift with interests, and 'good' only means what is useful.",
+      "answer": "Upbringing does shape conscience, and Islamic sources say as much. That does not settle whether there is a right and wrong for it to track. Islam teaches an inborn moral sense that can be cultivated or buried. Conscience is not offered here as a proof of an immaterial soul.",
+      "evidence": [
+        "150-e13",
+        "150-e14"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 83",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 83 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "150-a1"
+      ]
+    },
+    {
+      "id": "150-o5",
+      "objection": "You may spend your life hoping and find only death and dust, for believer and unbeliever alike.",
+      "answer": "That is possible to imagine, and no one can settle it by watching a body die. The denial is a claim too and needs its own reason. The Muslim answer depends on whether there is a Creator who has spoken: if He made a person once, He can raise him again.",
+      "evidence": [
+        "150-e9",
+        "150-e10"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 179–180",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 179–180 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "150-a2"
+      ]
+    },
+    {
+      "id": "150-o6",
+      "objection": "At séances people seem to call up the dead. What does religion say is happening?",
+      "answer": "Islam gives no support to summoning the dead: God keeps the souls of those who have died, and a barrier stands until the resurrection. Whatever speaks at a séance need not be the dead; trickery has to be ruled out first, and Islamic teaching also warns that claimed spirit sources mix a little truth with many lies. So séances should not be used as evidence for the soul.",
+      "evidence": [
+        "150-e11",
+        "150-e6",
+        "150-e12"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 71",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 71 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "150-a3"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "150-q1",
+      "text": "There is no scientific proof of a soul. The arguments from consciousness show at most that a purely physical account is disputed or incomplete; they do not by themselves show a soul that survives death.",
+      "must_keep": true
+    },
+    {
+      "id": "150-q2",
+      "text": "The mind depends heavily on the brain: what happens to the brain can change what a person wants, feels and believes he has done.",
+      "must_keep": true
+    },
+    {
+      "id": "150-q3",
+      "text": "Belief that the soul survives death, and that people will be raised, rests mainly on revelation, so it stands on the case for God and for the Qur'an.",
+      "must_keep": true
+    },
+    {
+      "id": "150-q4",
+      "text": "Muslim scholars disagree on what the soul is, and commentators differ on whether al-ruh in Quran 17:85 means the human soul.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 12,
+      "why": "how we know God exists, on which the case for survival rests"
+    },
+    {
+      "article": 8,
+      "why": "what Islam teaches happens after death"
+    },
+    {
+      "article": 175,
+      "why": "conscience and whether morality needs God"
+    },
+    {
+      "article": 121,
+      "why": "whether science can answer every question about reality"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 71–73",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 71–73 (الترجمة الإنجليزية)",
+      "url": "",
+      "source": "mahmoud-dialogue"
+    },
+    {
+      "en": "Stanford Encyclopedia of Philosophy, 'Dualism'",
+      "ar": "موسوعة ستانفورد للفلسفة، مادة «الثنائية»",
+      "url": "https://plato.stanford.edu/entries/dualism/"
+    }
+  ]
+}

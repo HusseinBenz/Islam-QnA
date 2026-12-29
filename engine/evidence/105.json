@@ -1,0 +1,196 @@
+{
+  "id": 105,
+  "question": "Can the Quran and Sunnah mean whatever a reader understands?",
+  "question_ar": "هل يصح أن يفهم كل قارئ القرآن والسنة على أي وجه يراه؟",
+  "opposing_view": {
+    "claim": "Words carry no fixed meaning apart from the reader: each generation and each person may legitimately understand the Qur'an and Sunnah in their own way, so no reading can be ruled out.",
+    "fair_concern": "People rightly distrust anyone who claims a monopoly on a text, ignores real differences of interpretation, or uses 'the meaning is clear' to silence honest questions.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "105-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an presents itself as revealed in clear Arabic with verses perfected and set out in detail, and it blames those who move words from their proper places.",
+      "quote": "In a clear Arabic language.",
+      "quote_ar": "بلسان عربي مبين",
+      "cite": [
+        {"en": "Quran 26:195", "ar": "الشعراء: 195"},
+        {"en": "Quran 16:103", "ar": "النحل: 103"},
+        {"en": "Quran 12:2", "ar": "يوسف: 2"},
+        {"en": "Quran 11:1", "ar": "هود: 1"},
+        {"en": "Quran 4:46", "ar": "النساء: 46"}
+      ],
+      "note": "Quote with care. 12:2 says 'an Arabic Qur'an' (without 'clear'); the words 'clear Arabic' are in 16:103 and 26:195; 11:1 says the verses are perfected and then presented in detail. 4:46 is about a group among the Jews who twisted words. These verses show that the words are meant to be understood, not that every verse has only one evident meaning (see e8).",
+      "checked": "lookup.py, quran 26:195, 16:103, 12:2, 11:1, 4:46"
+    },
+    {
+      "id": "105-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet was charged with making the revelation clear, and he corrected readings his Companions reached from the words alone: 'wrong' in 6:82 meant associating partners with God, and the white and black threads of 2:187 meant daylight and night, not two cords.",
+      "quote": "That verse means the darkness of the night and the whiteness of the dawn",
+      "quote_ar": "إنما ذلك سواد الليل وبياض النهار",
+      "cite": [
+        {"en": "Sahih al-Bukhari 1916", "ar": "صحيح البخاري 1916", "url": "https://sunnah.com/bukhari:1916", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 32", "ar": "صحيح البخاري 32", "url": "https://sunnah.com/bukhari:32", "source": "bukhari-sahih"},
+        {"en": "Quran 16:44", "ar": "النحل: 44"}
+      ],
+      "note": "Adi ibn Hatim had put a black cord and a white cord under his pillow and watched them. In Bukhari 32 the Companions asked, 'Which of us has not done wrong?', and the answer came with 31:13, 'associating others with God is a great wrong'. The quotation is Bukhari 1916.",
+      "checked": "lookup.py, bukhari:1916, bukhari:32, quran 16:44"
+    },
+    {
+      "id": "105-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The circumstances of revelation settle readings the bare words leave open: Aisha told Urwa that 'no blame' on walking between Safa and Marwa did not make it optional, since it answered people who felt scruples because of their pre-Islamic practice.",
+      "quote": "Your interpretation is not true.",
+      "quote_ar": "بئس ما قلت يا ابن أختي",
+      "cite": [
+        {"en": "Sahih al-Bukhari 1643", "ar": "صحيح البخاري 1643", "url": "https://sunnah.com/bukhari:1643", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 4520", "ar": "صحيح البخاري 4520", "url": "https://sunnah.com/bukhari:4520", "source": "bukhari-sahih"},
+        {"en": "Quran 2:158", "ar": "البقرة: 158"}
+      ],
+      "note": "Aisha argued from the wording too: to make it optional the verse would have had to say there is no blame if one does not walk between them. Second example (Bukhari 4520): 2:199, 'depart from the place where the people depart', does not name the place; Aisha explains it means Arafat, because Quraysh used to stop short at Muzdalifa.",
+      "checked": "lookup.py, bukhari:1643, bukhari:4520, quran 2:158, 2:199"
+    },
+    {
+      "id": "105-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya sets an order for explaining the Qur'an: the Qur'an by the Qur'an, then the Sunnah, then the Companions, then the Successors, and where the Successors differ, recourse to the usage of the Qur'an, the Sunnah, Arabic generally or the Companions' statements.",
+      "quote_ar": "إن أصح الطرق في ذلك أن يفسر القرآن بالقرآن فما أجمل في مكان فإنه قد فسر في موضع آخر",
+      "cite": [{"en": "Ibn Taymiyya, *Muqaddima fi Usul al-Tafsir*, in *Majmu' al-Fatawa*, vol. 13", "ar": "ابن تيمية، *مقدمة في أصول التفسير*، ضمن *مجموع الفتاوى*، ج 13", "url": "https://ar.wikisource.org/wiki/%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D9%81%D9%8A_%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1", "source": "ibn-taymiyya-majmu"}],
+      "note": "Correction to the original answer's numbered list: its fourth step, 'Arabic usage', is not how the text puts it. The fourth level is the Successors (tabi'in); Arabic usage is named as what to turn to when they disagree. Say it that way.",
+      "checked": "https://ar.wikisource.org/wiki/%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D9%81%D9%8A_%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1"
+    },
+    {
+      "id": "105-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya criticises those who explain the Qur'an by whatever an Arabic speaker could possibly mean by the words, without regard to who is speaking, to whom it was revealed and who was addressed, or to the context.",
+      "quote_ar": "قوم فسروا القرآن بمجرد ما يسوغ أن يريده بكلامه من كان من الناطقين بلغة العرب من غير نظر إلى المتكلم بالقرآن والمنزل عليه والمخاطب به",
+      "cite": [{"en": "Ibn Taymiyya, *Muqaddima fi Usul al-Tafsir*", "ar": "ابن تيمية، *مقدمة في أصول التفسير*", "url": "https://ar.wikisource.org/wiki/%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D9%81%D9%8A_%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1", "source": "ibn-taymiyya-majmu"}],
+      "note": "He pairs them with a second error: holding a meaning first and then forcing the words to carry it.",
+      "checked": "https://ar.wikisource.org/wiki/%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D9%81%D9%8A_%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1"
+    },
+    {
+      "id": "105-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Shatibi holds that the law must be understood according to the established usage of the Arabs, not meanings a word acquired later or in another language.",
+      "cite": [{"en": "Al-Shatibi, *al-Muwafaqat*, on understanding the law through Arabic usage", "ar": "الشاطبي، *الموافقات*، في فهم الشريعة على معهود العرب", "url": "", "source": "shatibi-muwafaqat"}],
+      "note": "Stated by the original without a volume or page; do not add a quotation."
+    },
+    {
+      "id": "105-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Some differences of understanding are legitimate: the Companions read an instruction about the afternoon prayer in two ways and the Prophet blamed neither, and he taught that a judge who strives and errs is still rewarded.",
+      "quote": "And when that was told to the Prophet (ﷺ) he did not blame anyone of them",
+      "quote_ar": "فذكر للنبي صلى الله عليه وسلم فلم يعنف واحدا منهم",
+      "cite": [
+        {"en": "Sahih al-Bukhari 946", "ar": "صحيح البخاري 946", "url": "https://sunnah.com/bukhari:946", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 7352", "ar": "صحيح البخاري 7352", "url": "https://sunnah.com/bukhari:7352", "source": "bukhari-sahih"}
+      ],
+      "note": "Both readings at Banu Qurayza were grounded in the words or their purpose; this is not licence for any reading at all. Bukhari 7352 speaks of one who is right and one who is wrong, so there can be a wrong reading even when it is excused. Ibn Taymiyya's Muqaddima also holds that most differences among the early exegetes were of variety, not contradiction.",
+      "checked": "lookup.py, bukhari:946 and bukhari:7352"
+    },
+    {
+      "id": "105-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself says that some of its verses are precise and form its foundation, while others are not specific, and that some pursue the latter seeking discord.",
+      "quote": "in it are verses [that are] precise - they are the foundation of the Book - and others unspecific.",
+      "quote_ar": "منه آيات محكمات هن أم الكتاب وأخر متشابهات",
+      "cite": [{"en": "Quran 3:7", "ar": "آل عمران: 7"}],
+      "note": "Readers differ on where to stop in this verse: whether only God knows the interpretation of the unspecific verses or those firm in knowledge know it too.",
+      "checked": "lookup.py, quran 3:7"
+    },
+    {
+      "id": "105-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "4:25 and 5:5 exclude secret lovers as well as open unlawful intercourse, and al-Tabari records the early explanation that people before Islam forbade open zina but allowed it in secret.",
+      "quote": "[They should be] chaste, neither [of] those who commit unlawful intercourse randomly nor those who take [secret] lovers.",
+      "quote_ar": "كان أهل الجاهلية يحرمون ما ظهر من الزنا، ويستحلون ما خفي",
+      "cite": [
+        {"en": "Al-Tabari, *Jami' al-Bayan*, commentary on Quran 4:25", "ar": "الطبري، *جامع البيان*، تفسير النساء: 25", "url": "", "source": "tabari-tafsir"},
+        {"en": "Quran 4:25", "ar": "النساء: 25"},
+        {"en": "Quran 5:5", "ar": "المائدة: 5"}
+      ],
+      "note": "The Arabic is a report from Ibn Abbas in al-Tabari; its chain was not checked. Another report there glosses the verse as women 'not committing zina in secret or in public' (غير زواني في سر ولا علانية). 4:25 speaks of believing slave women a man marries, and 5:5 of men and women in marriage; the English quotation is from 4:25.",
+      "checked": "lookup.py, quran 4:25 and 5:5; al-Tabari on 4:25 at https://api.quran.com/api/v4/tafsirs/15/by_ayah/4:25"
+    },
+    {
+      "id": "105-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Qur'an's penalty for zina in 24:2 names no marital condition, and the Prophet set a hundred lashes and a year's banishment for an unmarried man with an unmarried woman.",
+      "quote": "When an unmarried male commits adultery with an unmarried female (they should receive) one hundred lashes and banishment for one year.",
+      "quote_ar": "البكر بالبكر جلد مائة ونفي سنة",
+      "cite": [
+        {"en": "Sahih Muslim 1690", "ar": "صحيح مسلم 1690", "url": "https://sunnah.com/muslim:1690", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 6827", "ar": "صحيح البخاري 6827", "url": "https://sunnah.com/bukhari:6827", "source": "bukhari-sahih"},
+        {"en": "Quran 24:2", "ar": "النور: 2"}
+      ],
+      "note": "'Adultery' is this translator's word; the sense here is fornication. Muslim 1690 is the report that covers two unmarried people. Bukhari 6827 uses the verb zana of a young labourer and gives him the same penalty, but his partner was married, so on its own it does not answer a definition that already includes infidelity within marriage. The translation of 24:2 adds '[unmarried]' in brackets; the Arabic does not. Muslim 1690 also speaks of stoning for the married, which answer 106 discusses. Classical jurists applied the flogging to the unmarried.",
+      "checked": "lookup.py, muslim:1690, bukhari:6827, quran 24:2"
+    },
+    {
+      "id": "105-e11",
+      "kind": "quran",
+      "strength": "weak",
+      "claim": "17:32 forbids approaching zina in general terms.",
+      "quote": "Do not approach zina. It is an immorality and an evil way.",
+      "quote_ar": "ولا تقربوا الزنا إنه كان فاحشة وساء سبيلا",
+      "cite": [{"en": "Quran 17:32", "ar": "الإسراء: 32"}],
+      "note": "Weak as a reply to a redefinition: a general prohibition does not say what the word covers, which is the point in dispute. Do not use it as a pillar.",
+      "checked": "lookup.py, quran 17:32"
+    },
+    {
+      "id": "105-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "If every reading of a text were equally valid, the text could settle no disagreement and correct no one; and the same rule would empty of meaning the statement of whoever proposes it.",
+      "cite": [],
+      "note": "Imagine two people who give a key word in one verse different meanings: the verse resolves nothing unless the readings can be compared against evidence."
+    }
+  ],
+  "objections": [
+    {
+      "id": "105-o1",
+      "objection": "Muslims have disagreed about these texts for fourteen centuries, and the Qur'an admits that some verses are unspecific, so 'clear meaning' is a fiction and each reader may take what he finds.",
+      "answer": "The disagreement is real and should be admitted: some verses are not specific, and some questions keep more than one defensible reading, which the Prophet's own handling of difference allows for. It does not follow that all readings are equal. The same verse that mentions unspecific passages calls the precise ones the foundation and faults those who chase the others for discord. A range of defensible readings still has edges, and reports of the Companions show readings being corrected.",
+      "evidence": ["105-e1", "105-e2", "105-e7", "105-e8", "105-e12"]
+    },
+    {
+      "id": "105-o2",
+      "objection": "Words are flexible and traditional meanings can be reread: for example, zina can be narrowed to public sexual misconduct or infidelity within marriage, as Muhammad Shahrur proposed, leaving private consensual relations between the unmarried outside it.",
+      "answer": "The proposal can be tested instead of dismissed. A reading has to fit every place and every related phrase: 4:25 and 5:5 exclude secret lovers, early explanation names the secret kind expressly, and 24:2 sets no marital condition while the Prophet set a penalty of lashes for an unmarried man with an unmarried woman. The narrowed sense fits these poorly. This does not settle every ethical question about sexual morality, and it rests partly on reports a reader must first accept.",
+      "evidence": ["105-e9", "105-e10", "105-e11"],
+      "cite": [{"en": "Muhammad Shahrur, recorded discussion of his view", "ar": "محمد شحرور، تسجيل يعرض فيه رأيه", "url": "https://www.youtube.com/watch?v=Xf8CAx0d6aQ", "source": ""}]
+    },
+    {
+      "id": "105-o3",
+      "objection": "The classical tools are themselves one interpretation among others; someone who takes only the Qur'an's words, without reports or early authorities, is just as entitled to his reading.",
+      "answer": "Choosing a method is a claim that needs its own reasons. But the bare words sometimes presuppose things they do not state: which place 'the people' depart from, or why walking between Safa and Marwa is described as carrying no blame. Whoever sets aside all reports has to say how he fixes such things, and an appeal to early exegetes is an appeal to transmitted reports. A Qur'an-only reader may answer that the text can be read without these details; the examples show that a reader can then easily be misled.",
+      "evidence": ["105-e2", "105-e3", "105-e4", "105-e5", "105-e6"],
+      "cite": [{"en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 567, 581", "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 567, 581 من ملف PDF", "url": "", "source": "surur-atheism"}]
+    }
+  ],
+  "qualifiers": [
+    {"id": "105-q1", "text": "Several readings often remain legitimate, and classical scholars recorded those differences; the method narrows meaning but does not always settle it.", "must_keep": true},
+    {"id": "105-q2", "text": "Showing that a particular narrowing of zina fails does not settle every ethical question people may ask about sexual morality.", "must_keep": true},
+    {"id": "105-q3", "text": "The Qur'an itself says some verses are unspecific; its claim to clarity does not mean every verse has one evident meaning.", "must_keep": true},
+    {"id": "105-q4", "text": "Rejecting 'any meaning goes' is not a call for rigid literalism; it is a call for disciplined reading that attends to language, context and the whole body of evidence.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 51, "why": "the same method applied to the plural 'We'"}
+  ],
+  "further_reading": [
+    {"en": "Ibn Taymiyya, *Muqaddima fi Usul al-Tafsir*, in *Majmu' al-Fatawa*, vol. 13", "ar": "ابن تيمية، *مقدمة في أصول التفسير*، ضمن *مجموع الفتاوى*، ج 13", "url": "", "source": "ibn-taymiyya-majmu"},
+    {"en": "Abdullah al-'Ujayri, *Yanbu' al-Ghawaya al-Fikriyya*, the discussion of 'emptying texts'", "ar": "عبد الله العجيري، *ينبوع الغواية الفكرية*، مبحث «مزالق هدر النصوص»", "url": "", "source": ""}
+  ]
+}

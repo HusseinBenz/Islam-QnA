@@ -1,0 +1,12 @@
+{
+  "id": 19,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation response, his own opinion kept apart", "problem": "'A mind that takes every strong impression for revelation' answers only the crudest form of sincere error. A critic can say that someone who took one kind of vivid experience to be from God would still keep ordinary opinions apart from it. The concession that he may not always have been able to tell does not quite say this.", "fix": "Say that this counts against a mind that treated every strong impression as revelation, not against one that separated ordinary opinions from a particular kind of experience it wrongly took to be from God.", "small": true},
+    {"part": "inoculation response, first experience", "problem": "'He did not at once know what to make of the first experience' is offered as making error harder to hold, but no reason is given.", "fix": "Add the point from 019-o1 that he did not seek the experience, so it does not look like something he was waiting to find.", "small": true},
+    {"part": "pillar 1, Heraclius", "problem": "Heraclius's reasoning is given without the fact, recorded on 019-e2, that the report ends with him not embracing Islam. A reader may suppose he was persuaded.", "fix": "Add 'though the same report ends without his accepting Islam'.", "small": true},
+    {"part": "inoculation response, 10:16 and 29:48", "problem": "'They could have denied it' invites the reader to conclude that nobody did, which the evidence does not record.", "fix": "Write 'It was put to people in a position to know'.", "small": true},
+    {"part": "qualifier, motive", "problem": "War gains are said to need their own discussion, but only the marriages are linked, so the gains look set aside.", "fix": "Say that the plain life and the debt at his death answer the charge of enrichment only in part, and keep the link for the marriages.", "small": true}
+  ]
+}

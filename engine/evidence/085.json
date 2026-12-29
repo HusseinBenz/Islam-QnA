@@ -1,0 +1,392 @@
+{
+  "id": 85,
+  "question": "What do the earliest reports say about Muhammad's marriage to Safiyya?",
+  "question_ar": "ماذا تقول الروايات المبكرة عن زواج محمد من صفية؟",
+  "opposing_view": {
+    "claim": "Muhammad took a young woman whose father and husband had been killed by the Muslims, moved her from another man to himself for her rank and beauty, and consummated a marriage with her that same night, with no record of what she felt.",
+    "fair_concern": "A woman captured in war, bereaved by her captors, is in no position to choose freely, and a decent person asks about her before asking about anyone's reputation.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 142–143",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 142–143",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "085-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "085-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Anas, who was present, reports that the Prophet freed Safiyya and made her freedom her bridal gift, so she was married as a free woman, not held as a concubine.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5086",
+          "ar": "صحيح البخاري 5086",
+          "url": "https://sunnah.com/bukhari:5086",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1365",
+          "ar": "صحيح مسلم 1365",
+          "url": "https://sunnah.com/muslim:1365e",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The bridal gift (mahr) belongs to the bride; here it was her freedom.",
+      "checked": "lookup.py, bukhari:5086; hadith-api Sahih Muslim, book of marriage, no. 1365"
+    },
+    {
+      "id": "085-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The marriage was consummated on the journey from Khaybar, after her menstrual period had ended, not on the day of the fighting; Bukhari's narrations name the place Sadd al-Sahba' or Sadd al-Rawha'.",
+      "quote": "when we reached a place called Sidd-as-Sahba,' Safiya became clean from her menses. Then Allah's Messenger (ﷺ) married her.",
+      "quote_ar": "حَتَّى بَلَغْنَا سَدَّ الصَّهْبَاءِ حَلَّتْ، فَبَنَى بِهَا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4211",
+          "ar": "صحيح البخاري 4211",
+          "url": "https://sunnah.com/bukhari:4211",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2235",
+          "ar": "صحيح البخاري 2235",
+          "url": "https://sunnah.com/bukhari:2235",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "2235 reads Sadd al-Rawha'; 4211, 2893 and Abu Dawud 2995 read Sadd al-Sahba'. Al-Sahba' is described as the nearest part of Khaybar (Bukhari 209), so do not say the marriage took place many days later or far along the road. Write 'on the way home' rather than naming al-Rawha' alone.",
+      "checked": "lookup.py, bukhari:2235, 4211, 2893 and 209"
+    },
+    {
+      "id": "085-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Safiyya was first taken by Dihya; a man objected that the chief lady of Qurayza and al-Nadir befitted only the Prophet, who had Dihya take another captive, freed her and married her; on the way Umm Sulaym prepared her and brought her to him at night.",
+      "quote": "You gave Safiya bint Huyai to Dihya and she is the chief mistress of the tribes of Quraidha and An-Nadir and she befits none but you.",
+      "quote_ar": "أَعْطَيْتَ دِحْيَةَ صَفِيَّةَ بِنْتَ حُيَىٍّ سَيِّدَةَ قُرَيْظَةَ وَالنَّضِيرِ، لاَ تَصْلُحُ إِلاَّ لَكَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 371",
+          "ar": "صحيح البخاري 371",
+          "url": "https://sunnah.com/bukhari:371",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The 'night' here is a night on the road, not the night of the battle. Other narrations say her beauty was mentioned to him (Bukhari 2235, 4211).",
+      "checked": "lookup.py, bukhari:371"
+    },
+    {
+      "id": "085-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Another narration from Anas says the Prophet obtained her from Dihya for seven captives and placed her with Umm Sulaym, the narrator adding that he thinks it was for her to pass her waiting period there.",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2997",
+          "ar": "سنن أبي داود 2997",
+          "url": "https://sunnah.com/abudawud:2997",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih Muslim 1365",
+          "ar": "صحيح مسلم 1365",
+          "url": "https://sunnah.com/muslim:1365e",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Dihya was compensated. The remark about the waiting period is the narrator's hedged recollection.",
+      "checked": "lookup.py, abudawud:2997; hadith-api Sahih Muslim, book of marriage, no. 1365"
+    },
+    {
+      "id": "085-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet stayed three days at a place between Khaybar and Medina where the marriage was consummated, held a wedding meal, and screened her, which the Muslims took as the mark that she was a wife and not a slave.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5159",
+          "ar": "صحيح البخاري 5159",
+          "url": "https://sunnah.com/bukhari:5159",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:5159"
+    },
+    {
+      "id": "085-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Her father, Huyayy ibn Akhtab, was not killed at Khaybar: he had been killed before it.",
+      "quote": "Huyayy ibn Akhtab who was killed before (the battle of) Khaybar",
+      "quote_ar": "لِحُيَىِّ بْنِ أَخْطَبَ وَقَدْ كَانَ قُتِلَ قَبْلَ خَيْبَرَ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 3006",
+          "ar": "سنن أبي داود 3006",
+          "url": "https://sunnah.com/abudawud:3006",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Chain graded hasan by al-Albani, weak by Zubair Ali Zai. He was still killed by the Muslims, so this corrects the timing only. The same report says a son of Abu al-Huqayq, the family of her husband Kinana, was killed after treasure hidden against the terms of surrender was found; answer 132 treats that.",
+      "checked": "lookup.py, abudawud:3006"
+    },
+    {
+      "id": "085-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Her own feelings are recorded: in a report from Ibn Umar she says that no one had been more hateful to her than the Prophet, because he had killed her husband and her father, and that he kept apologising to her and explaining that her father had roused the Arabs against him until that feeling left her.",
+      "cite": [
+        {
+          "en": "Sahih Ibn Hibban 5199",
+          "ar": "صحيح ابن حبان 5199",
+          "url": "https://dorar.net/h/kc01tURe"
+        },
+        {
+          "en": "al-Albani, al-Silsila al-Sahiha 2793",
+          "ar": "الألباني، السلسلة الصحيحة 2793",
+          "url": "https://dorar.net/h/kc01tURe"
+        }
+      ],
+      "note": "Al-Haythami says its narrators are those of the Sahih collections; al-Albani judged the chain sound. The same report tells of her earlier dream of the moon falling into her lap, for which her husband struck her. It was read in a search summary of the Dorar entry, so no wording is quoted. It shows what she is reported to have said later, not what she could freely have chosen then.",
+      "checked": "web search results for https://dorar.net/h/kc01tURe (text summary and gradings)"
+    },
+    {
+      "id": "085-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Safiyya herself narrated that she visited the Prophet during his seclusion in the mosque in Ramadan and that he got up to walk her home.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2035",
+          "ar": "صحيح البخاري 2035",
+          "url": "https://sunnah.com/bukhari:2035",
+          "source": "bukhari-sahih"
+        }
+      ]
+    },
+    {
+      "id": "085-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When another wife called her 'the daughter of a Jew' and she wept, the Prophet defended her lineage and rebuked the insult.",
+      "quote": "You are the daughter of a prophet, your uncle is a prophet, and you are married to a prophet. So how can she boast over you?",
+      "quote_ar": "إنك لابنة نبي، وإن عمك لنبي، وإنك لتحت نبي، ففيم تفخر عليك؟",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 3894",
+          "ar": "جامع الترمذي 3894",
+          "url": "https://sunnah.com/tirmidhi:3894",
+          "source": "tirmidhi-jami"
+        }
+      ],
+      "note": "Refers to Aaron and Moses."
+    },
+    {
+      "id": "085-e10",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Ibn Sa'd reports that the Prophet offered Safiyya a choice between being freed to return to her people and being freed to marry him, and that she chose him.",
+      "cite": [
+        {
+          "en": "Ibn Sa'd, *Al-Tabaqat al-Kubra*, biography of Safiyya",
+          "ar": "ابن سعد، *الطبقات الكبرى*، ترجمة صفية",
+          "url": "",
+          "source": "ibn-sad-tabaqat"
+        }
+      ],
+      "note": "The report comes through al-Waqidi, whom hadith critics regard as weak; it agrees with the Sahih reports but does not establish the details on its own. A similar offer of choice is also reported from Anas in Ahmad's Musnad; its grading was not checked, so it should not be relied on."
+    },
+    {
+      "id": "085-e11",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Later biographical works report her grief during the Prophet's final illness.",
+      "cite": [
+        {
+          "en": "Ibn Sa'd, *Al-Tabaqat al-Kubra*, biography of Safiyya",
+          "ar": "ابن سعد، *الطبقات الكبرى*، ترجمة صفية",
+          "url": "",
+          "source": "ibn-sad-tabaqat"
+        }
+      ]
+    },
+    {
+      "id": "085-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A different woman, the daughter of al-Jawn, refused the Prophet when he approached her, and he accepted it and sent her home to her family.",
+      "quote": "You have sought refuge with the Great One. Return to your family,",
+      "quote_ar": "لقد عذتِ بعظيم، الحقي بأهلك",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5254",
+          "ar": "صحيح البخاري 5254",
+          "url": "https://sunnah.com/bukhari:5254",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "She said, \"I seek refuge in God from you.\" Number 5254 itself mentions no gift, so do not attach the gifts the original mentions to it. She was a bride brought from her people, not a war captive."
+    },
+    {
+      "id": "085-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The rule for captive women was a waiting period before any intercourse: until delivery if pregnant, otherwise until one menstrual period, to establish that she was not pregnant.",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2157",
+          "ar": "سنن أبي داود 2157",
+          "url": "https://sunnah.com/abudawud:2157",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Said of the captives of Awtas, a later campaign. Graded sahih by al-Albani, weak by Zubair Ali Zai. It concerns pregnancy and lineage; it is not a consent rule.",
+      "checked": "lookup.py, abudawud:2157"
+    },
+    {
+      "id": "085-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A widow's ordinary waiting period in the Qur'an is four months and ten days, far longer than what was observed for Safiyya as a captive.",
+      "quote": "And those who are taken in death among you and leave wives behind - they, [the wives, shall] wait four months and ten [days].",
+      "quote_ar": "والذين يتوفون منكم ويذرون أزواجا يتربصن بأنفسهن أربعة أشهر وعشرا",
+      "cite": [
+        {
+          "en": "Quran 2:234",
+          "ar": "البقرة: 234"
+        }
+      ],
+      "note": "Include so that 'she completed her waiting period' is not mistaken for a widow's full term.",
+      "checked": "lookup.py, quran 2:234"
+    },
+    {
+      "id": "085-e15",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "A report has Abu Ayyub keeping armed watch outside the Prophet's tent on the wedding night, fearing for him because Safiyya's father and husband had been killed.",
+      "cite": [
+        {
+          "en": "al-Hakim, *al-Mustadrak*",
+          "ar": "الحاكم، *المستدرك*",
+          "url": "https://islamqa.info/ar/answers/419449"
+        }
+      ],
+      "note": "Al-Hakim graded one chain sound; other versions are weak and the chain was not examined here. It shows that a Companion is reported to have thought her resentment likely that night. Do not hide it if the night is discussed.",
+      "checked": "web search results for https://islamqa.info/ar/answers/419449"
+    }
+  ],
+  "objections": [
+    {
+      "id": "085-o1",
+      "objection": "She had already been given to another man, and Muhammad took her for himself once he heard of her rank and beauty.",
+      "answer": "The facts are in the Sahih collections: Dihya first took her from the captives, her beauty and her standing were mentioned to the Prophet, and he chose her, giving Dihya another captive (one narration says seven). She was not Dihya's wife; she was a captive allotted to him. What the Prophet did differed in that he freed her and married her. That does not make the taking of captives painless or her position free.",
+      "evidence": [
+        "085-e3",
+        "085-e4",
+        "085-e1",
+        "085-e2"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 142–143",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 142–143",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "085-a1"
+      ]
+    },
+    {
+      "id": "085-o2",
+      "objection": "He married and slept with her the same night, with her father and husband only just killed.",
+      "answer": "Not the day of the battle: the Sahih reports put the marriage on the way home, after her menstrual period ended, with three days spent at a halt, and her father had been killed before Khaybar. But the critic is right that it was soon after her husband's death, that she was brought to the Prophet at night, and that the interval was the captive's short one, not a widow's four months and ten days.",
+      "evidence": [
+        "085-e2",
+        "085-e5",
+        "085-e6",
+        "085-e13",
+        "085-e14"
+      ],
+      "allegations": [
+        "085-a1"
+      ]
+    },
+    {
+      "id": "085-o3",
+      "objection": "Nobody recorded what she felt. A woman in that position could only submit.",
+      "answer": "Something was recorded. A report judged sound has her say that she had hated him for killing her husband and father, and that his repeated explanations removed the feeling; later reports show visits, a defence of her dignity and affection. All of it was reported within the Muslim community and mostly looks back from later. It is evidence about her life with him, not proof that her choice at the time was free.",
+      "evidence": [
+        "085-e7",
+        "085-e8",
+        "085-e9",
+        "085-e11",
+        "085-e10",
+        "085-e15"
+      ],
+      "allegations": [
+        "085-a1"
+      ]
+    },
+    {
+      "id": "085-o4",
+      "objection": "A refusal by the daughter of al-Jawn proves nothing about Safiyya, who was a prisoner with no family to return to.",
+      "answer": "Fair. The episode shows that the Prophet did not force himself on a woman who refused him, and that the sources preserved a refusal. It does not show what a captive could have refused. The report that Safiyya was offered a return to her people would bear on that, but it rests on a weak narrator.",
+      "evidence": [
+        "085-e12",
+        "085-e10",
+        "085-e1"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "085-q1",
+      "text": "The reports do not directly record her inner decision at the time of the marriage, or what alternatives were realistically open to her. The timeline and the question of consent are separate, and a modern reader may still ask how free the choice was.",
+      "must_keep": true
+    },
+    {
+      "id": "085-q2",
+      "text": "She was a war captive whose husband and father had been killed by the Muslims.",
+      "must_keep": true
+    },
+    {
+      "id": "085-q3",
+      "text": "Her beauty was mentioned to the Prophet, she had first gone to Dihya, and the marriage followed soon, on the way home.",
+      "must_keep": true
+    },
+    {
+      "id": "085-q4",
+      "text": "The waiting observed was the captive's (to the end of a menstrual period), not the four months and ten days of a widow.",
+      "must_keep": false
+    },
+    {
+      "id": "085-q5",
+      "text": "The report that she was offered a choice to return to her people comes through al-Waqidi and carries less weight than the Sahih reports.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 86,
+      "why": "how Islamic sources explain Muhammad's marriages"
+    },
+    {
+      "article": 132,
+      "why": "what happened at Khaybar, including Kinana's death"
+    },
+    {
+      "article": 142,
+      "why": "female captives and concubines"
+    }
+  ],
+  "further_reading": []
+}

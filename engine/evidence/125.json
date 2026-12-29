@@ -1,0 +1,230 @@
+{
+  "id": 125,
+  "question": "Which classical works do these answers draw on?",
+  "question_ar": "ما المصادر الأصلية التي تعتمد عليها هذه الإجابات؟",
+  "opposing_view": {
+    "claim": "A long list of Muslim classical authorities lends an air of scholarship to conclusions already held; most readers cannot check it, and it leaves out the other side.",
+    "fair_concern": "Readers should be able to test a claim for themselves, and to know where the sources come from and what their limits are."
+  },
+  "items": [
+    {
+      "id": "125-e1",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The answers rest on the Qur'an, the major hadith collections and classical works of commentary, hadith criticism, creed, legal theory, law and history, with some modern studies.",
+      "quote": "The answers rest on the Qur'an, the major hadith collections, and classical works of Qur'anic commentary, hadith criticism, creed, legal theory, law and history, with some modern studies alongside.",
+      "quote_ar": "تقوم الإجابات على القرآن، وكتب الحديث الكبرى، والمصنفات المتقدمة في التفسير ونقد الحديث والعقيدة وأصول الفقه والفقه والتاريخ، مع بعض الدراسات المعاصرة.",
+      "cite": [
+        {"en": "Sahih al-Bukhari", "ar": "صحيح البخاري", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim", "ar": "صحيح مسلم", "source": "muslim-sahih"}
+      ],
+      "note": "This guide groups the main works by field, says what each is for, and explains how to follow a reference. Each work also appears on the bookshelf (library.html) with the questions that cite it."
+    },
+    {
+      "id": "125-e2",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "References exist so that a reader can check a claim; Qur'an references give chapter and verse, such as 2:256, which any copy of the Qur'an or quran.com will show.",
+      "quote": "so that you can check a claim yourself rather than take it on trust",
+      "quote_ar": "لتتحقق من الدعوى بنفسك بدل أن تأخذها تسليمًا",
+      "cite": [
+        {"en": "Quran 2:256", "ar": "البقرة: 256"}
+      ],
+      "note": "Every answer on the site ends with references to the texts under discussion and to the scholars who explained them."
+    },
+    {
+      "id": "125-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Hadith references give collection and number, such as Sahih al-Bukhari 3015, following sunnah.com, where most can be read in Arabic and English; other editions may number differently.",
+      "quote": "Numbers follow sunnah.com, where most can be read in Arabic and English. Some collections are numbered differently in other editions.",
+      "quote_ar": "والترقيم على موقع sunnah.com حيث يمكن قراءة أكثرها بالعربية والإنجليزية، وقد يختلف ترقيم بعض الكتب في طبعات أخرى.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 3015", "ar": "صحيح البخاري 3015", "source": "bukhari-sahih"},
+        {"en": "sunnah.com", "ar": "موقع sunnah.com", "url": "https://sunnah.com"}
+      ]
+    },
+    {
+      "id": "125-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical books are cited by volume and page in a named edition where possible, such as Ibn Qudama, al-Mughni, 12:309 (al-Turki ed.); in another edition, look under the same verse or subject.",
+      "quote": "If your edition differs, look for the commentary on the same verse or the chapter on the same subject.",
+      "quote_ar": "فإن اختلفت طبعتك فابحث عن تفسير الآية نفسها أو الباب نفسه.",
+      "cite": [
+        {"en": "Ibn Qudama, al-Mughni, 12:309 (al-Turki ed.)", "ar": "ابن قدامة، المغني، 12/309 (طبعة التركي)", "source": "ibn-qudama-mughni"}
+      ]
+    },
+    {
+      "id": "125-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The Qur'an is quoted directly and read through commentaries: al-Tabari (foundational, early explanations with chains), Ibn Kathir (most widely read transmitted-explanation commentary), al-Qurtubi (legal), al-Razi (rational objections), al-Baydawi, al-Jalalayn, al-Alusi, al-Shawkani, and the modern Ibn 'Ashur, al-Sa'di and al-Shinqiti.",
+      "quote": "The answers quote the Qur'an directly and read it through the classical commentaries",
+      "quote_ar": "تقتبس الإجابات القرآن مباشرة، وتقرؤه من خلال التفاسير المتقدمة",
+      "cite": [
+        {"en": "al-Tabari, Jami' al-Bayan", "ar": "الطبري، جامع البيان", "source": "tabari-tafsir"},
+        {"en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim", "ar": "ابن كثير، تفسير القرآن العظيم", "source": "ibn-kathir-tafsir"},
+        {"en": "al-Qurtubi, al-Jami' li-Ahkam al-Qur'an", "ar": "القرطبي، الجامع لأحكام القرآن", "source": "qurtubi-tafsir"},
+        {"en": "Fakhr al-Din al-Razi, Mafatih al-Ghayb", "ar": "فخر الدين الرازي، مفاتيح الغيب", "source": "razi-tafsir"},
+        {"en": "al-Baydawi, Anwar al-Tanzil", "ar": "البيضاوي، أنوار التنزيل", "source": "baydawi-tafsir"},
+        {"en": "al-Mahalli and al-Suyuti, Tafsir al-Jalalayn", "ar": "المحلي والسيوطي، تفسير الجلالين", "source": "jalalayn-tafsir"},
+        {"en": "al-Alusi, Ruh al-Ma'ani", "ar": "الآلوسي، روح المعاني", "source": "alusi-ruh"},
+        {"en": "al-Shawkani, Fath al-Qadir", "ar": "الشوكاني، فتح القدير", "source": "shawkani-fath"},
+        {"en": "Ibn 'Ashur, al-Tahrir wa-l-Tanwir", "ar": "ابن عاشور، التحرير والتنوير", "source": "ibn-ashur-tahrir"},
+        {"en": "al-Sa'di, Taysir al-Karim al-Rahman", "ar": "السعدي، تيسير الكريم الرحمن", "source": "sadi-tafsir"},
+        {"en": "al-Shinqiti, Adwa' al-Bayan", "ar": "الشنقيطي، أضواء البيان", "source": "shinqiti-adwa"},
+        {"en": "al-Shinqiti, Daf' Iham al-Idtirab", "ar": "الشنقيطي، دفع إيهام الاضطراب", "source": "shinqiti-daf"}
+      ],
+      "note": "Two slips in the original to avoid repeating. Tafsir al-Jalalayn is by al-Mahalli and al-Suyuti, not by al-Baydawi, whose commentary is Anwar al-Tanzil. Al-Alusi's Ruh al-Ma'ani is a large commentary, so it should not be called concise. Al-Shinqiti's Daf' Iham al-Idtirab is a short study of verses that some readers take to conflict, not a full commentary.",
+      "checked": "data/sources.json, entries jalalayn-tafsir, baydawi-tafsir, alusi-ruh and shinqiti-daf"
+    },
+    {
+      "id": "125-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Hadith: the collections of al-Bukhari, Muslim, Abu Dawud, al-Tirmidhi, Ibn Majah and Ahmad, with the earlier 'Abd al-Razzaq, al-Tayalisi and al-Bazzar; and the commentaries of Ibn Hajar, al-Nawawi, Ibn Battal and Ibn 'Abd al-Barr.",
+      "cite": [
+        {"en": "Sahih al-Bukhari", "ar": "صحيح البخاري", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim", "ar": "صحيح مسلم", "source": "muslim-sahih"},
+        {"en": "Sunan Abi Dawud", "ar": "سنن أبي داود", "source": "abu-dawud-sunan"},
+        {"en": "Jami' al-Tirmidhi", "ar": "جامع الترمذي", "source": "tirmidhi-jami"},
+        {"en": "Sunan Ibn Majah", "ar": "سنن ابن ماجه", "source": "ibn-majah-sunan"},
+        {"en": "Ahmad, al-Musnad", "ar": "مسند أحمد", "source": "ahmad-musnad"},
+        {"en": "'Abd al-Razzaq, al-Musannaf", "ar": "مصنف عبد الرزاق", "source": "abd-al-razzaq-musannaf"},
+        {"en": "Musnad al-Tayalisi", "ar": "مسند الطيالسي", "source": "tayalisi-musnad"},
+        {"en": "Musnad al-Bazzar", "ar": "مسند البزار", "source": "bazzar-musnad"},
+        {"en": "Ibn Hajar, Fath al-Bari", "ar": "ابن حجر، فتح الباري", "source": "ibn-hajar-fath"},
+        {"en": "al-Nawawi, Commentary on Sahih Muslim", "ar": "النووي، شرح صحيح مسلم", "source": "nawawi-sharh-muslim"},
+        {"en": "Ibn Battal, Commentary on Sahih al-Bukhari", "ar": "ابن بطال، شرح صحيح البخاري", "source": "ibn-battal-sharh"},
+        {"en": "Ibn 'Abd al-Barr, al-Tamhid", "ar": "ابن عبد البر، التمهيد", "source": "ibn-abd-al-barr-tamhid"}
+      ]
+    },
+    {
+      "id": "125-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Hadith criticism: Ibn al-Salah's handbook, al-'Ala'i, al-'Uqayli, al-Dhahabi and al-Khatib al-Baghdadi on early writing; difficult reports: al-Shafi'i, Ibn Qutayba and al-Tahawi.",
+      "cite": [
+        {"en": "Ibn al-Salah, Introduction to the Science of Hadith", "ar": "مقدمة ابن الصلاح", "source": "ibn-salah-muqaddima"},
+        {"en": "al-'Ala'i, Jami' al-Tahsil", "ar": "العلائي، جامع التحصيل", "source": "alai-jami-tahsil"},
+        {"en": "al-'Uqayli, al-Du'afa'", "ar": "العقيلي، الضعفاء", "source": "uqayli-duafa"},
+        {"en": "al-Dhahabi, Siyar A'lam al-Nubala'", "ar": "الذهبي، سير أعلام النبلاء", "source": "dhahabi-siyar"},
+        {"en": "al-Khatib al-Baghdadi, Taqyid al-'Ilm", "ar": "الخطيب البغدادي، تقييد العلم", "source": "khatib-taqyid"},
+        {"en": "al-Shafi'i, Ikhtilaf al-Hadith", "ar": "الشافعي، اختلاف الحديث", "source": "shafii-ikhtilaf"},
+        {"en": "Ibn Qutayba, Ta'wil Mukhtalif al-Hadith", "ar": "ابن قتيبة، تأويل مختلف الحديث", "source": "ibn-qutayba-tawil"},
+        {"en": "al-Tahawi, Sharh Mushkil al-Athar", "ar": "الطحاوي، شرح مشكل الآثار", "source": "tahawi-mushkil"}
+      ]
+    },
+    {
+      "id": "125-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Creed, reason and prophethood: Ibn Taymiyya (reason and revelation, Christianity and prophethood, al-Nubuwwat, fatwas), al-Ghazali, Ibn al-Qayyim (decree and wisdom, prayer and sin, al-Sawa'iq), Ibn Abi al-'Izz, al-Bayhaqi and Ibn Hazm.",
+      "cite": [
+        {"en": "Ibn Taymiyya, Dar' Ta'arud al-'Aql wa-l-Naql", "ar": "ابن تيمية، درء تعارض العقل والنقل", "source": "ibn-taymiyya-dar"},
+        {"en": "Ibn Taymiyya, al-Jawab al-Sahih", "ar": "ابن تيمية، الجواب الصحيح", "source": "ibn-taymiyya-jawab"},
+        {"en": "Ibn Taymiyya, al-Nubuwwat", "ar": "ابن تيمية، النبوات", "source": "ibn-taymiyya-nubuwwat"},
+        {"en": "Ibn Taymiyya, Majmu' al-Fatawa", "ar": "ابن تيمية، مجموع الفتاوى", "source": "ibn-taymiyya-majmu"},
+        {"en": "al-Ghazali, al-Iqtisad fi al-I'tiqad", "ar": "الغزالي، الاقتصاد في الاعتقاد", "source": "ghazali-iqtisad"},
+        {"en": "al-Ghazali, al-Munqidh min al-Dalal", "ar": "الغزالي، المنقذ من الضلال", "source": "ghazali-munqidh"},
+        {"en": "Ibn al-Qayyim, Shifa' al-'Alil", "ar": "ابن القيم، شفاء العليل", "source": "ibn-qayyim-shifa"},
+        {"en": "Ibn al-Qayyim, al-Da' wa-l-Dawa'", "ar": "ابن القيم، الداء والدواء", "source": "ibn-qayyim-dawa"},
+        {"en": "Ibn al-Qayyim, al-Sawa'iq al-Mursala", "ar": "ابن القيم، الصواعق المرسلة", "source": "ibn-qayyim-sawaiq"},
+        {"en": "Ibn Abi al-'Izz, Commentary on the Creed of al-Tahawi", "ar": "ابن أبي العز، شرح العقيدة الطحاوية", "source": "ibn-abi-al-izz-tahawiyya"},
+        {"en": "al-Bayhaqi, Dala'il al-Nubuwwa", "ar": "البيهقي، دلائل النبوة", "source": "bayhaqi-dalail"},
+        {"en": "Ibn Hazm, al-Fasl", "ar": "ابن حزم، الفصل", "source": "ibn-hazm-fasl"}
+      ],
+      "note": "The bookshelf's entry for al-Sawa'iq is the abridgement, Mukhtasar al-Sawa'iq al-Mursala, by Ibn al-Mawsili.",
+      "checked": "data/sources.json, entry ibn-qayyim-sawaiq"
+    },
+    {
+      "id": "125-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Legal theory: al-Shafi'i, Ibn Hazm, al-Juwayni, al-Ghazali, Abu Ya'la, al-Mardawi, the Taymiyya family and al-Shatibi; law: Ibn Qudama, Ibn al-Mundhir and Ibn al-Qayyim.",
+      "cite": [
+        {"en": "al-Shafi'i, Jima' al-'Ilm", "ar": "الشافعي، جماع العلم", "source": "shafii-jima"},
+        {"en": "Ibn Hazm, al-Ihkam", "ar": "ابن حزم، الإحكام", "source": "ibn-hazm-ihkam"},
+        {"en": "al-Juwayni, al-Burhan", "ar": "الجويني، البرهان", "source": "juwayni-burhan"},
+        {"en": "al-Ghazali, al-Mustasfa", "ar": "الغزالي، المستصفى", "source": "ghazali-mustasfa"},
+        {"en": "Abu Ya'la, al-'Udda", "ar": "أبو يعلى، العدة", "source": "abu-yala-udda"},
+        {"en": "al-Mardawi, al-Tahbir", "ar": "المرداوي، التحبير", "source": "mardawi-tahbir"},
+        {"en": "Al Taymiyya, al-Musawwada", "ar": "آل تيمية، المسودة", "source": "al-taymiyya-musawwada"},
+        {"en": "al-Shatibi, al-Muwafaqat", "ar": "الشاطبي، الموافقات", "source": "shatibi-muwafaqat"},
+        {"en": "al-Shatibi, al-I'tisam", "ar": "الشاطبي، الاعتصام", "source": "shatibi-itisam"},
+        {"en": "Ibn Qudama, al-Mughni", "ar": "ابن قدامة، المغني", "source": "ibn-qudama-mughni"},
+        {"en": "Ibn al-Mundhir, al-Ijma'", "ar": "ابن المنذر، الإجماع", "source": "ibn-mundhir-ijma"},
+        {"en": "Ibn al-Qayyim, I'lam al-Muwaqqi'in", "ar": "ابن القيم، إعلام الموقعين", "source": "ibn-qayyim-ilam"},
+        {"en": "Ibn al-Qayyim, Ahkam Ahl al-Dhimma", "ar": "ابن القيم، أحكام أهل الذمة", "source": "ibn-qayyim-ahkam-dhimma"}
+      ]
+    },
+    {
+      "id": "125-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "History, biography and language: Ibn Hisham's edition of Ibn Ishaq and Ibn Sa'd on the Prophet's life; al-Tabari, Ibn Kathir and Ibn Khaldun on history; Ibn 'Abd al-Barr on the Companions; Ibn 'Aqil and Ibn Faris on Arabic.",
+      "cite": [
+        {"en": "Ibn Hisham, al-Sira al-Nabawiyya", "ar": "ابن هشام، السيرة النبوية", "source": "ibn-hisham-sira"},
+        {"en": "Ibn Sa'd, al-Tabaqat al-Kubra", "ar": "ابن سعد، الطبقات الكبرى", "source": "ibn-sad-tabaqat"},
+        {"en": "al-Tabari, History", "ar": "تاريخ الطبري", "source": "tabari-tarikh"},
+        {"en": "Ibn Kathir, al-Bidaya wa-l-Nihaya", "ar": "ابن كثير، البداية والنهاية", "source": "ibn-kathir-bidaya"},
+        {"en": "Ibn Khaldun, al-Muqaddima", "ar": "مقدمة ابن خلدون", "source": "ibn-khaldun-muqaddima"},
+        {"en": "Ibn 'Abd al-Barr, al-Isti'ab", "ar": "ابن عبد البر، الاستيعاب", "source": "ibn-abd-al-barr-istiab"},
+        {"en": "Ibn 'Aqil, Commentary on the Alfiyya", "ar": "شرح ابن عقيل على الألفية", "source": "ibn-aqil-sharh"},
+        {"en": "Ibn Faris, al-Sahibi", "ar": "ابن فارس، الصاحبي", "source": "ibn-faris-sahibi"}
+      ]
+    },
+    {
+      "id": "125-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Some answers also cite modern work, such as Draz, al-A'zami, al-Siba'i, Kairanawi and al-Saqqar, and scientific sources; further reading is for going deeper and does not replace the primary texts.",
+      "quote": "It is not a substitute for the primary texts.",
+      "quote_ar": "وليس بديلًا عن النصوص الأصلية.",
+      "cite": [
+        {"en": "Muhammad Abdullah Draz, al-Naba' al-'Azim", "ar": "محمد عبد الله دراز، النبأ العظيم", "source": "draz-naba"},
+        {"en": "Muhammad Abdullah Draz, Dustur al-Akhlaq fi al-Qur'an", "ar": "محمد عبد الله دراز، دستور الأخلاق في القرآن", "source": "draz-dustur"},
+        {"en": "Muhammad Mustafa al-A'zami, Studies in Early Hadith Literature", "ar": "محمد مصطفى الأعظمي، دراسات في الحديث النبوي", "source": "azami-studies"},
+        {"en": "Mustafa al-Siba'i, al-Sunna wa-Makanatuha", "ar": "مصطفى السباعي، السنة ومكانتها في التشريع الإسلامي", "source": "sibai-sunna"},
+        {"en": "Rahmatullah Kairanawi, Izhar al-Haqq", "ar": "رحمة الله الهندي، إظهار الحق", "source": "kairanawi-izhar"},
+        {"en": "Munqidh al-Saqqar, Did the Bible Foretell Muhammad?", "ar": "منقذ السقار، هل بشر الكتاب المقدس بمحمد ﷺ؟", "source": "saqqar-bible"}
+      ],
+      "note": "The guide names only Muslim modern writers as examples. The bookshelf also lists non-Muslim historians and writers, for example W. Montgomery Watt and Thomas Arnold, and works by critics of Islam.",
+      "checked": "data/sources.json, entries with kind 'outside' and 'critic'"
+    },
+    {
+      "id": "125-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A reference shows where a claim can be checked but does not replace reading the passage in context; where scholars disagree the references usually point to more than one side, and serious study needs a qualified teacher.",
+      "quote": "References show where a claim can be checked. They do not replace the work of reading the passage in context.",
+      "quote_ar": "المراجع تبين أين يمكن التحقق من الدعوى، لكنها لا تغني عن قراءة النص في سياقه.",
+      "cite": []
+    }
+  ],
+  "objections": [
+    {
+      "id": "125-o1",
+      "objection": "Piling up old names is just an appeal to authority; a reference proves nothing.",
+      "answer": "A reference is not offered as proof by itself. It shows where the text or the scholar's argument can be found, so the reader can read it in context, compare it and judge it.",
+      "evidence": ["125-e2", "125-e3", "125-e4", "125-e12"]
+    },
+    {
+      "id": "125-o2",
+      "objection": "The list is one-sided: it is Muslim, and largely Sunni, scholarship vouching for itself.",
+      "answer": "That is true of this guide: it lists the works of the tradition the answers explain, which is the right place to learn what that tradition says but not an independent test of whether it is true. The bookshelf also lists non-Muslim writers and critics, and a reader should weigh them too.",
+      "evidence": ["125-e1", "125-e11", "125-e12"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "125-q1", "text": "This guide lists the main works, chiefly by Muslim and largely Sunni scholars; it is not a complete or neutral bibliography.", "must_keep": true},
+    {"id": "125-q2", "text": "References show where a claim can be checked; they do not replace reading the passage in context.", "must_keep": true},
+    {"id": "125-q3", "text": "Further reading is offered for going deeper and is not a substitute for the primary texts; serious study is best done with a qualified teacher.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 49, "why": "how to check a claim instead of taking it on trust"},
+    {"article": 44, "why": "studying a subject seriously with a qualified teacher"}
+  ],
+  "further_reading": []
+}

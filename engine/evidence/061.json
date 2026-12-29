@@ -1,0 +1,375 @@
+{
+  "id": 61,
+  "question": "Do the laws of nature make a creator unnecessary?",
+  "question_ar": "هل تغني قوانين الطبيعة عن وجود خالق؟",
+  "opposing_view": {
+    "claim": "Events follow from natural laws, and each time science finds the law there is less for a creator to do; the universe runs, and may even arise, by itself.",
+    "fair_concern": "Explanations should be earned and testable, and 'God did it' should never be used to fill a gap in knowledge or to stop people looking.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "061-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A law of nature describes a stable pattern in things that already exist and lets us predict; it does not produce the things or set them going, as aerodynamics explains how a plane flies and not where the plane came from.",
+      "cite": []
+    },
+    {
+      "id": "061-e2",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Describing regularities, however completely, leaves open why there is a universe at all, why it follows stable mathematical laws instead of being chaotic, and why human minds can discover them.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 291",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 291 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "checked": "python engine/evidence.py brief 061 (lead from the book, already read)"
+    },
+    {
+      "id": "061-e3",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A mechanism and a purpose answer different questions: a man climbs a mountain because his muscles burn food and also because he wants the view, so finding the cause does not by itself remove the purpose.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 188",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 188 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "The example is from W. T. Stace, with a parallel in Plato's Phaedo (Socrates explaining why he sits in prison). It shows purpose is not excluded, not that there is one.",
+      "checked": "python engine/evidence.py brief 061 (lead from the book, already read)"
+    },
+    {
+      "id": "061-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an presents the fixed, measured courses of sun and moon as God's doing; Ibn Kathir explains that they run by a set reckoning that does not vary or falter.",
+      "quote": "The sun and the moon move by precise calculation.",
+      "quote_ar": "الشَّمْسُ وَالْقَمَرُ بِحُسْبَانٍ",
+      "cite": [
+        {
+          "en": "Quran 55:5",
+          "ar": "الرحمن: 5"
+        },
+        {
+          "en": "Tafsir Ibn Kathir on Quran 55:5",
+          "ar": "تفسير ابن كثير لسورة الرحمن: 5",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir's words: يجريان متعاقبين بحساب مقنن لا يختلف ولا يضطرب.",
+      "checked": "lookup.py, quran 55:5; https://api.quran.com/api/v4/tafsirs/14/by_ayah/55:5"
+    },
+    {
+      "id": "061-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Sun, moon, night and day each keep their own course, which the Qur'an calls the determination of the Exalted in Might, the Knowing.",
+      "quote": "It is not for the sun to overtake the moon, nor does the night outstrip the day. Each is swimming in an orbit.",
+      "quote_ar": "لَا الشَّمْسُ يَنبَغِي لَهَا أَن تُدْرِكَ الْقَمَرَ وَلَا اللَّيْلُ سَابِقُ النَّهَارِ ۚ وَكُلٌّ فِي فَلَكٍ يَسْبَحُونَ",
+      "cite": [
+        {
+          "en": "Quran 36:38–40",
+          "ar": "يس: 38–40"
+        }
+      ],
+      "note": "Offered as signs of a wise Creator. Do not present these verses as a scientific discovery ahead of its time.",
+      "checked": "lookup.py, quran 36:38-40"
+    },
+    {
+      "id": "061-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an names the natural means and attributes the result to God: winds carry the clouds, God drives them to dead land and brings out fruit by the rain.",
+      "quote": "And it is He who sends the winds as good tidings before His mercy",
+      "cite": [
+        {
+          "en": "Quran 7:57",
+          "ar": "الأعراف: 57"
+        },
+        {
+          "en": "Quran 2:164",
+          "ar": "البقرة: 164"
+        }
+      ],
+      "note": "This is the direct answer to 'God of the gaps': the cause being known is no rival to God's act, since the text mentions both together.",
+      "checked": "lookup.py, quran 7:57, 2:164"
+    },
+    {
+      "id": "061-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an asks the question that laws do not answer: did people come from nothing, or create themselves, or create the heavens and the earth?",
+      "quote": "Or were they created by nothing, or were they the creators [of themselves]?",
+      "quote_ar": "أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ",
+      "cite": [
+        {
+          "en": "Quran 52:35–36",
+          "ar": "الطور: 35–36"
+        }
+      ],
+      "checked": "lookup.py, quran 52:35-36"
+    },
+    {
+      "id": "061-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali and the Ash'aris held that the tie between what is called cause and effect is not necessary: God creates the burning when fire meets cotton, so the regularity rests on His decree.",
+      "quote": "In our view, the connection between what are believed to be the cause and the effect is not necessary.",
+      "cite": [
+        {
+          "en": "Al-Ghazali, *The Incoherence of the Philosophers* (Tahafut al-Falasifa), Problem 17, trans. S. A. Kamali",
+          "ar": "الغزالي، *تهافت الفلاسفة*، المسألة السابعة عشرة",
+          "url": "https://ghazali.org/books/tf/Problem_XVII.htm"
+        }
+      ],
+      "note": "He says God is the agent of the burning, through angels or directly. He does not say events are random: they are joined by God's prior decree. Critics, Ibn Rushd first among them, objected that denying real causes undermines knowledge.",
+      "checked": "https://ghazali.org/books/tf/Problem_XVII.htm"
+    },
+    {
+      "id": "061-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya and many others held that God gives created things real causal powers that work by His will: fire really burns, because God made it so.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Majmu' al-Fatawa*, vol. 8",
+          "ar": "ابن تيمية، *مجموع الفتاوى*، المجلد الثامن",
+          "source": "ibn-taymiyya-majmu"
+        }
+      ],
+      "note": "Surur (PDF pp. 127–128) reports Ibn al-Qayyim's view that God acts through causes, without them and against them."
+    },
+    {
+      "id": "061-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "On either theological account natural causes do not make God unnecessary, because they exist and act only through Him: a world of real causes still needs an explanation of why it exists and why its causes work as they do.",
+      "cite": []
+    },
+    {
+      "id": "061-e11",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Stephen Hawking and Leonard Mlodinow argue that a law such as gravity lets the universe create itself from nothing.",
+      "quote": "Because there is a law such as gravity, the universe can and will create itself from nothing.",
+      "cite": [
+        {
+          "en": "Stephen Hawking and Leonard Mlodinow, *The Grand Design* (2010), ch. 8",
+          "ar": "ستيفن هوكينغ وليونارد ملوديناو، *التصميم العظيم* (2010)، الفصل الثامن"
+        }
+      ],
+      "note": "They go on to say this is why there is something rather than nothing, so they do claim to answer the why question. Meet the claim.",
+      "checked": "https://www.nbcnews.com/science/cosmic-log/hawking-says-gods-not-needed-so-flna6C10403849 (as verified for evidence 121-e7)"
+    },
+    {
+      "id": "061-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The philosopher of physics David Albert, reviewing Lawrence Krauss's A Universe from Nothing, objected that such accounts start with the laws of quantum mechanics and do not say where those come from.",
+      "quote": "Where, for starters, are the laws of quantum mechanics themselves supposed to have come from?",
+      "cite": [
+        {
+          "en": "David Albert, review of Lawrence Krauss, *A Universe from Nothing*, *New York Times Book Review* (2012)",
+          "ar": "ديفيد ألبرت، مراجعة كتاب لورنس كراوس *A Universe from Nothing*، *New York Times Book Review* (2012)",
+          "url": "https://www.nytimes.com/2012/03/25/books/review/a-universe-from-nothing-by-lawrence-m-krauss.html"
+        }
+      ],
+      "note": "Albert's point is about Krauss's book, not about theism; he is not arguing for God and must not be presented as doing so.",
+      "checked": "https://www.csus.edu/indiv/e/eppersonm/hist107/documents/albert,%20d%20-%20review%20of%20a%20universe%20from%20nothing,%20by%20lawrence%20krauss%20-%20nytimes.pdf"
+    },
+    {
+      "id": "061-e13",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "The physicist Sean Carroll argues that modern physics needs no external cause or mover for motion and, roughly speaking, none for the universe: the question is whether its existence is compatible with unbroken laws.",
+      "quote": "objects can move, and tend to do so, without any need for an external cause or mover. Roughly speaking, the same goes for the universe.",
+      "cite": [
+        {
+          "en": "Sean Carroll, APS News, 'The Back Page' (October 2016)",
+          "ar": "شون كارول، نشرة الجمعية الفيزيائية الأمريكية APS News (أكتوبر 2016)",
+          "url": "https://www.aps.org/apsnews/2016/10/the-back-page"
+        }
+      ],
+      "note": "The strongest form of the critic's case. Carroll also says nobody knows whether the universe had a beginning, or what the ultimate laws are.",
+      "checked": "https://www.aps.org/apsnews/2016/10/the-back-page"
+    },
+    {
+      "id": "061-e14",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A multiverse would not remove the question: whatever generates many universes has its own laws and conditions, and one can still ask why it exists.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 310–311",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 310–311 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "Do not claim it has been shown that every universe generator is itself finely tuned.",
+      "checked": "python engine/evidence.py brief 061 (lead from the book, already read)"
+    },
+    {
+      "id": "061-e15",
+      "kind": "quran",
+      "strength": "weak",
+      "claim": "The Qur'an calls natural regularity God's unchanging 'way' (sunna).",
+      "quote": "You will not find any change in the way of God",
+      "quote_ar": "وَلَن تَجِدَ لِسُنَّةِ اللَّهِ تَبْدِيلًا",
+      "cite": [
+        {
+          "en": "Quran 33:62",
+          "ar": "الأحزاب: 62"
+        },
+        {
+          "en": "Quran 35:43",
+          "ar": "فاطر: 43"
+        }
+      ],
+      "note": "Weak as used in the original. Both verses speak of God's way with peoples who reject and scheme, not of physical laws, and Ibn Kathir reads 33:62 as His way with the hypocrites. A writer may at most say Muslim writers have extended the word to the order of nature; better to leave these verses out and use 55:5 and 36:38–40.",
+      "checked": "lookup.py, quran 33:60-62, 35:42-43; https://api.quran.com/api/v4/tafsirs/14/by_ayah/33:62"
+    }
+  ],
+  "objections": [
+    {
+      "id": "061-o1",
+      "objection": "Believers credit God with whatever they cannot yet explain. Once plate movement explains the earthquake and evaporation explains the rain, there is nothing left for God to do.",
+      "answer": "A believer who points to God only where knowledge runs out is open to this. Islamic teaching attributes events to God through their causes, not only where causes are unknown: the Qur'an mentions the winds and clouds and says God sends them. Both the Ash'ari account and Ibn Taymiyya's make the causes themselves depend on Him. Learning the law tells us how the thing happens; it does not remove whatever makes there be a lawful world.",
+      "evidence": [
+        "061-e1",
+        "061-e6",
+        "061-e8",
+        "061-e9",
+        "061-e10"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 127–128",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 127–128 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "061-a1"
+      ]
+    },
+    {
+      "id": "061-o2",
+      "objection": "Once we know what causes something, there is no reason to suppose it also has a purpose. The mechanism is the whole story.",
+      "answer": "A complete account of the muscles does not show that the climber had no aim. Cause and purpose answer different questions, so one cannot be read off as cancelling the other. The critic is right that a mechanism does not show a purpose either; that needs its own reasons.",
+      "evidence": [
+        "061-e3"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 188",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 188 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "061-a2"
+      ]
+    },
+    {
+      "id": "061-o3",
+      "objection": "Physics now shows how a universe can arise from nothing: given a law such as gravity, it creates itself.",
+      "answer": "Hawking and Mlodinow do claim this. But the 'nothing' still includes a law and something for it to govern, and the physical states such proposals begin with are not the absence of everything. Albert pressed the point against Krauss: where do the laws come from? This is a reply to the move from the model to 'from nothing', not a denial of the physics.",
+      "evidence": [
+        "061-e11",
+        "061-e12",
+        "061-e2"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "061-o4",
+      "objection": "The universe need not have any outside explanation. It can simply follow its laws; and since laws only describe what happens, they call for no lawgiver either.",
+      "answer": "This is the serious alternative, and it should be stated fairly: one may hold that the lawful universe is where explanation stops. It is true that in physics no external mover is needed to keep things going. That answers how the universe evolves, not why there is a lawful reality at all. A descriptive law does not explain the regularity it describes. Whether that question has an answer is the real disagreement, and it is argued on grounds of reason (contingency), not settled by physics or by this answer alone.",
+      "evidence": [
+        "061-e13",
+        "061-e2",
+        "061-e7",
+        "061-e10"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "061-o5",
+      "objection": "A multiverse explains why some universe has orderly laws: with enough universes, ours is no surprise.",
+      "answer": "It may explain why observers find themselves in an orderly universe, if a suitable multiverse exists. It does not explain why there is a generating reality with its own laws. The question moves up a level.",
+      "evidence": [
+        "061-e14"
+      ],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "061-q1",
+      "text": "The plane analogy clarifies the question but does not settle it. That the universe needs an ultimate explanation, and of what kind, has to be supported by other arguments.",
+      "must_keep": true
+    },
+    {
+      "id": "061-q2",
+      "text": "Muslim theologians did not all agree about natural causation: the Ash'aris and Ibn Taymiyya differ on whether created things have causal powers of their own.",
+      "must_keep": true
+    },
+    {
+      "id": "061-q3",
+      "text": "The point made here is limited: the laws of nature by themselves cannot do the job of a creator. It does not on its own prove that God exists.",
+      "must_keep": true
+    },
+    {
+      "id": "061-q4",
+      "text": "Verses 33:62 and 35:43 concern God's way with peoples; they are not statements about physical law.",
+      "must_keep": true
+    },
+    {
+      "id": "061-q5",
+      "text": "An intelligent critic may hold that the lawful universe is a brute fact needing no explanation; showing that laws describe rather than produce does not by itself defeat that position.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 121,
+      "why": "whether science can answer every question, including 'from nothing'"
+    },
+    {
+      "article": 58,
+      "why": "the arguments from origin, order and providence"
+    },
+    {
+      "article": 60,
+      "why": "why a chain of dependent causes needs a foundation"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Al-Ghazali, *Al-Iqtisad fi al-I'tiqad*",
+      "ar": "الغزالي، *الاقتصاد في الاعتقاد*",
+      "source": "ghazali-iqtisad"
+    },
+    {
+      "en": "Ibn Taymiyya, *Majmu' al-Fatawa*, vol. 8, on decree and secondary causes",
+      "ar": "ابن تيمية، *مجموع الفتاوى*، المجلد الثامن، في القدر والأسباب",
+      "source": "ibn-taymiyya-majmu"
+    },
+    {
+      "en": "Tafsir Ibn Kathir, commentary on Quran 55:5",
+      "ar": "تفسير ابن كثير، تفسير الرحمن: 5",
+      "source": "ibn-kathir-tafsir"
+    }
+  ]
+}

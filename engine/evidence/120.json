@@ -1,0 +1,321 @@
+{
+  "id": 120,
+  "question": "Does reason have to give way to revelation?",
+  "question_ar": "كيف يجمع المسلم بين العقل والوحي؟",
+  "opposing_view": {
+    "claim": "Reason and revelation collide, and an honest person must choose: either a believer switches off his judgment and accepts whatever a text reports, or reason rules and only what it approves can be kept.",
+    "fair_concern": "Nobody should be asked to believe what is plainly impossible or to stop thinking in order to belong to a faith.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "120-e1",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "In the Sunni account, reason is how one comes to trust a revelation; if careful reasoning gives good grounds for that trust, it also gives grounds to accept what the revelation reports about things beyond observation. Two steps can each be examined: is this revelation trustworthy, and is this reading of this text sound?",
+      "quote": "That is not reason \"giving way.\" It is reason following its own conclusions consistently.",
+      "quote_ar": "وليس هذا «تنازلًا» من العقل، بل هو اتباع العقل لنتائجه باطراد.",
+      "cite": [],
+      "note": "The argument is conditional: it works only if both steps hold. Arguments for the first step are in answers 12, 16, 19 and 41."
+    },
+    {
+      "id": "120-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an repeatedly appeals to reason and rebukes those who do not use it.",
+      "quote": "Will you not reason?",
+      "quote_ar": "أَفَلَا تَعْقِلُونَ",
+      "cite": [
+        {
+          "en": "Quran 2:44",
+          "ar": "البقرة: 44"
+        },
+        {
+          "en": "Quran 22:46",
+          "ar": "الحج: 46"
+        },
+        {
+          "en": "Quran 8:22",
+          "ar": "الأنفال: 22"
+        }
+      ],
+      "note": "The original quotes the phrase without a reference; 2:44 has it.",
+      "checked": "lookup.py, quran 2:44, 22:46 and 8:22"
+    },
+    {
+      "id": "120-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya's largest work argues that sound reason and authentic revelation never truly conflict: when they seem to, either the rational premise is mistaken, or the report is not authentic, or it has been misunderstood.",
+      "quote": "sound reason and authentic revelation never truly conflict.",
+      "quote_ar": "العقل الصريح لا يعارض النقل الصحيح.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*",
+          "ar": "ابن تيمية، *درء تعارض العقل والنقل*",
+          "url": "",
+          "source": "ibn-taymiyya-dar"
+        }
+      ]
+    },
+    {
+      "id": "120-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya distinguishes what reason cannot reach by itself, which prophets do bring, such as details of the unseen and the afterlife, from what reason shows to be impossible, which they never bring.",
+      "quote": "never things reason shows to be impossible",
+      "quote_ar": "الرسل تأتي بمحارات العقول لا بمحالاتها",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Al-Jawab al-Sahih*, 4:391 and 400",
+          "ar": "ابن تيمية، *الجواب الصحيح*، 4/391 و400",
+          "url": "",
+          "source": "ibn-taymiyya-jawab"
+        }
+      ],
+      "note": "The Arabic terms are maharat al-'uqul (what bewilders the mind) and muhalat al-'uqul (what the mind shows to be impossible)."
+    },
+    {
+      "id": "120-e5",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "An apparent conflict can be one of three things that need different responses: a poorly attested report, something unfamiliar or hard to picture, or a genuine contradiction, meaning that the same thing is affirmed and denied in the same respect.",
+      "quote": "difficulty in imagining something is not evidence that it is impossible",
+      "quote_ar": "صعوبة التصور ليست دليلًا على الاستحالة",
+      "cite": [],
+      "note": "Only the third is a true clash between reason and revelation. For how reports are judged, see answer 101."
+    },
+    {
+      "id": "120-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "To the objection that rotted bones cannot live again, the Qur'an answers with a reason: the One who made them the first time can do it again.",
+      "quote": "He who produced them the first time",
+      "quote_ar": "الَّذِي أَنشَأَهَا أَوَّلَ مَرَّةٍ",
+      "cite": [
+        {
+          "en": "Quran 36:78–79",
+          "ar": "يس: 78–79"
+        }
+      ],
+      "note": "The answer assumes a creator who made them the first time; it shows that resurrection is not impossible for him, not by itself that it will happen."
+    },
+    {
+      "id": "120-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Shatibi warned against giving reason free rein in matters it has no means to judge.",
+      "quote": "Reason can show that God exists and that a messenger is truthful. It cannot, unaided, tell us the form of the prayer or what happens after death.",
+      "quote_ar": "فالعقل يثبت وجود الله وصدق الرسول، لكنه لا يخبرنا وحده بصفة الصلاة ولا بما بعد الموت.",
+      "cite": [
+        {
+          "en": "Al-Shatibi, *Al-I'tisam*, 1:831",
+          "ar": "الشاطبي، *الاعتصام* 1/831",
+          "url": "",
+          "source": "shatibi-itisam"
+        }
+      ],
+      "note": "The quoted sentences are the site's summary of the point, not al-Shatibi's own words. Do not attribute them to him as a quotation."
+    },
+    {
+      "id": "120-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn al-Qayyim argues against those who reinterpret texts whenever they find them unfamiliar.",
+      "cite": [
+        {
+          "en": "Ibn al-Qayyim, *Mukhtasar al-Sawa'iq al-Mursala*",
+          "ar": "ابن القيم، *مختصر الصواعق المرسلة*",
+          "url": "",
+          "source": "ibn-qayyim-sawaiq"
+        }
+      ]
+    },
+    {
+      "id": "120-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Hadith scholarship itself treated a clash with reason as a warning of forgery: Ibn al-Jawzi approved the rule that a report which contradicts reason, goes against established transmitted texts or undermines the foundations of the religion should be known to be fabricated.",
+      "quote_ar": "إذا رأيت الحديث يباين المعقول أو يخالف المنقول أو يناقض الأصول: فاعلم أنه موضوع",
+      "cite": [
+        {
+          "en": "Al-Suyuti, *Tadrib al-Rawi*, 1:327, quoting Ibn al-Jawzi",
+          "ar": "السيوطي، *تدريب الراوي*، 1/327، نقلًا عن ابن الجوزي",
+          "url": "https://islamqa.info/ar/answers/225512"
+        }
+      ],
+      "note": "Ibn al-Jawzi quotes it as a fine saying of someone else. 'Contradicts reason' means a real clash, not mere strangeness. Read through the page given, which quotes Tadrib al-Rawi; the printed work itself was not opened.",
+      "checked": "https://islamqa.info/ar/answers/225512"
+    },
+    {
+      "id": "120-e10",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Other Sunni theologians answered differently: Ibn Taymiyya wrote Dar' against a general rule, held by al-Razi and his followers and before them by al-Ghazali, that when decisive rational proof opposes a text's apparent meaning reason comes first, and the text is then reinterpreted or its meaning left to God.",
+      "quote_ar": "فوجب تقديم العقل ثم النقل إما أن يتأول وإما أن يفوض",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*, opening of vol. 1",
+          "ar": "ابن تيمية، *درء تعارض العقل والنقل*، مطلع المجلد الأول",
+          "url": "https://ar.wikisource.org/wiki/%D8%AF%D8%B1%D8%A1_%D8%AA%D8%B9%D8%A7%D8%B1%D8%B6_%D8%A7%D9%84%D8%B9%D9%82%D9%84_%D9%88%D8%A7%D9%84%D9%86%D9%82%D9%84/1",
+          "source": "ibn-taymiyya-dar"
+        }
+      ],
+      "note": "The quoted Arabic is the opponents' rule as Ibn Taymiyya reports it, not his own view. Their reason for it: reason is what establishes revelation, so overruling reason would undermine revelation too.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%AF%D8%B1%D8%A1_%D8%AA%D8%B9%D8%A7%D8%B1%D8%B6_%D8%A7%D9%84%D8%B9%D9%82%D9%84_%D9%88%D8%A7%D9%84%D9%86%D9%82%D9%84/1"
+    },
+    {
+      "id": "120-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an ties obedience to the Messenger to obedience to God and tells believers to take what he gives and leave what he forbids.",
+      "quote": "He who obeys the Messenger has obeyed Allāh",
+      "quote_ar": "مَّن يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ",
+      "cite": [
+        {
+          "en": "Quran 4:80",
+          "ar": "النساء: 80"
+        },
+        {
+          "en": "Quran 59:7",
+          "ar": "الحشر: 7"
+        }
+      ],
+      "note": "59:7 is set in the division of property gained without fighting; scholars apply its wording more widely. These verses bind a believer to what the Prophet actually said; whether a given report is his is a separate question.",
+      "checked": "lookup.py, quran 4:80 and 59:7"
+    },
+    {
+      "id": "120-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an faults people for denying what their knowledge does not yet encompass, and equally forbids following what one has no knowledge of.",
+      "quote": "Rather, they have denied that which they encompass not in knowledge",
+      "quote_ar": "بَلْ كَذَّبُوا بِمَا لَمْ يُحِيطُوا بِعِلْمِهِ",
+      "cite": [
+        {
+          "en": "Quran 10:39",
+          "ar": "يونس: 39"
+        },
+        {
+          "en": "Quran 17:36",
+          "ar": "الإسراء: 36"
+        }
+      ],
+      "note": "10:39 is about those who rejected the Qur'an; applying it to hadith is an extension of the principle. 17:36 guards against accepting reports without grounds too.",
+      "checked": "lookup.py, quran 10:39 and 17:36"
+    }
+  ],
+  "objections": [
+    {
+      "id": "120-o1",
+      "objection": "Any hadith that does not agree with reason may rightly be rejected, so we should keep only the part of the Sunnah that reason accepts.",
+      "answer": "Part of this is right: hadith scholars did treat a real clash with reason as a sign that a report was forged. But 'does not agree with' is far wider than 'contradicts'. A matter of the unseen may be beyond what reason can reach, or strange, without being impossible. The rule also has to say whose reason and by what test, since people's sense of the reasonable differs. And the Qur'an binds believers to what the Messenger said, so the proper questions are whether he said it, what it means, and whether it truly asserts an impossibility.",
+      "evidence": [
+        "120-e9",
+        "120-e4",
+        "120-e5",
+        "120-e11",
+        "120-e12"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 578",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 578 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "120-a1"
+      ]
+    },
+    {
+      "id": "120-o2",
+      "objection": "This makes revelation impossible to test: whenever a clash appears you call the reasoning faulty, the report weak or the text misread.",
+      "answer": "Those are real possibilities that have to be shown, not merely announced: a report's chain and wording can be examined, and so can a rational premise. A reader who finds a text that is both authentic and clear in asserting a real contradiction would have a case against the revelation itself. But the confidence that no such text exists rests on the prior case for revelation, and should be said to rest there.",
+      "evidence": [
+        "120-e1",
+        "120-e3",
+        "120-e5"
+      ]
+    },
+    {
+      "id": "120-o3",
+      "objection": "It is circular: reason is used to accept revelation, then told to be quiet.",
+      "answer": "Reason is not told to be quiet. It judges whether the source is trustworthy, whether the report is sound, what the words mean and whether they assert something impossible. What it does not claim is to discover on its own the details a trustworthy source reports about things beyond its reach.",
+      "evidence": [
+        "120-e1",
+        "120-e4",
+        "120-e7"
+      ]
+    },
+    {
+      "id": "120-o4",
+      "objection": "Muslim theologians themselves ruled that reason overrides the text, so the neat harmony is only one party's view.",
+      "answer": "It is true that al-Razi and, before him, al-Ghazali gave decisive reason priority over the apparent meaning of a text. They did not thereby discard the text: they reinterpreted it or left its meaning to God. Ibn Taymiyya and Ibn al-Qayyim disputed the rule. The disagreement is real and about where to draw the line, not about whether revelation may assert the impossible.",
+      "evidence": [
+        "120-e10",
+        "120-e8",
+        "120-e3"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "120-q1",
+      "text": "Sunni scholars have not all framed this the same way: theologians such as al-Ghazali and al-Razi held that decisive reason comes first and the text is then reinterpreted, a rule Ibn Taymiyya rejected.",
+      "must_keep": true
+    },
+    {
+      "id": "120-q2",
+      "text": "Reason does have a say over reports: a genuine contradiction with what reason establishes counts against a report's authenticity or against a proposed reading of it.",
+      "must_keep": true
+    },
+    {
+      "id": "120-q3",
+      "text": "The argument is conditional. Accepting a teaching about the unseen is reasonable only if there is good reason to trust the revelation and this reading of the text is sound; this answer does not prove either.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 41,
+      "why": "how a person comes to trust the Qur'an and the Prophet through evidence and reflection"
+    },
+    {
+      "article": 101,
+      "why": "how hadith reports are judged"
+    },
+    {
+      "article": 12,
+      "why": "the case for God"
+    },
+    {
+      "article": 16,
+      "why": "the case for the Qur'an's origin"
+    },
+    {
+      "article": 19,
+      "why": "the case for prophethood"
+    },
+    {
+      "article": 105,
+      "why": "interpreting texts soundly"
+    },
+    {
+      "article": 121,
+      "why": "whether science can answer every question"
+    },
+    {
+      "article": 173,
+      "why": "Can I believe in God without following a religion?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Abdullah al-'Ujayri, *Yanbu' al-Ghawaya al-Fikriyya*",
+      "ar": "عبد الله العجيري، *ينبوع الغواية الفكرية*",
+      "url": ""
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "id": 136,
+  "question": "Does Islam command war until the whole world submits?",
+  "question_ar": "هل يأمر الإسلام بالقتال حتى يخضع العالم كله؟",
+  "opposing_view": {
+    "claim": "Islam's command to fight is not limited to defence: it moved from patience to permission to a standing order to fight until religion is God's and non-Muslims convert or pay tribute, and classical law made expansion a duty of the ruler.",
+    "fair_concern": "No people should live under a standing threat of war because of what they believe, and neighbours are entitled to ask whether peace with Muslims can be real and lasting.",
+    "cite": [
+      {
+        "en": "Quran 8:39",
+        "ar": "الأنفال: 39"
+      },
+      {
+        "en": "Quran 9:29",
+        "ar": "التوبة: 29"
+      },
+      {
+        "en": "Sahih al-Bukhari 25",
+        "ar": "صحيح البخاري 25",
+        "url": "https://sunnah.com/bukhari:25",
+        "source": "bukhari-sahih"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "136-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an ties the command to fight to an enemy who is fighting, and forbids transgression.",
+      "quote": "Fight in the way of Allāh those who fight against you but do not transgress. Indeed, Allāh does not like transgressors.",
+      "quote_ar": "وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا ۚ إِنَّ اللَّهَ لَا يُحِبُّ الْمُعْتَدِينَ",
+      "cite": [
+        {
+          "en": "Quran 2:190",
+          "ar": "البقرة: 190"
+        }
+      ],
+      "note": "Early exegetes differed. Al-Rabi' and Ibn Zayd held it abrogated by Surah 9. Al-Tabari rejects abrogation, following Umar ibn Abd al-Aziz, but reads 'do not transgress' as protecting women, children and others who do not wage war, and still allows calling unbelievers by force until they obey or, if People of the Book, pay jizya. Do not present al-Tabari as teaching self-defence only.",
+      "checked": "lookup.py, quran 2:190; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:190"
+    },
+    {
+      "id": "136-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The first permission to fight was given to people under attack who had been expelled for their faith, and its stated concern includes keeping monasteries, churches and synagogues standing as well as mosques.",
+      "quote": "Permission [to fight] has been given to those who are being fought, because they were wronged.",
+      "quote_ar": "أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا",
+      "cite": [
+        {
+          "en": "Quran 22:39-40",
+          "ar": "الحج: 39-40"
+        }
+      ],
+      "note": "Verse 40: 'were it not that Allāh checks the people, some by means of others, there would have been demolished monasteries, churches, synagogues, and mosques'.",
+      "checked": "lookup.py, quran 22:39-40"
+    },
+    {
+      "id": "136-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Where an enemy stands aside, does not fight and offers peace, the Qur'an gives no ground for fighting them, and tells Muslims to incline to peace when the other side does.",
+      "quote": "So if they remove themselves from you and do not fight you and offer you peace, then Allāh has not made for you a cause [for fighting] against them.",
+      "quote_ar": "فَإِنِ اعْتَزَلُوكُمْ فَلَمْ يُقَاتِلُوكُمْ وَأَلْقَوْا إِلَيْكُمُ السَّلَمَ فَمَا جَعَلَ اللَّهُ لَكُمْ عَلَيْهِمْ سَبِيلًا",
+      "cite": [
+        {
+          "en": "Quran 4:90",
+          "ar": "النساء: 90"
+        },
+        {
+          "en": "Quran 8:61",
+          "ar": "الأنفال: 61"
+        }
+      ],
+      "note": "4:89, just before, orders seizing and killing those who turn away, and 4:90-91 state the exceptions. Some classical exegetes held verses like these abrogated (see answer 155).",
+      "checked": "lookup.py, quran 4:89-91 and 8:61"
+    },
+    {
+      "id": "136-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Justice and kindness toward non-Muslims who neither fight Muslims over religion nor drive them out are not forbidden, and God loves those who act justly.",
+      "quote": "Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them. Indeed, Allāh loves those who act justly.",
+      "quote_ar": "لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَارِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ",
+      "cite": [
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        }
+      ],
+      "checked": "lookup.py, quran 60:8"
+    },
+    {
+      "id": "136-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The war passage of Surah 9 concerns a treaty war: it exempts those who kept their treaties, grants asylum to a polytheist who asks, and names oath-breaking and first attack as reasons.",
+      "quote": "Would you not fight against a people who broke their oaths and determined to expel the Messenger, and they had begun [the attack upon] you the first time?",
+      "quote_ar": "أَلَا تُقَاتِلُونَ قَوْمًا نَّكَثُوا أَيْمَانَهُمْ وَهَمُّوا بِإِخْرَاجِ الرَّسُولِ وَهُم بَدَءُوكُمْ أَوَّلَ مَرَّةٍ",
+      "cite": [
+        {
+          "en": "Quran 9:13",
+          "ar": "التوبة: 13"
+        },
+        {
+          "en": "Quran 9:4-7",
+          "ar": "التوبة: 4-7"
+        }
+      ],
+      "note": "9:5 offers release to those who repent, pray and give zakah, and 9:36 says to fight the polytheists all together 'as they fight against you collectively'. This passage is about Arab polytheists; 9:29 is a separate ruling.",
+      "checked": "lookup.py, quran 9:1-7, 9:12-13, 9:36"
+    },
+    {
+      "id": "136-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "'Fight them until there is no fitnah and the religion is for God' was explained by the Companion Ibn Umar as ending the persecution in which a Muslim was killed or chained for his faith, a goal he said had been reached.",
+      "quote": "And fight against them until there is no fitnah and [until] the religion [i.e., worship], all of it, is for Allāh. And if they cease - then indeed, Allāh is Seeing of what they do.",
+      "quote_ar": "وَقَاتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌ وَيَكُونَ الدِّينُ كُلُّهُ لِلَّهِ ۚ فَإِنِ انتَهَوْا فَإِنَّ اللَّهَ بِمَا يَعْمَلُونَ بَصِيرٌ",
+      "cite": [
+        {
+          "en": "Quran 8:39",
+          "ar": "الأنفال: 39"
+        },
+        {
+          "en": "Sahih al-Bukhari 4650",
+          "ar": "صحيح البخاري 4650",
+          "url": "https://sunnah.com/bukhari:4650",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "This reading is not the only classical one. Al-Tabari, citing Ibn Abbas, Mujahid, Qatada and others, reads fitnah here (in 2:193) as polytheism itself, while glossing the command as fighting the polytheists who fight you. Ibn Umar was speaking about why he would not join a war between Muslims. On 8:39 itself al-Tabari reads fitnah as polytheism, citing Ibn Abbas, al-Hasan, Qatada, al-Suddi and others, and addresses the command to the case where the polytheists return to war.",
+      "checked": "lookup.py, quran 8:39, bukhari:4650 and bukhari:4513; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:193; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/8:39"
+    },
+    {
+      "id": "136-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Faith cannot be forced: the Qur'an rules out compulsion and asks the Prophet whether he would compel people to believe.",
+      "quote": "And had your Lord willed, those on earth would have believed - all of them entirely. Then, [O Muḥammad], would you compel the people in order that they become believers?",
+      "quote_ar": "وَلَوْ شَاءَ رَبُّكَ لَآمَنَ مَن فِي الْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ النَّاسَ حَتَّىٰ يَكُونُوا مُؤْمِنِينَ",
+      "cite": [
+        {
+          "en": "Quran 10:99",
+          "ar": "يونس: 99"
+        },
+        {
+          "en": "Quran 2:256",
+          "ar": "البقرة: 256"
+        }
+      ],
+      "note": "This bars forcing belief. It does not by itself bar bringing a territory under Muslim rule. Some early exegetes (al-Dahhak, al-Suddi, Ibn Zayd) held 2:256 abrogated; Ibn Taymiyyah says the majority did not.",
+      "checked": "lookup.py, quran 10:99 and 2:256; Ibn Taymiyyah, Qa'ida, https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.QacidaFiQitalKuffar/0728IbnTaymiyya.QacidaFiQitalKuffar.Sham19Y0147669-ara1 (pp. 120-123)"
+    },
+    {
+      "id": "136-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an expects religious difference to continue, so a world in which everyone believes is not presented as something war is to produce.",
+      "quote": "And if your Lord had willed, He could have made mankind one community; but they will not cease to differ,",
+      "quote_ar": "وَلَوْ شَاءَ رَبُّكَ لَجَعَلَ النَّاسَ أُمَّةً وَاحِدَةً ۖ وَلَا يَزَالُونَ مُخْتَلِفِينَ",
+      "cite": [
+        {
+          "en": "Quran 11:118",
+          "ar": "هود: 118"
+        },
+        {
+          "en": "Quran 5:48",
+          "ar": "المائدة: 48"
+        }
+      ],
+      "note": "5:64 also speaks of enmity among some non-Muslims lasting until the Day of Resurrection. These verses concern belief; they do not by themselves settle who should rule.",
+      "checked": "lookup.py, quran 11:118, 5:48, 5:64"
+    },
+    {
+      "id": "136-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does command fighting a group of the People of the Book until they pay jizya in a lowered state; the stated end is payment and submission to rule, not conversion.",
+      "quote": "Fight against those who do not believe in Allāh or in the Last Day and who do not consider unlawful what Allāh and His Messenger have made unlawful and who do not adopt the religion of truth [i.e., Islām] from those who were given the Scripture - [fight] until they give the jizyah willingly while they are humbled.",
+      "quote_ar": "قَاتِلُوا الَّذِينَ لَا يُؤْمِنُونَ بِاللَّهِ وَلَا بِالْيَوْمِ الْآخِرِ وَلَا يُحَرِّمُونَ مَا حَرَّمَ اللَّهُ وَرَسُولُهُ وَلَا يَدِينُونَ دِينَ الْحَقِّ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ حَتَّىٰ يُعْطُوا الْجِزْيَةَ عَن يَدٍ وَهُمْ صَاغِرُونَ",
+      "cite": [
+        {
+          "en": "Quran 9:29",
+          "ar": "التوبة: 29"
+        }
+      ],
+      "note": "The verse itself mentions no prior attack. Al-Tabari reports from Mujahid that it came down when the Prophet was ordered to war with the Romans, after which he set out for Tabuk. Al-Tabari glosses 'humbled' as lowly and subdued.",
+      "checked": "lookup.py, quran 9:29; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/9:29"
+    },
+    {
+      "id": "136-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The report 'I have been commanded to fight the people until they testify' is authentic, and a sahih wording of it reads 'the polytheists'.",
+      "quote": "I have been commanded to fight the idolators until they bear witness to La ilaha illallah",
+      "quote_ar": "أُمِرْتُ أَنْ أُقَاتِلَ الْمُشْرِكِينَ حَتَّى يَشْهَدُوا أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ",
+      "cite": [
+        {
+          "en": "Sunan al-Nasa'i 3966",
+          "ar": "سنن النسائي 3966",
+          "url": "https://sunnah.com/nasai:3966"
+        },
+        {
+          "en": "Sahih al-Bukhari 25",
+          "ar": "صحيح البخاري 25",
+          "url": "https://sunnah.com/bukhari:25",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Ibn Taymiyyah reads the report as naming the point at which fighting must stop, not a command to fight everyone until that point; the latter, he says, contradicts the texts and consensus, since jizya-payers and those at peace are not fought. Other jurists used the report more expansively against polytheists.",
+      "checked": "lookup.py, nasai:3966 (graded sahih by al-Albani), bukhari:25, muslim:21; Ibn Taymiyyah, Qa'ida, https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.QacidaFiQitalKuffar/0728IbnTaymiyya.QacidaFiQitalKuffar.Sham19Y0147669-ara1 (pp. 94-95)"
+    },
+    {
+      "id": "136-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet's standing instruction to commanders was to offer an enemy Islam, then jizya, and to hold back from them if they accepted either; fighting came only if both were refused.",
+      "quote": "If they refuse demand jizyah (poll tax) from them, if they agree accept it from them and refrain from them.",
+      "quote_ar": "فَإِنْ هُمْ أَبَوْا فَادْعُهُمْ إِلَى إِعْطَاءِ الْجِزْيَةِ فَإِنْ أَجَابُوا فَاقْبَلْ مِنْهُمْ وَكُفَّ عَنْهُمْ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2612",
+          "ar": "سنن أبي داود 2612",
+          "url": "https://sunnah.com/abudawud:2612",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "The same hadith is in Sahih Muslim 1731. The instruction concerns 'the polytheists who are your enemy'. It shows conversion was not the only exit, and also that a refusal of both terms led to fighting.",
+      "checked": "lookup.py, abudawud:2612 (graded sahih)"
+    },
+    {
+      "id": "136-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet told Muslims to leave some peoples alone as long as they left Muslims alone, and not to wish to meet the enemy.",
+      "quote": "Let the Abyssinians alone as long as they let you alone, and let the Turks alone as long as they leave you alone",
+      "quote_ar": "دَعُوا الْحَبَشَةَ مَا وَدَعُوكُمْ وَاتْرُكُوا التُّرْكَ مَا تَرَكُوكُمْ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4302",
+          "ar": "سنن أبي داود 4302",
+          "url": "https://sunnah.com/abudawud:4302",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 2965",
+          "ar": "صحيح البخاري 2965",
+          "url": "https://sunnah.com/bukhari:2965",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "4302 is graded hasan. It names two peoples only, so it is no general rule by itself. Bukhari 2965: 'Do not wish to face the enemy (in a battle) and ask Allah to save you', followed by an order to be steadfast and the line that Paradise is under the shade of swords.",
+      "checked": "lookup.py, abudawud:4302 and bukhari:2965"
+    },
+    {
+      "id": "136-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyyah reports two well-known views on why unbelievers are fought: the majority (Malik, Ahmad, Abu Hanifa and others) held the reason is their waging war, al-Shafi'i that it is unbelief itself; he sides with the majority.",
+      "quote": "The Prophet did not begin fighting against any of the unbelievers.",
+      "quote_ar": "فهو لم يبدأ أحدا من الكفار بقتال",
+      "cite": [
+        {
+          "en": "Ibn Taymiyyah, Qa'ida mukhtasara fi qital al-kuffar, pp. 87-95 and 133",
+          "ar": "ابن تيمية، قاعدة مختصرة في قتال الكفار ومهادنتهم، ص 87-95 و133",
+          "url": "https://shamela.ws/book/147669"
+        }
+      ],
+      "note": "English quote is a translation from the Arabic. The statement about the Prophet is Ibn Taymiyyah's historical judgement, which critics and many historians dispute. On 'the religion is for God' he says this is met when Islam's word is dominant and God's rule prevails, including through jizya: so the majority view as he states it is about not killing or forcing non-combatant unbelievers, and is not a modern doctrine of state equality.",
+      "checked": "https://raw.githubusercontent.com/OpenITI/0750AH/master/data/0728IbnTaymiyya/0728IbnTaymiyya.QacidaFiQitalKuffar/0728IbnTaymiyya.QacidaFiQitalKuffar.Sham19Y0147669-ara1"
+    },
+    {
+      "id": "136-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical law did teach offensive jihad: Ibn Qudama calls it a collective duty in the view of nearly all scholars, part of which is that an army is sent every year against the enemy in their own lands.",
+      "quote": "And every year an army is sent to raid the enemy in their lands.",
+      "quote_ar": "ويبعث في كل سنة جيش يغيرون على العدو في بلادهم",
+      "cite": [
+        {
+          "en": "Ibn Qudama, al-Mughni, vol. 9, pp. 196-197",
+          "ar": "ابن قدامة، المغني، ج 9، ص 196-197",
+          "url": "https://shamela.ws/book/8463/4111",
+          "source": "ibn-qudama-mughni"
+        }
+      ],
+      "note": "English quote is a translation from the Arabic. Sa'id ibn al-Musayyab is reported to have made jihad an individual duty. A duty of the community discharged by the ruler is not a licence for private violence.",
+      "checked": "https://shamela.ws/book/8463/4110 and https://shamela.ws/book/8463/4111"
+    },
+    {
+      "id": "136-e15",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The historian Patricia Crone writes that classical jihad was missionary warfare aimed at political submission and ideally conversion, that the Qur'an's rules seem much more pacifist than the jurists', and that mass forced conversion was very rare.",
+      "quote": "What the Quran has to say on the subject is a different question: the rules it presupposes seem to be a good deal more pacifist than those developed by the jurists and exegetes.",
+      "cite": [
+        {
+          "en": "Patricia Crone, 'Jihad': idea and history, openDemocracy (2007)",
+          "ar": "باتريشيا كرون، 'Jihad': idea and history، موقع openDemocracy (2007)",
+          "url": "https://www.opendemocracy.net/en/jihad-4579jsp/"
+        }
+      ],
+      "note": "Use both sides of it. Crone also calls classical jihad 'religious imperialism', says Islam was spread by force 'in one sense, yes', that captives often chose between Islam and death, and that modern Muslims who call offensive jihad an Orientalist invention are wrong. She adds that the Muslim record of tolerance is generally good.",
+      "checked": "https://www.opendemocracy.net/en/jihad-4579jsp/"
+    },
+    {
+      "id": "136-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In the war with Persia under Umar, the envoy al-Mughira told Khosrau's representative that the Prophet had ordered them to fight until the Persians worshipped God alone or paid jizya.",
+      "quote": "Our Prophet, the Messenger of our Lord, has ordered us to fight you till you worship Allah Alone or give Jizya (i.e. tribute)",
+      "quote_ar": "فَأَمَرَنَا نَبِيُّنَا رَسُولُ رَبِّنَا صلى الله عليه وسلم أَنْ نَقَاتِلَكُمْ حَتَّى تَعْبُدُوا اللَّهَ وَحْدَهُ أَوْ تُؤَدُّوا الْجِزْيَةَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3159",
+          "ar": "صحيح البخاري 3159",
+          "url": "https://sunnah.com/bukhari:3159",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Authentic and uncomfortable for a defence-only reading. It is said on a battlefield, facing an army the report puts at forty thousand.",
+      "checked": "lookup.py, bukhari:3159"
+    },
+    {
+      "id": "136-e17",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical jurists differed over who could pay jizya: al-Shafi'i, and Ahmad in the apparent view of his school, accepted it only from Jews, Christians and Zoroastrians, so that for other unbelievers the choice was Islam or being killed.",
+      "quote": "As for others than these, it is Islam or being killed.",
+      "quote_ar": "ومن سواهم، فالإسلام أو القتل",
+      "cite": [
+        {
+          "en": "Ibn Qudama, al-Mughni, vol. 9, p. 333",
+          "ar": "ابن قدامة، المغني، ج 9، ص 333",
+          "url": "https://shamela.ws/book/8463/4247",
+          "source": "ibn-qudama-mughni"
+        }
+      ],
+      "note": "English quote is a translation of al-Khiraqi's text, which Ibn Qudama explains and defends. 'These' are Jews, Christians and Magians (Zoroastrians). Other views he records: a second report from Ahmad accepts jizya from all unbelievers except Arab idol worshippers; Abu Hanifa from all except Arabs; from Malik, all except the polytheists of Quraysh; al-Awza'i from all.",
+      "checked": "https://shamela.ws/book/8463/4247"
+    },
+    {
+      "id": "136-e18",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet's deathbed instruction ordered the polytheists out of the Arabian Peninsula and told Muslims to keep giving gifts to visiting delegations, and the Qur'an sets aside part of the alms for winning hearts.",
+      "quote": "Expel the pagans from the Arabian Peninsula, respect and give gifts to the foreign delegates as you have seen me dealing with them.",
+      "quote_ar": "أَخْرِجُوا الْمُشْرِكِينَ مِنْ جَزِيرَةِ الْعَرَبِ، وَأَجِيزُوا الْوَفْدَ بِنَحْوِ مَا كُنْتُ أُجِيزُهُمْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3053",
+          "ar": "صحيح البخاري 3053",
+          "url": "https://sunnah.com/bukhari:3053",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 9:60",
+          "ar": "التوبة: 60"
+        },
+        {
+          "en": "Quran 86:15-17",
+          "ar": "الطارق: 15-17"
+        }
+      ],
+      "note": "Quran 9:60 names 'bringing hearts together [for Islam]' among the uses of zakah. Quran 86:15-17: 'Indeed, they are planning a plan, But I am planning a plan. So allow time for the disbelievers. Leave them awhile.' The verses speak of God's answer to a plot and name no plan for Muslims to strike later. The expulsion order has its own answer (163).",
+      "checked": "lookup.py, bukhari:3053, quran 9:60 and 86:15-17"
+    }
+  ],
+  "objections": [
+    {
+      "id": "136-o1",
+      "objection": "The teaching changed with Muslim strength, from patience, to self-defence, to fighting until religion is God's alone, so the last stage cancels the gentle verses and patience was only waiting for power.",
+      "answer": "The order of patience, then permission, then command is real, and some early authorities (al-Rabi', Ibn Zayd) held that Surah 9 abrogated 2:190. But al-Tabari rejects that abrogation claim as unproven, and the late passage still keeps treaties, asylum and a stated cause. Many jurists, al-Tabari and Ibn Qudama among them, did hold that fighting could go beyond defence; that must be said.",
+      "evidence": [
+        "136-e1",
+        "136-e2",
+        "136-e5",
+        "136-e6",
+        "136-e14"
+      ],
+      "cite": [
+        {
+          "en": "Quran 2:193",
+          "ar": "البقرة: 193"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 2:190",
+          "ar": "الطبري، جامع البيان، تفسير البقرة: 190",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:190",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "allegations": [
+        "136-a5"
+      ]
+    },
+    {
+      "id": "136-o2",
+      "objection": "Qur'an 9:29 orders war on Jews and Christians, for their beliefs, until they convert or submit and pay tribute humbled; jurists made this the caliph's duty.",
+      "answer": "Largely right about the text and the classical law: the verse names beliefs rather than an attack, ends in jizya and a lowered status, and jurists built a duty on it. What it does not do is demand conversion: payment ends the fighting. It speaks of a group 'from those who were given the Scripture', and was linked to war with Rome. Scholars who limit it to hostile powers read it with 2:190 and 60:8; that is an interpretation, not the verse's own wording. What jizya meant is answer 137.",
+      "evidence": [
+        "136-e9",
+        "136-e11",
+        "136-e4",
+        "136-e14"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 1731",
+          "ar": "صحيح مسلم 1731",
+          "url": "https://sunnah.com/muslim:1731a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "allegations": [
+        "136-a8",
+        "136-a9",
+        "136-a13"
+      ]
+    },
+    {
+      "id": "136-o3",
+      "objection": "Muhammad said he was ordered to fight people until they testify to the faith, so peace is possible only after conversion or subjugation.",
+      "answer": "The report is authentic. It cannot mean every human being, because the Qur'an and the Prophet's own instructions accept jizya, treaties and peace in place of conversion, and a sahih wording says 'the polytheists'. Ibn Taymiyyah reads it as the point where fighting must stop. Other jurists read it more widely against polytheists. Al-Shafi'i, and Ahmad in his school's apparent view, accepted jizya only from Jews, Christians and Zoroastrians, so for other polytheists the classical choice was Islam or death; others allowed jizya far more widely. Inviting to Islam before any fighting was a restraint, not a licence to attack whoever declines.",
+      "evidence": [
+        "136-e10",
+        "136-e11",
+        "136-e3",
+        "136-e13",
+        "136-e17"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 21",
+          "ar": "صحيح مسلم 21",
+          "url": "https://sunnah.com/muslim:21a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "allegations": [
+        "136-a4"
+      ]
+    },
+    {
+      "id": "136-o4",
+      "objection": "God sent Muhammad to make Islam prevail over every religion, so the goal is a world with no unbelievers: each one converted, ruled or killed, and 'peace' means only the state after that.",
+      "answer": "The verses foretell that God will make the religion of truth prevail; they contain no command to fight. Al-Tabari himself glosses the phrase as raising Islam above all religions, and records differing explanations, one placing it at the return of Jesus, another (Ibn Abbas) taking it to mean God would show the Prophet all matters of the religion. A world emptied of unbelievers contradicts verses that expect difference to last and forbid compulsion. But classical jurists did aim at Muslim rule over more lands, and that aim should not be denied.",
+      "evidence": [
+        "136-e8",
+        "136-e7",
+        "136-e4",
+        "136-e15"
+      ],
+      "cite": [
+        {
+          "en": "Quran 9:33 and 48:28",
+          "ar": "التوبة: 33، والفتح: 28"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 9:33",
+          "ar": "الطبري، جامع البيان، تفسير التوبة: 33",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/9:33",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "allegations": [
+        "136-a3",
+        "136-a14"
+      ]
+    },
+    {
+      "id": "136-o5",
+      "objection": "Jihad is a permanent duty; whoever dies without fighting or wishing to dies with a trait of hypocrisy. There is no peaceful Islam apart from this.",
+      "answer": "The hadith is in Sahih Muslim; Ibn al-Mubarak, who transmitted it, thought it applied to the Prophet's own time. Ibn Qudama lists it among the arguments for making jihad every individual's duty, and rejects that view. Classical law made fighting a collective duty under a ruler, with conditions, not every believer's private task; the Qur'an promises good to those who stay as well as those who go (4:95), and says not all should go out (9:122). Jihad also means more than war (answer 26). How much of the sources concern war is answer 156.",
+      "evidence": [
+        "136-e14",
+        "136-e12"
+      ],
+      "cite": [
+        {
+          "en": "Sahih Muslim 1910",
+          "ar": "صحيح مسلم 1910",
+          "url": "https://sunnah.com/muslim:1910",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 4:95 and 9:122",
+          "ar": "النساء: 95، والتوبة: 122"
+        }
+      ],
+      "allegations": [
+        "136-a1",
+        "136-a11"
+      ]
+    },
+    {
+      "id": "136-o6",
+      "objection": "The letters to rulers ('accept Islam and you will be safe'), the promise to spend the treasures of Persia and Byzantium, and the conquests under his successors show a programme of expansion.",
+      "answer": "The letter to Heraclius invites to Islam, quotes 3:64's call to common ground and does not mention war, though 'you will be safe' can be read as a warning; the treasures report is a prediction. Ibn Taymiyyah holds that fighting with Rome began after Christians in Syria killed converts. But al-Mughira's words to the Persians state an aim of worship or jizya, and the conquests went far beyond repelling an attack on Medina. Jurists counted them as jihad. Why each campaign happened is a historical question; defence alone does not explain them.",
+      "evidence": [
+        "136-e16",
+        "136-e13",
+        "136-e15"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 2941",
+          "ar": "صحيح البخاري 2941",
+          "url": "https://sunnah.com/bukhari:2941",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3618",
+          "ar": "صحيح البخاري 3618",
+          "url": "https://sunnah.com/bukhari:3618",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Ibn Taymiyyah, Qa'ida mukhtasara, pp. 134-136",
+          "ar": "ابن تيمية، قاعدة مختصرة في قتال الكفار، ص 134-136",
+          "url": "https://shamela.ws/book/147669"
+        }
+      ],
+      "allegations": [
+        "136-a2",
+        "136-a7"
+      ]
+    },
+    {
+      "id": "136-o7",
+      "objection": "'Defensive only' is empty: unbelief itself counts as persecution, so any war is defence, and the Prophet announced after the Trench that Muslims would now do the attacking.",
+      "answer": "If fitnah meant only unbelief, the objection would bite, and several early exegetes did read it as polytheism. Ibn Umar reads it as persecution of Muslims, and in 2:217 it stands beside expulsion and blocking access to the Sacred Mosque. The words after the Trench were said on the day of the confederates, who had just besieged Medina; taking the initiative in a war already under way is not the same as war on everyone. Yet al-Shafi'i did make unbelief the ground, against the majority as Ibn Taymiyyah reports it.",
+      "evidence": [
+        "136-e6",
+        "136-e13",
+        "136-e5",
+        "136-e3"
+      ],
+      "cite": [
+        {
+          "en": "Quran 2:217",
+          "ar": "البقرة: 217"
+        },
+        {
+          "en": "Sahih al-Bukhari 4109",
+          "ar": "صحيح البخاري 4109",
+          "url": "https://sunnah.com/bukhari:4109",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "136-a6"
+      ]
+    },
+    {
+      "id": "136-o8",
+      "objection": "Jihad includes patient political methods: winning non-Muslim leaders with gifts, as in the deathbed order, and giving unbelievers respite until Muslims are strong enough to dominate them.",
+      "answer": "Winning hearts with alms is real (9:60). The deathbed order expels the polytheists from Arabia and keeps up gifts to visiting delegations; it speaks of no respite or later attack. 'Allow time for the disbelievers' (86:17) follows God's words about answering their plot and names no plan to strike later. The expulsion order has its own answer (163).",
+      "evidence": [
+        "136-e18"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Jihad”",
+          "ar": "موقع cspii.org، صفحة “Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/jihad/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "136-a12"
+      ]
+    }
+  ],
+  "set_aside": [
+    {
+      "allegation": "136-a10",
+      "why": "It is about non-violent methods (money, deception, silencing critics, political influence), not a command of war until the world submits. Deception is answered in answer 135, migration and taking over in answer 165, and the wider meaning of jihad in answer 26."
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "136-q1",
+      "text": "Classical Sunni law did not limit fighting to self-defence: it taught offensive jihad as a collective duty of the community under its ruler, up to an army sent into enemy lands each year.",
+      "must_keep": true
+    },
+    {
+      "id": "136-q2",
+      "text": "Qur'an 9:29 names beliefs, not a prior attack, and ends in jizya paid from a subordinate status.",
+      "must_keep": true
+    },
+    {
+      "id": "136-q3",
+      "text": "Muslim authorities disagreed: al-Shafi'i made unbelief itself the ground for fighting, some early exegetes held peaceful verses abrogated, and several read fitnah as polytheism.",
+      "must_keep": true
+    },
+    {
+      "id": "136-q4",
+      "text": "The early conquests took lands from two empires and cannot be explained as repelling an attack on Medina alone.",
+      "must_keep": true
+    },
+    {
+      "id": "136-q5",
+      "text": "Islam does call all people to believe and foretells that its truth will prevail, and fighting in God's cause is a real and praised duty within its conditions. The point is that war is not a means of making the world believe.",
+      "must_keep": true
+    },
+    {
+      "id": "136-q6",
+      "text": "Some jurists, al-Shafi'i and the apparent Hanbali view among them, accepted jizya only from Jews, Christians and Zoroastrians, so for other polytheists the classical choice was Islam or death.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 25,
+      "why": "whether Islam was spread by force"
+    },
+    {
+      "article": 26,
+      "why": "the meaning of jihad and the sword verse"
+    },
+    {
+      "article": 92,
+      "why": "the rules of war"
+    },
+    {
+      "article": 137,
+      "why": "what jizya and dhimmi status meant"
+    },
+    {
+      "article": 155,
+      "why": "whether later war verses cancelled the peace verses"
+    },
+    {
+      "article": 163,
+      "why": "why non-Muslims were told to leave Arabia"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Patricia Crone, 'Jihad': idea and history",
+      "ar": "باتريشيا كرون، 'Jihad': idea and history",
+      "url": "https://www.opendemocracy.net/en/jihad-4579jsp/"
+    },
+    {
+      "en": "Ibn Taymiyyah, *Qa'ida mukhtasara fi qital al-kuffar*",
+      "ar": "ابن تيمية، *قاعدة مختصرة في قتال الكفار ومهادنتهم*",
+      "url": "https://shamela.ws/book/147669"
+    }
+  ]
+}

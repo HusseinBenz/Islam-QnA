@@ -1,0 +1,9 @@
+{
+  "id": 98,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, second paragraph", "problem": "'Did not find it strong to say the reports were heard before he turned Kharijite' is awkward to parse, and 'best excuse' does not say whom it excuses.", "fix": "For example: 'Ibn Hajar thought the best defence of al-Bukhari was that 'Imran later repented; he did not find convincing the explanation that the reports were heard before 'Imran turned Kharijite.'", "small": true},
+    {"part": "pillar 2, second paragraph", "problem": "'With caution toward active promoters of a doctrine' drops the 'many' that the evidence carries. The limits paragraph restores it.", "fix": "Write 'with many more cautious toward active promoters of a doctrine'.", "small": true}
+  ]
+}

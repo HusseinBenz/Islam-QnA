@@ -1,0 +1,421 @@
+{
+  "id": 156,
+  "question": "Is most of the Qur'an about unbelievers and jihad?",
+  "question_ar": "هل معظم القرآن عن الكفار والجهاد؟",
+  "opposing_view": {
+    "claim": "Much of Islam's scripture is taken up with non-Muslims and with war, more than with worship, so the book is largely political: its kind words are few and hostility and jihad are built into the doctrine itself.",
+    "fair_concern": "If a scripture were mostly about who counts as an enemy and how to fight him, people of other faiths would have reason to worry, and a few gentle verses quoted on their own would not answer the worry.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "156-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an presents itself as guidance, and near its opening it describes the people it guides by faith in the unseen, prayer, giving, belief in revelation and certainty of the Hereafter.",
+      "quote": "This is the Book about which there is no doubt, a guidance for those conscious of Allāh - Who believe in the unseen, establish prayer, and spend out of what We have provided for them,",
+      "quote_ar": "ذلك الكتاب لا ريب فيه هدى للمتقين الذين يؤمنون بالغيب ويقيمون الصلاة ومما رزقناهم ينفقون",
+      "cite": [
+        {
+          "en": "Quran 2:2-5",
+          "ar": "البقرة: 2–5"
+        }
+      ],
+      "note": "Verses 6 onwards turn to those who reject faith and to the hypocrites, so do not suggest the chapter is only about believers.",
+      "checked": "lookup.py, quran 2:2-5"
+    },
+    {
+      "id": "156-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet said that the short chapter on God's oneness (112) equals a third of the Qur'an, so in his teaching the centre of the book is who God is.",
+      "quote": "Allah divided the Qur'an into three parts, and he made:\" Say: He, Allah is One.\" one part out of the (three) parts of the Qur'an",
+      "quote_ar": "إن الله جزأ القرآن ثلاثة أجزاء فجعل قل هو الله أحد جزءا من أجزاء القرآن",
+      "cite": [
+        {
+          "en": "Sahih Muslim 811",
+          "ar": "صحيح مسلم 811",
+          "url": "https://sunnah.com/muslim:811b",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 5013",
+          "ar": "صحيح البخاري 5013",
+          "url": "https://sunnah.com/bukhari:5013",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "This is about the weight of its meaning, not a count of words or verses. It cannot be used as a percentage.",
+      "checked": "lookup.py, muslim:811 and bukhari:5013"
+    },
+    {
+      "id": "156-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya classed the meanings of the Qur'an as three kinds: God's oneness, narratives, and rulings (commands and prohibitions). He also reports Ibn Surayj's division into rulings, promise and warning, and God's names and attributes.",
+      "quote_ar": "معاني القرآن ثلاثة أنواع: توحيد، وقصص، وأحكام",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, Majmu' al-Fatawa, vol. 17",
+          "ar": "ابن تيمية، مجموع الفتاوى، ج 17",
+          "url": "https://ar.wikisource.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9_%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9_%D8%B9%D8%B4%D8%B1/%D9%81%D8%B5%D9%84_%D9%81%D9%8A_%D8%A5%D8%B0%D8%A7_%D8%B9%D9%84%D9%85_%D8%A3%D9%86_%D8%A8%D8%B9%D8%B6_%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86_%D8%A3%D9%81%D8%B6%D9%84_%D9%85%D9%86_%D8%A8%D8%B9%D8%B6",
+          "source": "ibn-taymiyya-majmu"
+        }
+      ],
+      "note": "These are kinds of content, not measured shares. Narratives include many accounts of peoples who rejected their prophets.",
+      "checked": "https://ar.wikisource.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9_%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9_%D8%B9%D8%B4%D8%B1/%D9%81%D8%B5%D9%84_%D9%81%D9%8A_%D8%A5%D8%B0%D8%A7_%D8%B9%D9%84%D9%85_%D8%A3%D9%86_%D8%A8%D8%B9%D8%B6_%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86_%D8%A3%D9%81%D8%B6%D9%84_%D9%85%D9%86_%D8%A8%D8%B9%D8%B6"
+    },
+    {
+      "id": "156-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Shah Wali Allah of Delhi set out five subjects of the Qur'an: legal rulings, argument with opponents, reminders of God's favours, reminders of God's 'days' (what happened to earlier peoples), and the Hereafter. Argument with those who disagree is one major subject among five, and it is argument.",
+      "cite": [
+        {
+          "en": "Shah Wali Allah al-Dihlawi, al-Fawz al-Kabir fi Usul al-Tafsir",
+          "ar": "شاه ولي الله الدهلوي، الفوز الكبير في أصول التفسير",
+          "url": "https://jpi.uis.edu.my/index.php/jpi/article/view/401"
+        }
+      ],
+      "note": "The five subjects are not equal shares, and the accounts of earlier peoples also concern unbelievers.",
+      "checked": "https://jpi.uis.edu.my/index.php/jpi/article/view/401 (abstract of a study of the work)"
+    },
+    {
+      "id": "156-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Ghazali put the verses that carry legal rulings of every kind, war among them, at about 500, out of a book of 6,236 verses.",
+      "quote_ar": "لا يشترط معرفة جميع الكتاب ، بل ما تتعلق به الأحكام منه ، وهو مقدار خمسمائة آية",
+      "cite": [
+        {
+          "en": "al-Ghazali, al-Mustasfa, 2:350",
+          "ar": "الغزالي، المستصفى 2/350",
+          "url": "https://mtafsir.net/threads/%D9%86%D8%A8%D8%B0%D8%A9-%D8%B9%D9%86-%D9%85%D8%B5%D8%B7%D9%84%D8%AD-%C2%AB-%D8%A2%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%C2%BB-%D8%8C-%D9%88%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81-%D9%81%D9%8A-%D8%AD%D9%8E%D8%B5%D9%92%D8%B1%D9%90%D9%87%D9%8E%D8%A7-%D9%88%D8%B9%D9%8E%D8%AF%D9%91%D9%90%D9%87%D8%A7.34283",
+          "source": "ghazali-mustasfa"
+        }
+      ],
+      "note": "The number is disputed: others gave lower figures, and al-Tufi, al-Qarafi and al-Zarkashi refused to fix one because nearly any verse can yield a ruling by implication. Use it as an old estimate, not a measurement. Verse total from the Quran.com chapter list (Kufan numbering).",
+      "checked": "https://mtafsir.net/threads/%D9%86%D8%A8%D8%B0%D8%A9-%D8%B9%D9%86-%D9%85%D8%B5%D8%B7%D9%84%D8%AD-%C2%AB-%D8%A2%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%C2%BB-%D8%8C-%D9%88%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81-%D9%81%D9%8A-%D8%AD%D9%8E%D8%B5%D9%92%D8%B1%D9%90%D9%87%D9%8E%D8%A7-%D9%88%D8%B9%D9%8E%D8%AF%D9%91%D9%90%D9%87%D8%A7.34283 (quoting al-Mustasfa with its page); https://api.quran.com/api/v4/chapters (verse total)"
+    },
+    {
+      "id": "156-e6",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "The root of 'jihad' (striving) occurs 41 times in the Qur'an. The root for killing and fighting occurs 170 times, of which the verb 'to fight' accounts for 54 and the noun 'fighting' for 13. The book has 6,236 verses.",
+      "cite": [
+        {
+          "en": "Quranic Arabic Corpus, root j-h-d",
+          "ar": "المدونة القرآنية العربية (corpus.quran.com)، الجذر ج ه د",
+          "url": "https://corpus.quran.com/qurandictionary.jsp?q=jhd"
+        },
+        {
+          "en": "Quranic Arabic Corpus, root q-t-l",
+          "ar": "المدونة القرآنية العربية (corpus.quran.com)، الجذر ق ت ل",
+          "url": "https://corpus.quran.com/qurandictionary.jsp?q=qtl"
+        }
+      ],
+      "note": "These count words, not verses, so no percentage should be worked out from them. Some uses are not about war (striving, solemn oaths, murder and its prohibition), and some war passages use other words. It is a rough sign of scale only.",
+      "checked": "https://corpus.quran.com/qurandictionary.jsp?q=jhd ; https://corpus.quran.com/qurandictionary.jsp?q=qtl ; https://api.quran.com/api/v4/chapters"
+    },
+    {
+      "id": "156-e7",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "The root k-f-r, which carries disbelief and ingratitude, occurs 525 times: rejection of faith is a frequent theme of the Qur'an.",
+      "cite": [
+        {
+          "en": "Quranic Arabic Corpus, root k-f-r",
+          "ar": "المدونة القرآنية العربية (corpus.quran.com)، الجذر ك ف ر",
+          "url": "https://corpus.quran.com/qurandictionary.jsp?q=kfr"
+        }
+      ],
+      "note": "This cuts against any claim that unbelief is a minor subject. The root also covers a few unrelated words, such as expiation.",
+      "checked": "https://corpus.quran.com/qurandictionary.jsp?q=kfr"
+    },
+    {
+      "id": "156-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In a Meccan verse, from before any fighting was allowed, the Prophet is told to strive (jihad) against the disbelievers with the Qur'an, so the word does not by itself mean war.",
+      "quote": "So do not obey the disbelievers, and strive against them with it [i.e., the Qur’ān] a great striving.",
+      "quote_ar": "فلا تطع الكافرين وجاهدهم به جهادا كبيرا",
+      "cite": [
+        {
+          "en": "Quran 25:52",
+          "ar": "الفرقان: 52"
+        }
+      ],
+      "note": "Later Medinan uses of 'striving' often do include fighting (for example 4:95).",
+      "checked": "lookup.py, quran 25:52 and 4:95"
+    },
+    {
+      "id": "156-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Permission to fight is given to people who were being fought and had been driven from their homes, and fighting is to be against those who fight, without transgression.",
+      "quote": "Fight in the way of Allāh those who fight against you but do not transgress. Indeed, Allāh does not like transgressors.",
+      "quote_ar": "وقاتلوا في سبيل الله الذين يقاتلونكم ولا تعتدوا إن الله لا يحب المعتدين",
+      "cite": [
+        {
+          "en": "Quran 2:190",
+          "ar": "البقرة: 190"
+        },
+        {
+          "en": "Quran 22:39-40",
+          "ar": "الحج: 39–40"
+        }
+      ],
+      "note": "Not every fighting verse states these conditions; see 156-e13.",
+      "checked": "lookup.py, quran 2:190 and 22:39-40"
+    },
+    {
+      "id": "156-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Much of what the Qur'an says about those who reject it tells the Prophet to remind and argue well, and leaves their reckoning to God.",
+      "quote": "So remind, [O Muḥammad]; you are only a reminder. You are not over them a controller.",
+      "quote_ar": "فذكر إنما أنت مذكر لست عليهم بمصيطر",
+      "cite": [
+        {
+          "en": "Quran 88:21-26",
+          "ar": "الغاشية: 21–26"
+        },
+        {
+          "en": "Quran 16:125",
+          "ar": "النحل: 125"
+        },
+        {
+          "en": "Quran 10:99",
+          "ar": "يونس: 99"
+        }
+      ],
+      "note": "Verses 23-24 of the same passage threaten the one who turns away with God's punishment. Some early exegetes held that verses of this kind were later superseded by the command to fight; see 156-e12.",
+      "checked": "lookup.py, quran 88:21-26 16:125 10:99"
+    },
+    {
+      "id": "156-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does not treat non-Muslims as one bloc: it allows kindness and justice to those who do not fight Muslims or expel them, and praises a community among the People of the Scripture.",
+      "quote": "Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them. Indeed, Allāh loves those who act justly.",
+      "quote_ar": "لا ينهاكم الله عن الذين لم يقاتلوكم في الدين ولم يخرجوكم من دياركم أن تبروهم وتقسطوا إليهم إن الله يحب المقسطين",
+      "cite": [
+        {
+          "en": "Quran 60:8",
+          "ar": "الممتحنة: 8"
+        },
+        {
+          "en": "Quran 3:113-115",
+          "ar": "آل عمران: 113–115"
+        },
+        {
+          "en": "Quran 5:8",
+          "ar": "المائدة: 8"
+        }
+      ],
+      "note": "60:9 goes on to forbid alliance with those who fight and expel Muslims, and 3:116 warns those who disbelieve of the Fire. The kind words are real, and they sit beside severe ones.",
+      "checked": "lookup.py, quran 60:8-9 3:113-116 5:8"
+    },
+    {
+      "id": "156-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Whether the fighting verses cancelled the peaceful ones was disputed early on. Al-Tabari rejects the view that 60:8 was abrogated, and holds that no part of 2:256 was abrogated, though he limits 2:256 to particular groups who may pay the jizya.",
+      "quote_ar": "ولا معنى لقول من قال : ذلك منسوخ",
+      "cite": [
+        {
+          "en": "al-Tabari, Tafsir, on Quran 60:8",
+          "ar": "تفسير الطبري، الممتحنة: 8",
+          "url": "https://quran-tafsir.net/tabary/sura60-aya8.html",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "al-Tabari, Tafsir, on Quran 2:256",
+          "ar": "تفسير الطبري، البقرة: 256",
+          "url": "https://quran-tafsir.net/tabary/sura2-aya256.html",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "He reports that Qatada and Ibn Zayd took 60:8 as abrogated, and that others took 2:256 as abrogated by the command to fight.",
+      "checked": "https://quran-tafsir.net/tabary/sura60-aya8.html ; https://quran-tafsir.net/tabary/sura2-aya256.html"
+    },
+    {
+      "id": "156-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an does contain sharp commands to fight, including 9:29 on some of the People of the Scripture until they pay the jizya, and 9:5 on the polytheists of that passage.",
+      "quote": "Fight against those who do not believe in Allāh or in the Last Day and who do not consider unlawful what Allāh and His Messenger have made unlawful and who do not adopt the religion of truth [i.e., Islām] from those who were given the Scripture - [fight] until they give the jizyah willingly while they are humbled.",
+      "quote_ar": "قاتلوا الذين لا يؤمنون بالله ولا باليوم الآخر ولا يحرمون ما حرم الله ورسوله ولا يدينون دين الحق من الذين أوتوا الكتاب حتى يعطوا الجزية عن يد وهم صاغرون",
+      "cite": [
+        {
+          "en": "Quran 9:29",
+          "ar": "التوبة: 29"
+        },
+        {
+          "en": "Quran 9:5",
+          "ar": "التوبة: 5"
+        },
+        {
+          "en": "Quran 47:4",
+          "ar": "محمد: 4"
+        }
+      ],
+      "note": "9:4 and 9:6 except treaty-keepers and protect a polytheist who asks for asylum. How far 9:29 reaches is treated in other answers; do not argue it away here.",
+      "checked": "lookup.py, quran 9:29 9:4 9:5-6 47:4"
+    },
+    {
+      "id": "156-e14",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A passage that concerns unbelievers is not thereby a passage against them or a command to fight: Moses before Pharaoh, a proof of resurrection put to a doubter and a battle order would all be counted together, though only the last tells anyone to use force.",
+      "cite": [],
+      "note": "This answers the inference from a broad category to hostility. It does not show that the severe passages are few or mild."
+    }
+  ],
+  "objections": [
+    {
+      "id": "156-o1",
+      "objection": "By one word count, 64% of the Qur'an itself concerns non-Muslims, as do large shares of the Prophet's biography and the hadith (51% of the three together), more than concerns worship. So Islam is less a religion than a political and legal system, and the preoccupation is in the doctrine itself, not added by extremists.",
+      "answer": "Islam does call itself a whole way of life, with law on trade, family, government and war as well as worship. And the Qur'an does spend much space on those who reject it, having first addressed a people most of whom did. But a count of text 'about non-Muslims' takes in argument, warning, stories of prophets and invitations to believe, which are religious matters, not political programmes, so even the 64% is not a share devoted to war or hostility. The 51% also mixes scripture with a biography and a hadith collection: by the critic's own numbers the Qur'an is only 14% of the combined text, so the combined figure says little about the Qur'an.",
+      "evidence": [
+        "156-e1",
+        "156-e3",
+        "156-e4",
+        "156-e14"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Amount of Text Devoted to the Kafir”",
+          "ar": "موقع cspii.org، صفحة “Amount of Text Devoted to the Kafir”",
+          "url": "https://www.cspii.org/methodology/statistical-analysis-political-islam/amount-text-devoted-kafir/",
+          "source": "cspii"
+        },
+        {
+          "en": "cspii.org, “Political Islam: Definition & Correct Usage”",
+          "ar": "موقع cspii.org، صفحة “Political Islam: Definition & Correct Usage”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/political-islam-definition-correct-usage/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "156-a1",
+        "156-a3"
+      ]
+    },
+    {
+      "id": "156-o2",
+      "objection": "War is one of Islam's main subjects. Jihad takes up 31% of the Qur'an, biography and hadith together, and al-Bukhari has whole books on jihad, booty and military expeditions.",
+      "answer": "War is a real subject: the Qur'an commands fighting in places, comments on battles, and Muslim law and hadith collections treat it at length. But the critic's own figure for the Qur'an is 9%, far from most of the book, and much of his total comes from the biography (67% by his count), which narrates a life that included wars. Word counts point the same way on scale, though they cannot give a percentage, and 'jihad' in the Qur'an is not always fighting.",
+      "evidence": [
+        "156-e5",
+        "156-e6",
+        "156-e8",
+        "156-e9"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Violent Jihad”",
+          "ar": "موقع cspii.org، صفحة “Violent Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/violent-jihad/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "156-a5"
+      ]
+    },
+    {
+      "id": "156-o3",
+      "objection": "The kind words about non-Muslims are a tiny part of the Qur'an (245 verses, about 2.6% by one count), and each is followed by verses that weaken it, so quoting them misrepresents the whole.",
+      "answer": "Several gentle verses are qualified nearby, and some early authorities held that the fighting verses cancelled them. But the qualifications in 60:8-9 turn on conduct (who fights and expels), not on belief, and al-Tabari rejected the abrogation of 60:8. A count of verses that praise non-Muslims also leaves out verses that protect them without praising them, such as the rules on justice, restraint and asylum. No count settles this; each passage has to be read with its conditions.",
+      "evidence": [
+        "156-e9",
+        "156-e10",
+        "156-e11",
+        "156-e12"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Political Islam in numbers”",
+          "ar": "موقع cspii.org، صفحة “Political Islam in numbers”",
+          "url": "https://www.cspii.org/learn-political-islam/articles/statistical-islam/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "156-a2"
+      ]
+    },
+    {
+      "id": "156-o4",
+      "objection": "Even if battle orders are few, the book returns again and again to unbelievers, condemns them and threatens them with Hell. That is hostility, whatever you call it.",
+      "answer": "The observation is correct: disbelief is a constant theme and the warnings are severe. They are warnings of God's judgment on rejecting Him, set inside an invitation to believe, and the Qur'an tells the Prophet that the reckoning is God's and that he is not set over people as a controller. It also forbids letting hatred of a people lead to injustice. A reader may still find the warnings hard; that is a disagreement about judgment and truth, not proof of a command to harm.",
+      "evidence": [
+        "156-e7",
+        "156-e10",
+        "156-e11",
+        "156-e14"
+      ]
+    }
+  ],
+  "set_aside": [
+    {
+      "allegation": "156-a4",
+      "why": "It compares the amount of violent material in Islamic and biblical texts. This question is about what the Qur'an itself mostly talks about, and a comparison with another scripture would not change that either way."
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "156-q1",
+      "text": "Unbelief is a major subject of the Qur'an: it argues with those who reject it, warns them, and tells what happened to earlier peoples who rejected their prophets, and some of this is severe.",
+      "must_keep": true
+    },
+    {
+      "id": "156-q2",
+      "text": "The Qur'an does command fighting in war, in places in sharp terms (9:5, 9:29, 47:4), and Islamic law has a developed law of war. Saying jihad is not most of the book does not make these verses disappear.",
+      "must_keep": true
+    },
+    {
+      "id": "156-q3",
+      "text": "Some early authorities held that the fighting verses abrogated peaceful ones, and Muslim scholars have disagreed about it.",
+      "must_keep": true
+    },
+    {
+      "id": "156-q4",
+      "text": "Any 'share of the Qur'an' depends on what is counted: verses cover several subjects at once, and word-root counts are not verse counts. This answer offers no percentage of its own.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 26,
+      "why": "the meaning of jihad and the sword verse"
+    },
+    {
+      "article": 155,
+      "why": "whether later war verses cancelled the peace verses"
+    },
+    {
+      "article": 92,
+      "why": "the limits Islamic law places on fighting"
+    },
+    {
+      "article": 136,
+      "why": "whether Islam commands war until the world submits"
+    },
+    {
+      "article": 6,
+      "why": "What is the Quran?"
+    },
+    {
+      "article": 24,
+      "why": "How does Islam view people of other faiths?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Shah Wali Allah al-Dihlawi, *al-Fawz al-Kabir* (on the subjects of the Qur'an)",
+      "ar": "شاه ولي الله الدهلوي، *الفوز الكبير في أصول التفسير*"
+    }
+  ]
+}

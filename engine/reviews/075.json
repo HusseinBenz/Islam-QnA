@@ -1,0 +1,10 @@
+{
+  "id": 75,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation", "problem": "'Calling it magic or human speech' is grouped under 'turn to other means', but calling it human speech is also what someone who thought it could be matched would say. The inference rests more on the noise and the pressure on Abu Bakr.", "fix": "Let 'That turn to other means' refer to the noise over the recitation and the pressure to stop, and leave 'human speech' out of that step.", "small": true},
+    {"part": "warrant", "problem": "The sentence that the Qur'an told them he had not been taught poetry (36:69) does not say why this adds weight to the missing answer.", "fix": "Add the link in a few words: a reply should have been easier if the reciter was no trained poet, as far as that statement goes.", "small": true},
+    {"part": "inoculation", "problem": "'You learn that nobody answered from the side that won' can be read as saying that nobody on the winning side answered.", "fix": "Write 'You learn from the side that won that nobody answered.'", "small": true}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": 85,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "mirror, paragraph 1", "problem": "The critic's claim that there is no record of what she felt is left out of the mirror, though the inoculation later says the reports 'answer the claim that nothing was recorded about her feelings'.", "fix": "Add to the telling, without answering it, that on this account no one records what she felt.", "small": true},
+    {"part": "core qualifier, paragraph 2", "problem": "'Outside the tent' has no antecedent: the page has mentioned no tent, and the reader is not told it was the Prophet's tent on the wedding night.", "fix": "Write 'keeping armed watch outside the Prophet's tent on the wedding night'.", "small": true},
+    {"part": "core, pillar 2, paragraph 3", "problem": "'Waiting for her period was the rule for a captive ... not the four months and ten days of a widow' is hard to parse.", "fix": "Write 'She waited as a captive did, until her period, to rule out pregnancy (...), not the four months and ten days of a widow (Quran 2:234).'", "small": true}
+  ]
+}

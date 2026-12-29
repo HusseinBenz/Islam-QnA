@@ -1,0 +1,91 @@
+{
+  "id": 30,
+  "question": "Why do Muslim women wear the hijab?",
+  "summary": "Chiefly because they believe God asks it of them, within a code of modesty that the Qur'an addresses to men first. Mainstream law counts it a duty. A woman forced into it is being wronged, and its early history includes a legal line between free and slave women.",
+  "mirror": [
+    "If modesty is a virtue, why is it measured on a woman's head? A rule backed by God, and sometimes by a family or a state, is a strange thing to call a free choice. It tells a woman that men's desire is hers to manage.",
+    "The page \"Veiling\" at cspii.org presses further: covering once ranked women, and now serves as a public badge of a legal order. Under this lies a decent demand. No woman should be forced, hidden, ranked or abused over what she wears, and men should answer for themselves."
+  ],
+  "pivot": "Test the charge against what the sources ask, and of whom. Do they hand women the job of controlling men, and does covering shut a woman out of the life around her?",
+  "core": {
+    "heading": "Why she covers, and what it excuses in men",
+    "claim": "**A Muslim woman covers in obedience to God, as part of a code of modesty that lays its own duty on men and excuses none of them.**",
+    "pillars": [
+      {
+        "lead": "Men are spoken to first",
+        "body": [
+          "The Qur'an's passage on modesty opens with the other sex:",
+          "> *\"Tell the believing men to lower their gaze and guard their chastity. That is purer for them.\"* (Quran 24:30)",
+          "Nothing there depends on how a woman is dressed or who she is. The next verse asks the same restraint of women and adds covering, telling them *\"to wrap [a portion of] their headcovers over their chests\"* (Quran 24:31).",
+          "When a man named al-Fadl gazed at a woman who had come to ask about pilgrimage, the Prophet ﷺ turned his face away (Sahih al-Bukhari 6228)."
+        ],
+        "evidence": ["030-e1", "030-e2", "030-e6"]
+      },
+      {
+        "lead": "An act done for God",
+        "body": [
+          "A deed counts before God by its intention (Sahih al-Bukhari 1), and *\"There is no compulsion in religion\"* (Quran 2:256), though that verse concerns accepting the faith. Cloth worn only under threat is not, by itself, worship.",
+          "The gesture is not peculiar to Islam: nuns cover their hair, and the New Testament asks women to cover their heads in prayer (1 Corinthians 11:5–6). This is only a comparison, and many Christians no longer follow that passage."
+        ],
+        "evidence": ["030-e12", "030-e14"]
+      },
+      {
+        "lead": "Covered, and out in the world",
+        "body": [
+          "Women were told they could go out for their needs (Sahih al-Bukhari 5237), a divorced woman to harvest her dates (Sahih Muslim 1483), and men not to bar women from the mosques (Sahih al-Bukhari 900). Aisha carried water to the wounded at Uhud (Sahih al-Bukhari 2880), and Companions consulted her on hard questions (Jami' al-Tirmidhi 3883).",
+          "Gallup surveys reported by John Esposito and Dalia Mogahed found that Muslim women in many countries did not see religion as the obstacle to their progress (*Who Speaks for Islam?*). That finding concerns religion in general, not covering, and cannot show that no woman is coerced."
+        ],
+        "evidence": ["030-e11", "030-e15"]
+      }
+    ],
+    "warrant": {
+      "lead": "How this answers the charge",
+      "body": [
+        "A rule built to make women carry men's desire would hardly command men first, or correct the man who stared while the woman got her answer. These texts set a duty of dress inside a shared duty of restraint."
+      ]
+    },
+    "qualifier": {
+      "lead": "What remains true in the complaint",
+      "body": [
+        "The choice here is the choice to obey. Mainstream Muslim law counts covering as a religious obligation, not an optional custom. A woman who is forced, threatened or shamed into it is being wronged, and some states and families do force it.",
+        "That judgement on force rests on the point that a deed counts by its intention. It is not the view of all jurists: many have allowed authorities or guardians to require the dress.",
+        "Jurists differ on the face. Many allow face and hands to show, while many others, notably Hanbalis and the relied-upon Shafi'i view, require them covered before unrelated men (Dar al-Ifta al-Misriyyah, fatwa 4865; IslamQA, answer 21536).",
+        "Nor was there one rule for every woman. Classical commentators read the verse on outer garments (Quran 33:59) as marking free women off from slave women, who had a lighter rule of dress. In the Prophet's own time a screen could mark a wife off from a concubine (Sahih al-Bukhari 5085), and [concubinage was permitted](article.html?id=142)."
+      ],
+      "keeps": ["030-q1", "030-q2", "030-q3", "030-q4", "030-q5"]
+    }
+  },
+  "inoculation": {
+    "heading": "Safe at whose expense?",
+    "objection": "Read your own verse. Women draw their garments over themselves to *be recognised and not be harmed*, and recognised meant recognised as free. Umar stopped slave women dressing like free ones. So the veil was a badge of rank, and the woman without it was left to the men in the street.",
+    "response": [
+      "The history is largely as you say. Ibn Kathir, following Mujahid, reads the verse that way, and al-Bayhaqi judged the reports about Umar sound. The line ran between free and [slave](article.html?id=28).",
+      "Yet some outside that line had protection of their own. The verse just before condemns *\"those who harm believing men and believing women\"* who have done nothing to deserve it (Quran 33:58). It speaks of believers, free or not, and the verses after threaten the troublemakers.",
+      "Owners were forbidden to force slave women into prostitution (Quran 24:33), and jurists in this line made slave women cover where harassment was feared. The Prophet ﷺ also said he would plead against whoever wrongs a non-Muslim under covenant (Sunan Abi Dawud 3052, graded sahih by al-Albani and weak by Zubair Ali Zai).",
+      "These texts did not remove an owner's own right to [concubinage](article.html?id=142), which classical law permitted. On rank,the Qur'an sets nobility before God in righteousness alone (Quran 49:13). That speaks to worth before God. It did not undo the real legal gap between free and slave."
+    ],
+    "evidence": ["030-e3", "030-e4", "030-e5", "030-e7", "030-e8"]
+  },
+  "close": "No woman should be forced or abused over what she wears. A believer can hold to that with her scarf on, and owes it just as much to the woman without one.",
+  "handled": ["030-o1", "030-o3", "030-o6"],
+  "more": [
+    {
+      "objection": "030-o2",
+      "claim": "The veil was a badge of rank that set Muslim women above slaves and outsiders and announced that the Muslims stood over everyone else.",
+      "reply": "Part of this is right: a screen showed that Safiyya was a wife and not a slave (Sahih al-Bukhari 5085), and classical law dressed free and slave women differently. The line in these sources runs between free and slave, and the Safiyya report concerns the Prophet's own household. Dress that shows one's community, like a nun's habit, does not by itself call others worth less. The Qur'an places nobility before God in righteousness (Quran 49:13).",
+      "evidence": ["030-e9", "030-e4", "030-e8", "030-e14"]
+    },
+    {
+      "objection": "030-o4",
+      "claim": "For many authorities the duty includes the face, and women are to stay indoors, hidden from public life.",
+      "reply": "Many do require the face to be covered, though pilgrim dress excludes the face veil itself (Sahih al-Bukhari 1838); those jurists still let her draw a cloth across when men pass. The verses on staying home (Quran 33:33) and speaking from behind a partition (Quran 33:53) address the Prophet's households. Some classical jurists extend staying home to all women, with qualifications.",
+      "evidence": ["030-e10", "030-e11"]
+    },
+    {
+      "objection": "030-o5",
+      "claim": "Hijab, niqab and burqa are flags of loyalty to Sharia over man-made law, they spread its norms through society, and face veils hide identity.",
+      "reply": "A woman in hijab does hold that God's law matters, as wearers of other religious dress may, and that is no wish to impose it. The command long predates modern political movements, and the claim that these garments gradually spread Sharia norms is given without a source. Identification is a fair concern about face coverings, and where there is real need a woman can be asked to show who she is.",
+      "evidence": ["030-e3", "030-e10", "030-e14"]
+    }
+  ]
+}

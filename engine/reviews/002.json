@@ -1,0 +1,9 @@
+{
+  "id": 2,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "core, pillar 'What each one is for', testimony bullet", "problem": "The bullet says how the testimony is to be said (sincerely, with knowledge) but not what it is for, unlike the other four. 002-e3 supplies an aim.", "fix": "Optionally add, citing Quran 45:23 and Mostafa Mahmoud pp. 149-151 as his explanation, that it gives ultimate devotion to God alone and not to wealth, desire or rulers.", "small": true},
+    {"part": "inoculation, second response paragraph, opening sentence", "problem": "'The striving verses' reads as all of the verses a critic may cite, while the evidence covers 4:95, 9:41 and 9:122.", "fix": "Write 'These striving verses' or name the verses in the opening sentence.", "small": true}
+  ]
+}

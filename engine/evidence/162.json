@@ -1,0 +1,457 @@
+{
+  "id": 162,
+  "question": "Why did the direction of prayer change from Jerusalem to Mecca?",
+  "question_ar": "لماذا تحولت القبلة من بيت المقدس إلى مكة؟",
+  "opposing_view": {
+    "claim": "Muhammad faced Jerusalem in order to win the Jews of Medina; when they refused him he turned to Mecca, claimed a closer tie to Abraham and received revelations against them, so a reaction to rejection was presented as a command from God.",
+    "fair_concern": "A command said to come from God should not be a tool for courting a community and then punishing it, and people who keep their own faith should not be cast as villains for doing so.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, pp. 100–102",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 100–102",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "162-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "162-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an records the objection to the change and answers that no direction holds God: east and west are His, and turning the face east or west is not what makes a person righteous.",
+      "quote": "To Allāh belongs the east and the west. He guides whom He wills to a straight path.",
+      "quote_ar": "قل لله المشرق والمغرب يهدي من يشاء إلى صراط مستقيم",
+      "cite": [
+        {
+          "en": "Quran 2:142",
+          "ar": "البقرة: 142"
+        },
+        {
+          "en": "Quran 2:115",
+          "ar": "البقرة: 115"
+        },
+        {
+          "en": "Quran 2:177",
+          "ar": "البقرة: 177"
+        }
+      ],
+      "note": "2:142 calls those who object 'the foolish among the people'; al-Bara' and several early exegetes took this to mean the Jews, others the hypocrites. Do not repeat the insult as the answer's own.",
+      "checked": "lookup.py, quran 2:142, 2:115, 2:177; al-Tabari on 2:142 (api.quran.com)"
+    },
+    {
+      "id": "162-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an gives a purpose for the earlier direction and its change: to show who would follow the Messenger and who would turn back, and it admits that this was hard.",
+      "quote": "And We did not make the qiblah which you used to face except that We might make evident who would follow the Messenger from who would turn back on his heels. And indeed, it is difficult except for those whom Allāh has guided.",
+      "quote_ar": "وما جعلنا القبلة التي كنت عليها إلا لنعلم من يتبع الرسول ممن ينقلب على عقبيه وإن كانت لكبيرة إلا على الذين هدى الله",
+      "cite": [
+        {
+          "en": "Quran 2:143",
+          "ar": "البقرة: 143"
+        }
+      ],
+      "checked": "lookup.py, quran 2:143"
+    },
+    {
+      "id": "162-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet ﷺ prayed toward Jerusalem for sixteen or seventeen months after reaching Medina while wishing to face the Ka'ba; the Jews had been pleased with the first direction and disapproved of the change.",
+      "quote": "Jews and the people of the scriptures used to be pleased to see the Prophet (ﷺ) facing Jerusalem in prayers but when he changed his direction towards the Ka'ba, during the prayers, they disapproved of it.",
+      "quote_ar": "وَكَانَتِ الْيَهُودُ قَدْ أَعْجَبَهُمْ إِذْ كَانَ يُصَلِّي قِبَلَ بَيْتِ الْمَقْدِسِ، وَأَهْلُ الْكِتَابِ، فَلَمَّا وَلَّى وَجْهَهُ قِبَلَ الْبَيْتِ أَنْكَرُوا ذَلِكَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 40",
+          "ar": "صحيح البخاري 40",
+          "url": "https://sunnah.com/bukhari:40",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The same report has Muslims asking about those who had died before the change, answered by 2:143: 'never would Allāh have caused you to lose your faith', that is, their earlier prayers. Worshippers turned round in mid-prayer on hearing the news. Reported dates of the change: Rajab of the second year, two months before Badr (Sa'id ibn al-Musayyab), or mid-Sha'ban.",
+      "checked": "lookup.py, bukhari:40; dates from al-Tabari and al-Qurtubi on 2:142 (api.quran.com)"
+    },
+    {
+      "id": "162-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an says openly that the new direction answered a longing the Prophet ﷺ had: he had been looking to the sky for it.",
+      "quote": "We have certainly seen the turning of your face, [O Muḥammad], toward the heaven, and We will surely turn you to a qiblah with which you will be pleased.",
+      "quote_ar": "قد نرى تقلب وجهك في السماء فلنولينك قبلة ترضاها",
+      "cite": [
+        {
+          "en": "Quran 2:144",
+          "ar": "البقرة: 144"
+        }
+      ],
+      "note": "Bukhari 399 says he loved to be turned to the Ka'ba and that this verse then came. A critic reads this as revelation following his wish; the text does not hide the wish.",
+      "checked": "lookup.py, quran 2:144, bukhari:399"
+    },
+    {
+      "id": "162-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Early Muslim authorities disagreed on why Jerusalem came first: some said the Prophet ﷺ chose it, one report adding that it was to win over the People of the Book; Ibn Abbas is reported to say God commanded it, and al-Qurtubi calls that the view of the majority.",
+      "quote_ar": "فاختار بيت المقدس لكي يتألَّف أهلَ الكتاب",
+      "cite": [
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 2:142",
+          "ar": "الطبري، جامع البيان، تفسير البقرة: 142",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:142",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "al-Qurtubi, al-Jami' li-Ahkam al-Qur'an, on 2:142",
+          "ar": "القرطبي، الجامع لأحكام القرآن، تفسير البقرة: 142",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/2:142",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "The conciliation report is from al-Rabi', quoting Abu al-Aliya. Ikrima and al-Hasan al-Basri are likewise reported to say he faced it so that the Jews would believe and follow him. The critic's motive therefore has support inside the early Muslim sources; what is disputed is that it was the whole story and that the change was his own doing.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:142 ; https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/2:142"
+    },
+    {
+      "id": "162-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Early exegetes also gave two reasons for his wish to face the Ka'ba: that it was the direction of Abraham, and that some Jews were saying he differed from them yet followed their direction.",
+      "quote_ar": "يخالفنا محمد ويتّبع قبلتنا",
+      "cite": [
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 2:144",
+          "ar": "الطبري، جامع البيان، تفسير البقرة: 144",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:144",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "The Abraham reason is reported from Ibn Abbas; the taunt from Mujahid and Ibn Zayd. These are later explanations, not words of the Prophet ﷺ.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:144"
+    },
+    {
+      "id": "162-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report from Ibn Abbas says the Prophet ﷺ already prayed toward Jerusalem in Mecca, with the Ka'ba in front of him, so on this account the direction was not first taken up in Medina to attract its Jews.",
+      "quote_ar": "كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي وَهُوَ بِمَكَّةَ نَحْوَ بَيْتِ الْمَقْدِسِ",
+      "cite": [
+        {
+          "en": "Musnad Ahmad 2991",
+          "ar": "مسند أحمد 2991",
+          "url": "https://en.tohed.com/hadith/musnad-ahmad/2991",
+          "source": "ahmad-musnad"
+        }
+      ],
+      "note": "The Darussalam edition grades the chain sahih. Scholars still disagree about Mecca: others held he faced the Ka'ba there and turned to Jerusalem only in Medina, which al-Qurtubi's passage records as the sounder view in the eyes of 'Abu Umar' (Ibn Abd al-Barr). Do not present the Meccan practice as settled.",
+      "checked": "https://en.tohed.com/hadith/musnad-ahmad/2991 ; https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/2:142"
+    },
+    {
+      "id": "162-e8",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Before the move to Medina, Muslims travelling to meet the Prophet ﷺ in Mecca already prayed toward Syria (Jerusalem), and objected when one of them faced the Ka'ba because they knew of no other practice of his.",
+      "quote_ar": "وَاللَّهِ مَا بَلَغَنَا أَنَّ نَبِيَّنَا يُصَلِّي إِلَّا إِلَى الشَّامِ",
+      "cite": [
+        {
+          "en": "Musnad Ahmad 15798",
+          "ar": "مسند أحمد 15798",
+          "url": "https://en.tohed.com/hadith/musnad-ahmad/15798/",
+          "source": "ahmad-musnad"
+        }
+      ],
+      "note": "The story of al-Bara' ibn Ma'rur, told by Ka'b ibn Malik and transmitted by Ibn Ishaq; the Darussalam edition grades the chain hasan. The Prophet ﷺ told al-Bara': 'you were on a qibla, had you only been patient with it', and al-Bara' went back to facing Syria.",
+      "checked": "https://en.tohed.com/hadith/musnad-ahmad/15798/"
+    },
+    {
+      "id": "162-e9",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The change carried a cost: al-Tabari reports that some who had accepted Islam turned back over it, hypocrites showed themselves, and the pagans said Muhammad ﷺ was confused about his religion.",
+      "quote_ar": "حتى ارتد فيما ذكر رجال ممن كان قد أسلم واتبع رسول الله صلى الله عليه وسلم",
+      "cite": [
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 2:143",
+          "ar": "الطبري، جامع البيان، تفسير البقرة: 143",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:143",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "al-Tabari words this as what has been reported; no names or numbers are given.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:143"
+    },
+    {
+      "id": "162-e10",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Abraham's tie to the sacred House, and the command to follow his religion, already appear in chapters revealed in Mecca, before any dispute with the Jews of Medina.",
+      "quote": "Then We revealed to you, [O Muḥammad], to follow the religion of Abraham, inclining toward truth",
+      "quote_ar": "ثم أوحينا إليك أن اتبع ملة إبراهيم حنيفا",
+      "cite": [
+        {
+          "en": "Quran 16:123",
+          "ar": "النحل: 123"
+        },
+        {
+          "en": "Quran 14:35-37",
+          "ar": "إبراهيم: 35–37"
+        },
+        {
+          "en": "Khalil Athamina, \"Abraham in Islamic Perspective\", *Der Islam* 81 (2004), pp. 184–205",
+          "ar": "خليل عثامنة، «إبراهيم في المنظور الإسلامي» (بالإنجليزية)، مجلة *Der Islam*، العدد 81 (2004)، ص 184–205",
+          "url": "https://dergipark.org.tr/en/download/article-file/583042"
+        }
+      ],
+      "note": "In 14:37 Abraham says he settled some descendants near 'Your sacred House'. The Orientalist Snouck Hurgronje argued that real interest in Abraham began in Medina; Athamina answers that he is prominent in Meccan chapters, while noting that Abraham's role does grow in the Medinan verses on pilgrimage.",
+      "checked": "lookup.py, quran 16:123; evidence store, 145-e2 (lookup.py, quran 14:35-37; https://dergipark.org.tr/en/download/article-file/583042)"
+    },
+    {
+      "id": "162-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Changing the direction of prayer did not strip Jerusalem of its holiness: the Qur'an calls the surroundings of al-Aqsa blessed, and the Prophet ﷺ named al-Aqsa among the three mosques worth a journey.",
+      "quote": "al-Masjid al-Aqṣā, whose surroundings We have blessed",
+      "quote_ar": "المسجد الأقصى الذي باركنا حوله",
+      "cite": [
+        {
+          "en": "Quran 17:1",
+          "ar": "الإسراء: 1"
+        },
+        {
+          "en": "Sahih al-Bukhari 1189",
+          "ar": "صحيح البخاري 1189",
+          "url": "https://sunnah.com/bukhari:1189",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, quran 17:1, bukhari:1189"
+    },
+    {
+      "id": "162-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Medinan verses criticise conduct, not every Jew or Christian: they say the People of the Scripture are not all alike and praise some of them.",
+      "quote": "They are not [all] the same; among the People of the Scripture is a community standing [in obedience], reciting the verses of Allāh during periods of the night and prostrating [in prayer].",
+      "quote_ar": "ليسوا سواء من أهل الكتاب أمة قائمة يتلون آيات الله آناء الليل وهم يسجدون",
+      "cite": [
+        {
+          "en": "Quran 3:113-114",
+          "ar": "آل عمران: 113–114"
+        },
+        {
+          "en": "Quran 2:100",
+          "ar": "البقرة: 100"
+        },
+        {
+          "en": "Quran 2:62",
+          "ar": "البقرة: 62"
+        }
+      ],
+      "note": "2:100 faults 'a party of them' for breaking covenants and adds that most do not believe; 2:89 curses those who rejected what they recognised. The criticism is sharp and should not be softened. Saheeh International reads 2:62 as speaking of those before Muhammad ﷺ.",
+      "checked": "lookup.py, quran 3:113-114, 2:100, 2:62, 2:89"
+    },
+    {
+      "id": "162-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an allows that God replaces one ruling with another, and Muslim scholars count the direction of prayer as the first such change.",
+      "quote": "We do not abrogate a verse or cause it to be forgotten except that We bring forth [one] better than it or similar to it.",
+      "quote_ar": "ما ننسخ من آية أو ننسها نأت بخير منها أو مثلها",
+      "cite": [
+        {
+          "en": "Quran 2:106",
+          "ar": "البقرة: 106"
+        },
+        {
+          "en": "al-Qurtubi, al-Jami' li-Ahkam al-Qur'an, on 2:142",
+          "ar": "القرطبي، الجامع لأحكام القرآن، تفسير البقرة: 142",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/2:142",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "checked": "lookup.py, quran 2:106; https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/2:142"
+    },
+    {
+      "id": "162-e14",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Ibn Ishaq reports that a group of Jewish leaders offered to follow the Prophet ﷺ if he returned to facing Jerusalem.",
+      "quote_ar": "ارجع إلى قبلتك التي كنت عليها نتبعْك ونصدقك",
+      "cite": [
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 2:142",
+          "ar": "الطبري، جامع البيان، تفسير البقرة: 142",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:142",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, vol. 2, pp. 198–199",
+          "ar": "ابن هشام، السيرة النبوية، ج 2، ص 198–199",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "Weak to contested: Ibn Ishaq has it from Muhammad ibn Abi Muhammad, whom Ibn Hajar classes as unknown, though Ibn Hibban listed him among reliable narrators. The same report says the offer was meant to lure him from his religion. Do not lean on it either way.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:142 (editor's note gives the Ibn Hisham page); web search result quoting https://sunnah.com/narrator/6777 (Taqrib: majhul)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "162-o1",
+      "objection": "He faced Jerusalem to court the Jews of Medina and dropped it once they would not have him: a political tactic, not a command.",
+      "answer": "Part of this is in the Muslim sources: the Jews were pleased with the first direction, and some early authorities said winning them over was its aim. But the majority hold that God commanded it, and reports show Muslims facing that way before the move to Medina, though scholars differ on the Meccan practice. The reports cannot by themselves prove either a tactic or a revelation.",
+      "evidence": [
+        "162-e3",
+        "162-e5",
+        "162-e7",
+        "162-e8"
+      ]
+    },
+    {
+      "id": "162-o2",
+      "objection": "He wanted the Ka'ba, and a verse duly arrived granting 'a qiblah with which you will be pleased'. The revelation follows the man's wishes.",
+      "answer": "The wish is real and the Qur'an announces it rather than hiding it. It also shows him waiting months for leave, on the majority view. The change was not an easy gain: it unsettled some followers and drew mockery. Whether it was revelation rests on the wider case for prophethood, which this episode alone cannot decide either way.",
+      "evidence": [
+        "162-e2",
+        "162-e4",
+        "162-e9"
+      ]
+    },
+    {
+      "id": "162-o3",
+      "objection": "Only after the Jews rejected him did he claim Abraham for himself and make the Ka'ba Abraham's house.",
+      "answer": "Abraham, the sacred House and the command to follow Abraham's religion are already in Meccan chapters. It is true that the theme grows in Medina, where 3:67-68 says Abraham was neither Jew nor Christian and that those closest to him are his followers, this Prophet and the believers.",
+      "evidence": [
+        "162-e6",
+        "162-e10"
+      ],
+      "cite": [
+        {
+          "en": "Quran 3:67-68",
+          "ar": "آل عمران: 67–68"
+        },
+        {
+          "en": "Quran 2:127",
+          "ar": "البقرة: 127"
+        }
+      ]
+    },
+    {
+      "id": "162-o4",
+      "objection": "Once the Jews refused him, the revelations turned against them (2:89, 2:100).",
+      "answer": "The Medinan verses do rebuke Jews of the time sharply for rejecting what they recognised and for broken covenants, and relations later became open conflict. The same chapters say they are not all alike and praise some, and the change of direction did not remove Jerusalem's holiness.",
+      "evidence": [
+        "162-e11",
+        "162-e12"
+      ],
+      "cite": [
+        {
+          "en": "Quran 2:89",
+          "ar": "البقرة: 89"
+        }
+      ]
+    },
+    {
+      "id": "162-o5",
+      "objection": "Jewish leaders said they would accept him if he went back to Jerusalem, which shows the direction was a bargaining piece between them.",
+      "answer": "The report rests on a narrator of disputed standing, so it cannot carry an argument. Taken at face value it cuts against the tactic theory, since he did not go back to gain them.",
+      "evidence": [
+        "162-e14"
+      ]
+    },
+    {
+      "id": "162-o6",
+      "objection": "An all-knowing God would not send people one way and then another; even people at the time said Muhammad was confused.",
+      "answer": "A direction of prayer is a ruling, not a belief about God: the one worshipped did not change, and no direction holds Him. The Qur'an allows rulings to be replaced and gives a reason for this one, to show who would follow.",
+      "evidence": [
+        "162-e1",
+        "162-e2",
+        "162-e13"
+      ]
+    },
+    {
+      "id": "162-o7",
+      "objection": "The change came around the time of the raid at Nakhla and the turn to fighting Mecca, which shows it was strategy.",
+      "answer": "The dates reported are close: Rajab of the second year, or two months before Badr, with mid-Sha'ban also given. The qibla verses say nothing of the raid, and nearness in time does not show that one caused the other. The raid is a separate question.",
+      "evidence": [
+        "162-e3"
+      ],
+      "cite": [
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 2:142",
+          "ar": "الطبري، جامع البيان، تفسير البقرة: 142",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:142",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "al-Qurtubi, al-Jami' li-Ahkam al-Qur'an, on 2:142",
+          "ar": "القرطبي، الجامع لأحكام القرآن، تفسير البقرة: 142",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/2:142",
+          "source": "qurtubi-tafsir"
+        }
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "162-q1",
+      "text": "Early Muslim authorities themselves report that winning over the Jews was, on one view, a reason for facing Jerusalem, and that Jewish taunts were, on one view, a reason he wished to turn away from it.",
+      "must_keep": true
+    },
+    {
+      "id": "162-q2",
+      "text": "The Prophet ﷺ wished to face the Ka'ba before the change came, and the Qur'an says so.",
+      "must_keep": true
+    },
+    {
+      "id": "162-q3",
+      "text": "Muslim scholars disagree whether Jerusalem was chosen by the Prophet or commanded by God, and whether he faced it in Mecca.",
+      "must_keep": true
+    },
+    {
+      "id": "162-q4",
+      "text": "The change came as relations with Medina's Jews were worsening, and they later turned to open conflict.",
+      "must_keep": true
+    },
+    {
+      "id": "162-q5",
+      "text": "The episode does not by itself prove that the change was revelation; it shows that the political reading is not the only one the evidence allows.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 19,
+      "why": "the wider case for prophethood"
+    },
+    {
+      "article": 133,
+      "why": "the conflict with the Jewish tribes of Medina"
+    },
+    {
+      "article": 134,
+      "why": "the raids on Meccan caravans, including Nakhla"
+    },
+    {
+      "article": 144,
+      "why": "what Islam teaches about Jews"
+    },
+    {
+      "article": 145,
+      "why": "Abraham, the Ka'ba and the charge of paganism"
+    },
+    {
+      "article": 155,
+      "why": "abrogation and the later verses"
+    },
+    {
+      "article": 161,
+      "why": "al-Aqsa and the holiness of Jerusalem"
+    },
+    {
+      "article": 9,
+      "why": "Why do Muslims pray five times a day?"
+    }
+  ],
+  "further_reading": []
+}

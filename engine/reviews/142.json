@@ -1,0 +1,10 @@
+{
+  "id": 142,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1", "problem": "In 'asked the Prophet about withdrawal ... he is not reported to have forbidden the act', 'the act' can be read as withdrawal. The evidence (142-e3) says he is not reported to have forbidden the intercourse.", "fix": "Replace 'forbidden the act' with 'forbidden the intercourse'.", "small": true},
+    {"part": "inoculation response, third paragraph", "problem": "'A Muslim who holds that God permitted it then' sounds as if the permission were an open question, although the answer has already said the Qur'an gave it.", "fix": "Write: 'A Muslim has to say openly that God permitted it then. He can still hold that nobody may revive slavery: ...'.", "small": true},
+    {"part": "more, reply to 142-o1", "problem": "The closing sentence about later releases could be taken as making up for what had happened before them.", "fix": "Add 'which does not undo what had gone before'.", "small": true}
+  ]
+}

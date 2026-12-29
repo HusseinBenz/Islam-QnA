@@ -1,0 +1,9 @@
+{
+  "id": 166,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 166-o4", "problem": "The reply grants a clash with modern constitutional principles and ends with a council that saw no conflict with the US Constitution. What joins them (those are rules on what a Muslim state does, not what is asked of a Muslim under another state's law) is only implied.", "fix": "After 'That part stands', add: 'The question here is different: what Sharia asks of a Muslim living under another state's law.'", "small": true},
+    {"part": "more, 166-o1 or qualifier", "problem": "The bundle's 166-o2 (a condition not in God's book is void, so an oath to a secular constitution does not bind) is part of the basis of 166-a4 and is not answered anywhere, although 166-e6 answers it.", "fix": "If there is room, add that Muslims are held to their conditions except one that makes the forbidden lawful or the lawful forbidden (Jami' al-Tirmidhi 1352).", "small": true}
+  ]
+}

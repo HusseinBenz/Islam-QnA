@@ -1,0 +1,377 @@
+{
+  "id": 168,
+  "question": "Does medical science contradict Qur'an 31:34 about the womb?",
+  "question_ar": "هل يناقض الطب ما في الآية 34 من سورة لقمان عن الأرحام؟",
+  "opposing_view": {
+    "claim": "The Qur'an says that only God knows what wombs hold and only He sends rain, yet doctors can now tell the sex of an unborn child and scientists can produce artificial rain.",
+    "fair_concern": "What a scripture says about the world should be able to face what we can now observe, without its words being quietly given a new meaning afterwards.",
+    "cite": [
+      {
+        "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 128",
+        "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 128 (الترجمة الإنجليزية)",
+        "url": "",
+        "source": "mahmoud-dialogue"
+      }
+    ],
+    "allegations": [
+      "168-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "168-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse says that God knows what is in the wombs, in a list with the Hour, the rain, what a person will earn tomorrow and where he will die; it does not use the words 'male' or 'female'.",
+      "quote": "Indeed, Allāh [alone] has knowledge of the Hour and sends down the rain and knows what is in the wombs. And no soul perceives what it will earn tomorrow, and no soul perceives in what land it will die. Indeed, Allāh is Knowing and Aware.",
+      "quote_ar": "إِنَّ اللَّهَ عِندَهُ عِلْمُ السَّاعَةِ وَيُنَزِّلُ الْغَيْثَ وَيَعْلَمُ مَا فِي الْأَرْحَامِ ۖ وَمَا تَدْرِي نَفْسٌ مَّاذَا تَكْسِبُ غَدًا ۖ وَمَا تَدْرِي نَفْسٌ بِأَيِّ أَرْضٍ تَمُوتُ ۚ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ",
+      "cite": [
+        {
+          "en": "Quran 31:34",
+          "ar": "لقمان: 34",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "'[alone]' is Saheeh International's bracket and stands beside the Hour. See 168-e8 on where the sense 'none but God' for the womb comes from.",
+      "checked": "lookup.py, quran 31:34"
+    },
+    {
+      "id": "168-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet is reported to have counted what is in the wombs among five keys of the unseen that none knows but God, the keys that the Qur'an elsewhere reserves to Him.",
+      "quote": "nobody knows what is in the womb",
+      "quote_ar": "وَلاَ يَعْلَمُ أَحَدٌ مَا يَكُونُ فِي الأَرْحَامِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1039, 4627, 4697",
+          "ar": "صحيح البخاري 1039، 4627، 4697",
+          "url": "https://sunnah.com/bukhari:1039",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 6:59",
+          "ar": "الأنعام: 59",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "This is the critic's ground, and it is firm. In the narrations at 4697 and 7379 the Arabic says 'what the wombs lose' (ما تغيض الأرحام). The words '(a male child or a female)' in the common English of 4697 are the translator's gloss, not part of the hadith.",
+      "checked": "lookup.py, bukhari:1039, bukhari:4627, bukhari:4697, bukhari:7379, quran 6:59"
+    },
+    {
+      "id": "168-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Another verse describes God's knowledge of the womb as covering everything a female carries and what the womb loses or adds, which is far more than the child's sex.",
+      "quote": "Allāh knows what every female carries and what the wombs lose [prematurely] or exceed. And everything with Him is by due measure.",
+      "quote_ar": "اللَّهُ يَعْلَمُ مَا تَحْمِلُ كُلُّ أُنثَىٰ وَمَا تَغِيضُ الْأَرْحَامُ وَمَا تَزْدَادُ ۖ وَكُلُّ شَيْءٍ عِندَهُ بِمِقْدَارٍ",
+      "cite": [
+        {
+          "en": "Quran 13:8",
+          "ar": "الرعد: 8",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 41:47",
+          "ar": "فصلت: 47",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "checked": "lookup.py, quran 13:8 41:47"
+    },
+    {
+      "id": "168-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Authentic reports say that an angel in charge of the womb is told whether the child will be male or female, together with its lifespan, provision and final happiness or misery, so the child's sex is not a secret that no creature ever learns.",
+      "quote": "Then the angel says: My Lord, would he be male or female?",
+      "quote_ar": "فَيَقُولُ أَىْ رَبِّ أَذَكَرٌ أَوْ أُنْثَى فَيُكْتَبَانِ وَيُكْتَبُ عَمَلُهُ وَأَثَرُهُ وَأَجَلُهُ وَرِزْقُهُ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2644, 2646",
+          "ar": "صحيح مسلم 2644، 2646",
+          "url": "https://sunnah.com/muslim:2644",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6595",
+          "ar": "صحيح البخاري 6595",
+          "url": "https://sunnah.com/bukhari:6595",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Use this only to show that a creature is told the sex. Do not turn the number of nights in these reports into a claim about when sex is fixed biologically, or into a scientific miracle.",
+      "checked": "lookup.py, muslim:2644, muslim:2646, bukhari:6595"
+    },
+    {
+      "id": "168-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Kathir, writing in the fourteenth century, held that only God knows what He intends to create in the womb, but that once He has ordered it to be male or female, the angels charged with it, and whomever God wills of His creation, know it.",
+      "quote": "once He has ordered that it be male or female, wretched or blessed, the angels charged with that know it, and whomever God wills of His creation",
+      "quote_ar": "ولكن إذا أمر بكونه ذكرا أو أنثى ، أو شقيا أو سعيدا علم الملائكة الموكلون بذلك ، ومن شاء الله من خلقه",
+      "cite": [
+        {
+          "en": "Ibn Kathir, *Tafsir*, on Quran 31:34",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير لقمان: 34",
+          "url": "https://quran.com/31:34/tafsirs/ar-tafsir-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Written long before ultrasound, so it is not a reaction to it. The English is a translation of the Arabic made for this file. He does not speak of doctors.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/14/by_ayah/31:34"
+    },
+    {
+      "id": "168-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Qurtubi, in the thirteenth century, allowed that long experience may show some things about whether a pregnancy is male or female, while experience can fail and full knowledge remains God's.",
+      "quote": "Through long experience some things may be known about whether the pregnancy is male or female",
+      "quote_ar": "وقد يعرف بطول التجارب أشياء من ذكورة الحمل وأنوثته",
+      "cite": [
+        {
+          "en": "Al-Qurtubi, *Tafsir*, on Quran 31:34 and 6:59",
+          "ar": "القرطبي، *الجامع لأحكام القرآن*، تفسير لقمان: 34 والأنعام: 59",
+          "url": "https://quran.com/31:34/tafsirs/ar-tafseer-al-qurtubi",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "At 6:59 he quotes Ibn al-'Arabi: a physician who infers a boy or a girl from bodily signs, as something that usually happens and not as a necessity, is neither a disbeliever nor a sinner. The signs named there (the colour of the breast) are not medically sound; cite the principle only. The same page also reports scholars who called a flat claim to know what is in the womb unbelief (see 168-q2). The English is a translation of the Arabic made for this file.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/31:34 and https://api.quran.com/api/v4/tafsirs/90/by_ayah/6:59"
+    },
+    {
+      "id": "168-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The modern scholars Ibn 'Uthaymin and Ibn Baz accepted that instruments can show the sex of a formed fetus and held that it is then no longer part of the unseen.",
+      "quote": "After it has been formed, knowing whether it is male or female is not knowledge of the unseen, because by being formed it has become part of the observable",
+      "quote_ar": "أما بعد أن يخلق فليس العلم بذكورته, أو أنوثته من علم الغيب , لأنه بتخليقه صار من علم الشهادة",
+      "cite": [
+        {
+          "en": "Muhammad ibn Salih al-'Uthaymin, *Majmu' Fatawa wa Rasa'il*, vol. 1, pp. 68–70",
+          "ar": "محمد بن صالح العثيمين، *مجموع فتاوى ورسائل*، ج 1، ص 68–70",
+          "url": "https://islamqa.info/ar/answers/12368",
+          "source": ""
+        },
+        {
+          "en": "Ibn Baz, fatwa 13280 (*Nur 'ala al-Darb*)",
+          "ar": "ابن باز، الفتوى رقم 13280 (نور على الدرب)",
+          "url": "https://binbaz.org.sa/fatwas/13280/%D8%A7%D9%84%D8%AC%D9%85%D8%B9-%D8%A8%D9%8A%D9%86-%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%BA%D9%8A%D8%A8-%D9%88%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%A7%D8%B7%D8%A8%D8%A7%D8%A1-%D9%86%D9%88%D8%B9-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%86",
+          "source": ""
+        }
+      ],
+      "note": "Ibn 'Uthaymin adds that the verse does not expressly mention knowledge of male and female, that 'what is in the wombs' is a general expression which observation can rightly limit, and that a clear text and an established fact cannot conflict. Ibn Baz says that once the fetus is formed the angel knows, and people can know with new instruments. Both say that before formation only God knows; see 168-o3. The English is a translation of the Arabic made for this file.",
+      "checked": "https://islamqa.info/ar/answers/12368 and https://binbaz.org.sa/fatwas/13280"
+    },
+    {
+      "id": "168-e8",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "The clause about the womb has no word for 'only' of its own; according to al-Nahhas, the sense that none but God knows it comes from the Prophet's explanation that these are the keys of the unseen.",
+      "quote_ar": "وإنما صار فيه معنى النفي والإيجاب بتوقيف الرسول صلى الله عليه وسلم على ذلك",
+      "cite": [
+        {
+          "en": "Al-Nahhas, quoted in al-Qurtubi, *Tafsir*, on Quran 31:34",
+          "ar": "النحاس، نقلًا عن القرطبي، *الجامع لأحكام القرآن*، تفسير لقمان: 34",
+          "url": "https://quran.com/31:34/tafsirs/ar-tafseer-al-qurtubi",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "This is not a way out: the same sentence shows that Muslims do read the verse as 'only God', on the strength of the hadith in 168-e2. Al-Qurtubi also reports al-Farra' saying the verse carries the sense of a denial to others.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/90/by_ayah/31:34"
+    },
+    {
+      "id": "168-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Learning a child's sex does not exhaust 'what is in the wombs': no scan tells a doctor what that person will do, how long he will live, what he will be given, or how he will end.",
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 129",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 129 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "The list of deeds, lifespan, provision and end is in the reports of 168-e4. It answers the charge of contradiction; it is not by itself proof that God has this knowledge.",
+      "checked": "brief, lead from Mahmoud p. 129; lookup.py, muslim:2644"
+    },
+    {
+      "id": "168-e10",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Reading something that already exists by examining it with instruments is a different thing from knowing what is hidden without any means or sign, so a test result does not give a human the kind of knowledge the verse ascribes to God.",
+      "cite": [],
+      "note": "This is the principle behind 168-e7: what can be observed has moved from the unseen to the seen. It must not be stretched into 'whatever science discovers never counted', which would make the verse impossible to test; say plainly that sex is now observable."
+    },
+    {
+      "id": "168-e11",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Tests on fetal DNA in the mother's blood can determine the child's sex with high accuracy from seven weeks of pregnancy.",
+      "quote": "had sensitivity of 95.4 percent, specificity of 98.6 percent",
+      "cite": [
+        {
+          "en": "S. Devaney and colleagues, review of fetal sex determination from maternal blood, *JAMA*, 2011 (as reported by ScienceDaily)",
+          "ar": "س. ديفاني وزملاؤها، مراجعة لتحديد جنس الجنين من دم الأم، مجلة *JAMA*، 2011 (كما أوردها موقع ScienceDaily)",
+          "url": "https://www.sciencedaily.com/releases/2011/08/110809162000.htm",
+          "source": ""
+        }
+      ],
+      "note": "The critic is right about this. Ultrasound can also show the sex later in pregnancy. Do not answer him by saying doctors make mistakes.",
+      "checked": "https://www.sciencedaily.com/releases/2011/08/110809162000.htm"
+    },
+    {
+      "id": "168-e12",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "In IVF, genetic testing can reveal an embryo's sex before the embryo is transferred into the womb at all.",
+      "cite": [
+        {
+          "en": "American Society for Reproductive Medicine, Ethics Committee opinion on sex selection for nonmedical reasons, 2022",
+          "ar": "الجمعية الأمريكية للطب التناسلي، رأي لجنة الأخلاقيات في اختيار جنس المولود لأسباب غير طبية، 2022",
+          "url": "https://www.asrm.org/practice-guidance/ethics-opinions/use-of-reproductive-technology-for-sex-selection-for-nonmedical-reasons-an-ethics-committee-opinion-2022",
+          "source": ""
+        }
+      ],
+      "note": "This goes against the wording 'before it is formed only God knows whether it is male or female' (168-e7). Say so; do not repeat that wording as if it settled the matter.",
+      "checked": "https://www.asrm.org/practice-guidance/ethics-opinions/use-of-reproductive-technology-for-sex-selection-for-nonmedical-reasons-an-ethics-committee-opinion-2022 (web search result text)"
+    },
+    {
+      "id": "168-e13",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "The World Meteorological Organization says cloud seeding cannot create cloud systems that rain; it adds particles to clouds to change how they precipitate.",
+      "quote": "it is impossible to create cloud systems that rain",
+      "cite": [
+        {
+          "en": "World Meteorological Organization, Statement on Weather Modification",
+          "ar": "المنظمة العالمية للأرصاد الجوية، بيان بشأن تعديل الطقس",
+          "url": "https://wmo.int/content/wmo-statement-weather-modification",
+          "source": ""
+        }
+      ],
+      "note": "Seeding can affect what an existing cloud drops. Do not say humans have no influence on rain at all.",
+      "checked": "https://wmo.int/content/wmo-statement-weather-modification"
+    },
+    {
+      "id": "168-e14",
+      "kind": "logic",
+      "strength": "weak",
+      "claim": "Doctors often get the sex of the fetus wrong, so they do not really know what is in the womb.",
+      "cite": [],
+      "note": "Do not use. Modern tests are highly accurate (168-e11), and the answer would collapse on any correct result."
+    }
+  ],
+  "objections": [
+    {
+      "id": "168-o1",
+      "objection": "The verse says only God knows what is in the wombs. A doctor now tells parents whether they are having a boy or a girl, so the verse is simply false.",
+      "answer": "The fact is right: doctors can determine sex. But the verse says 'what is in the wombs', not 'whether it is male or female', and Islam's own sources include far more under it than sex: what the womb carries and loses, and the child's deeds, lifespan, provision and end. The same sources say an angel is told the sex, and Ibn Kathir said that once it is decided, whomever God wills may know it. What a test reads is something now observable, which is not the knowledge of the unseen the verse speaks of.",
+      "evidence": [
+        "168-e1",
+        "168-e3",
+        "168-e4",
+        "168-e5",
+        "168-e9",
+        "168-e10",
+        "168-e11"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 128",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 128 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "168-a1"
+      ]
+    },
+    {
+      "id": "168-o2",
+      "objection": "The early commentators understood it to mean exactly the sex of the unborn child, and the verse was said to have come down when a man asked what his pregnant wife would deliver. Saying it means something else is a retreat.",
+      "answer": "Partly true. Al-Tabari transmits from Qatada that no one knows what is in the wombs, male or female, and from Mujahid the story of the man with the pregnant wife. Mujahid did not meet the Prophet, so that report is disconnected, as Ibn 'Uthaymin notes. Qatada's words are a real early reading. Against it being the only one possible: the verse does not name male and female, Ibn Kathir limited God's exclusive knowledge to what has not yet been decreed, and al-Qurtubi allowed that experience may indicate the sex. Today's reading does narrow how some early Muslims understood the line, and that should be said.",
+      "evidence": [
+        "168-e5",
+        "168-e6",
+        "168-e7"
+      ],
+      "cite": [
+        {
+          "en": "Al-Tabari, *Tafsir*, on Quran 31:34",
+          "ar": "الطبري، *جامع البيان*، تفسير لقمان: 34",
+          "url": "https://quran.com/31:34/tafsirs/ar-tafsir-al-tabari",
+          "source": "tabari-tafsir"
+        }
+      ]
+    },
+    {
+      "id": "168-o3",
+      "objection": "Saying that only God knows the sex before the child is formed fails as well, because an IVF laboratory can read it in an embryo that is not yet even in a womb.",
+      "answer": "The laboratory fact is right, and that particular wording of the reconciliation does not survive it. What survives is the principle: once something exists in cells that can be examined, examining it is observation, not knowledge of the unseen. And the verse's 'what is in the wombs' still covers much that no test shows: whether this pregnancy will reach birth is not settled by knowing its sex, nor what the child will do or when and where he will die.",
+      "evidence": [
+        "168-e12",
+        "168-e10",
+        "168-e9",
+        "168-e3"
+      ]
+    },
+    {
+      "id": "168-o4",
+      "objection": "The same verse says God sends down the rain, yet scientists can now produce rain artificially.",
+      "answer": "Cloud seeding adds particles to clouds that already exist, to change what falls from them; the World Meteorological Organization says it is impossible to create cloud systems that rain. The verse says God sends down the rain; it does not say people can never influence where a cloud drops it. The hadith adds that none knows when rain will come but God. A forecast is an expectation drawn from present signs, and scholars quoted by al-Qurtubi distinguished a flat assertion that rain will come, which they counted as unbelief, from an expectation based on what usually happens, which they did not, though they discouraged voicing it.",
+      "evidence": [
+        "168-e1",
+        "168-e2",
+        "168-e13",
+        "168-e6"
+      ],
+      "allegations": [
+        "168-a1"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "168-q1",
+      "text": "Doctors can determine the sex of an unborn child accurately, and in IVF even before the embryo is placed in the womb. The answer must not deny this or lean on medical errors.",
+      "must_keep": true
+    },
+    {
+      "id": "168-q2",
+      "text": "Some early and classical Muslims read the verse as including the child's sex: al-Tabari transmits this from Qatada, and scholars quoted by al-Qurtubi called a flat claim to know what is in the womb unbelief. The reading offered here has support before modern medicine, but it was not the only one.",
+      "must_keep": true
+    },
+    {
+      "id": "168-q3",
+      "text": "The hadith does count what is in the wombs among the things none knows but God, so the answer cannot say that Islam makes no claim of exclusive knowledge here.",
+      "must_keep": true
+    },
+    {
+      "id": "168-q4",
+      "text": "Showing that there is no contradiction is not the same as showing that the verse predicted or proves anything about modern science.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 7,
+      "why": "whether Islam is compatible with science"
+    },
+    {
+      "article": 45,
+      "why": "what counts as a source of knowledge, including observation"
+    },
+    {
+      "article": 122,
+      "why": "How should we read claims that science and Islam conflict?"
+    }
+  ],
+  "further_reading": []
+}

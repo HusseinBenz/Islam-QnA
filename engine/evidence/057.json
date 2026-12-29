@@ -1,0 +1,372 @@
+{
+  "id": 57,
+  "question": "What do Muslims mean by fitrah?",
+  "question_ar": "ما معنى الفطرة في الإسلام؟",
+  "opposing_view": {
+    "claim": "What Muslims call an inborn turn to God and to the good is only the product of evolution, psychology and upbringing, so it points to nothing beyond nature.",
+    "fair_concern": "That a familiar feeling should not be passed off as knowledge, and that people who do not share it should not be told they are suppressing what they really know.",
+    "cite": []
+  },
+  "items": [
+    {
+      "id": "057-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The key verse speaks of the fitrah of God upon which he created people: an original nature, tied to the upright religion, which the verse says is not changed.",
+      "quote": "So direct your face toward the religion, inclining to truth, the fitrah of God upon which He created people. There is no changing God's creation. That is the upright religion, but most people do not know.",
+      "quote_ar": "فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا ۚ فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ اللَّهِ ۚ ذَٰلِكَ الدِّينُ الْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ",
+      "cite": [
+        {
+          "en": "Quran 30:30",
+          "ar": "الروم: 30",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 30:30",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير الروم 30",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "The word comes from a root meaning 'to originate' or 'to bring into being': the nature with which God creates human beings."
+    },
+    {
+      "id": "057-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet compared the child born upon the fitrah to an animal born whole: parents and surroundings shape the child's religion afterwards.",
+      "quote": "Every child is born upon the fitrah. Then his parents make him a Jew, a Christian or a Magian, just as an animal gives birth to a whole animal. Do you see any of them born mutilated?",
+      "quote_ar": "كل مولود يولد على الفطرة، فأبواه يهودانه أو ينصرانه أو يمجسانه، كما تُنتج البهيمة بهيمة جمعاء، هل ترون فيها جدعاء؟",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1385",
+          "ar": "صحيح البخاري 1385",
+          "url": "https://sunnah.com/bukhari:1385",
+          "source": "bukhari-sahih"
+        }
+      ]
+    },
+    {
+      "id": "057-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In a saying the Prophet reports from God, people were created inclined to the truth and were then led away from their religion.",
+      "quote": "I created My servants all inclining to the truth (hunafa'). Then devils came to them and led them away from their religion",
+      "quote_ar": "وإني خلقت عبادي حنفاء كلهم، وإنهم أتتهم الشياطين فاجتالتهم عن دينهم",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2865",
+          "ar": "صحيح مسلم 2865",
+          "url": "https://sunnah.com/muslim:2865a",
+          "source": "muslim-sahih"
+        }
+      ]
+    },
+    {
+      "id": "057-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya holds that the fitrah is not a set of ready-made doctrines but a readiness to recognise the truth and love it when nothing obstructs it, as an infant is ready for milk.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Dar' Ta'arud al-'Aql wa-l-Naql*",
+          "ar": "ابن تيمية، *درء تعارض العقل والنقل*",
+          "url": "",
+          "source": "ibn-taymiyya-dar"
+        },
+        {
+          "en": "Ibn Taymiyya, *Majmu' al-Fatawa*, 16:189",
+          "ar": "ابن تيمية، *مجموع الفتاوى* 16/189",
+          "url": "",
+          "source": "ibn-taymiyya-majmu"
+        }
+      ]
+    },
+    {
+      "id": "057-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya states that being born upon the fitrah does not mean a newborn actually holds Islam as a belief, since God brought people out of their mothers' wombs knowing nothing; it means a soundness that receives and wants the truth, so that left uncorrupted the child would be a Muslim.",
+      "quote_ar": "لا يلزم من كونهم مولودين على الفطرة أن يكونوا حين الولادة معتقدين للإسلام بالفعل",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Majmu' al-Fatawa*, vol. 4, on the hadith of the fitrah",
+          "ar": "ابن تيمية، *مجموع الفتاوى*، المجلد الرابع، الكلام على حديث الفطرة",
+          "url": "",
+          "source": "ibn-taymiyya-majmu"
+        },
+        {
+          "en": "Quran 16:78",
+          "ar": "النحل: 78",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "He compares it to the light of the eye with the sun, false beliefs being a veil. 16:78: 'And Allāh has extracted you from the wombs of your mothers not knowing a thing, and He made for you hearing and vision and hearts.' In the same discussion he mentions another reading, reported from Ahmad and Ibn al-Mubarak: the child is born according to what was decreed for him of happiness or misery; he holds that this does not contradict the first.",
+      "checked": "https://ar.wikisource.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9_%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9/%D8%B3%D8%A6%D9%84_%D8%B9%D9%86_%D9%82%D9%88%D9%84%D9%87_%D8%B5%D9%84%D9%89_%D8%A7%D9%84%D9%84%D9%87_%D8%B9%D9%84%D9%8A%D9%87_%D9%88%D8%B3%D9%84%D9%85:_%D9%83%D9%84_%D9%85%D9%88%D9%84%D9%88%D8%AF_%D9%8A%D9%88%D9%84%D8%AF_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D9%81%D8%B7%D8%B1%D8%A9 ; lookup.py, quran 16:78"
+    },
+    {
+      "id": "057-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Basic reasoning belongs to the fitrah: that a part is smaller than the whole, that a thing cannot both be and not be in the same respect, and that what begins to exist has us look for its cause; the Qur'an appeals to such reasoning about a Creator.",
+      "quote": "Is there any doubt about God, Creator of the heavens and the earth?",
+      "quote_ar": "أَفِي اللَّهِ شَكٌّ فَاطِرِ السَّمَاوَاتِ وَالْأَرْضِ",
+      "cite": [
+        {
+          "en": "Quran 14:10",
+          "ar": "إبراهيم: 10",
+          "url": "",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "057-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "People across cultures have worshipped and sought help from beyond themselves, especially in danger, and the Qur'an points to how this surfaces at sea; on this view prophets reminded people of what they already sensed.",
+      "quote": "When they board a ship, they call upon God, sincere to Him in religion. But when He delivers them to land, at once they associate others with Him",
+      "quote_ar": "فَإِذَا رَكِبُوا فِي الْفُلْكِ دَعَوُا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ فَلَمَّا نَجَّاهُمْ إِلَى الْبَرِّ إِذَا هُمْ يُشْرِكُونَ",
+      "cite": [
+        {
+          "en": "Quran 29:65",
+          "ar": "العنكبوت: 65",
+          "url": "",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "057-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Instinct and conscience are part of the picture: a newborn knows how to feed, parents love their children without argument, almost everyone senses that cruelty for its own sake is wrong, and the Qur'an says the soul was inspired with its wickedness and its righteousness.",
+      "quote": "and He inspired it with its wickedness and its righteousness",
+      "quote_ar": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَاهَا",
+      "cite": [
+        {
+          "en": "Quran 91:7–8",
+          "ar": "الشمس: 7–8",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Abdelwahab Elmessiri, interview with Jasim al-Mutawwa', *Hadith al-Dhikrayat*",
+          "ar": "عبد الوهاب المسيري، لقاء مع جاسم المطوع، برنامج *حديث الذكريات*",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Elmessiri, who moved from materialism to belief, used to ask whether a strictly material account could exhaust the meaning of a mother's love for her child."
+    },
+    {
+      "id": "057-e9",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "The psychologists Konika Banerjee and Paul Bloom argue that children do not arrive at theistic views on their own: inborn habits of thought about design, purpose, agency and mind make religious ideas easy to accept, but belief in gods and divine creation needs cultural support.",
+      "quote": "children lack spontaneous theistic views and the emergence of religion is crucially dependent on culture.",
+      "cite": [
+        {
+          "en": "Konika Banerjee and Paul Bloom, \"Would Tarzan believe in God?\", *Trends in Cognitive Sciences* (2013)",
+          "ar": "كونيكا بانيرجي وبول بلوم، «هل كان طرزان ليؤمن بالله؟»، *Trends in Cognitive Sciences* (2013)",
+          "url": "https://mindblog.dericbownds.net/2013/03/would-tarzan-believe-in-god.html",
+          "source": ""
+        }
+      ],
+      "note": "This goes against a strong reading of fitrah as belief that appears unprompted. It sits more easily with fitrah as receptivity, but Ibn Taymiyya's further claim that an uncorrupted child would come to the truth is not something this research supports. Read in an excerpt quoted on a blog.",
+      "checked": "https://mindblog.dericbownds.net/2013/03/would-tarzan-believe-in-god.html"
+    },
+    {
+      "id": "057-e10",
+      "kind": "science",
+      "strength": "background",
+      "claim": "The psychologist Justin Barrett argues the other way: children across cultures naturally tend to believe in a powerful, knowing creator, and do not merely absorb the idea by instruction.",
+      "cite": [
+        {
+          "en": "Justin L. Barrett, *Born Believers: The Science of Children's Religious Belief* (2012)",
+          "ar": "جاستن باريت، *Born Believers* (2012)",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Contested: see Banerjee and Bloom. Known here only from search summaries of the publisher's description and reviews; the publisher's page could not be opened. Reviewers note he does not claim this proves God exists.",
+      "checked": "web search result: https://books.apple.com/us/book/born-believers/id454135791 and https://www.christianitytoday.com/2012/09/born-believers-part-1/"
+    },
+    {
+      "id": "057-e11",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "The cognitive science of religion studies religion as arising from ordinary, early developing and widespread mental processes, and some researchers regard it as a by-product of processes that did not evolve for religion.",
+      "quote": "Some authors regard religion as the byproduct of cognitive processes that are not evolved for religion.",
+      "cite": [
+        {
+          "en": "Stanford Encyclopedia of Philosophy, \"Religion and Science\", section 1.4",
+          "ar": "موسوعة ستانفورد للفلسفة، «الدين والعلم»، القسم 1.4",
+          "url": "https://plato.stanford.edu/entries/religion-science/",
+          "source": ""
+        }
+      ],
+      "checked": "https://plato.stanford.edu/entries/religion-science/"
+    },
+    {
+      "id": "057-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Explaining how people come to hold a belief does not by itself show it false, and the fact that a belief is widespread does not by itself show it true: a believer may hold that God made the disposition through natural processes, and the question of God has to be argued on its own evidence.",
+      "cite": [],
+      "note": "A critic may reply that a mechanism which would produce the belief whether or not God exists removes the support that its wide spread seemed to give. That is a fair limit on what universality alone shows."
+    },
+    {
+      "id": "057-e13",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "An account of how a moral feeling arose tells us why people have it, not whether what it forbids is really wrong or why anyone is bound to refrain when refraining costs them.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 339–340",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 339–340 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "About the grounding of duty, not about whether atheists behave well. Some non-theist philosophers defend objective morality without God, so this is a debated argument; the site's answer on morality without God treats it.",
+      "checked": "self-contained argument; lead from the brief (Surur, PDF pp. 339-340)"
+    },
+    {
+      "id": "057-e14",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Differences between peoples over customs and exceptions are often differences in applying shared values such as truthfulness and justice, so variation alone does not show that there is no common moral sense.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 18",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 18 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 86",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 86 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "Do not claim that all moral disagreement is of this kind.",
+      "checked": "self-contained argument; lead from the brief (Surur, PDF p. 18; Mahmoud, p. 86)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "057-o1",
+      "objection": "Man is an advanced animal. Religion, ritual, taboo and moral restraint grew out of biological and social development, so none of them points beyond nature.",
+      "answer": "Nothing in the idea of fitrah requires denying that people share much with animals or that upbringing and society shape religious and moral life; the hadith itself says parents shape the child. But a history of how a capacity arose does not by itself settle whether what it reaches for is real, or whether cruelty is really wrong. Those questions need their own argument, and fitrah is not offered as a laboratory proof.",
+      "evidence": [
+        "057-e12",
+        "057-e13",
+        "057-e2"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 163–164",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 163–164 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "057-a1"
+      ]
+    },
+    {
+      "id": "057-o2",
+      "objection": "Religion is found everywhere, but that has natural, psychological explanations; its universality is no evidence that anything answers to it.",
+      "answer": "Researchers do offer such explanations, some treating religion as a by-product of ordinary mental habits, and universality on its own is not proof. An explanation of why belief comes easily is compatible with God having made people that way and equally with there being no God, so it does not decide the matter in either direction. The Muslim claim is the more modest one that belief in God accounts for first principles, the turn to the transcendent and conscience together more naturally than the alternatives.",
+      "evidence": [
+        "057-e11",
+        "057-e12",
+        "057-e10",
+        "057-e7"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 333–334",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 333–334 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "057-a2"
+      ]
+    },
+    {
+      "id": "057-o3",
+      "objection": "Babies know nothing, as the Qur'an itself says, and children do not come to believe in God unless they are taught. The inborn religion is an assumption.",
+      "answer": "Muslim scholarship need not say that newborns hold beliefs: Ibn Taymiyya cites that very point and describes the fitrah as a readiness to receive the truth. Whether children would arrive at belief in a creator without teaching is disputed among psychologists, and some argue firmly that they would not. The stronger claim, that an uncorrupted person would be led to God, is a teaching of revelation that research has not established.",
+      "evidence": [
+        "057-e5",
+        "057-e4",
+        "057-e9",
+        "057-e10"
+      ]
+    },
+    {
+      "id": "057-o4",
+      "objection": "Any religion can claim that its own belief is natural and that everyone else's nature has been covered over, so the claim can never be tested.",
+      "answer": "The worry is fair: appeal to fitrah cannot settle a dispute with someone who reports no such sense, and it should not be used to accuse him of lying. It is one consideration among others. What can be examined is the reasoning it rests on, such as first principles and the reality of moral duty, and the case for Islam in particular has to be made from further evidence.",
+      "evidence": [
+        "057-e6",
+        "057-e8",
+        "057-e12"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "057-q1",
+      "text": "The fitrah is not offered as a laboratory proof. It is a theological and philosophical reading of familiar experiences: the force of first principles, the near-universal turn to the transcendent and the reality of conscience.",
+      "must_keep": true
+    },
+    {
+      "id": "057-q2",
+      "text": "People can and do disagree about how universal such a disposition is, and about what best explains it.",
+      "must_keep": true
+    },
+    {
+      "id": "057-q3",
+      "text": "Research on children is disputed: some psychologists argue that children lack spontaneous theistic views and that belief in God depends on cultural support.",
+      "must_keep": true
+    },
+    {
+      "id": "057-q4",
+      "text": "A widespread turn to worship does not by itself show which belief is true, and does not by itself establish Islam.",
+      "must_keep": true
+    },
+    {
+      "id": "057-q5",
+      "text": "Scholars have not all explained the word in the hadith alike; one reading reported from Ahmad and Ibn al-Mubarak takes it as what was decreed for the child, which Ibn Taymiyya did not see as contradicting the other.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 58,
+      "why": "creation as evidence for God"
+    },
+    {
+      "article": 175,
+      "why": "whether there can be morality without God"
+    },
+    {
+      "article": 62,
+      "why": "whether evolution rules out a creator"
+    },
+    {
+      "article": 172,
+      "why": "whether belief in one God grew out of belief in many"
+    }
+  ],
+  "further_reading": []
+}

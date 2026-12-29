@@ -1,0 +1,483 @@
+{
+  "id": 147,
+  "question": "Can historians know anything about Muhammad ﷺ?",
+  "question_ar": "هل يستطيع المؤرخون أن يعرفوا شيئًا عن النبي محمد ﷺ؟",
+  "opposing_view": {
+    "claim": "The Muhammad of the Muslim accounts cannot be shown to be historical: the biographies are late, written by believers and shaped by them, so the figure may be a composite built afterwards to give an Arab empire its founding story, with Mecca and Medina as a later setting. Robert Spencer reports this doubt, as the view of some historians, but himself thinks Muhammad probably did exist.",
+    "fair_concern": "Claims about the past, sacred ones included, should be tested by evidence, and believing something should not exempt it from that test.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, p. 31",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 31",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "147-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "147-e1",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Patricia Crone, a historian known for her deep scepticism about the Muslim sources, held that Muhammad's existence is not in doubt and that he uttered all or most of the Qur'an.",
+      "quote": "There is no doubt that Mohammed existed",
+      "cite": [
+        {
+          "en": "Patricia Crone, What do we actually know about Mohammed?, openDemocracy",
+          "ar": "باتريشيا كرون، What do we actually know about Mohammed?، موقع openDemocracy",
+          "url": "https://www.opendemocracy.net/en/mohammed_3866jsp/"
+        }
+      ],
+      "note": "In the same article she also says that the Muslim literary sources begin only around 750–800, that few specialists take them as straightforward history, and that we know little with certainty about Mecca. On the Qur'an she writes that it is difficult to doubt that he uttered all or most of it. Do not present her as endorsing the traditional biography.",
+      "checked": "https://www.opendemocracy.net/en/mohammed_3866jsp/"
+    },
+    {
+      "id": "147-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an names Muhammad four times (3:144, 33:40, 47:2, 48:29) and speaks of him as a living, mortal man who could die or be killed.",
+      "quote": "Muḥammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels [to unbelief]?",
+      "quote_ar": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ الرُّسُلُ ۚ أَفَإِن مَّاتَ أَوْ قُتِلَ انقَلَبْتُمْ عَلَىٰ أَعْقَابِكُمْ",
+      "cite": [
+        {
+          "en": "Quran 3:144",
+          "ar": "آل عمران: 144"
+        },
+        {
+          "en": "Quran 33:40",
+          "ar": "الأحزاب: 40"
+        },
+        {
+          "en": "Quran 47:2",
+          "ar": "محمد: 2"
+        },
+        {
+          "en": "Quran 48:29",
+          "ar": "الفتح: 29"
+        }
+      ],
+      "note": "It addresses him far more often than it names him, as 'the Prophet' or in the second person. 61:6 uses the name Ahmad.",
+      "checked": "lookup.py, quran 3:144, 33:40, 47:2, 48:29, 61:6"
+    },
+    {
+      "id": "147-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an refers in passing to places and events of his community's own time: Yathrib, al-Madinah, Mecca, the victory at Badr, the day of Hunayn and a Byzantine defeat.",
+      "cite": [
+        {
+          "en": "Quran 33:13",
+          "ar": "الأحزاب: 13"
+        },
+        {
+          "en": "Quran 63:8",
+          "ar": "المنافقون: 8"
+        },
+        {
+          "en": "Quran 48:24",
+          "ar": "الفتح: 24"
+        },
+        {
+          "en": "Quran 3:123",
+          "ar": "آل عمران: 123"
+        },
+        {
+          "en": "Quran 9:25",
+          "ar": "التوبة: 25"
+        },
+        {
+          "en": "Quran 30:2-4",
+          "ar": "الروم: 2-4"
+        }
+      ],
+      "note": "These are allusions, not narrative. The Qur'an on its own does not give a biography, and much of the detail about these events comes from later reports.",
+      "checked": "lookup.py, quran 33:13, 63:8, 48:24, 3:123, 9:25, 30:2-4"
+    },
+    {
+      "id": "147-e4",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Parchment of a Qur'an manuscript at Birmingham, holding parts of suras 18 to 20, has been radiocarbon dated to a range that overlaps the Prophet's lifetime.",
+      "quote": "between 568 and 645 with 95.4% probability",
+      "cite": [
+        {
+          "en": "University of Birmingham, What is the Birmingham Qur'an?",
+          "ar": "جامعة برمنغهام، What is the Birmingham Qur'an?",
+          "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is.aspx"
+        }
+      ],
+      "note": "The date is that of the parchment, not of the writing, and it is a range. It is evidence that Qur'anic text was written down very early, not a mention of Muhammad.",
+      "checked": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is.aspx"
+    },
+    {
+      "id": "147-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "A hostile Greek Christian tract usually dated to about 634, the Doctrina Iacobi, reports talk of a prophet who had appeared among the Saracens and dismisses him as false.",
+      "quote": "He is false, for the prophets do not come armed with a sword.",
+      "cite": [
+        {
+          "en": "Doctrina Iacobi, in Robert Hoyland, Seeing Islam as Others Saw It (1997), p. 57",
+          "ar": "عقيدة يعقوب (Doctrina Iacobi)، في: روبرت هويلاند، Seeing Islam as Others Saw It (1997)، ص 57",
+          "url": "https://www.islamic-awareness.org/history/islam/inscriptions/earlysaw.html"
+        }
+      ],
+      "note": "It does not name him. It seems to speak of him as still alive, which does not fit a death in 632. Most scholars date it near 634, some argue for decades later.",
+      "checked": "https://www.islamic-awareness.org/history/islam/inscriptions/earlysaw.html"
+    },
+    {
+      "id": "147-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "A Syriac chronicle of about 640, by Thomas the Presbyter, names Muhammad when recording a battle of 634 near Gaza.",
+      "quote": "there was a battle between the Romans and the Arabs of Muḥammad",
+      "cite": [
+        {
+          "en": "Thomas the Presbyter, in A. Palmer, The Seventh Century in the West-Syrian Chronicles (1993), pp. 18–19",
+          "ar": "توما القسيس، في: أ. بالمر، The Seventh Century in the West-Syrian Chronicles (1993)، ص 18–19",
+          "url": "https://www.islamic-awareness.org/history/islam/inscriptions/earlysaw.html"
+        }
+      ],
+      "note": "Described as the first explicit mention of Muhammad in a non-Muslim source. It confirms the name and that the Arabs were known as his, within about a decade of his death.",
+      "checked": "https://www.islamic-awareness.org/history/islam/inscriptions/earlysaw.html"
+    },
+    {
+      "id": "147-e7",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "An Armenian history of the 660s attributed to Sebeos calls Muhammad a merchant who taught the Arabs to know the God of Abraham and gave them laws against carrion, wine, lying and fornication.",
+      "quote": "So, Mahmet legislated for them: not to eat carrion, not to drink wine",
+      "cite": [
+        {
+          "en": "The Armenian History Attributed to Sebeos, trans. R. W. Thomson (1999), part 1, pp. 95–96",
+          "ar": "التاريخ الأرمني المنسوب إلى سيبيوس، ترجمة ر. و. طومسون (1999)، القسم 1، ص 95–96",
+          "url": "https://www.islamic-awareness.org/history/islam/inscriptions/earlysaw.html"
+        }
+      ],
+      "note": "Sebeos also has him urge the Arabs to take the land promised to Abraham's descendants. A Christian outsider's account, about thirty years after the death.",
+      "checked": "https://www.islamic-awareness.org/history/islam/inscriptions/earlysaw.html"
+    },
+    {
+      "id": "147-e8",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "From the 680s Muhammad is named as God's messenger on Muslim coins, and in 691–692 in the inscriptions of the Dome of the Rock in Jerusalem.",
+      "quote": "In the name of God, Muhammad is the Messenger of God",
+      "cite": [
+        {
+          "en": "Dated texts mentioning Muhammad, 1–100 AH: drachm of 66 AH and Dome of the Rock inscriptions of 72 AH",
+          "ar": "النصوص المؤرخة التي تذكر النبي محمدًا، 1–100هـ: درهم سنة 66هـ ونقوش قبة الصخرة سنة 72هـ",
+          "url": "https://www.islamic-awareness.org/history/islam/inscriptions/earlysaw.html"
+        }
+      ],
+      "note": "About fifty to sixty years after his death. Crone gives the 680s as when he first appears on Arabic coins, inscriptions and papyri.",
+      "checked": "https://www.islamic-awareness.org/history/islam/inscriptions/earlysaw.html; https://www.opendemocracy.net/en/mohammed_3866jsp/"
+    },
+    {
+      "id": "147-e9",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Constitution of Medina, an agreement setting out relations among the Prophet's community and the Jews there, is widely accepted by Muslim and Western historians as an authentic early document.",
+      "cite": [
+        {
+          "en": "Constitution of Medina, preserved by Ibn Ishaq and Abu 'Ubayd",
+          "ar": "صحيفة المدينة، برواية ابن إسحاق وأبي عبيد",
+          "url": "https://en.wikipedia.org/wiki/Constitution_of_Medina"
+        }
+      ],
+      "note": "It survives only in later works, and Ibn Ishaq gives no chain for it. Historians argue over its date and whether it is one document or several.",
+      "checked": "https://en.wikipedia.org/wiki/Constitution_of_Medina (web search result)"
+    },
+    {
+      "id": "147-e10",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Gregor Schoeler and Andreas Görke argue that reports traced to 'Urwa ibn al-Zubayr (died about 713), a nephew of 'A'isha, preserve the basic features of major events of the Prophet's life, well before Ibn Ishaq wrote.",
+      "cite": [
+        {
+          "en": "Andreas Görke and Gregor Schoeler, The Earliest Writings on the Life of Muhammad (2024)",
+          "ar": "أندرياس غوركه وغريغور شولر، The Earliest Writings on the Life of Muhammad (2024)",
+          "url": ""
+        }
+      ],
+      "note": "Disputed: Stephen Shoemaker answers that they push the evidence further than it can bear and that few reports can be traced to 'Urwa with certainty. The authors replied in the journal Der Islam. Always say it is debated.",
+      "checked": "https://www.research.ed.ac.uk/en/publications/first-century-sources-for-the-life-of-muhammad-a-debate/ (web search result)"
+    },
+    {
+      "id": "147-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Ibn Ishaq (died 767) was weighed by Muslim hadith critics themselves: broadly accepted on the campaigns and biography, held to a lower standard than the best narrators, and faulted for some habits of transmission.",
+      "cite": [
+        {
+          "en": "Assessments of Ibn Ishaq by Ahmad ibn Hanbal and al-Dhahabi",
+          "ar": "أقوال أحمد بن حنبل والذهبي في ابن إسحاق",
+          "url": "https://en.wikipedia.org/wiki/Ibn_Ishaq"
+        }
+      ],
+      "note": "Ahmad accepted him on the campaigns but not on law; al-Dhahabi judged his hadith generally good (hasan) except where he alone reports something; he is classed as truthful (saduq) but a mudallis, one who can leave a link in a chain unclear. He died about 135 years after the Prophet.",
+      "checked": "https://en.wikipedia.org/wiki/Ibn_Ishaq"
+    },
+    {
+      "id": "147-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Ibn Hisham, whose edition is the main form in which Ibn Ishaq survives, said openly that he left things out, including reports he was told were not trustworthy.",
+      "quote": "things which it is disgraceful to discuss; matters which would distress certain people",
+      "cite": [
+        {
+          "en": "Ibn Hisham, al-Sira al-Nabawiyya, introduction (Guillaume, The Life of Muhammad)",
+          "ar": "ابن هشام، السيرة النبوية، المقدمة",
+          "url": "https://en.wikipedia.org/wiki/Ibn_Ishaq",
+          "source": "ibn-hisham-sira"
+        }
+      ],
+      "note": "The third ground he gives is reports that his teacher al-Bakka'i could not accept as trustworthy. The omissions are partly editing for reliability and partly for discretion; both must be admitted.",
+      "checked": "https://en.wikipedia.org/wiki/Ibn_Ishaq"
+    },
+    {
+      "id": "147-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The tradition carries its own demand to check reports: the Qur'an orders a doubtful informant's news to be investigated, and the Prophet warned that lying about him deliberately leads to the Fire.",
+      "quote": "whoever tells a lie against me (intentionally), then (surely) let him occupy his seat in Hell-fire",
+      "quote_ar": "وَمَنْ كَذَبَ عَلَىَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 110",
+          "ar": "صحيح البخاري 110",
+          "url": "https://sunnah.com/bukhari:110",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 49:6",
+          "ar": "الحجرات: 6"
+        }
+      ],
+      "note": "This shows a motive and a principle for sifting reports. It does not show that every forged or mistaken report was caught.",
+      "checked": "lookup.py, bukhari:110 and quran 49:6"
+    },
+    {
+      "id": "147-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The wonders the critic points to are also in hadith collections with chains: the rock at the trench turning to sand, and the poisoned sheep informing him; another report gives the poisoning with no wonder in it.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4101",
+          "ar": "صحيح البخاري 4101",
+          "url": "https://sunnah.com/bukhari:4101",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 4512",
+          "ar": "سنن أبي داود 4512",
+          "url": "https://sunnah.com/abudawud:4512",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 2617",
+          "ar": "صحيح البخاري 2617",
+          "url": "https://sunnah.com/bukhari:2617",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Abu Dawud 4512 is graded hasan sahih by al-Albani. Muslims accept that miracles can happen; a historian working without that premise will set the wonder aside, which does not by itself remove the siege or the poisoning.",
+      "checked": "lookup.py, bukhari:4101, abudawud:4512, bukhari:2617"
+    }
+  ],
+  "objections": [
+    {
+      "id": "147-o1",
+      "objection": "The main biography is worthless: it came some 150 years late, survives only in Ibn Hisham's trimmed version, was denounced by Malik, and is pious storytelling full of miracles.",
+      "answer": "Much of this has a basis. Ibn Ishaq died about 135 years after the Prophet, Ibn Hisham says he cut material, and Malik did attack Ibn Ishaq. But the verdict goes too far. Muslim critics themselves graded Ibn Ishaq, accepting him on biography while holding him below the strictest standard; one modern study reads Malik's harsh word as a quarrel between contemporaries that Malik later dropped. Some material is traced to an earlier generation (debated), and the biography can be checked at points against the Qur'an, the Constitution of Medina and outside writers. Miracle reports ask for separate judgement; they do not make every event around them invented. No historian need take the book whole or throw it away whole.",
+      "evidence": [
+        "147-e10",
+        "147-e11",
+        "147-e12",
+        "147-e14",
+        "147-e9"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 27–30",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 27–30",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "On Malik's remark: journal article on Ibn Hibban's use of the word dajjal",
+          "ar": "في كلمة مالك: دراسة في استعمال ابن حبان للفظ الدجال",
+          "url": "https://dergipark.org.tr/en/download/article-file/1945135"
+        }
+      ],
+      "allegations": [
+        "147-a2"
+      ]
+    },
+    {
+      "id": "147-o2",
+      "objection": "There is no record of him from his own time, the Qur'an barely names him, and everything rests on much later Muslim writing.",
+      "answer": "The Qur'an is itself a text from his lifetime: it names him four times, addresses him constantly and alludes to events around him, and even a sceptic like Crone grants that he uttered all or most of it. Outside Islam he is spoken of from about 634 (unnamed) and named about 640, then described by Sebeos in the 660s. It is true that no surviving non-Qur'anic text naming him comes from before his death, that coins and monuments name him only from the 680s, and that full biographies are later.",
+      "evidence": [
+        "147-e1",
+        "147-e2",
+        "147-e3",
+        "147-e5",
+        "147-e6",
+        "147-e7",
+        "147-e8"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Mohammed”",
+          "ar": "موقع cspii.org، صفحة “Mohammed”",
+          "url": "https://www.cspii.org/learn-political-islam/articles/mohammed/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "147-a4"
+      ]
+    },
+    {
+      "id": "147-o3",
+      "objection": "Even if a man existed, the story of Mecca and Medina may be a later setting; no outsider mentions Mecca before the conquests.",
+      "answer": "Crone did question the Meccan setting: no source outside Arabia mentions Mecca before the conquests, and she thought some agricultural and geographical details of the Qur'an fit northwest Arabia better. That is a live argument about place, not about whether he existed. The Qur'an itself names Mecca, Yathrib and al-Madinah, and the Medinan agreement is widely accepted as early. A composite figure invented decades later would also have to account for the name already standing in a chronicle of about 640.",
+      "evidence": [
+        "147-e3",
+        "147-e6",
+        "147-e9",
+        "147-e1"
+      ],
+      "cite": [
+        {
+          "en": "Patricia Crone, What do we actually know about Mohammed?, openDemocracy",
+          "ar": "باتريشيا كرون، What do we actually know about Mohammed?، موقع openDemocracy",
+          "url": "https://www.opendemocracy.net/en/mohammed_3866jsp/"
+        }
+      ]
+    },
+    {
+      "id": "147-o4",
+      "objection": "The early outsiders do not confirm the Muslim story; one of them even seems to have him alive during the invasion of Palestine, after the traditional date of his death.",
+      "answer": "They confirm an outline: an Arab prophet, named Muhammad, preaching the God of Abraham and giving laws, whose followers conquered. They do not confirm the detail of the biography, and they can differ from it. Crone says a death two or three years later than 632 cannot be completely excluded. Hostile or distant writers are useful for the outline exactly because they had no wish to honour him, but they also knew little.",
+      "evidence": [
+        "147-e5",
+        "147-e6",
+        "147-e7",
+        "147-e1"
+      ],
+      "cite": [
+        {
+          "en": "Patricia Crone, What do we actually know about Mohammed?, openDemocracy",
+          "ar": "باتريشيا كرون، What do we actually know about Mohammed?، موقع openDemocracy",
+          "url": "https://www.opendemocracy.net/en/mohammed_3866jsp/"
+        }
+      ]
+    },
+    {
+      "id": "147-o5",
+      "objection": "Muslims do not allow these accounts to be examined; critical study hardly exists in the Muslim world and those who try it are threatened.",
+      "answer": "There is real truth here. In Egypt a court declared the scholar Nasr Hamid Abu Zayd an apostate over his writings on interpreting the Qur'an and voided his marriage (1995, upheld 1996), and he moved to the Netherlands; the author writing as Christoph Luxenberg uses a pseudonym, reportedly for safety. It is not true that Muslims never tested reports: grading narrators and rejecting reports, Ibn Ishaq's included, is an old discipline. That is not the same as modern historical criticism, and it does not excuse threats against anyone.",
+      "evidence": [
+        "147-e11",
+        "147-e13"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 9",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 9",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "On Nasr Hamid Abu Zayd",
+          "ar": "في قضية نصر حامد أبو زيد",
+          "url": "https://en.wikipedia.org/wiki/Nasr_Abu_Zayd"
+        },
+        {
+          "en": "On Christoph Luxenberg",
+          "ar": "في شأن كريستوف لكسنبرغ",
+          "url": "https://en.wikipedia.org/wiki/Christoph_Luxenberg"
+        }
+      ],
+      "allegations": [
+        "147-a3"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "147-q1",
+      "text": "Apart from the Qur'an, no surviving text naming him dates from his lifetime; the earliest mention by name outside Islam is from about 640, and Arabic coins and inscriptions name him from the 680s.",
+      "must_keep": true
+    },
+    {
+      "id": "147-q2",
+      "text": "The full biographies are much later than the events, contain miracle reports and edits, and historians, including Muslim ones, do not accept every detail.",
+      "must_keep": true
+    },
+    {
+      "id": "147-q3",
+      "text": "Outside writers support a bare outline and sometimes differ from the Muslim account; some historians question the Meccan setting.",
+      "must_keep": true
+    },
+    {
+      "id": "147-q4",
+      "text": "Critical study of Islam's origins has met real hostility and legal penalties in parts of the Muslim world.",
+      "must_keep": true
+    },
+    {
+      "id": "147-q5",
+      "text": "Showing that he lived and preached is history; it does not by itself show that he was a prophet.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 101,
+      "why": "how hadith scholars decide whether a report is sound"
+    },
+    {
+      "article": 100,
+      "why": "how reports were preserved before the major books"
+    },
+    {
+      "article": 79,
+      "why": "the evidence for reported miracles"
+    },
+    {
+      "article": 19,
+      "why": "the separate question of whether he was a prophet"
+    },
+    {
+      "article": 5,
+      "why": "Who is Prophet Muhammad ﷺ?"
+    },
+    {
+      "article": 97,
+      "why": "Can a hadith with limited transmission be reliable?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Patricia Crone, *What do we actually know about Mohammed?*",
+      "ar": "باتريشيا كرون، *What do we actually know about Mohammed?*",
+      "url": "https://www.opendemocracy.net/en/mohammed_3866jsp/"
+    },
+    {
+      "en": "Robert Hoyland, *Seeing Islam as Others Saw It*",
+      "ar": "روبرت هويلاند، *Seeing Islam as Others Saw It*",
+      "url": ""
+    },
+    {
+      "en": "Andreas Görke and Gregor Schoeler, *The Earliest Writings on the Life of Muhammad*",
+      "ar": "أندرياس غوركه وغريغور شولر، *The Earliest Writings on the Life of Muhammad*",
+      "url": ""
+    }
+  ]
+}

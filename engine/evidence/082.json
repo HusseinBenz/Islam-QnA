@@ -1,0 +1,186 @@
+{
+  "id": 82,
+  "question": "Do the biblical references to Mount Paran point to Muhammad?",
+  "question_ar": "هل يشير جبل فاران في الكتاب المقدس إلى محمد؟",
+  "opposing_view": {
+    "claim": "These are poetic accounts of God appearing to Israel from the southern mountains, with Paran south of Israel; a prophecy of Muhammad appears only if later history is read into the place names.",
+    "fair_concern": "A text should be read in its own setting and not fitted to a conclusion the reader already holds, whatever his religion.",
+    "cite": [
+      {"en": "Deuteronomy 33:1–3", "ar": "التثنية 33:1–3", "url": "https://bible.usccb.org/bible/deuteronomy/33", "source": ""},
+      {"en": "Numbers 10:12; 13:3, 26", "ar": "العدد 10:12؛ 13:3 و26", "url": "", "source": ""}
+    ]
+  },
+  "items": [
+    {
+      "id": "082-e1",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Moses' final blessing names Sinai, Seir and Mount Paran together in describing the Lord's coming.",
+      "quote": "The LORD came from Sinai and dawned on them from Seir. He shone forth from Mount Paran and came with myriads of holy ones; at his right hand a fiery law for them.",
+      "quote_ar": "جاء الرب من سيناء، وأشرق لهم من سعير، وتلألأ من جبل فاران، وأتى من ربوات القدس، وعن يمينه نار شريعة لهم.",
+      "cite": [{"en": "Deuteronomy 33:2", "ar": "التثنية 33:2", "url": "https://bible.usccb.org/bible/deuteronomy/33", "source": ""}],
+      "note": "The Hebrew of this verse is difficult and translations differ. The NRSVUE reads 'at his right, a host of his own' where this wording has 'a fiery law', and notes that the Hebrew meaning is uncertain.",
+      "checked": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A1-5&version=NRSVUE"
+    },
+    {
+      "id": "082-e2",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Habakkuk also speaks of God, the Holy One, coming from Mount Paran, in parallel with Teman.",
+      "quote": "God came from Teman, the Holy One from Mount Paran. His splendour covers the heavens, and his praise fills the earth.",
+      "quote_ar": "الله جاء من تيمان، والقدوس من جبل فاران. جلاله غطى السماوات، والأرض امتلأت من تسبيحه.",
+      "cite": [{"en": "Habakkuk 3:3", "ar": "حبقوق 3:3", "url": "https://bible.usccb.org/bible/habakkuk/3", "source": ""}],
+      "note": "In the same chapter pestilence goes before God (3:5), the tents of Cushan and Midian tremble (3:7), and he comes forth to save his people (3:13). The one who comes is God, and the praise is his.",
+      "checked": "https://www.biblegateway.com/passage/?search=Habakkuk+3%3A3-13&version=NRSVUE"
+    },
+    {
+      "id": "082-e3",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Genesis places Ishmael, after he and Hagar were sent away, in the wilderness of Paran, and Genesis 25 associates his descendants with a region reaching toward northern Arabia.",
+      "quote": "He lived in the wilderness of Paran.",
+      "quote_ar": "وسكن في برية فاران.",
+      "cite": [
+        {"en": "Genesis 21:21", "ar": "التكوين 21:21", "url": "", "source": ""},
+        {"en": "Genesis 25:12–18", "ar": "التكوين 25:12–18", "url": "", "source": ""}
+      ],
+      "note": "Genesis 25:18 says they settled from Havilah to Shur, opposite Egypt toward Assyria. It does not name Mecca.",
+      "checked": "https://www.biblegateway.com/passage/?search=1+Kings+11%3A18%3BGenesis+25%3A18%3BJoshua+15%3A10%3BNumbers+10%3A12%3B13%3A26&version=NRSVUE"
+    },
+    {
+      "id": "082-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Muslim writers from the classical period onward, among them Ibn Taymiyya, Kairanawi and al-Saqqar, read the three places as three revelations (Moses, Jesus, Muhammad), and Ibn Taymiyya compares this with the oath at the start of Surat al-Tin.",
+      "quote": "By the fig and the olive, and Mount Sinai, and this secure city",
+      "quote_ar": "وَالتِّينِ وَالزَّيْتُونِ ۝ وَطُورِ سِينِينَ ۝ وَهَٰذَا الْبَلَدِ الْأَمِينِ",
+      "cite": [
+        {"en": "Ibn Taymiyya, *al-Jawab al-Sahih*", "ar": "ابن تيمية، *الجواب الصحيح*", "url": "", "source": "ibn-taymiyya-jawab"},
+        {"en": "Rahmatullah Kairanawi, *Izhar al-Haqq*", "ar": "رحمة الله الهندي، *إظهار الحق*", "url": "", "source": "kairanawi-izhar"},
+        {"en": "Quran 95:1–3", "ar": "التين: 1–3"},
+        {"en": "Munqidh al-Saqqar, *Hal Bashsharat al-Kutub bi-Muhammad?*, pp. 84–87", "ar": "منقذ السقار، *هل بشر الكتاب المقدس بمحمد ﷺ؟*، ص 84–87", "url": "", "source": "saqqar-bible"}
+      ],
+      "note": "The original says many commentators read the oath as alluding to the lands of Jesus, Moses and Muhammad. The verses themselves do not mention Paran or name those prophets."
+    },
+    {
+      "id": "082-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Islamic tradition places Ishmael in Mecca, where he and Abraham raised the foundations of the Ka'ba.",
+      "cite": [{"en": "Quran 2:127", "ar": "البقرة: 127"}],
+      "note": "The verse does not mention Paran; the link between Paran and the Hejaz is an inference from combining it with Genesis. It carries weight only for someone who already accepts the Islamic account.",
+      "checked": "lookup.py, quran 2:127"
+    },
+    {
+      "id": "082-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Prophet set out from Medina for the conquest of Mecca with about ten thousand men, and some older translations of Deuteronomy 33:2 read 'ten thousands of saints'.",
+      "quote": "ten thousands of saints",
+      "cite": [{"en": "Sahih al-Bukhari 4276", "ar": "صحيح البخاري 4276", "url": "https://sunnah.com/bukhari:4276", "source": "bukhari-sahih"}],
+      "note": "The number is well attested; the match with the verse is the weak part (082-e7). 'Ten thousands' is plural and is the King James wording.",
+      "checked": "lookup.py, bukhari:4276; https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A2%3BJudges+5%3A4-5&version=KJV%3BNRSVUE"
+    },
+    {
+      "id": "082-e7",
+      "kind": "language",
+      "strength": "weak",
+      "claim": "The holy ones are Muhammad's ten thousand, the fiery law is the Qur'an, and the praise in Habakkuk points to the name Muhammad.",
+      "cite": [],
+      "note": "Do not use as proof. Many modern translations take the holy ones as angels or heavenly beings; the Hebrew behind 'fiery law' is uncertain and the NRSVUE also notes the Masoretic text reads 'He came from Ribeboth-kodesh' in that line; 'praise' in Habakkuk is God's praise, and being related in meaning to the root of Muhammad is not naming him.",
+      "checked": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A1-5&version=NRSVUE"
+    },
+    {
+      "id": "082-e8",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Elsewhere the Bible puts the wilderness of Paran near Sinai and Kadesh, south of Canaan, and between Midian and Egypt; most biblical geographers locate it in Sinai or the Negev.",
+      "quote": "in the wilderness of Paran, at Kadesh",
+      "cite": [
+        {"en": "Numbers 10:12; 13:3, 26", "ar": "العدد 10:12؛ 13:3 و26", "url": "", "source": ""},
+        {"en": "1 Kings 11:18", "ar": "الملوك الأول 11:18", "url": "", "source": ""}
+      ],
+      "note": "The remark about most geographers comes from the original, which gives no source for it. Muslim writers reply that a regional name could cover a wide area; possible, but the texts do not settle it.",
+      "checked": "https://www.biblegateway.com/passage/?search=1+Kings+11%3A18%3BGenesis+25%3A18%3BJoshua+15%3A10%3BNumbers+10%3A12%3B13%3A26&version=NRSVUE"
+    },
+    {
+      "id": "082-e9",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Mount Seir is usually Edom, south-east of the Dead Sea; al-Saqqar notes the name also occurs on Judah's boundary, which makes a link with the region of Jesus' ministry possible but does not show it is intended.",
+      "cite": [
+        {"en": "Joshua 15:10", "ar": "يشوع 15:10", "url": "", "source": ""},
+        {"en": "Munqidh al-Saqqar, *Hal Bashsharat al-Kutub bi-Muhammad?*, pp. 84–87", "ar": "منقذ السقار، *هل بشر الكتاب المقدس بمحمد ﷺ؟*، ص 84–87", "url": "", "source": "saqqar-bible"}
+      ]
+    },
+    {
+      "id": "082-e10",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "The passage is introduced as Moses' blessing on the Israelites, and another biblical poem likewise describes the Lord marching from Seir and Edom, with Sinai, in the past tense.",
+      "quote": "Lord, when you went out from Seir, when you marched from the region of Edom",
+      "cite": [
+        {"en": "Judges 5:4–5", "ar": "القضاة 5:4–5", "url": "", "source": ""},
+        {"en": "Deuteronomy 33:1–3", "ar": "التثنية 33:1–3", "url": "https://bible.usccb.org/bible/deuteronomy/33", "source": ""}
+      ],
+      "note": "This is the strongest support for the common Jewish and Christian reading, and the original does not mention the Judges parallel. Judges 5 does not name Paran.",
+      "checked": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A2%3BJudges+5%3A4-5&version=KJV%3BNRSVUE"
+    },
+    {
+      "id": "082-e11",
+      "kind": "language",
+      "strength": "background",
+      "claim": "Hebrew prophecy often uses the past tense for future events regarded as certain, so the past tense alone does not rule out a prophecy, and does not show that this passage is one.",
+      "cite": []
+    },
+    {
+      "id": "082-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A reading that needs several separate identifications, none fixed by the text, is possible but not proved; showing that a name could mean a place is not showing that it does.",
+      "cite": []
+    }
+  ],
+  "objections": [
+    {
+      "id": "082-o1",
+      "objection": "The Bible's Paran is near Sinai and Kadesh, not in Arabia, so the whole argument starts in the wrong place.",
+      "answer": "The other biblical references do point to Sinai or the Negev, and this should be admitted. A wider regional name and Ishmael's link with northern Arabia leave the Muslim reading possible, but the texts do not show that Paran is the Hejaz.",
+      "evidence": ["082-e8", "082-e3", "082-e5"]
+    },
+    {
+      "id": "082-o2",
+      "objection": "This is plainly a poem about God coming to help Israel in the past. It is not a prediction about anyone.",
+      "answer": "That reading has real support: the blessing is addressed to Israel, Habakkuk says God came to save his people, and Judges has a similar picture. A past tense can be prophetic, but that has to be shown for this passage and has not been.",
+      "evidence": ["082-e10", "082-e2", "082-e11"]
+    },
+    {
+      "id": "082-o3",
+      "objection": "The details (ten thousand, a fiery law, praise) are picked out after the fact and matched to Muhammad.",
+      "answer": "The army of ten thousand is well reported, but the verse's wording is uncertain and translations differ. These details may illustrate a reading someone already finds likely; they cannot establish it.",
+      "evidence": ["082-e6", "082-e1", "082-e12"]
+    },
+    {
+      "id": "082-o4",
+      "objection": "If the Paran argument is this uncertain, Muslims have no biblical case and Muhammad's claim falls.",
+      "answer": "This answer treats one argument only. The case for Muhammad's prophethood does not rest on Paran.",
+      "evidence": ["082-e12"]
+    }
+  ],
+  "qualifiers": [
+    {"id": "082-q1", "text": "Each step depends on identifications that the texts do not settle. The argument is coherent and long held by Muslim scholars, but it is a possible reading to weigh against others, not a decisive proof.", "must_keep": true},
+    {"id": "082-q2", "text": "Elsewhere the Bible places Paran near Sinai and Kadesh, and most biblical geographers put it in the Sinai peninsula or the Negev, with Seir usually being Edom.", "must_keep": true},
+    {"id": "082-q3", "text": "Jewish and Christian readers usually take these passages as poetic descriptions of God appearing to Israel.", "must_keep": true},
+    {"id": "082-q4", "text": "The case for Muhammad's prophethood does not rest on this argument.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 81, "why": "the Baca and Bakka link, another argument of the same kind"},
+    {"article": 19, "why": "the case for Muhammad's prophethood, which does not rest on this"},
+    {"article": 80, "why": "the Advocate in John"},
+    {"article": 21, "why": "whether Muhammad is mentioned in the Bible"}
+  ],
+  "further_reading": [
+    {"en": "Nasr Allah Abu Talib, *Tabashir al-Injil wa-l-Tawrah bi-l-Islam wa-Rasulih*", "ar": "نصر الله أبو طالب، *تباشير الإنجيل والتوراة بالإسلام ورسوله*", "url": "", "source": ""},
+    {"en": "Faysal 'Ali al-Kamili, *Yajidunahu Maktuban 'Indahum*", "ar": "فيصل علي الكاملي، *يجدونه مكتوبًا عندهم*", "url": "", "source": ""}
+  ]
+}

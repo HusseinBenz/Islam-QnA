@@ -1,0 +1,109 @@
+{
+  "id": 90,
+  "question": "What does Islamic teaching say about women's rights and duties?",
+  "summary": "Islamic sources judge women and men alike before God and give a woman claims of her own: consent to marriage, her own property, support and a way out. They also put husbands in charge of wives, and rules on divorce, inheritance and testimony differ. Equal reward does not mean an equal legal position.",
+  "mirror": [
+    "Islamic scripture ranks women below men on principle, the critic says. Men are preferred over women and placed in charge of them; a good wife obeys, and in a stated case she may be struck (Quran 4:34). He can leave the marriage far more easily than she can.",
+    "Next to that, equal reward and praise for mothers look like a side strand that leaves the law where it was. The worry underneath is sound. Nobody's dignity, safety or freedom should hang on being born male, and kind words are worth little if the rules hand one side power over the other."
+  ],
+  "pivot": "Praise costs little. So what can a woman claim that a man may not lawfully take from her, and where does he hold a power over her that she does not hold over him?",
+  "core": {
+    "heading": "Her claims and his authority",
+    "claim": "**A woman in these sources stands before God on her own and holds rights that a husband or father may not lawfully remove, yet as a wife her legal position is not the same as his.**",
+    "pillars": [
+      {
+        "lead": "A standing of her own",
+        "body": [
+          "The Qur'an names men and women side by side and promises both *\"forgiveness and a great reward\"* (Quran 33:35).",
+          "> *\"Whoever does righteousness, whether male or female, while being a believer, We will surely give them a good life.\"* (Quran 16:97)",
+          "They share the duty to encourage right and forbid wrong (Quran 9:71). A husband's virtue cannot save his wife, as Noah's and Lot's wives learned, and a tyrant cannot ruin one: Pharaoh's wife is a model of faith (Quran 66:10-11)."
+        ],
+        "evidence": ["090-e1", "090-e2", "090-e14"]
+      },
+      {
+        "lead": "Claims that can be enforced",
+        "body": [
+          "Consent is required: *\"a virgin may not be married until her permission is sought\"* (Sahih al-Bukhari 5136), and a woman married before must be consulted. In that setting a shy young woman's silence could count as consent; what matters is that the permission was freely given.",
+          "When Khansa' bint Khidham's father married her off against her will, the Prophet ﷺ annulled it (Sahih al-Bukhari 5138).",
+          "Her bridal gift (Quran 4:4) and earnings (Quran 4:32) are hers. Her husband must house, feed and clothe her even if she is rich (Quran 65:7; Ibn Qudama, *al-Mughni*, 9:338), and in classical law that support also grounds his claim on her.",
+          "She can also leave by returning the gift, even without faulting his character (Sahih al-Bukhari 5273). This exit is narrower than his, since most classical jurists required his consent or a judge."
+        ],
+        "evidence": ["090-e4", "090-e5", "090-e6", "090-e12"]
+      },
+      {
+        "lead": "How she was to be treated",
+        "body": [
+          "Husbands are told to live with wives in kindness (Quran 4:19). The Prophet did housework himself (Sahih al-Bukhari 676), and said of husbands whose wives complained of them, *\"They are not the best among you\"* (Sunan Abi Dawud 2146). That report also records that he first forbade striking, then permitted it after 'Umar complained.",
+          "Women went to the mosque, won their own day of teaching and nursed the wounded on campaign (Sahih al-Bukhari 900, 101, 2882). The Prophet's own wives answered him back (Sahih al-Bukhari 5191)."
+        ],
+        "evidence": ["090-e7", "090-e11", "090-e13"]
+      }
+    ],
+    "warrant": {
+      "lead": "What these rights show",
+      "body": [
+        "Someone ranked as worth less would hardly be rewarded by the same measure, or have her father's decision undone. She is a party with rights, though not a party like him.",
+        "Duties differ too: women need not fight or attend Friday prayer. Classical jurists judged fairness across the whole set of rights and duties (Ibn Battal, *Sharh Sahih al-Bukhari*, 5:75), as with [inheritance](article.html?id=91)."
+      ]
+    },
+    "qualifier": {
+      "lead": "Where equality stops",
+      "body": [
+        "The Qur'an puts husbands in charge of wives, gives men \"a degree\" (Quran 2:228) and permits [striking in a stated case](article.html?id=139). Ibn Kathir, among classical commentators, read male superiority into 4:34. Rules on marriage, divorce, inheritance and testimony differ by sex.",
+        "Sound or well-graded reports press a wife's duty to her husband heavily. The reports calling women deficient in intelligence and religion (Sahih al-Bukhari 304) and wives \"captives\" (Jami' al-Tirmidhi 1163) are authentic.",
+        "Weighing rights against duties is no licence to judge anyone's ability by sex. Many Muslim societies fall short of what their tradition gives women, and any declaration of equality should be measured by the opportunities a woman really has."
+      ],
+      "keeps": ["090-q1", "090-q2", "090-q3", "090-q4"]
+    }
+  },
+  "inoculation": {
+    "heading": "Rights from a superior?",
+    "objection": "You have listed allowances. The structure is in one verse: God preferred some over others, men are in charge, wives obey, and the defiant may be struck. Your Prophet called women lacking in mind and religion. Favours from a superior are no bargain between equals.",
+    "response": [
+      "Much of that stands, and the hadith is authentic. Its own text explains the two lacks by the weight of [a woman's testimony](article.html?id=140) and by her not praying or fasting during menstruation.",
+      "There are limits. The charge belongs to marriage and rests partly on what a husband spends. *\"Women have rights like those over them according to what is right\"* comes just before the \"degree\" (Quran 2:228).",
+      "Al-Tabari, following Ibn Abbas, took that degree to mean a husband should waive some of his rights while paying all of hers. Other early authorities read it as authority. Taken together, these limit a husband's power without removing it."
+    ],
+    "evidence": ["090-e5", "090-e9"]
+  },
+  "close": "Where a husband or a society takes from a woman what these sources call hers, the wrong can be named in their own words.",
+  "handled": ["090-o2"],
+  "more": [
+    {
+      "objection": "090-o1",
+      "claim": "Count the texts: most of what the Qur'an and al-Bukhari say about women ranks them low, and the friendly verses are a minor early strand that later material outweighs.",
+      "reply": "The legal rules do differ by sex, and friendly verses cannot argue that away. A count, though, depends on how its maker rates each text, and cannot tell a principle from a rule for one case. Nor are the equality verses all early: 4:124, 9:71, 33:35 and 3:195 sit in Medinan chapters beside the legal rules.",
+      "evidence": ["090-e1", "090-e2"]
+    },
+    {
+      "objection": "090-o3",
+      "claim": "In his farewell address Muhammad called wives prisoners in their husbands' hands, with no control over their own persons, made lawful to husbands by God's word.",
+      "reply": "The words are there: al-Tirmidhi explains his version's term as captives, and Muslim's says intercourse was made lawful by God's word. They come as the reason to treat wives well, *\"Fear Allah concerning women!\"* (Sahih Muslim 1218), with rights to food and clothing. It is still no language of equality, and it allows striking without severe harm.",
+      "evidence": ["090-e10"]
+    },
+    {
+      "objection": "090-o4",
+      "claim": "The only equality is that both face Judgment, and even there a woman is judged by how well she obeyed her husband, so her standing depends on a man.",
+      "reply": "God judges each soul by what it has earned (Quran 74:38). Some reports do tie a wife's reward closely to her husband, including the saying that if anyone were told to prostrate to another, it would be a wife to her husband (Jami' al-Tirmidhi 1159). Even so, obedience is not owed in wrongdoing (Sahih al-Bukhari 5205).",
+      "evidence": ["090-e14"]
+    },
+    {
+      "objection": "090-o5",
+      "claim": "The Qur'an calls a wife a field for her husband and tells him to come to it however he wishes.",
+      "reply": "The wording is real (Quran 2:223). Reports show that \"however you wish\" answered a belief that intercourse from behind produced a squint-eyed child, and disputes over positions (Sahih al-Bukhari 4528; Sunan Abi Dawud 2164). The verse goes on to command fear of God, and spouses are called clothing for each other (Quran 2:187). A wife's duty of availability is [a separate and real question](article.html?id=139).",
+      "evidence": ["090-e7"]
+    },
+    {
+      "objection": "090-o6",
+      "claim": "The Qur'an orders women to stay in their houses, which confines them to the home.",
+      "reply": "The command is there, in a passage opening *\"O wives of the Prophet, you are not like anyone among women\"* (Quran 33:32-33), and women of the time went out to worship and to learn. Yet the wider reading is no invention of critics. Al-Qurtubi applied its meaning to all women, who were to leave home only out of need.",
+      "evidence": ["090-e13"]
+    },
+    {
+      "objection": "090-o7",
+      "claim": "While the religious family exists women stay enslaved, so marriage, male authority and full-time motherhood should give way to free relationships and communal child-rearing.",
+      "reply": "This is a theory about the family itself, held by Engels and de Beauvoir, and its idea of freedom needs its own argument. The sources defend a marriage with consent, separate property and a way out, and put a mother's claim on her child first (Sahih al-Bukhari 5971). The critic is right that this same model gives the husband authority, and a family can be a place of oppression. The answer to that is rights that are enforced, not a claim that no wife suffers.",
+      "evidence": ["090-e4", "090-e8", "090-e12"]
+    }
+  ]
+}

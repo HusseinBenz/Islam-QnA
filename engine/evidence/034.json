@@ -1,0 +1,489 @@
+{
+  "id": 34,
+  "question": "Does God really forgive any sin?",
+  "question_ar": "هل يغفر الله كل ذنب حقًّا؟",
+  "opposing_view": {
+    "claim": "Some things a person has done are too grave, or repeated too often, to be forgiven; and a religion that says anything can be forgiven either does not mean it or makes wrongdoing cheap.",
+    "fair_concern": "Serious wrongs should not be waved away, the people who were harmed matter, and nobody wants to be comforted with a promise that turns out to have small print.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "034-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God calls those who have wronged themselves 'My servants', forbids them to despair and says He forgives all sins; classical commentary reads it as a call to every sinner, unbelievers included, to repent.",
+      "quote": "Say: O My servants who have transgressed against themselves, do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.",
+      "quote_ar": "قل يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله إن الله يغفر الذنوب جميعا إنه هو الغفور الرحيم",
+      "cite": [
+        {
+          "en": "Quran 39:53",
+          "ar": "الزمر: 53"
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 39:53",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير الزمر 53",
+          "url": "https://quran.com/39:53/tafsirs/en-tafisr-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "Ibn Kathir: it cannot mean sins are forgiven without repentance, since association with God is forgiven only to one who repents of it. He reports Ibn 'Abbas as describing this as the verse that brings most relief; the original says many scholars have called it the most hopeful verse, and others have named other verses. The next verse (39:54) says to turn back before the punishment comes.",
+      "checked": "lookup.py, quran 39:53-55; https://quran.com/39:53/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "id": "034-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Ibn 'Abbas reports that the verse was revealed when idolaters who had killed many and committed much fornication asked whether there could be any atonement for them.",
+      "quote": "Some pagans who committed murders in great number and committed illegal sexual intercourse excessively, came to Muhammad and said",
+      "quote_ar": "أَنَّ نَاسًا، مِنْ أَهْلِ الشِّرْكِ كَانُوا قَدْ قَتَلُوا وَأَكْثَرُوا وَزَنَوْا وَأَكْثَرُوا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4810",
+          "ar": "صحيح البخاري 4810",
+          "url": "https://sunnah.com/bukhari:4810",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 25:68–70",
+          "ar": "الفرقان: 68–70"
+        }
+      ],
+      "note": "The report says 25:68 and 39:53 came down in reply. So the promise was addressed first to people with the gravest records, not to minor faults.",
+      "checked": "lookup.py, bukhari:4810"
+    },
+    {
+      "id": "034-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "God says He will forgive the one who calls on Him and hopes in Him, even if the sins reach the clouds.",
+      "quote": "O son of Adam, as long as you call upon Me and hope in Me, I will forgive you whatever you have done, and I will not mind. O son of Adam, if your sins were to reach the clouds of the sky and you then asked My forgiveness, I would forgive you.",
+      "quote_ar": "يا ابن آدم، إنك ما دعوتني ورجوتني غفرت لك على ما كان منك ولا أبالي. يا ابن آدم، لو بلغت ذنوبك عنان السماء ثم استغفرتني غفرت لك ولا أبالي.",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 3540",
+          "ar": "جامع الترمذي 3540",
+          "url": "https://sunnah.com/tirmidhi:3540",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "al-Nawawi, *The Forty Hadith*, the last hadith",
+          "ar": "النووي، *الأربعون النووية*، الحديث الأخير",
+          "source": "nawawi-forty"
+        }
+      ],
+      "note": "Graded hasan or sahih; al-Tirmidhi himself calls it gharib (known by one route). The same report goes on: one who comes with sins nearly filling the earth but meets God associating nothing with Him will find forgiveness to match.",
+      "checked": "lookup.py, tirmidhi:3540"
+    },
+    {
+      "id": "034-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that God is more merciful to His servants than a mother who has found her lost child is to that child, and that the mercy seen among creatures is one part of a hundred.",
+      "quote": "God is more merciful to His servants than this mother is to her child",
+      "quote_ar": "لله أرحم بعباده من هذه بولدها",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5999",
+          "ar": "صحيح البخاري 5999",
+          "url": "https://sunnah.com/bukhari:5999",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 2752",
+          "ar": "صحيح مسلم 2752",
+          "url": "https://sunnah.com/muslim:2752a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim 2752: one part of mercy sent down, ninety-nine kept for the Day of Resurrection. In Bukhari 5999 the woman was among war captives (sabi) brought to the Prophet; say 'among the captives' rather than 'after a battle' if the setting is told.",
+      "checked": "lookup.py, bukhari:5999, muslim:2752"
+    },
+    {
+      "id": "034-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A man who had killed a hundred people was told nothing stood between him and repentance, set out to change his life, died on the way and was taken by the angels of mercy.",
+      "quote": "What could stand between you and repentance?",
+      "quote_ar": "ومن يحول بينك وبين التوبة؟",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2766",
+          "ar": "صحيح مسلم 2766",
+          "url": "https://sunnah.com/muslim:2766a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 3470",
+          "ar": "صحيح البخاري 3470",
+          "url": "https://sunnah.com/bukhari:3470",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "He belonged to an earlier community. The scholar also told him to leave the bad land and go where people worshipped God, so turning back included changing his company.",
+      "checked": "lookup.py, muslim:2766, bukhari:3470"
+    },
+    {
+      "id": "034-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "No priest or go-between is needed: God is near and answers the one who calls.",
+      "quote": "When My servants ask you about Me: I am near. I answer the call of the caller when he calls on Me.",
+      "quote_ar": "وإذا سألك عبادي عني فإني قريب أجيب دعوة الداع إذا دعان",
+      "cite": [
+        {
+          "en": "Quran 2:186",
+          "ar": "البقرة: 186"
+        }
+      ],
+      "note": "The original: in Islam there is no confession to a priest and no one whose permission you need; you speak to God directly, wherever you are, in any language."
+    },
+    {
+      "id": "034-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Repentance has conditions: stop the sin, regret it, resolve not to return, and where another person was wronged, restore what was taken or seek their pardon.",
+      "cite": [
+        {
+          "en": "al-Nawawi, *Riyad al-Salihin*",
+          "ar": "النووي، *رياض الصالحين*",
+          "source": "nawawi-riyad"
+        },
+        {
+          "en": "Sahih al-Bukhari 6534",
+          "ar": "صحيح البخاري 6534",
+          "url": "https://sunnah.com/bukhari:6534",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 6534: whoever has wronged another should seek release now, before the Day when there is no money and the wrong is settled out of the wrongdoer's good deeds, or by loading him with the victim's bad ones.",
+      "checked": "lookup.py, bukhari:6534; conditions as summarised in the original"
+    },
+    {
+      "id": "034-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The one sin said not to be forgiven, associating partners with God, is so only for one who dies upon it; a living person who turns back has it wiped away.",
+      "quote": "Indeed, Allāh does not forgive association with Him, but He forgives what is less than that for whom He wills.",
+      "quote_ar": "إِنَّ اللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَاءُ",
+      "cite": [
+        {
+          "en": "Quran 4:48",
+          "ar": "النساء: 48"
+        },
+        {
+          "en": "Sahih Muslim 121",
+          "ar": "صحيح مسلم 121",
+          "url": "https://sunnah.com/muslim:121",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The verse does not itself say 'dies upon it'; that reading joins it to the verses on repentance (see e1). Muslim 121: the Prophet told 'Amr ibn al-'As, once his bitter enemy, that Islam wipes out what came before it. The original adds that most of the Companions had been idol-worshippers. The same verse leaves lesser sins of one who did not repent to God's will.",
+      "checked": "lookup.py, quran 4:48, muslim:121"
+    },
+    {
+      "id": "034-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "For those who repent, believe and do good, God goes beyond pardon and replaces their evil deeds with good.",
+      "quote": "Except for those who repent, believe and do righteous deeds. For them Allah will replace their evil deeds with good.",
+      "quote_ar": "إلا من تاب وآمن وعمل عملا صالحا فأولئك يبدل الله سيئاتهم حسنات",
+      "cite": [
+        {
+          "en": "Quran 25:70",
+          "ar": "الفرقان: 70"
+        }
+      ],
+      "note": "The exception follows 25:68–69, which name idolatry, unlawful killing and fornication with their punishment."
+    },
+    {
+      "id": "034-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The door of repentance stays open day and night while a person lives, and closes at the approach of death.",
+      "quote_ar": "إِنَّ اللَّهَ يَقْبَلُ تَوْبَةَ الْعَبْدِ مَا لَمْ يُغَرْغِرْ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2759",
+          "ar": "صحيح مسلم 2759",
+          "url": "https://sunnah.com/muslim:2759a",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 3537",
+          "ar": "جامع الترمذي 3537",
+          "url": "https://sunnah.com/tirmidhi:3537",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Quran 4:17–18",
+          "ar": "النساء: 17–18"
+        },
+        {
+          "en": "Sahih Muslim 2703",
+          "ar": "صحيح مسلم 2703",
+          "url": "https://sunnah.com/muslim:2703",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim 2759: God stretches out His hand by night for those who sinned by day, and by day for those who sinned by night, until the sun rises from the west. Tirmidhi 3537 (graded hasan): until the soul reaches the throat. 4:18 refuses repentance offered only when death has arrived.",
+      "checked": "lookup.py, muslim edition (Arabic text found under running number 6989; cited as 2759 in the original), tirmidhi:3537, muslim:2703, quran 4:17-18"
+    },
+    {
+      "id": "034-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A person who sins again after repenting, and turns back again, is still forgiven.",
+      "quote_ar": "أَذْنَبَ عَبْدِي ذَنْبًا فَعَلِمَ أَنَّ لَهُ رَبًّا يَغْفِرُ الذَّنْبَ وَيَأْخُذُ بِالذَّنْبِ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 2758",
+          "ar": "صحيح مسلم 2758",
+          "url": "https://sunnah.com/muslim:2758a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The report repeats sin, plea and forgiveness several times and ends 'do what you will, I have forgiven you', which means as long as he keeps turning back in this way; it is not permission to sin. The original's line 'God does not tire of forgiving until you tire of asking' must not be presented as a hadith: the well-known 'God does not tire until you tire' wording is about deeds, not this.",
+      "checked": "lookup.py, muslim:2758"
+    },
+    {
+      "id": "034-e12",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "On deliberately killing a believer there is a known dissent: Ibn 'Abbas is reported to have said there is no repentance for it, while other scholars hold that the killer's repentance is valid.",
+      "quote": "No repentance is accepted from him (i.e. the murderer of a believer).",
+      "quote_ar": "لاَ تَوْبَةَ لَهُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4764",
+          "ar": "صحيح البخاري 4764",
+          "url": "https://sunnah.com/bukhari:4764",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 4:93",
+          "ar": "النساء: 93"
+        },
+        {
+          "en": "al-Nawawi on Sahih Muslim, quoted in Ibn al-Mulaqqin, *Hada'iq al-Awliya'*",
+          "ar": "النووي في شرح مسلم، نقلًا في *حدائق الأولياء* لابن الملقن",
+          "url": "https://shamela.ws/book/1330/51",
+          "source": "nawawi-sharh-muslim"
+        }
+      ],
+      "note": "Al-Nawawi: the position and consensus of the scholars is that a deliberate killer's repentance is valid, and none of them differed except Ibn 'Abbas. They point to 25:68–70, 4:48 and the man who killed a hundred. 25:70 follows a verse that names killing.",
+      "checked": "lookup.py, bukhari:4764, bukhari:4590, quran 4:93; https://shamela.ws/book/1330/51"
+    },
+    {
+      "id": "034-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Nobody enters Paradise on the strength of their own deeds, not even the Prophet; it is by God's pardon and mercy, so people are told to do what they can, steadily, and take heart.",
+      "quote": "Even I, unless and until Allah bestows His pardon and Mercy on me",
+      "quote_ar": "سَدِّدُوا وَقَارِبُوا، وَأَبْشِرُوا، فَإِنَّهُ لاَ يُدْخِلُ أَحَدًا الْجَنَّةَ عَمَلُهُ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 6467",
+          "ar": "صحيح البخاري 6467",
+          "url": "https://sunnah.com/bukhari:6467",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 6463",
+          "ar": "صحيح البخاري 6463",
+          "url": "https://sunnah.com/bukhari:6463",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "",
+      "checked": "lookup.py, bukhari:6463, bukhari:6467"
+    },
+    {
+      "id": "034-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Believers are not handed a certificate: they are told to hope, not to declare themselves pure, and the good are described as giving with hearts that still fear.",
+      "quote": "So do not claim yourselves to be pure; He is most knowing of who fears Him.",
+      "quote_ar": "فَلَا تُزَكُّوا أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ اتَّقَىٰ",
+      "cite": [
+        {
+          "en": "Quran 53:32",
+          "ar": "النجم: 32"
+        },
+        {
+          "en": "Quran 23:60–61",
+          "ar": "المؤمنون: 60–61"
+        },
+        {
+          "en": "Sahih al-Bukhari 1243",
+          "ar": "صحيح البخاري 1243",
+          "url": "https://sunnah.com/bukhari:1243",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2898",
+          "ar": "صحيح البخاري 2898",
+          "url": "https://sunnah.com/bukhari:2898",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 1243: at a Companion's death the Prophet corrected a woman who declared him honoured by God, hoped good for him and said that though God's messenger he did not know what would be done with him (some narrations read 'with me', others 'with him'). Bukhari 2898: a person may seem to people to do the deeds of Paradise or of the Fire while being otherwise. Against despair, 41:30 gives glad tidings to those who say 'Our Lord is God' and stay on course.",
+      "checked": "lookup.py, quran 53:32, 23:60-61, 41:30, bukhari:1243, bukhari:2898"
+    },
+    {
+      "id": "034-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Sincerity is not a condition a person must perfect alone: those who strive are promised guidance, and each is asked for what they are able.",
+      "quote": "And those who strive for Us - We will surely guide them to Our ways.",
+      "quote_ar": "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا",
+      "cite": [
+        {
+          "en": "Quran 29:69",
+          "ar": "العنكبوت: 69"
+        },
+        {
+          "en": "Quran 64:16",
+          "ar": "التغابن: 16"
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 172–173",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 172–173 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "note": "64:16: 'So fear Allah as much as you are able.' Mahmoud: no one can certify their own piety, since motives can deceive and only God knows them; sincerity is God's gift and He guides those who turn to Him.",
+      "checked": "lookup.py, quran 29:69 and 64:16; brief 034 lead (book already read)"
+    }
+  ],
+  "objections": [
+    {
+      "id": "034-o1",
+      "objection": "If everything can be forgiven, a person can do as he likes now and repent later; the promise makes wrongdoing cheap.",
+      "answer": "The promise is to one who turns back, and turning back means stopping, regretting, resolving not to return and putting right what was done to others. A plan to sin and repent afterwards lacks the regret and the resolve. No one knows how long they have, repentance offered only as death arrives is refused, and the verse of hope is followed at once by a call to turn back before the punishment comes.",
+      "evidence": [
+        "034-e1",
+        "034-e7",
+        "034-e10"
+      ]
+    },
+    {
+      "id": "034-o2",
+      "objection": "What about the victim? A God who forgives a murderer or a thief after a few words of regret gives away something that belongs to someone else.",
+      "answer": "Words of regret are not enough where a person was wronged: restitution or the victim's pardon is a condition, and unsettled wrongs are settled on the Day of Judgment at the wrongdoer's expense. For deliberate killing the question was disputed early: Ibn 'Abbas held there is no repentance, and others held that there is. God forgiving the sin against Him is not presented as cancelling the right of the person harmed.",
+      "evidence": [
+        "034-e5",
+        "034-e7",
+        "034-e12"
+      ]
+    },
+    {
+      "id": "034-o3",
+      "objection": "The Qur'an does not mean 'all sins': it says elsewhere that associating partners with God is never forgiven, and that some who disbelieve again and again will not have their repentance accepted.",
+      "answer": "The two statements address different people. 39:53 calls the living to turn back; 4:48 speaks of one who dies upon association with God, since many of the first Muslims had been idolaters and were forgiven. The verses on repeated disbelief (3:90, 4:137) are read of those who go further into disbelief and do not truly repent; the same passage just before 3:90 excepts those who repent and set things right (3:89).",
+      "evidence": [
+        "034-e1",
+        "034-e2",
+        "034-e8",
+        "034-e10"
+      ],
+      "cite": [
+        {
+          "en": "Quran 3:89–90",
+          "ar": "آل عمران: 89–90"
+        },
+        {
+          "en": "Quran 4:137",
+          "ar": "النساء: 137"
+        }
+      ]
+    },
+    {
+      "id": "034-o4",
+      "objection": "Even a devout believer cannot say whether he will reach Paradise, and nobody seems able to be purely sincere towards God, so the whole effort is uncertain or out of reach.",
+      "answer": "The first half is true: no one can certify their own salvation or piety, and the texts say so plainly. The conclusion does not follow. Paradise is not earned by flawless performance but given by God's mercy to those who keep turning to Him; each is asked for what they can do, and those who strive are promised guidance. Uncertainty about oneself is paired with firm statements about God's readiness to forgive.",
+      "evidence": [
+        "034-e3",
+        "034-e13",
+        "034-e14",
+        "034-e15"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 172",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 172 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "034-a1"
+      ]
+    },
+    {
+      "id": "034-o5",
+      "objection": "I have repented before and fallen back into the same thing; my repentance was evidently not sincere and I have used up my chances.",
+      "answer": "A resolve not to return is required when one repents, not a guarantee never to fall. A sound report describes a servant who sins, asks forgiveness, sins again and asks again, and is forgiven each time.",
+      "evidence": [
+        "034-e7",
+        "034-e11"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "034-q1",
+      "text": "Forgiveness of every sin is promised to one who turns back; repentance offered only when death has arrived is not accepted.",
+      "must_keep": true
+    },
+    {
+      "id": "034-q2",
+      "text": "Associating partners with God is not forgiven for a person who dies upon it without repenting (4:48).",
+      "must_keep": true
+    },
+    {
+      "id": "034-q3",
+      "text": "Where another person has been wronged, repentance includes returning what was taken or asking their pardon; turning to God does not simply cancel their right.",
+      "must_keep": true
+    },
+    {
+      "id": "034-q4",
+      "text": "On deliberately killing a believer, Ibn 'Abbas is reported to have held that there is no repentance; other scholars held that it is accepted.",
+      "must_keep": true
+    },
+    {
+      "id": "034-q5",
+      "text": "Hope is not a certificate: no one can declare themselves surely saved or perfectly sincere.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 68,
+      "why": "lasting punishment and the principles around it"
+    },
+    {
+      "article": 67,
+      "why": "decree and responsibility: whether our choices are our own"
+    },
+    {
+      "article": 170,
+      "why": "What does Islam say about homosexuality?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Ibn al-Qayyim, *Madarij al-Salikin*",
+      "ar": "ابن القيم، *مدارج السالكين*",
+      "url": "",
+      "source": "ibn-qayyim-madarij"
+    },
+    {
+      "en": "al-Nawawi, *The Forty Hadith*, the last hadith",
+      "ar": "النووي، *الأربعون النووية*، الحديث الأخير",
+      "source": "nawawi-forty"
+    }
+  ]
+}

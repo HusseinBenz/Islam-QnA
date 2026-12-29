@@ -1,0 +1,10 @@
+{
+  "id": 110,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "warrant", "problem": "'Finer points, such as what makes a place secured, rest on juristic reasoning' can suggest that everything else in the pillars rests on reports from the Prophet. In this evidence the relief for need and for doubt comes from the jurists. Pillar 3 does attribute them to Ibn Qudama and Ahmad, so the reader is not badly misled.", "fix": "Write, for example: 'The relief for need and doubt, and finer points such as what makes a place secured, rest on juristic reasoning, and schools differ on details.'", "small": true},
+    {"part": "core pillar 3, al-Tabari paragraph", "problem": "'Authorities who applied the verse to a theft of any amount' reads as enforcement practice. The evidence records a disagreement over whom the verse means. The paragraph is also about the minimum value, not about what a court had to find.", "fix": "Write 'who read the verse as covering theft of any amount', and consider moving the paragraph next to the quarter-dinar report.", "small": true},
+    {"part": "summary and qualifier", "problem": "'His reports' is odd English for reports about the Prophet. 'For reasons that explain why scholars differ over a rule' is circular.", "fix": "Write 'Reports from him, and the jurists, narrow it' and 'Other details vary too; see [why scholars differ over a rule](article.html?id=47).'", "small": true}
+  ]
+}

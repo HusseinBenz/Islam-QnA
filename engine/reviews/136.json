@@ -1,0 +1,37 @@
+{
+  "id": 136,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {
+      "part": "summary",
+      "problem": "'It rules out forced faith' is unqualified, while the body says 9:5 releases those polytheists only if they become Muslim and calls this the hard exception. A critic could set the two side by side.",
+      "fix": "If the 55-word limit allows, add the exception, or narrow the phrase to 'but not to make the world believe'.",
+      "small": true
+    },
+    {
+      "part": "qualifier and more 136-o3, al-Shafi'i and jizya",
+      "problem": "'For other polytheists' and 'polytheists other than Zoroastrians' imply that Jews, Christians and Zoroastrians are counted here as polytheists. 136-e17 says 'other unbelievers'.",
+      "fix": "Write 'for other unbelievers' in the qualifier, and 'unbelievers other than Jews, Christians and Zoroastrians' in the 136-o3 reply.",
+      "small": true
+    },
+    {
+      "part": "mirror",
+      "problem": "The opposing view says non-Muslims 'convert or pay tribute' and cites Bukhari 25. The mirror keeps only tribute from Jews and Christians and leaves the hadith to 'more'.",
+      "fix": "Add that other unbelievers are to be fought until they testify to the faith (Sahih al-Bukhari 25).",
+      "small": true
+    },
+    {
+      "part": "more, 136-o2 and 136-o4 claims",
+      "problem": "The 136-o2 claim drops 'jurists made this a duty', yet the reply agrees about 'the classical law'. The 136-o4 claim drops 'a world with no unbelievers', which the reply then answers.",
+      "fix": "Restore both phrases in the claims.",
+      "small": true
+    },
+    {
+      "part": "inoculation, last paragraph",
+      "problem": "The sentence has two 'from' clauses ('argue from the Qur'an that ... , from the command ...') and is hard to follow.",
+      "fix": "Write 'So a Muslim can argue from the command to incline to peace when the other side does (Quran 8:61) that a peaceful neighbour must be left in peace.'",
+      "small": true
+    }
+  ]
+}

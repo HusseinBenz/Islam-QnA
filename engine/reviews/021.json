@@ -1,0 +1,10 @@
+{
+  "id": 21,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2 heading", "problem": "'A town in Arabia' suggests Isaiah names one particular town. The body and the evidence speak only of the settlements of Kedar, in the plural.", "fix": "Use 'A servant, and the settlements of Kedar'.", "small": true},
+    {"part": "warrant", "problem": "Does not say that the Qur'an names no biblical chapter or verse, and that picking these passages is the work of Muslim scholars (note on 021-e1).", "fix": "Add one short sentence saying so before 'These passages give that claim places to stand'.", "small": true},
+    {"part": "qualifier, the servant as Israel", "problem": "'an open alternative' is unclear wording.", "fix": "Write 'others read the servant as Israel, which remains a possible reading'.", "small": true}
+  ]
+}

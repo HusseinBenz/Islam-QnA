@@ -1,0 +1,490 @@
+{
+  "id": 12,
+  "question": "How do we know that God exists?",
+  "question_ar": "كيف نعرف أن الله موجود؟",
+  "opposing_view": {
+    "claim": "There is no good reason to believe in God: the universe is just there and needs nothing outside itself, and what cannot be demonstrated does not have to be believed.",
+    "fair_concern": "Nobody should be asked to stake a life on weaker grounds than they would accept for any other serious claim, or to fill a gap in knowledge with whatever they already wished to believe.",
+    "cite": [
+      {
+        "en": "Stanford Encyclopedia of Philosophy, \"Cosmological Argument\" (Russell's reply that the universe is \"just there\")",
+        "ar": "موسوعة ستانفورد للفلسفة، «الحجة الكونية» (جواب راسل: الكون موجود هكذا وحسب)",
+        "url": "https://plato.stanford.edu/entries/cosmological-argument/"
+      }
+    ],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "012-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an opens the question with an argument: people did not come to be from nothing, did not create themselves, and did not create the heavens and the earth.",
+      "quote": "Or were they created by nothing, or were they the creators of themselves? Or did they create the heavens and the earth? Rather, they are not certain.",
+      "quote_ar": "أم خلقوا من غير شيء أم هم الخالقون ۝ أم خلقوا السماوات والأرض بل لا يوقنون",
+      "cite": [
+        {
+          "en": "Quran 52:35–36",
+          "ar": "الطور: 35–36"
+        },
+        {
+          "en": "Sahih al-Bukhari 4854",
+          "ar": "صحيح البخاري 4854",
+          "url": "https://sunnah.com/bukhari:4854",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4023",
+          "ar": "صحيح البخاري 4023",
+          "url": "https://sunnah.com/bukhari:4023",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Jubayr ibn Mut'im reported that when he heard the Prophet recite these verses in the sunset prayer his heart nearly flew (4854), and that this was when faith first settled in his heart (4023). This is one man's response, not a proof. The first hearers addressed already said that God created the heavens and the earth (31:25, 29:61).",
+      "checked": "lookup.py, quran 52:35-36, bukhari:4854, bukhari:4023, quran 31:25, 29:61"
+    },
+    {
+      "id": "012-e2",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Whatever begins to exist has a cause outside itself: the universe, if it began, could not come from nothing, since nothing has no power to produce anything, and could not create itself, since it would have to exist before it existed; what remains is a cause beyond it that did not begin.",
+      "cite": [
+        {
+          "en": "al-Ghazali, al-Iqtisad fi al-I'tiqad, the argument from origination",
+          "ar": "الغزالي، الاقتصاد في الاعتقاد، دليل الحدوث",
+          "source": "ghazali-iqtisad"
+        }
+      ],
+      "note": "Al-Ghazali's form, as the original puts it: whatever begins to exist has a cause; the world began to exist; therefore the world has a cause. The second premise is where a critic presses; see 012-e4 and 012-q2. The dependence form (012-e3) does not need it."
+    },
+    {
+      "id": "012-e3",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A chain in which every member depends on another for its existence stays dependent however long it is, so what finally explains it, and why there is anything at all, must be something that depends on nothing.",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, Dar' Ta'arud al-'Aql wa-l-Naql, 3:314–315",
+          "ar": "ابن تيمية، درء تعارض العقل والنقل، 3/314–315",
+          "source": "ibn-taymiyya-dar"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 291",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 291 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "Saying how things inside the universe behave does not say why there is a universe. Ibn Taymiyya did not reject every endless series; what he denied is an endless regress of causes that give existence.",
+      "checked": "engine/evidence/060.json, item 060-e6 and qualifier 060-q4; brief for 012, lead with page citation"
+    },
+    {
+      "id": "012-e4",
+      "kind": "science",
+      "strength": "weak",
+      "claim": "According to modern cosmology the universe itself began to exist.",
+      "cite": [
+        {
+          "en": "Sean Carroll, APS News, 'The Back Page' (October 2016)",
+          "ar": "شون كارول، نشرة الجمعية الفيزيائية الأمريكية APS News (أكتوبر 2016)",
+          "url": "https://www.aps.org/apsnews/2016/10/the-back-page"
+        }
+      ],
+      "note": "Weak as the original states it. Expansion from a hot, dense early state is well established, but that does not prove an absolute beginning, and Carroll says nobody knows whether there was one. Do not rest the case on it; say that the universe may have begun and use 012-e3.",
+      "checked": "https://www.aps.org/apsnews/2016/10/the-back-page, as verified for evidence 060-e10"
+    },
+    {
+      "id": "012-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an invites the reader to look repeatedly at the order of creation and see whether there is any flaw in it.",
+      "quote": "You do not see in the creation of the Most Merciful any inconsistency. So return your vision to the sky: do you see any breaks?",
+      "quote_ar": "ما ترى في خلق الرحمن من تفاوت فارجع البصر هل ترى من فطور",
+      "cite": [
+        {
+          "en": "Quran 67:3",
+          "ar": "الملك: 3"
+        }
+      ],
+      "note": "The verse speaks of the heavens. It is an invitation to reflect, not a statement of physics."
+    },
+    {
+      "id": "012-e6",
+      "kind": "science",
+      "strength": "background",
+      "claim": "The laws of nature are stable and mathematical, and life depends on several physical values lying within narrow ranges.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 305–308",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 305–308 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "The original gives no source for this. Quote no figures. A multiverse is the main reply (answer 63). The original's picture of a book that did not write itself is an analogy: a critic will say we know books have authors from experience, so it supports and does not prove.",
+      "checked": "brief for 012, lead with page citation"
+    },
+    {
+      "id": "012-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet taught that every child is born upon the fitrah, an original disposition that parents and upbringing can then turn another way.",
+      "quote_ar": "كل مولود يولد على الفطرة",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1358",
+          "ar": "صحيح البخاري 1358",
+          "url": "https://sunnah.com/bukhari:1358",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1385",
+          "ar": "صحيح البخاري 1385",
+          "url": "https://sunnah.com/bukhari:1385",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 30:30",
+          "ar": "الروم: 30"
+        }
+      ],
+      "note": "The exact Arabic wording quoted is in 1385; 1358 has the same statement as 'ما من مولود إلا يولد على الفطرة'. The hadith goes on to say the parents make the child a Jew, a Christian or a Magian. It is a teaching about human nature, evidence for someone who already accepts the Prophet, or a description a reader can test against himself.",
+      "checked": "lookup.py, bukhari:1358, bukhari:1385, quran 30:30"
+    },
+    {
+      "id": "012-e8",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Belief in a higher power appears in every culture ever studied, and people who deny God often call on Him in danger.",
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 163, 179",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 163، 179 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "Weak as stated: 'every culture ever studied' is overstated, religions differ greatly and not all affirm one Creator, and the claim about deniers in a shaking plane has no source and many of them would reject it. Say at most that religious belief is very widespread and that many people find themselves praying in a crisis. Neither shows which belief is true.",
+      "checked": "brief for 012, leads with page citations"
+    },
+    {
+      "id": "012-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an describes people in danger at sea calling on God alone and sincerely, then turning to others once safe on land.",
+      "cite": [
+        {
+          "en": "Quran 29:65",
+          "ar": "العنكبوت: 65"
+        },
+        {
+          "en": "Quran 17:67",
+          "ar": "الإسراء: 67"
+        }
+      ],
+      "note": "These verses are about idolaters who already believed in God and set partners beside Him, not about atheists. They illustrate the fitrah; they are not evidence that unbelievers today do the same.",
+      "checked": "lookup.py, quran 29:65, 17:67"
+    },
+    {
+      "id": "012-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The God the Qur'an speaks of is one, depends on nothing, is not born of anything and has no equal, so He is not one more created thing.",
+      "quote": "Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.",
+      "quote_ar": "قل هو الله أحد ۝ الله الصمد ۝ لم يلد ولم يولد ۝ ولم يكن له كفوا أحد",
+      "cite": [
+        {
+          "en": "Quran 112:1–4",
+          "ar": "الإخلاص: 1–4"
+        }
+      ]
+    },
+    {
+      "id": "012-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God promises to show signs in the horizons and in people themselves until the truth becomes clear to them.",
+      "quote": "We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth.",
+      "quote_ar": "سنريهم آياتنا في الآفاق وفي أنفسهم حتى يتبين لهم أنه الحق",
+      "cite": [
+        {
+          "en": "Quran 41:53",
+          "ar": "فصلت: 53"
+        },
+        {
+          "en": "al-Tabari, Jami' al-Bayan, on 41:53",
+          "ar": "الطبري، جامع البيان، تفسير فصلت: 53",
+          "url": "https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/41:53",
+          "source": "tabari-tafsir"
+        }
+      ],
+      "note": "'It is the truth' refers in al-Tabari to what was revealed to the Prophet, and he prefers reading the signs as the Prophet's victories; he also records Ibn Zayd's view that they are the heavenly bodies and the workings of the human body. Do not present the verse as speaking only of nature and God's existence.",
+      "checked": "lookup.py, quran 41:53; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/41:53"
+    },
+    {
+      "id": "012-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an argues against several gods: each would go off with what he created and some would try to overcome others, whereas the world is one ordered whole.",
+      "quote": "Allāh has not taken any son, nor has there ever been with Him any deity. [If there had been], then each deity would have taken what it created, and some of them would have [sought to] overcome others.",
+      "quote_ar": "مَا اتَّخَذَ اللَّهُ مِن وَلَدٍ وَمَا كَانَ مَعَهُ مِنْ إِلَٰهٍ ۚ إِذًا لَّذَهَبَ كُلُّ إِلَٰهٍ بِمَا خَلَقَ وَلَعَلَا بَعْضُهُمْ عَلَىٰ بَعْضٍ",
+      "cite": [
+        {
+          "en": "Quran 23:91",
+          "ar": "المؤمنون: 91"
+        },
+        {
+          "en": "Quran 21:22",
+          "ar": "الأنبياء: 22"
+        },
+        {
+          "en": "Ibn Abi al-'Izz, Commentary on the Creed of al-Tahawi, on the oneness of God",
+          "ar": "ابن أبي العز، شرح العقيدة الطحاوية، في استحالة وجود الشريك",
+          "url": "https://www.islamweb.net/ar/library/content/106/19/%D8%A7%D8%B3%D8%AA%D8%AD%D8%A7%D9%84%D8%A9-%D9%88%D8%AC%D9%88%D8%AF-%D8%B4%D8%B1%D9%8A%D9%83-%D9%84%D9%87-%D8%B3%D8%A8%D8%AD%D8%A7%D9%86%D9%87",
+          "source": "ibn-abi-al-izz-tahawiyya"
+        }
+      ],
+      "note": "Ibn Abi al-'Izz draws out the cases: each god keeps to his own creation, or one overcomes the rest and he alone is God, or all are under one ruler and are not gods. He reads 21:22 as being about who may be worshipped, and says those who took it for the theologians' argument from mutual obstruction missed its content.",
+      "checked": "lookup.py, quran 23:91, 21:22; https://www.islamweb.net/ar/library/content/106/19/ (Sharh al-Tahawiyya)"
+    },
+    {
+      "id": "012-e13",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Not every reasonable certainty is reached by demonstration: proofs themselves rest on first principles, and al-Ghazali said he recovered his trust in these not by an arranged proof but by a light God cast into his breast.",
+      "quote_ar": "بنور قذفه الله تعالى في الصدر",
+      "cite": [
+        {
+          "en": "al-Ghazali, Deliverance from Error (al-Munqidh min al-Dalal), on his period of doubt",
+          "ar": "الغزالي، المنقذ من الضلال، مداخل السفسطة وجحد العلوم",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0_%D9%85%D9%86_%D8%A7%D9%84%D8%B6%D9%84%D8%A7%D9%84",
+          "source": "ghazali-munqidh"
+        },
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 185–186",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 185–186 من ملف PDF",
+          "source": "surur-atheism"
+        }
+      ],
+      "note": "Al-Ghazali's passage is about the certainty of reason's first truths, not a proof of God. He adds that whoever thinks insight depends on formulated proofs has narrowed God's mercy. Everyday examples: that the outer world exists and that other minds exist. This removes a bad standard of proof; it does not by itself show that God exists.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0_%D9%85%D9%86_%D8%A7%D9%84%D8%B6%D9%84%D8%A7%D9%84"
+    },
+    {
+      "id": "012-e14",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "In the Qur'an God does not punish before sending a messenger, so accountability is tied to what has actually reached a person.",
+      "quote": "And never would We punish until We sent a messenger.",
+      "quote_ar": "وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا",
+      "cite": [
+        {
+          "en": "Quran 17:15",
+          "ar": "الإسراء: 15"
+        },
+        {
+          "en": "Quran 4:165",
+          "ar": "النساء: 165"
+        }
+      ],
+      "note": "Scholars differ over what reason alone obliges before revelation; see answers 23 and 175.",
+      "checked": "lookup.py, quran 17:15, 4:165"
+    }
+  ],
+  "objections": [
+    {
+      "id": "012-o1",
+      "objection": "Then who created God? If everything needs a cause, so does He, and if He does not, neither need the universe.",
+      "answer": "The premise is not that everything has a cause but that what begins to exist, or depends on something else, has one. A being that did not begin and depends on nothing is not covered. A creator who needed a creator, without end, would leave nothing ever created. Whether the universe could be that independent being is the next objection.",
+      "evidence": [
+        "012-e2",
+        "012-e3",
+        "012-e10"
+      ]
+    },
+    {
+      "id": "012-o2",
+      "objection": "The universe is self-sufficient: it is just there. That its parts depend on things does not show that the whole does.",
+      "answer": "The objection is serious: arguing from parts to whole is not automatically valid, and Russell pressed exactly this. Some properties do pass to the whole, though, as a wall of bricks is brick, and a totality made only of things that depend on others shows nothing that could hold it up. This rests on the principle that dependent things need an explanation, which is where philosophers disagree. It does not depend on the universe having had a beginning.",
+      "evidence": [
+        "012-e3",
+        "012-e2"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 311",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 311 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        },
+        {
+          "en": "Stanford Encyclopedia of Philosophy, \"Cosmological Argument\"",
+          "ar": "موسوعة ستانفورد للفلسفة، «الحجة الكونية»",
+          "url": "https://plato.stanford.edu/entries/cosmological-argument/"
+        }
+      ],
+      "allegations": [
+        "012-a2"
+      ]
+    },
+    {
+      "id": "012-o3",
+      "objection": "Even granting a creator, why only one? Several gods could exist and share out the running of the universe.",
+      "answer": "If each ruled his own creation, we should expect separate realms and rivalry, not one connected order; if one could overrule the rest, he alone would be independent; if all were subject to something higher, none would be the final explanation. One independent cause explains the facts, and adding more explains nothing further. A critic may imagine perfectly agreeing gods; the reply is that the argument then turns on whether each is truly all-powerful and independent, and that nothing gives a reason to posit a second.",
+      "evidence": [
+        "012-e12",
+        "012-e10"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 8",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 8 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "012-a1"
+      ]
+    },
+    {
+      "id": "012-o4",
+      "objection": "God's existence cannot be demonstrated, so nobody is obliged to believe in Him.",
+      "answer": "True: these are not laboratory proofs, and philosophers still dispute each classical argument. But much that sane people hold is not demonstrated either, so lack of strict demonstration cannot alone excuse disbelief; the question is whether the reasons, taken together, are good. In Islamic teaching accountability also depends on the message having reached the person.",
+      "evidence": [
+        "012-e13",
+        "012-e14",
+        "012-e3"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 105",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 105 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "012-a3"
+      ]
+    },
+    {
+      "id": "012-o5",
+      "objection": "The order in nature needs no designer: natural laws, evolution and perhaps a multiverse account for it.",
+      "answer": "Evolution and laws describe how order develops, and do not by themselves say why there are stable laws or anything for them to govern. A multiverse could explain why we find ourselves where life is possible, but is itself unconfirmed and would still be a reality needing explanation. So the appeal to order supports the case and should not be its only pillar.",
+      "evidence": [
+        "012-e5",
+        "012-e6",
+        "012-e3"
+      ]
+    },
+    {
+      "id": "012-o6",
+      "objection": "Belief in God is widespread because of how human minds work and how children are raised, and calling out in fear is only fear.",
+      "answer": "Explaining how a belief arises does not show it is false, and it does not show it is true. The fitrah is what a Muslim holds about human nature and what a reader may recognise in himself; it cannot carry the argument for someone who does not. The rational arguments have to stand on their own.",
+      "evidence": [
+        "012-e7",
+        "012-e8",
+        "012-e9"
+      ]
+    },
+    {
+      "id": "012-o7",
+      "objection": "A first cause, even if there is one, is not the God of Islam: it might be impersonal.",
+      "answer": "Correct that the causal argument alone does not deliver all of it. It gives a reality that did not begin and depends on nothing, so not a physical thing made of parts. That it has will and knowledge needs a further argument, for instance from the fact that a world came to be that need not have been, and from its order. Who He is and what He wants rests on revelation and the case for prophethood.",
+      "evidence": [
+        "012-e2",
+        "012-e6",
+        "012-e10",
+        "012-e12"
+      ]
+    },
+    {
+      "id": "012-o8",
+      "objection": "If God wanted to be known He would make it unmistakable; many sincere people look and remain unconvinced.",
+      "answer": "The answer Islam gives is that signs are enough to be followed while leaving faith a real choice, and that God judges with knowledge of what reached each person and how. It would be unfair to tell every doubter that he is not sincere.",
+      "evidence": [
+        "012-e11",
+        "012-e14"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "012-q1",
+      "text": "The causal argument reaches an uncaused, independent reality. That it is the God described by Islam, with will, knowledge and a message, needs further arguments.",
+      "must_keep": true
+    },
+    {
+      "id": "012-q2",
+      "text": "Physics has not settled whether the universe had an absolute beginning.",
+      "must_keep": true
+    },
+    {
+      "id": "012-q3",
+      "text": "These are reasons and signs, not laboratory proofs; philosophers continue to dispute the premises of the classical arguments.",
+      "must_keep": true
+    },
+    {
+      "id": "012-q4",
+      "text": "Faith remains a choice: the original does not claim that the signs force anyone to believe.",
+      "must_keep": true
+    },
+    {
+      "id": "012-q5",
+      "text": "Many of the Qur'an's first hearers, including those it describes calling on God at sea, already believed in a Creator; their quarrel with it was about worshipping others beside Him.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 60,
+      "why": "who created God"
+    },
+    {
+      "article": 58,
+      "why": "creation as evidence: origin, order and providence"
+    },
+    {
+      "article": 57,
+      "why": "what fitrah means"
+    },
+    {
+      "article": 61,
+      "why": "whether laws of nature make a creator unnecessary"
+    },
+    {
+      "article": 63,
+      "why": "multiverse and fine-tuning"
+    },
+    {
+      "article": 62,
+      "why": "evolution and a creator"
+    },
+    {
+      "article": 174,
+      "why": "why God cannot be seen or is not made unmistakable"
+    },
+    {
+      "article": 23,
+      "why": "those the message never reached"
+    },
+    {
+      "article": 172,
+      "why": "Did belief in one God evolve from belief in many?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "al-Ghazali, *Al-Iqtisad fi al-I'tiqad*",
+      "ar": "الغزالي، *الاقتصاد في الاعتقاد*",
+      "source": "ghazali-iqtisad"
+    },
+    {
+      "en": "Hamza Andreas Tzortzis, *The Divine Reality*",
+      "ar": "حمزة أندرياس تزورتزس، *The Divine Reality*",
+      "source": "tzortzis-divine"
+    },
+    {
+      "en": "al-Ghazali, *Deliverance from Error*",
+      "ar": "الغزالي، *المنقذ من الضلال*",
+      "source": "ghazali-munqidh"
+    }
+  ]
+}

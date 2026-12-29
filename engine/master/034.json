@@ -1,0 +1,75 @@
+{
+  "id": 34,
+  "question": "Does God really forgive any sin?",
+  "summary": "Yes, for the person who turns back while there is still time, including from idolatry and, in the mainstream view, killing. It asks something: stopping, regretting, and giving back what was taken or seeking pardon from those wronged. Association with God is not forgiven to one who dies upon it.",
+  "mirror": [
+    "Anyone who has been badly hurt knows how it sounds when the culprit says God has forgiven him. Some deeds seem too heavy for that, and some have been repeated too often for another apology to mean much. A promise that covers all of it appears to make wrongdoing cheap.",
+    "Or else it has small print: a sin that does not count, a deadline, a condition nobody mentioned. Then the person who most needed comfort learns it was meant for someone else. Serious wrongs should not be waved away, and nobody ashamed should be misled."
+  ],
+  "pivot": "Two things need checking. Does the offer truly reach the worst cases, and what does it ask of the one who accepts it, above all toward the people he harmed?",
+  "core": {
+    "heading": "Whom the offer reaches, and on what terms",
+    "claim": "**In mainstream Islamic teaching, God will forgive any sin of a person who turns back before death, and turning back includes giving back what was taken or seeking the pardon of those wronged.**",
+    "pillars": [
+      {
+        "lead": "Said first to grave offenders",
+        "body": [
+          "> *\"O My servants who have transgressed against themselves, do not despair of the mercy of Allah. Indeed, Allah forgives all sins.\"* (Quran 39:53)",
+          "Ibn 'Abbas reports that idolaters who had killed many and committed much fornication asked whether anything could atone for them, and this verse was part of the reply (Sahih al-Bukhari 4810). The other passage sent in reply promises that for those who repent, believe and do good, God will replace their evil deeds with good (Quran 25:68–70)."
+        ],
+        "evidence": ["034-e1", "034-e2", "034-e9"]
+      },
+      {
+        "lead": "A killer, and a repeat offender",
+        "body": [
+          "The Prophet ﷺ told of a man from an earlier people who had killed a hundred. A scholar answered him with the words *\"What could stand between you and repentance?\"*, and sent him to live among people who worshipped God. He died on the way, and the angels of mercy took him (Sahih Muslim 2766).",
+          "Falling again does not end it. Another report describes a servant who sins, asks forgiveness, sins and asks again, and is forgiven each time (Sahih Muslim 2758)."
+        ],
+        "evidence": ["034-e5", "034-e11"]
+      },
+      {
+        "lead": "What turning back involves",
+        "body": [
+          "Al-Nawawi, in *Riyad al-Salihin*, sets out the conditions: stop the sin, regret it, resolve not to return, and where someone was wronged, give back what was taken or seek their pardon.",
+          "No priest is needed, since God says *\"I am near\"* and answers whoever calls (Quran 2:186). The door stays open by night and by day (Sahih Muslim 2759)."
+        ],
+        "evidence": ["034-e6", "034-e7", "034-e10"]
+      }
+    ],
+    "warrant": {
+      "lead": "Wide in reach, strict in meaning",
+      "body": [
+        "The offer is shown reaching idolatry and bloodshed, so it was not made only for small faults. Its conditions also stop it from being a licence. Someone who plans to sin now and repent later has neither the regret nor the resolve, and cannot know how long he has."
+      ]
+    },
+    "qualifier": {
+      "lead": "Where the promise stops",
+      "body": [
+        "Repentance offered only when death has arrived is refused (Quran 4:18). The Qur'an says God does not forgive association with Him (Quran 4:48). Read together with the calls to repent, such as 39:53, this concerns one who dies upon it unrepentant, a matter tied to [lasting punishment](article.html?id=68). A living idolater who turns back is forgiven, for Islam wipes out what came before (Sahih Muslim 121).",
+        "Other verses refuse some who disbelieve again and again (Quran 3:90, 4:137). They are read of those who go further into disbelief and do not truly repent. Just before the first of them, 3:89 excepts those who repent and set things right.",
+        "On deliberately killing a believer (Quran 4:93), Ibn 'Abbas is reported to have said there is no repentance (Sahih al-Bukhari 4764). Other scholars hold that it is accepted. Nor does turning to God simply cancel a victim's right.",
+        "And hope is no certificate. Nobody can declare himself surely saved or perfectly sincere."
+      ],
+      "keeps": ["034-q1", "034-q2", "034-q3", "034-q4", "034-q5"]
+    }
+  },
+  "inoculation": {
+    "heading": "And the hundred he killed?",
+    "objection": "Your killer walks off with the angels of mercy. He never asked those hundred people for pardon, and he could not. You say their right survives, but your own story ends with him rescued and them unmentioned. Whose mercy was that to give?",
+    "response": [
+      "The story shows that the offer reaches even him. It does not say what became of his victims' claims, and it should not be made to.",
+      "Another report does speak of wrongs between people. It urges the wrongdoer to seek release now, before a Day with no money, when the debt is paid from his good deeds or the victim's bad ones are loaded onto him (Sahih al-Bukhari 6534).",
+      "So pardon for the sin against God is not presented as writing off the person harmed. If a victim's voice still seems missing from that story, the observation is fair."
+    ],
+    "evidence": ["034-e5", "034-e7"]
+  },
+  "close": "A wronged person is right to insist that harm is not waved away, and an ashamed one is right to ask whether hope includes him. It does include him, and the harm stays on the account until it is settled.",
+  "more": [
+    {
+      "objection": "034-o4",
+      "claim": "Even a devout believer cannot say whether he will reach Paradise or be sincere enough, so the whole effort is uncertain or out of reach.",
+      "reply": "The first part is true: believers are told not to claim themselves pure (Quran 53:32), and even the Prophet relied on God's pardon and mercy, not his deeds alone (Sahih al-Bukhari 6467). Hopelessness does not follow. Each is asked for what they are able (Quran 64:16), and those who strive are promised guidance (Quran 29:69).",
+      "evidence": ["034-e13", "034-e14", "034-e15"]
+    }
+  ]
+}

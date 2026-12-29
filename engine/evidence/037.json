@@ -1,0 +1,185 @@
+{
+  "id": 37,
+  "question": "Why do the same questions about Islam keep coming up?",
+  "question_ar": "لماذا تتكرر الأسئلة نفسها عن الإسلام؟",
+  "opposing_view": {
+    "claim": "The same objections to Islam have been raised for fourteen centuries and are still being raised, which shows that Muslims have never really answered them.",
+    "fair_concern": "A person who asks a serious question wants an actual answer on the evidence, not to be told that the question is old or to be judged for asking it.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "037-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an records its opponents' objections in their own words (legends of the ancients; a human being teaches him; who will revive rotted bones) and answers each.",
+      "quote": "Who will give life to bones when they have rotted?",
+      "quote_ar": "مَن يُحْيِي الْعِظَامَ وَهِيَ رَمِيمٌ",
+      "cite": [
+        {"en": "Quran 25:5–6", "ar": "الفرقان: 5–6", "url": "", "source": ""},
+        {"en": "Quran 16:103", "ar": "النحل: 103", "url": "", "source": ""},
+        {"en": "Quran 36:78–79", "ar": "يس: 78–79", "url": "", "source": ""}
+      ],
+      "note": "The replies: He who knows the secrets of heaven and earth sent it down (25:6); the man they point to speaks a foreign tongue while the Qur'an is in clear Arabic (16:103); the one who first produced the bones will give them life (36:79).",
+      "checked": "lookup.py, quran 25:5-6 16:103 36:78-79"
+    },
+    {
+      "id": "037-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an itself remarks that earlier people made the same kind of demand as the Prophet's contemporaries, because their hearts were alike.",
+      "quote": "Those who do not know say, 'Why does God not speak to us, or a sign come to us?' Likewise said those before them, words like theirs. Their hearts are alike.",
+      "quote_ar": "وَقَالَ الَّذِينَ لَا يَعْلَمُونَ لَوْلَا يُكَلِّمُنَا اللَّهُ أَوْ تَأْتِينَا آيَةٌ ۗ كَذَٰلِكَ قَالَ الَّذِينَ مِن قَبْلِهِم مِّثْلَ قَوْلِهِمْ ۘ تَشَابَهَتْ قُلُوبُهُمْ",
+      "cite": [{"en": "Quran 2:118", "ar": "البقرة: 118", "url": "", "source": ""}],
+      "note": "The same verse goes on to say the signs have been made clear to people who are certain."
+    },
+    {
+      "id": "037-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an notes that every earlier messenger was also called a sorcerer or mad, and asks whether the deniers handed this down to one another.",
+      "quote": "Did they pass this on to one another as a legacy?",
+      "quote_ar": "أَتَوَاصَوْا بِهِ ۚ بَلْ هُمْ قَوْمٌ طَاغُونَ",
+      "cite": [{"en": "Quran 51:52–53", "ar": "الذاريات: 52–53", "url": "", "source": ""}],
+      "note": "The verse answers its own question: rather, they are a transgressing people."
+    },
+    {
+      "id": "037-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari and Ibn Kathir explain that the deniers did not hand these words down to each other; they spoke alike because they shared the same transgression, and their hearts were alike in disbelief and stubbornness.",
+      "quote_ar": "ما أوصى هؤلاء المشركون آخرهم بذلك، ولكنهم قوم متعدّون طغاة عن أمر ربهم",
+      "cite": [
+        {"en": "Al-Tabari, *Jami' al-Bayan*, commentary on 51:52–53", "ar": "الطبري، *جامع البيان*، تفسير الذاريات 52–53", "url": "https://quran.com/ar/51:53/tafsirs/ar-tafsir-al-tabari", "source": "tabari-tafsir"},
+        {"en": "Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 2:118 and 51:52–53", "ar": "ابن كثير، *تفسير القرآن العظيم*، تفسير البقرة 118 والذاريات 52–53", "url": "https://quran.com/51:53/tafsirs/en-tafisr-ibn-kathir", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "Say it as the commentators do: the shared cause they name is transgression, stubbornness and disbelief. 'Shared assumptions and motives' is a gentler paraphrase; do not attribute that wording to them.",
+      "checked": "https://quran.com/ar/51:53/tafsirs/ar-tafsir-al-tabari ; https://quran.com/51:53/tafsirs/en-tafisr-ibn-kathir ; https://quran.com/2:118/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "id": "037-e5",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "That an objection recurs tells us nothing by itself about whether it is strong or weak; that depends on the evidence.",
+      "quote": "That is not a coincidence, and it does not by itself show that the objection is strong or weak.",
+      "quote_ar": "وليس هذا مصادفة، وهو وحده لا يدل على قوة الاعتراض ولا على ضعفه.",
+      "cite": [],
+      "note": "It cuts both ways: an old question is not thereby unanswered, and not thereby answered."
+    },
+    {
+      "id": "037-e6",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A question may concern the foundations, a teaching agreed across the schools, or one scholar's or community's interpretation, and each needs different evidence.",
+      "quote": "A strong objection to one scholar's opinion is not an objection to Islam's foundations. An objection to the foundations cannot be settled by quoting a favourite scholar.",
+      "quote_ar": "فالاعتراض القوي على رأي عالم ليس اعتراضًا على أصول الإسلام، والاعتراض على الأصول لا يُحسم بالاستشهاد بعالم نحبه.",
+      "cite": [],
+      "note": "Examples from the original: foundations are whether God exists, the Qur'an is from God and Muhammad a prophet; an established teaching is the authority of the Sunnah. Askers also differ: convinced critic, curious, or personally worried."
+    },
+    {
+      "id": "037-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an commands justice even toward people one hates, which in inquiry means testing welcome and awkward evidence alike, and criticism of the heritage too needs a stated method.",
+      "quote": "Do not let hatred of a people lead you to be unjust. Be just; that is nearer to righteousness",
+      "quote_ar": "وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ۚ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ",
+      "cite": [{"en": "Quran 5:8", "ar": "المائدة: 8", "url": "", "source": ""}],
+      "note": "The application to inquiry is an extension of the verse's principle. A stated method says what is assessed, against which sources and by what criteria."
+    },
+    {
+      "id": "037-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Exact wording matters: the Qur'an speaks of a night journey from the Sacred Mosque to the Farthest Mosque, and Sahih Muslim describes the Prophet riding al-Buraq to Jerusalem and ascending from there.",
+      "quote": "the Farthest Mosque",
+      "cite": [
+        {"en": "Quran 17:1", "ar": "الإسراء: 1", "url": "", "source": ""},
+        {"en": "Sahih Muslim 162a", "ar": "صحيح مسلم 162", "url": "https://sunnah.com/muslim:162a", "source": "muslim-sahih"}
+      ],
+      "note": "This illustrates starting from what the sources say before accepting or rejecting; it is not offered as proof that the journey happened.",
+      "checked": "lookup.py, quran 17:1, muslim:162"
+    },
+    {
+      "id": "037-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Byzantine emperor Heraclius questioned Abu Sufyan, then the Prophet's enemy, about Muhammad's lineage, honesty, followers and conduct, and reasoned from the answers.",
+      "cite": [{"en": "Sahih al-Bukhari 7", "ar": "صحيح البخاري 7", "url": "https://sunnah.com/bukhari:7", "source": "bukhari-sahih"}],
+      "note": "Do not present Heraclius as a convert: the same narration ends with him not following through when his nobles recoiled.",
+      "checked": "lookup.py, bukhari:7"
+    },
+    {
+      "id": "037-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an reports Abraham asking to be shown how God gives life to the dead, so that his heart might be at rest, and God answered him.",
+      "quote": "Yes, but [I ask] only that my heart may be satisfied.",
+      "quote_ar": "بَلَىٰ وَلَٰكِن لِّيَطْمَئِنَّ قَلْبِي",
+      "cite": [{"en": "Quran 2:260", "ar": "البقرة: 260", "url": "", "source": ""}],
+      "note": "A believer's question, asked from faith; it shows that asking for reassurance is not treated as rejection.",
+      "checked": "lookup.py, quran 2:260"
+    },
+    {
+      "id": "037-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Companions told the Prophet they had thoughts too grave to speak aloud, and he did not rebuke them but said that this was clear faith.",
+      "quote": "That is the faith manifest",
+      "quote_ar": "ذَاكَ صَرِيحُ الإِيمَانِ",
+      "cite": [{"en": "Sahih Muslim 132", "ar": "صحيح مسلم 132", "url": "https://sunnah.com/muslim:132", "source": "muslim-sahih"}],
+      "note": "The 'clear faith' is in finding such thoughts too grave to voice; it concerns unwanted whisperings in believers and is not praise of doubt as such.",
+      "checked": "lookup.py, muslim:132"
+    },
+    {
+      "id": "037-e12",
+      "kind": "history",
+      "strength": "background",
+      "claim": "What has changed is speed and reach: a question can now reach millions in a day, often without context, and is often discussed privately among the young; the recurring subjects (God and evil, the Qur'an's origin, the Prophet's marriages, certain laws, hadith) are predictable enough to prepare for.",
+      "cite": [],
+      "note": "No source is given. Do not state as a measured fact that these topics make up most of what circulates, or how much young people discuss them."
+    }
+  ],
+  "objections": [
+    {
+      "id": "037-o1",
+      "objection": "If the same objections have kept coming back for fourteen centuries, that is because Islam has never answered them.",
+      "answer": "Recurrence alone shows neither that an objection is sound nor that it has been met. The Qur'an does not hide the objections: it quotes them and replies. Whether a reply succeeds has to be judged on its evidence, and each new generation has to hear both again. A question also returns because it reaches people who have never met the reply, and it now travels faster and often without context.",
+      "evidence": ["037-e1", "037-e5", "037-e12"],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "037-o2",
+      "objection": "Saying that critics repeat each other because their hearts are alike and they are transgressors is just a way of calling every questioner dishonest instead of answering him.",
+      "answer": "The commentators do trace the recurrence in these verses to stubbornness and transgression, and that should not be softened away. But the verses speak of people who rejected the messengers and mocked them, not of everyone who asks. Abraham's request for reassurance was answered, and Companions troubled by grave thoughts were not rebuked. Nor does naming a motive answer an argument: the Qur'an replies to the objections themselves, and a Muslim should do the same without judging the asker's heart.",
+      "evidence": ["037-e2", "037-e3", "037-e4", "037-e10", "037-e11", "037-e1"],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "037-o3",
+      "objection": "'First sort the question' is a way of escaping hard objections by calling whatever is embarrassing just one scholar's opinion.",
+      "answer": "Sorting decides what evidence is needed, not whether a question deserves an answer. It works in both directions: an objection to one scholar's view does not by itself overturn the foundations, but a teaching Muslims agree on cannot be waved off as an opinion when it is the thing challenged. Applying one standard to welcome and awkward evidence rules out moving an item between categories to suit the argument.",
+      "evidence": ["037-e6", "037-e7"],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "037-q1", "text": "That a question keeps returning does not by itself show that it is strong or weak.", "must_keep": true},
+    {"id": "037-q2", "text": "The Qur'an's and commentators' explanation concerns opponents who rejected the message; it must not be turned into a verdict on sincere, curious or troubled questioners, whose aims differ.", "must_keep": true},
+    {"id": "037-q3", "text": "Saying that the first Muslims accepted Islam after asking hard questions is a general statement with no source given; it should not be claimed of all of them.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 38, "why": "how media and culture shape the questions"},
+    {"article": 39, "why": "the personal side of doubt"},
+    {"article": 40, "why": "teaching the faith better"}
+  ],
+  "further_reading": [
+    {"en": "Munqidh al-Saqqar, *Tanzih al-Qur'an al-Karim 'an Da'awa al-Mubtilin*", "ar": "منقذ السقار، *تنزيه القرآن الكريم عن دعاوى المبطلين*", "url": "", "source": ""},
+    {"en": "Sultan al-'Umayri, *Zahirat Naqd al-Din fi al-Falsafa al-Haditha*", "ar": "سلطان العميري، *ظاهرة نقد الدين في الفلسفة الحديثة*", "url": "", "source": ""},
+    {"en": "*Bayan al-Islam*, an online encyclopedia of recurring objections and responses", "ar": "موسوعة *بيان الإسلام* للرد على الشبهات", "url": "", "source": ""}
+  ]
+}

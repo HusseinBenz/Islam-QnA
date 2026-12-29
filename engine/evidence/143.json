@@ -1,0 +1,447 @@
+{
+  "id": 143,
+  "question": "Does Qur'an 65:4 permit child marriage?",
+  "question_ar": "هل تبيح الآية 4 من سورة الطلاق زواج الصغيرات؟",
+  "opposing_view": {
+    "claim": "The Qur'an takes child marriage for granted: 65:4 sets a waiting period for divorced wives who \"have not menstruated\", so it envisages a girl too young to menstruate being married and then divorced, and the classical commentators read it that way.",
+    "fair_concern": "A child cannot meaningfully agree to a marriage and can be gravely harmed by married life and pregnancy, and no sacred text should be used to put her there.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, p. 171",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 171",
+        "url": "",
+        "source": "spencer-truth"
+      },
+      {
+        "en": "cspii.org, “Sexual Behavior”",
+        "ar": "موقع cspii.org، صفحة “Sexual Behavior”",
+        "url": "https://www.cspii.org/methodology/research-reports/sexual-behaviour/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "143-a2"
+    ]
+  },
+  "items": [
+    {
+      "id": "143-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The verse is a rule about how long a woman waits after divorce; it gives three months to women past menstruation and to \"those who have not menstruated\", and states no age.",
+      "quote": "And those who no longer expect menstruation among your women - if you doubt, then their period is three months, and [also for] those who have not menstruated. And for those who are pregnant, their term is until they give birth.",
+      "quote_ar": "وَاللَّائِي يَئِسْنَ مِنَ الْمَحِيضِ مِن نِّسَائِكُمْ إِنِ ارْتَبْتُمْ فَعِدَّتُهُنَّ ثَلَاثَةُ أَشْهُرٍ وَاللَّائِي لَمْ يَحِضْنَ ۚ وَأُولَاتُ الْأَحْمَالِ أَجَلُهُنَّ أَن يَضَعْنَ حَمْلَهُنَّ",
+      "cite": [
+        {
+          "en": "Quran 65:4",
+          "ar": "الطلاق: 4"
+        }
+      ],
+      "checked": "lookup.py, quran 65:4"
+    },
+    {
+      "id": "143-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A wife divorced before the marriage is consummated has no waiting period at all, so the periods in 65:4 concern marriages that were consummated.",
+      "quote": "when you marry believing women and then divorce them before you have touched them [i.e., consummated the marriage], then there is not for you any waiting period to count concerning them.",
+      "quote_ar": "إِذَا نَكَحْتُمُ الْمُؤْمِنَاتِ ثُمَّ طَلَّقْتُمُوهُنَّ مِن قَبْلِ أَن تَمَسُّوهُنَّ فَمَا لَكُمْ عَلَيْهِنَّ مِنْ عِدَّةٍ تَعْتَدُّونَهَا",
+      "cite": [
+        {
+          "en": "Quran 33:49",
+          "ar": "الأحزاب: 49"
+        }
+      ],
+      "note": "This cuts against a common reply. If young girls fall under 65:4, the case in view is a consummated marriage, not only a contract.",
+      "checked": "lookup.py, quran 33:49"
+    },
+    {
+      "id": "143-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The classical commentators read \"those who have not menstruated\" to mean girls too young to menstruate; al-Tabari specifies girls divorced after consummation.",
+      "quote_ar": "وكذلك عدد اللائي لم يحضن من الجواري لصغر إذا طلقهنّ أزواجهنّ بعد الدخول",
+      "cite": [
+        {
+          "en": "Al-Tabari, *Jami' al-Bayan*, on Quran 65:4",
+          "ar": "الطبري، *جامع البيان*، تفسير الطلاق: 4",
+          "url": "",
+          "source": "tabari-tafsir"
+        },
+        {
+          "en": "Ibn Kathir, *Tafsir*, on Quran 65:4",
+          "ar": "ابن كثير، *تفسير القرآن العظيم*، الطلاق: 4",
+          "url": "",
+          "source": "ibn-kathir-tafsir"
+        },
+        {
+          "en": "Al-Qurtubi, *Al-Jami' li-Ahkam al-Qur'an*, on Quran 65:4",
+          "ar": "القرطبي، *الجامع لأحكام القرآن*، الطلاق: 4",
+          "url": "",
+          "source": "qurtubi-tafsir"
+        }
+      ],
+      "note": "The Arabic quote is al-Tabari's. Ibn Kathir speaks of the young who have not reached the age of menstruation, and al-Qurtubi glosses the phrase as the young girl. None of the three gives a number of years.",
+      "checked": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-al-tabari/65/4.json; https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafsir-ibn-kathir/65/4.json; https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafseer-al-qurtubi/65/4.json"
+    },
+    {
+      "id": "143-e4",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The wording also takes in adult women who have never menstruated; al-Sa'di reads it as covering both them and the young.",
+      "quote_ar": "الصغار، اللائي لم يأتهن الحيض بعد، و البالغات اللاتي لم يأتهن حيض بالكلية",
+      "cite": [
+        {
+          "en": "Al-Sa'di, *Taysir al-Karim al-Rahman*, on Quran 65:4",
+          "ar": "السعدي، *تيسير الكريم الرحمن*، الطلاق: 4",
+          "url": "",
+          "source": "sadi-tafsir"
+        }
+      ],
+      "note": "A modern commentator (20th century). He includes young girls; adult women are an addition, not a replacement.",
+      "checked": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/ar-tafseer-al-saddi/65/4.json"
+    },
+    {
+      "id": "143-e5",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical law mostly allowed a father to contract marriage for his young daughter: al-Bukhari headed a chapter on marrying off one's small children, citing 65:4, and Ibn Hazm records Abu Hanifa and al-Shafi'i allowing it, as did Malik and Ibn Hazm himself for a virgin daughter.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5133 and its chapter heading",
+          "ar": "صحيح البخاري 5133 وترجمة الباب",
+          "url": "https://sunnah.com/bukhari:5133",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Ibn Hazm, *Al-Muhalla*, Book of Marriage, question 1826",
+          "ar": "ابن حزم، *المحلى*، كتاب النكاح، المسألة 1826",
+          "url": "https://ar.wikisource.org/wiki/%D9%85%D8%AD%D9%84%D9%89_%D8%A7%D8%A8%D9%86_%D8%AD%D8%B2%D9%85_-_%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9",
+          "source": ""
+        }
+      ],
+      "note": "Ibn Hazm says such a daughter has no option to cancel when she grows up. The jurists differed on other guardians and on a minor who had been married before. Their chief proof was Aisha's marriage (see answer 11).",
+      "checked": "https://sounah.com/hadith/7925/ (chapter heading); lookup.py, bukhari:5133; the Muhalla page on Wikisource"
+    },
+    {
+      "id": "143-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The early jurist Ibn Shubruma held that a father may not marry off his young daughter until she reaches puberty and gives permission, and treated Aisha's marriage as special to the Prophet.",
+      "quote_ar": "لا يجوز إنكاح الأب ابنته الصغيرة إلا حتى تبلغ وتأذن",
+      "cite": [
+        {
+          "en": "Ibn Hazm, *Al-Muhalla*, Book of Marriage, question 1826",
+          "ar": "ابن حزم، *المحلى*، كتاب النكاح، المسألة 1826",
+          "url": "https://ar.wikisource.org/wiki/%D9%85%D8%AD%D9%84%D9%89_%D8%A7%D8%A8%D9%86_%D8%AD%D8%B2%D9%85_-_%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9",
+          "source": ""
+        }
+      ],
+      "note": "A minority view, reported by Ibn Hazm, who rejected it on the ground that the Prophet's acts are an example unless a text restricts them to him.",
+      "checked": "the Muhalla page on Wikisource"
+    },
+    {
+      "id": "143-e7",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "A rule saying what happens when a marriage ends does not command or recommend that marriage, and 65:4 sets no age at which anyone should or may be married.",
+      "cite": [],
+      "note": "Limit: this does not show the verse forbids it. Classical scholars did infer from the rule that such a marriage could be valid (143-e5)."
+    },
+    {
+      "id": "143-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an speaks of an age of marriage that orphans reach, and there asks for sound judgement before they are given their property.",
+      "quote": "And test the orphans [in their abilities] until they reach marriageable age. Then if you perceive in them sound judgement, release their property to them.",
+      "quote_ar": "وَابْتَلُوا الْيَتَامَىٰ حَتَّىٰ إِذَا بَلَغُوا النِّكَاحَ فَإِنْ آنَسْتُم مِّنْهُمْ رُشْدًا فَادْفَعُوا إِلَيْهِمْ أَمْوَالَهُمْ",
+      "cite": [
+        {
+          "en": "Quran 4:6",
+          "ar": "النساء: 6"
+        }
+      ],
+      "note": "The verse is about property. Reading it as a condition for marriage is an argument from it, and the classical majority did not use it to bar a minor's contract.",
+      "checked": "lookup.py, quran 4:6"
+    },
+    {
+      "id": "143-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet required that a woman, virgin or previously married, be asked before she is given in marriage.",
+      "quote": "A matron should not be given in marriage except after consulting her; and a virgin should not be given in marriage except after her permission.",
+      "quote_ar": "لاَ تُنْكَحُ الأَيِّمُ حَتَّى تُسْتَأْمَرَ وَلاَ تُنْكَحُ الْبِكْرُ حَتَّى تُسْتَأْذَنَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5136",
+          "ar": "صحيح البخاري 5136",
+          "url": "https://sunnah.com/bukhari:5136",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1421",
+          "ar": "صحيح مسلم 1421",
+          "url": "https://sunnah.com/muslim:1421",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Many classical jurists exempted a father marrying off a minor daughter, on the ground that permission can only be asked of an adult.",
+      "checked": "lookup.py, bukhari:5136 and muslim:1421"
+    },
+    {
+      "id": "143-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet overturned a marriage a woman's father had made against her wish, and in another report gave a virgin in that position the choice.",
+      "quote": "her father gave her in marriage when she was a matron and she disliked that marriage. So she went to Allah's Messenger (ﷺ) and he declared that marriage invalid",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5138",
+          "ar": "صحيح البخاري 5138",
+          "url": "https://sunnah.com/bukhari:5138",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sunan Abi Dawud 2096",
+          "ar": "سنن أبي داود 2096",
+          "url": "https://sunnah.com/abudawud:2096",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "The woman in al-Bukhari, Khansa' bint Khidam, had been married before. The report about a virgin (Abu Dawud 2096) is graded sahih by al-Albani, but Abu Dawud (2097) says it is better known without the Companion in its chain. Neither woman is described as a small child.",
+      "checked": "lookup.py, bukhari:5138, abudawud:2096 and abudawud:2097"
+    },
+    {
+      "id": "143-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A child is not held legally responsible until puberty.",
+      "quote": "There are three (persons) whose actions are not recorded: a sleeper till he awakes, a boy till he reaches puberty, and a lunatic till he comes to reason.",
+      "quote_ar": "رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ وَعَنِ الصَّبِيِّ حَتَّى يَحْتَلِمَ وَعَنِ الْمَجْنُونِ حَتَّى يَعْقِلَ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4403",
+          "ar": "سنن أبي داود 4403",
+          "url": "https://sunnah.com/abudawud:4403",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded sahih by al-Albani (Zubair Ali Zai grades this chain weak). Ibn Hazm cites the report to say that permission can only come from an adult, and from that he concludes that the consent rule does not reach a minor, not that she cannot be married.",
+      "checked": "lookup.py, abudawud:4403; the Muhalla page on Wikisource"
+    },
+    {
+      "id": "143-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Abu Bakr and 'Umar asked for Fatima's hand, the Prophet declined with the words \"She is young\", and later married her to 'Ali.",
+      "quote": "She is young.",
+      "quote_ar": "إِنَّهَا صَغِيرَةٌ",
+      "cite": [
+        {
+          "en": "Sunan al-Nasa'i 3221",
+          "ar": "سنن النسائي 3221",
+          "url": "https://sunnah.com/nasai:3221",
+          "source": ""
+        }
+      ],
+      "note": "Graded sahih in its chain by al-Albani. It shows that youth could be a reason to refuse a suitor. It does not set an age, and some may read it as about the gap in years with these two men.",
+      "checked": "lookup.py, nasai:3221"
+    },
+    {
+      "id": "143-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an describes marriage as a bond of tranquillity, affection and mercy, and calls it a solemn covenant.",
+      "quote": "He created for you from yourselves mates that you may find tranquility in them; and He placed between you affection and mercy.",
+      "quote_ar": "خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً",
+      "cite": [
+        {
+          "en": "Quran 30:21",
+          "ar": "الروم: 21"
+        },
+        {
+          "en": "Quran 4:21",
+          "ar": "النساء: 21"
+        }
+      ],
+      "note": "The words 'solemn covenant' are from 4:21. These verses give the purpose of marriage; they do not set an age.",
+      "checked": "lookup.py, quran 30:21 and 4:21"
+    },
+    {
+      "id": "143-e14",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A general principle of Islamic law forbids causing harm.",
+      "quote": "There should be neither harming nor reciprocating harm.",
+      "quote_ar": "لاَ ضَرَرَ وَلاَ ضِرَارَ",
+      "cite": [
+        {
+          "en": "Sunan Ibn Majah 2341",
+          "ar": "سنن ابن ماجه 2341",
+          "url": "https://sunnah.com/ibnmajah:2341",
+          "source": "ibn-majah-sunan"
+        }
+      ],
+      "note": "Graded sahih by al-Albani and sahih through supporting reports by others; Zubair Ali Zai grades this chain weak. Applying it to early marriage is a legal argument, not something the report says itself.",
+      "checked": "lookup.py, ibnmajah:2341"
+    },
+    {
+      "id": "143-e15",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "A historian of early Islamic law on minor marriage notes that the civil codes of most Muslim-majority countries have adopted 18 as the marriage age, while many Muslims still cite Islamic law in support of marrying younger.",
+      "quote": "civil codes of most Muslim-majority countries have adopted a marriage age of 18",
+      "cite": [
+        {
+          "en": "Carolyn Baugh, “Muslim Marriage Law That Empowers Girls”, Berkley Center, 2018",
+          "ar": "كارولين بو، “Muslim Marriage Law That Empowers Girls”، مركز بيركلي، 2018",
+          "url": "https://berkleycenter.georgetown.edu/responses/muslim-marriage-law-that-empowers-girls",
+          "source": ""
+        }
+      ],
+      "note": "Baugh adds that marriage is a contract in the area of law that responds to social circumstances and public good, and that consent is key to it.",
+      "checked": "https://berkleycenter.georgetown.edu/responses/muslim-marriage-law-that-empowers-girls"
+    }
+  ],
+  "objections": [
+    {
+      "id": "143-o1",
+      "objection": "The verse is plain and Muslim commentators agree on it: it gives a waiting period to wives too young to menstruate, and a waiting period only follows consummation. So the Qur'an provides for a child to be married, slept with and divorced.",
+      "answer": "Much of this is true. The classical commentators did read the phrase as including girls too young to menstruate, al-Tabari says after consummation, and 33:49 confirms that a waiting period follows consummation. What goes further than the text: the verse gives no age, neither commands nor praises such a marriage, and its wording also covers grown women who have never menstruated. That wider wording does not by itself exclude girls, and it should not be presented as if it did.",
+      "evidence": [
+        "143-e1",
+        "143-e2",
+        "143-e3",
+        "143-e4",
+        "143-e7"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 171",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 171",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "cspii.org, “Sexual Behavior”",
+          "ar": "موقع cspii.org، صفحة “Sexual Behavior”",
+          "url": "https://www.cspii.org/methodology/research-reports/sexual-behaviour/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "143-a2"
+      ]
+    },
+    {
+      "id": "143-o2",
+      "objection": "This was not a stray reading. The jurists built law on it: a father could marry off his little daughter without asking her, so the consent rule Muslims quote never protected children.",
+      "answer": "This is largely true of classical law, and it must be said. Most jurists allowed a father to make such a contract and did not apply the permission rule to a minor. It was not unanimous: Ibn Shubruma rejected it until the girl reached puberty and agreed. The permission rule, the annulled marriages and the rule that a child lacks legal responsibility are the materials from which the case that a child cannot consent is built. That case is an argument from the sources, not what the majority of earlier jurists concluded.",
+      "evidence": [
+        "143-e5",
+        "143-e6",
+        "143-e9",
+        "143-e10",
+        "143-e11"
+      ],
+      "cite": []
+    },
+    {
+      "id": "143-o3",
+      "objection": "The Qur'an condemned burying infant girls, so it could have ended child marriage, which pagan Arabia also practised. It did not.",
+      "answer": "It is true that the Qur'an states no minimum age and has no explicit ban. It does speak of an age of marriage that a young person reaches, asks for sound judgement before property is handed over, and describes marriage as a covenant of affection and mercy between spouses. Those give grounds for tying marriage to maturity, but they are inferences, and the contrast with the plain condemnation of infanticide (81:8-9) is a fair observation.",
+      "evidence": [
+        "143-e8",
+        "143-e13"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 34",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 34",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Quran 81:8-9",
+          "ar": "التكوير: 8-9"
+        }
+      ],
+      "allegations": [
+        "143-a3"
+      ]
+    },
+    {
+      "id": "143-o4",
+      "objection": "Muhammad is the excellent example for Muslims, so his marriage to Aisha licenses child marriage in every age. Muslims still marry off young girls, some laws allow it and some clerics resist a minimum age.",
+      "answer": "The argument is not invented: Ibn Hazm used the verse on following the Prophet (33:21) to defend a father's right to marry off a young daughter, and early marriage continues and is defended by some. But Ibn Shubruma treated Aisha's marriage as special to the Prophet, the Prophet himself once declined suitors for Fatima saying she was young, the law forbids causing harm, and most Muslim-majority countries have set 18 in their civil codes. A permission that classical jurists found is not an obligation, and a state may weigh harm in deciding what it allows.",
+      "evidence": [
+        "143-e5",
+        "143-e6",
+        "143-e12",
+        "143-e14",
+        "143-e15"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 171–172",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 171–172",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Quran 33:21",
+          "ar": "الأحزاب: 21"
+        }
+      ],
+      "allegations": [
+        "143-a1"
+      ]
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "143-q1",
+      "text": "The classical commentators, al-Tabari, Ibn Kathir and al-Qurtubi among them, read \"those who have not menstruated\" to include girls too young to menstruate, and al-Tabari speaks of them as divorced after consummation.",
+      "must_keep": true
+    },
+    {
+      "id": "143-q2",
+      "text": "Most classical jurists held that a father could contract a marriage for his young daughter without her permission, and Ibn Hazm gave her no option to cancel on growing up. The contrary view of Ibn Shubruma was a minority one.",
+      "must_keep": true
+    },
+    {
+      "id": "143-q3",
+      "text": "The Qur'an states no minimum age and no explicit prohibition. The case for one today rests on reasoning from maturity, consent and the prevention of harm, and on law that applies it.",
+      "must_keep": true
+    },
+    {
+      "id": "143-q4",
+      "text": "That the phrase also covers grown women who have never menstruated does not show that it excludes girls; reading it as adults only is not the classical reading.",
+      "must_keep": true
+    },
+    {
+      "id": "143-q5",
+      "text": "Marriage of young girls still happens in some Muslim communities and is defended by some on religious grounds.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 11,
+      "why": "Aisha's age, the reports and the jurists' condition of physical readiness for married life"
+    },
+    {
+      "article": 90,
+      "why": "women's rights in Islamic teaching, including consent to marriage"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Carolyn Baugh, *Minor Marriage in Early Islamic Law* (Brill, 2017)",
+      "ar": "كارولين بو، *Minor Marriage in Early Islamic Law* (بريل، 2017)",
+      "url": "",
+      "source": ""
+    }
+  ]
+}

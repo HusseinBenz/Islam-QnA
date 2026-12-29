@@ -1,0 +1,10 @@
+{
+  "id": 84,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "handled 084-o1 (allegation 084-a2)", "problem": "The critic's claim includes that Muhammad himself took part in the killing. The page says plainly that it was done on his order and under his authority, but never says what the evidence does or does not show about his own hand.", "fix": "Optionally add one sentence limited to 084-e7: the killing was on his order, and of Huyayy the account says only that 'his head was struck off', without naming who struck. Do not turn this into a denial that he took part.", "small": true},
+    {"part": "warrant", "problem": "'So the sentence answered conduct, at a time when the city's survival was at stake' can be read as saying the city was still in danger when the sentence was passed. The sentence came after the coalition had left (084-e5).", "fix": "Write 'So the sentence answered what they did while the city's survival was at stake.'", "small": true},
+    {"part": "qualifier, fourth paragraph", "problem": "'This was no neutral judge freely chosen. Other narrations have...' is hard to follow: 'This' has no clear subject and 'Other' points back to a report two sections earlier.", "fix": "Write 'Sa'd was not a neutral judge freely chosen. Some narrations have the tribe surrender on his judgment rather than the Prophet's, but he had been wounded in that war...'", "small": true}
+  ]
+}

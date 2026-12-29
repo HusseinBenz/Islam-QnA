@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, response", "problem": "The heading asks whether a good man can be mistaken, but the reply never says how the case meets sincere error; it only says the argument rests on the whole.", "fix": "Say that honesty speaks against deliberate lying, not against error, and that the weight against error is meant to rest on the book that followed, which the reader has to judge. Also change 'it should be judged together' to 'it should be judged as a whole'.", "small": true},
+    {"part": "pillar 2, character saying", "problem": "Only al-Muwatta 1640 is cited, which gives the report without a chain; the connected report that supports it is left out.", "fix": "Cite al-Adab al-Mufrad 273 alongside al-Muwatta 1640.", "small": true},
+    {"part": "qualifier, farewell sermon", "problem": "'Light discipline' does not say that it is physical or that it concerns wives, which a hostile reader may take as a euphemism, especially after 'never struck a woman'.", "fix": "Say 'light physical discipline of a wife in a stated case', keeping the link to 139.", "small": true},
+    {"part": "warrant", "problem": "'Weighs against a man inventing it for gain' is garbled.", "fix": "'Weighs against the idea that he invented it for gain', keeping the link.", "small": true}
+  ]
+}

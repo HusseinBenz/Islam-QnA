@@ -1,0 +1,11 @@
+{
+  "id": 37,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, response paragraph 2", "problem": "The commentators are given 'transgression and stubbornness'. The bundle records that they also name disbelief, which is the cause that bears most directly on an unpersuaded objector.", "fix": "Write 'shared transgression, stubbornness and disbelief made them speak alike'.", "small": true},
+    {"part": "inoculation, response last paragraph", "problem": "'What does reach you' is unclear and can be read as saying that one of the hard verses does apply to the objector. 'Especially where doubt is personal' suggests that judging a heart is less wrong in other cases.", "fix": "Open with something like 'For you the main point is this: naming a motive answers no argument.' End at 'without judging your heart', and move the article 39 link to its own short phrase or drop it.", "small": true},
+    {"part": "warrant", "problem": "It argues only that survival cannot show that nothing was said back, while the charge is that nothing adequate was said. Pillar 2 covers this, but the warrant does not repeat it.", "fix": "Add that survival does not show the replies fail either, since a sound reply may never have reached the person now asking.", "small": true},
+    {"part": "pillar 3, last paragraph", "problem": "'He did not follow through' does not say on what, so a reader may not understand the caveat about Heraclius.", "fix": "Say that the same report ends with him not acting on the matter when his nobles recoiled, and that he is not offered as a convert.", "small": true}
+  ]
+}

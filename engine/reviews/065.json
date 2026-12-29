@@ -1,0 +1,10 @@
+{
+  "id": 65,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 3, second paragraph", "problem": "There is no space between the colon and the verse in 'Justice comes later:*\"Whoever does', so the page shows 'later:\"Whoever'.", "fix": "Add the space: 'Justice comes later: *\"Whoever does ...'.", "small": true},
+    {"part": "warrant, al-Khidr and the boy", "problem": "The reason given for the boy's death (believing parents, a better child) stands on a page about dead children without saying that it is told of that one boy only. 'It licenses nobody' answers imitation, not a reader who takes it as the reason other children die. The qualifier's 'none says why your tragedy happened' covers this only further down.", "fix": "Add one sentence, for example: 'That reason is told of this one boy; it does not say why any other child dies.'", "small": true},
+    {"part": "close", "problem": "'Nobody who grieves for the victims has to stop to weigh any of this' can be read as 'stop grieving in order to weigh it' or as 'need not pause over it'.", "fix": "For example: 'Nobody has to finish weighing any of this, or weigh it at all, before grieving for the victims.'", "small": true}
+  ]
+}

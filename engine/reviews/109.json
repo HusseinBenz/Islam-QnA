@@ -1,0 +1,10 @@
+{
+  "id": 109,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation objection", "problem": "Drops the sharpest half of the Pool point in 109-o4: the men are driven away because of what they did after the Prophet, which is what bears on their later reliability.", "fix": "Write 'would be driven from his Pool because of what they did after him.'", "small": true},
+    {"part": "inoculation response, second paragraph", "problem": "The Pool hadith is called authentic but only 3447 is cited, for Qabisa's gloss; the bundle also gives 6576. A general reader is not told who Qabisa is and may take him for a Companion.", "fix": "Cite Sahih al-Bukhari 6576 after 'The Pool hadith is authentic' and say that al-Bukhari records the explanation from Qabisa beside a related report (3447).", "small": true},
+    {"part": "warrant", "problem": "'That supports a presumption' does not say what is presumed, and the Qur'anic praise on which 109-e8 says the Sunni presumption also rests appears only among the limits.", "fix": "Write 'That supports a presumption of honesty, which Sunnis also rest on the Qur'an's praise of the early believers; one man's candour cannot prove everyone's.'", "small": true}
+  ]
+}

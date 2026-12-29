@@ -1,0 +1,691 @@
+{
+  "id": 135,
+  "question": "Does Islam allow Muslims to lie to non-Muslims?",
+  "question_ar": "هل يبيح الإسلام للمسلمين الكذب على غيرهم؟",
+  "opposing_view": {
+    "claim": "Islam has two standards of honesty: Muslims owe one another the truth but may deceive non-Muslims when it serves them, as the Prophet's permission to mislead an enemy and the rule that war is deceit show.",
+    "fair_concern": "Trust between neighbours of different faiths depends on knowing that the other person's word and promise mean the same to you as to his own people.",
+    "cite": [
+      {
+        "en": "cspii.org, “Dualism”",
+        "ar": "موقع cspii.org، صفحة “Dualism”",
+        "url": "https://www.cspii.org/learn-political-islam/articles/dualism/",
+        "source": "cspii"
+      },
+      {
+        "en": "cspii.org, “What the books leave out australian university academics”",
+        "ar": "موقع cspii.org، صفحة “What the books leave out australian university academics”",
+        "url": "https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/",
+        "source": "cspii"
+      }
+    ],
+    "allegations": [
+      "135-a6"
+    ]
+  },
+  "items": [
+    {
+      "id": "135-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Truthfulness is commanded without limiting it to Muslim listeners, and the Prophet taught that habitual lying leads to wickedness and the Fire.",
+      "quote": "O you who have believed, fear Allāh and speak words of appropriate justice.",
+      "cite": [
+        {
+          "en": "Quran 33:70",
+          "ar": "الأحزاب: 70",
+          "url": "https://quran.com/33/70",
+          "source": ""
+        },
+        {
+          "en": "Quran 9:119",
+          "ar": "التوبة: 119",
+          "url": "https://quran.com/9/119",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 6094",
+          "ar": "صحيح البخاري 6094",
+          "url": "https://sunnah.com/bukhari:6094",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 6094: truthfulness leads to righteousness and Paradise; lying leads to wickedness and the Fire. Quran 9:119 tells believers to be with those who are true.",
+      "checked": "lookup.py, quran 33:70 9:119, bukhari:6094"
+    },
+    {
+      "id": "135-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran condemns the idea that honest dealing is owed to one's own community but not to outsiders.",
+      "quote": "That is because they say, \"There is no blame upon us concerning the unlearned.\" And they speak untruth about Allāh while they know [it].",
+      "quote_ar": "ذَٰلِكَ بِأَنَّهُمْ قَالُوا لَيْسَ عَلَيْنَا فِي الْأُمِّيِّينَ سَبِيلٌ وَيَقُولُونَ عَلَى اللَّهِ الْكَذِبَ وَهُمْ يَعْلَمُونَ",
+      "cite": [
+        {
+          "en": "Quran 3:75-76",
+          "ar": "آل عمران: 75-76",
+          "url": "https://quran.com/3/75-76",
+          "source": ""
+        }
+      ],
+      "note": "The verse speaks of some among the People of the Scripture and praises others among them who return what is entrusted to them. Its point is the rule it rejects: that outsiders may be cheated. Verse 76 praises whoever keeps a commitment.",
+      "checked": "lookup.py, quran 3:75-76"
+    },
+    {
+      "id": "135-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Justice and the return of trusts are owed even to people one hates or who have acted badly.",
+      "quote": "do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness.",
+      "cite": [
+        {
+          "en": "Quran 5:8",
+          "ar": "المائدة: 8",
+          "url": "https://quran.com/5/8",
+          "source": ""
+        },
+        {
+          "en": "Quran 4:58",
+          "ar": "النساء: 58",
+          "url": "https://quran.com/4/58",
+          "source": ""
+        },
+        {
+          "en": "Sunan Abi Dawud 3534",
+          "ar": "سنن أبي داود 3534",
+          "url": "https://sunnah.com/abudawud:3534",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Abu Dawud 3534: 'Pay the deposit to him who deposited it with you, and do not betray him who betrays you' (أَدِّ الأَمَانَةَ إِلَى مَنِ ائْتَمَنَكَ وَلاَ تَخُنْ مَنْ خَانَكَ). Graded sahih by al-Albani and Abd al-Hamid, weak by Zubair Ali Zai.",
+      "checked": "lookup.py, quran 5:8 4:58, abudawud:3534"
+    },
+    {
+      "id": "135-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Treaties with non-Muslims, including polytheists, must be kept; where betrayal is feared the treaty must be renounced openly, not broken by surprise.",
+      "quote": "If you [have reason to] fear from a people betrayal, throw [their treaty] back to them, [putting you] on equal terms. Indeed, Allāh does not like traitors.",
+      "cite": [
+        {
+          "en": "Quran 9:4",
+          "ar": "التوبة: 4",
+          "url": "https://quran.com/9/4",
+          "source": ""
+        },
+        {
+          "en": "Quran 8:58",
+          "ar": "الأنفال: 58",
+          "url": "https://quran.com/8/58",
+          "source": ""
+        },
+        {
+          "en": "Quran 8:72",
+          "ar": "الأنفال: 72",
+          "url": "https://quran.com/8/72",
+          "source": ""
+        },
+        {
+          "en": "Sunan Abi Dawud 2758",
+          "ar": "سنن أبي داود 2758",
+          "url": "https://sunnah.com/abudawud:2758",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Quran 8:72 bars helping even fellow Muslims against a people who hold a treaty with the Muslims. Abu Dawud 2758 (graded sahih): the Prophet told a Quraysh envoy, 'I do not break a covenant or imprison messengers', and sent him back although he wished to stay as a Muslim.",
+      "checked": "lookup.py, quran 9:4 8:58 8:72, abudawud:2758"
+    },
+    {
+      "id": "135-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In wartime the Prophet told two Muslims to honour a pledge that pagan captors had taken from them, although it kept them from fighting at Badr.",
+      "quote": "we will fulfil the covenant made with them and seek God's help against them",
+      "quote_ar": "نَفِي لَهُمْ بِعَهْدِهِمْ وَنَسْتَعِينُ اللَّهَ عَلَيْهِمْ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1787",
+          "ar": "صحيح مسلم 1787",
+          "url": "https://sunnah.com/muslim:1787",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The captors were Quraysh, then at war with the Muslims. The pledge was that the two would go to Medina and not fight alongside him.",
+      "checked": "lookup.py, muslim:1787"
+    },
+    {
+      "id": "135-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Treachery is forbidden even in campaigns, and killing a man who has been given a guarantee for his life is betrayal.",
+      "quote": "do not be treacherous",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2613",
+          "ar": "سنن أبي داود 2613",
+          "url": "https://sunnah.com/abudawud:2613",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sunan Ibn Majah 2688",
+          "ar": "سنن ابن ماجه 2688",
+          "url": "https://sunnah.com/ibnmajah:2688",
+          "source": "ibn-majah-sunan"
+        },
+        {
+          "en": "Sahih al-Bukhari 3188",
+          "ar": "صحيح البخاري 3188",
+          "url": "https://sunnah.com/bukhari:3188",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Abu Dawud 2613 is the Prophet's instruction to those setting out to fight. Ibn Majah 2688: whoever gives a man a guarantee for his life and then kills him carries a banner of treachery on the Day of Resurrection (graded sahih).",
+      "checked": "lookup.py, abudawud:2613, ibnmajah:2688, bukhari:3188"
+    },
+    {
+      "id": "135-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Reports allow something untrue to be said in three settings: war, making peace between people, and between husband and wife.",
+      "quote": "it is not lawful to lie except in three cases",
+      "quote_ar": "لاَ يَحِلُّ الْكَذِبُ إِلاَّ فِي ثَلاَثٍ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 4921",
+          "ar": "سنن أبي داود 4921",
+          "url": "https://sunnah.com/abudawud:4921",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sahih Muslim 2605",
+          "ar": "صحيح مسلم 2605",
+          "url": "https://sunnah.com/muslim:2605",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Jami' al-Tirmidhi 1939",
+          "ar": "جامع الترمذي 1939",
+          "url": "https://sunnah.com/tirmidhi:1939",
+          "source": "tirmidhi-jami"
+        },
+        {
+          "en": "Sahih al-Bukhari 2692",
+          "ar": "صحيح البخاري 2692",
+          "url": "https://sunnah.com/bukhari:2692",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Wording of al-Tirmidhi 1939 (graded sahih by al-Albani; al-Tirmidhi himself calls it hasan). Al-Bukhari 2692 has only the peacemaker. In one Muslim narration the list of three is worded as the statement of the narrator Ibn Shihab; Abu Dawud 4921 gives it from Umm Kulthum. None of the three is defined by the listener's religion.",
+      "checked": "lookup.py, abudawud:4921, muslim:2605, tirmidhi:1939, bukhari:2692"
+    },
+    {
+      "id": "135-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The Prophet called war deception; al-Nawawi reports agreement that deceiving the enemy in war is allowed except where it breaks a covenant or a safe-conduct, and records that al-Tabari allowed only double-meaning speech, not outright lies.",
+      "quote": "The scholars agree that it is permitted to deceive the unbelievers in war in whatever way deception is possible, unless it involves breaking a covenant or a safe-conduct, for that is not lawful.",
+      "quote_ar": "واتفق العلماء على جواز خداع الكفار في الحرب وكيف أمكن الخداع إلا أن يكون فيه نقض عهد أو أمان فلا يحل",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3030",
+          "ar": "صحيح البخاري 3030",
+          "url": "https://sunnah.com/bukhari:3030",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "al-Nawawi, Sharh Sahih Muslim, vol. 12, p. 45",
+          "ar": "النووي، شرح صحيح مسلم، ج 12، ص 45",
+          "url": "https://alsunna.net/hadith/647",
+          "source": "nawawi-sharh-muslim"
+        }
+      ],
+      "note": "The English is a translation of al-Nawawi's Arabic made for this file. Al-Nawawi's own view: outright lying appears to be permitted here, but keeping to hints is better. Al-Tabari, as he reports him: only double-meaning speech (ma'arid) is allowed in war, not real lying.",
+      "checked": "lookup.py, bukhari:3030; https://alsunna.net/hadith/647; https://islamqa.info/ar/answers/10138"
+    },
+    {
+      "id": "135-e9",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The Shafi'i scholar al-Nawawi teaches that lying is forbidden at root, permitted only when a praiseworthy aim cannot be reached otherwise, and even required to hide an innocent person from an oppressor, with double-meaning speech the safer course.",
+      "quote": "Every praiseworthy aim that can be reached without lying, lying for it is forbidden; if it can only be reached by lying, lying is permitted.",
+      "quote_ar": "فكل مقصود محمود يمكن تحصيله بغير الكذب يحرم الكذب فيه، وإن لم يمكن تحصيله إلا بالكذب جاز الكذب",
+      "cite": [
+        {
+          "en": "al-Nawawi, Riyad al-Salihin, chapter on what kind of lying is permitted",
+          "ar": "النووي، رياض الصالحين، باب بيان ما يجوز من الكذب",
+          "url": "",
+          "source": "nawawi-riyad"
+        }
+      ],
+      "note": "The English is a translation made for this file. His examples: a Muslim hiding from a tyrant who means to kill him or take his property, and a deposit a tyrant wants to seize. He goes on: if the aim is merely permitted, the lie is permitted; if the aim is obligatory, the lie is obligatory. The rule is framed by harm and need, not by the listener's religion.",
+      "checked": "https://ar.wikisource.org/wiki/رياض_الصالحين/الصفحة_259"
+    },
+    {
+      "id": "135-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Before Ka'b ibn al-Ashraf was killed, Muhammad ibn Maslama asked the Prophet's leave to say things to him, was given it, and used misleading talk to win his trust.",
+      "quote": "Permit me to talk (to him in the way I deem fit). He said: Talk (as you like).",
+      "quote_ar": "فَأْذَنْ لِي أَنْ أَقُولَ شَيْئًا‏.‏ قَالَ ‏\"‏ قُلْ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4037",
+          "ar": "صحيح البخاري 4037",
+          "url": "https://sunnah.com/bukhari:4037",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1801",
+          "ar": "صحيح مسلم 1801",
+          "url": "https://sunnah.com/muslim:1801",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "The English wording is that of Muslim 1801. What Ibn Maslama then said was that the Prophet had asked them for charity and had burdened them, and he asked Ka'b for a loan. This is an uncomfortable fact and must not be softened.",
+      "checked": "lookup.py, bukhari:4037, muslim:1801"
+    },
+    {
+      "id": "135-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A report says Ka'b had attacked the Prophet in verse, incited the Quraysh against him and refused to stop before the order was given.",
+      "quote": "used to satire the Prophet (ﷺ) and incited the infidels of the Quraish against him",
+      "quote_ar": "يَهْجُو النَّبِيَّ صلى الله عليه وسلم وَيُحَرِّضُ عَلَيْهِ كُفَّارَ قُرَيْشٍ",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 3000",
+          "ar": "سنن أبي داود 3000",
+          "url": "https://sunnah.com/abudawud:3000",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Gradings differ: al-Albani and Abd al-Hamid call the chain sound, Zubair Ali Zai calls it weak. The same report says a written agreement was made with the Jews and polytheists of Medina after the killing.",
+      "checked": "lookup.py, abudawud:3000"
+    },
+    {
+      "id": "135-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet's enemy Abu Sufyan, then leading the Meccan opposition, admitted to Heraclius that they had not accused him of lying and that he did not break faith.",
+      "quote_ar": "فَهَلْ يَغْدِرُ قُلْتُ لاَ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 7",
+          "ar": "صحيح البخاري 7",
+          "url": "https://sunnah.com/bukhari:7",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Abu Sufyan says he would have lied about him but feared being known as a liar. He also reports that the Prophet ordered prayer, truthfulness, chastity and ties of kinship. He added that a truce was running and he did not know what the Prophet would do in it.",
+      "checked": "lookup.py, bukhari:7"
+    },
+    {
+      "id": "135-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "A person forced under threat to deny his faith is excused while his heart stays secure, and the Quran excepts precaution out of prudence towards hostile unbelievers.",
+      "quote": "except for one who is forced [to renounce his religion] while his heart is secure in faith",
+      "cite": [
+        {
+          "en": "Quran 16:106",
+          "ar": "النحل: 106",
+          "url": "https://quran.com/16/106",
+          "source": ""
+        },
+        {
+          "en": "Quran 3:28",
+          "ar": "آل عمران: 28",
+          "url": "https://quran.com/3/28",
+          "source": ""
+        }
+      ],
+      "note": "This is the root of what is called taqiyya: a concession under danger. Quran 16:105, just before, says that it is those who do not believe in God's signs who invent falsehood.",
+      "checked": "lookup.py, quran 16:106 3:28"
+    },
+    {
+      "id": "135-e14",
+      "kind": "language",
+      "strength": "strong",
+      "claim": "The verses in which God 'plans' answer the plots of those who sought to harm His messengers; they describe God defeating a plot and give no one leave to lie.",
+      "quote": "those who disbelieved plotted against you to restrain you or kill you or evict you [from Makkah]. But they plan, and Allāh plans.",
+      "cite": [
+        {
+          "en": "Quran 8:30",
+          "ar": "الأنفال: 30",
+          "url": "https://quran.com/8/30",
+          "source": ""
+        },
+        {
+          "en": "Quran 3:54",
+          "ar": "آل عمران: 54",
+          "url": "https://quran.com/3/54",
+          "source": ""
+        },
+        {
+          "en": "Quran 86:15-16",
+          "ar": "الطارق: 15-16",
+          "url": "https://quran.com/86/15-16",
+          "source": ""
+        },
+        {
+          "en": "Quran 35:43",
+          "ar": "فاطر: 43",
+          "url": "https://quran.com/35/43",
+          "source": ""
+        }
+      ],
+      "note": "Quran 35:43 says the evil plot closes in only on its own people. The Arabic word is makr in 3:54 and 8:30 and kayd in 86:15-16.",
+      "checked": "lookup.py, quran 8:30 3:54 86:15-16 35:43"
+    },
+    {
+      "id": "135-e15",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran condemns hiding revealed guidance from people and orders that a polytheist who asks protection be allowed to hear it.",
+      "quote": "grant him protection so that he may hear the words of Allāh [i.e., the Qur’ān]. Then deliver him to his place of safety.",
+      "cite": [
+        {
+          "en": "Quran 2:159",
+          "ar": "البقرة: 159",
+          "url": "https://quran.com/2/159",
+          "source": ""
+        },
+        {
+          "en": "Quran 3:187",
+          "ar": "آل عمران: 187",
+          "url": "https://quran.com/3/187",
+          "source": ""
+        },
+        {
+          "en": "Quran 9:6",
+          "ar": "التوبة: 6",
+          "url": "https://quran.com/9/6",
+          "source": ""
+        },
+        {
+          "en": "Quran 5:15",
+          "ar": "المائدة: 15",
+          "url": "https://quran.com/5/15",
+          "source": ""
+        }
+      ],
+      "note": "Quran 2:159 curses those who conceal clear proofs and guidance after they were made clear for the people.",
+      "checked": "lookup.py, quran 2:159 3:187 9:6 5:15"
+    },
+    {
+      "id": "135-e16",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Confirmed oaths must be kept and never used as a means of deceit; the concession for abandoning a sworn resolve carries a penalty, and a knowingly false oath is among the gravest sins.",
+      "quote": "do not break oaths after their confirmation while you have made Allāh, over you, a security [i.e., witness]",
+      "cite": [
+        {
+          "en": "Quran 16:91-92",
+          "ar": "النحل: 91-92",
+          "url": "https://quran.com/16/91-92",
+          "source": ""
+        },
+        {
+          "en": "Quran 5:89",
+          "ar": "المائدة: 89",
+          "url": "https://quran.com/5/89",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 6675",
+          "ar": "صحيح البخاري 6675",
+          "url": "https://sunnah.com/bukhari:6675",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Quran 16:92 forbids taking oaths as a means of deceit because one community is more numerous than another. Quran 5:89 sets the expiation and says to guard oaths. Bukhari 6675 names al-yamin al-ghamus, the false oath, among the major sins.",
+      "checked": "lookup.py, quran 16:91-92 5:89, bukhari:6675"
+    }
+  ],
+  "objections": [
+    {
+      "id": "135-o1",
+      "objection": "Your Prophet let a man lie his way into an enemy's confidence in order to kill him, and sent others on similar missions. Later killers have copied the method.",
+      "answer": "True in substance. Al-Bukhari 4037 records that Muhammad ibn Maslama asked leave to say things to Ka'b ibn al-Ashraf, received it, spoke as a disgruntled follower and killed him. Abu Dawud 1249 similarly has Abd Allah ibn Unays misleading a man about why he had come before killing him; scholars differ on that report's grade (al-Albani weak, Shu'ayb al-Arna'ut and Zubair Ali Zai good). Both targets are presented as enemies in an armed conflict: Ka'b as inciting the Quraysh against the Muslims (Abu Dawud 3000), the other as gathering forces. The incident is therefore a wartime ruse against a named enemy, not a permission to lie to non-Muslims as such. It does not remove the moral question of killing by stealth, and the law it sits beside forbids treachery and killing anyone who has been given a guarantee of safety; Abu Dawud 2769 also says that faith restrains assassination. A private person cannot turn a ruler's wartime order into a licence of his own.",
+      "evidence": [
+        "135-e10",
+        "135-e11",
+        "135-e6",
+        "135-e8"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 115–117",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 115–117",
+          "url": "",
+          "source": "spencer-truth"
+        },
+        {
+          "en": "Sunan Abi Dawud 1249",
+          "ar": "سنن أبي داود 1249",
+          "url": "https://sunnah.com/abudawud:1249",
+          "source": "abu-dawud-sunan"
+        },
+        {
+          "en": "Sunan Abi Dawud 2769",
+          "ar": "سنن أبي داود 2769",
+          "url": "https://sunnah.com/abudawud:2769",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "allegations": [
+        "135-a1"
+      ]
+    },
+    {
+      "id": "135-o2",
+      "objection": "Muhammad called war deceit and used a new convert to split the enemy alliance by deception. So jihad licenses lying to non-Muslims.",
+      "answer": "War is deception is authentic (al-Bukhari 3030), and jurists allow ruses against an enemy in war. The story of Nu'aym ibn Mas'ud at the siege of the Trench comes to the critic from Ibn Ishaq's biography; its chain was not checked for this answer, and nothing here depends on it, since the permission of ruses is established anyway. The limits matter: it is war against an enemy, not daily life among non-Muslims; a ruse may not break a treaty or a safe-conduct; and al-Tabari did not allow outright lying even then.",
+      "evidence": [
+        "135-e8",
+        "135-e7",
+        "135-e4",
+        "135-e6"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Jihad”",
+          "ar": "موقع cspii.org، صفحة “Jihad”",
+          "url": "https://www.cspii.org/methodology/research-reports/jihad/",
+          "source": "cspii"
+        },
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, pp. 127–128",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 127–128",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "135-a3"
+      ]
+    },
+    {
+      "id": "135-o3",
+      "objection": "Islamic law permits and even requires lying to non-Muslims to protect Islamic aims or to hide teachings they would oppose. The manual Reliance of the Traveller (r8.2) says so.",
+      "answer": "The principle the manual states is real and al-Nawawi teaches it too: lying may be permitted, or required, when a legitimate or obligatory aim cannot be reached otherwise. It is broader than the three cases in the hadith. But the examples are saving an innocent person or his property from an oppressor, the ground is need and the prevention of harm, and non-Muslims are not the category: the same rule applies against a Muslim tyrant. It also presupposes that the aim is itself lawful, so it cannot justify fraud. It gives no leave to misstate what Islam teaches; the Quran condemns concealing revealed guidance.",
+      "evidence": [
+        "135-e9",
+        "135-e15",
+        "135-e2"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Female Genital Mutilation in Islamic Doctrine”",
+          "ar": "موقع cspii.org، صفحة “Female Genital Mutilation in Islamic Doctrine”",
+          "url": "https://www.cspii.org/methodology/fgm-female-genital-mutilation/female-genital-mutilation-in-islamic-doctrine/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": [
+        "135-a2"
+      ]
+    },
+    {
+      "id": "135-o4",
+      "objection": "Even God is described as a schemer in the Quran, so deceit is a divine quality believers may imitate.",
+      "answer": "The verses answer plots: the Meccans' plan to imprison, kill or expel the Prophet (8:30), and those who schemed against Jesus' mission (3:54 in its context). The 'planning' there is God defeating a plot, in words that mirror the plotters' own. No verse draws from it a permission for people to lie, and the commands to believers run the other way.",
+      "evidence": [
+        "135-e14",
+        "135-e1"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Female Genital Mutilation in Islamic Doctrine”",
+          "ar": "موقع cspii.org، صفحة “Female Genital Mutilation in Islamic Doctrine”",
+          "url": "https://www.cspii.org/methodology/fgm-female-genital-mutilation/female-genital-mutilation-in-islamic-doctrine/",
+          "source": "cspii"
+        }
+      ],
+      "allegations": []
+    },
+    {
+      "id": "135-o5",
+      "objection": "A Muslim's oath is not binding: he may drop it whenever he finds something better, so his sworn word cannot be trusted.",
+      "answer": "Al-Bukhari 7146 does say: if you swear an oath and then see something better, do the better thing and expiate. It concerns a person's own resolve, for instance having sworn not to do some good, and it costs a penalty. It does not cancel a contract, a treaty or a debt owed to someone else: confirmed oaths are not to be broken or used to deceive, covenants are to be kept, and a knowingly false oath is a major sin.",
+      "evidence": [
+        "135-e16",
+        "135-e4",
+        "135-e5"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “What the books leave out australian university academics”",
+          "ar": "موقع cspii.org، صفحة “What the books leave out australian university academics”",
+          "url": "https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/",
+          "source": "cspii"
+        },
+        {
+          "en": "Sahih al-Bukhari 7146",
+          "ar": "صحيح البخاري 7146",
+          "url": "https://sunnah.com/bukhari:7146",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 2:224",
+          "ar": "البقرة: 224",
+          "url": "https://quran.com/2/224",
+          "source": ""
+        }
+      ],
+      "allegations": [
+        "135-a4"
+      ]
+    },
+    {
+      "id": "135-o6",
+      "objection": "The doctrine is closed to outsiders: unbelievers are prevented from understanding it and only scholars hold its knowledge.",
+      "answer": "Quran 6:25 speaks of particular listeners who hear the recitation, argue with it and reject every sign; it shows that it was being recited to them, not hidden. The same Quran orders that a polytheist seeking protection be allowed to hear it, and curses those who conceal guidance. The hadith about knowledge being taken away with the death of scholars warns against ignorant people giving rulings; it says nothing about keeping knowledge from anyone. How 6:25 fits with human responsibility is a theological question of its own.",
+      "evidence": [
+        "135-e15"
+      ],
+      "cite": [
+        {
+          "en": "cspii.org, “Islamophobia”",
+          "ar": "موقع cspii.org، صفحة “Islamophobia”",
+          "url": "https://www.cspii.org/methodology/research-reports/islamophobia/",
+          "source": "cspii"
+        },
+        {
+          "en": "Quran 6:25",
+          "ar": "الأنعام: 25",
+          "url": "https://quran.com/6/25",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 100",
+          "ar": "صحيح البخاري 100",
+          "url": "https://sunnah.com/bukhari:100",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "135-a5"
+      ]
+    },
+    {
+      "id": "135-o7",
+      "objection": "What about taqiyya? Muslims are allowed to hide their real beliefs from non-Muslims.",
+      "answer": "Sunni law knows a concession for someone under threat: words forced out of him do not count against his faith, and he may take precaution against people who can harm him. It is a shield in danger, not a method for dealing with neighbours, employers or states that pose no such threat. Shi'i scholarship discusses dissimulation more widely, because of its own history of persecution; that was not examined here.",
+      "evidence": [
+        "135-e13",
+        "135-e1"
+      ],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "135-q1",
+      "text": "Islam does not forbid every untruth. Reports allow it in war, in making peace and between spouses, and al-Nawawi holds that outright lying is permitted in war, while al-Tabari allowed only double-meaning speech.",
+      "must_keep": true
+    },
+    {
+      "id": "135-q2",
+      "text": "In the case of Ka'b ibn al-Ashraf the Prophet did give leave for misleading speech, and it was used to kill him.",
+      "must_keep": true
+    },
+    {
+      "id": "135-q3",
+      "text": "Jurists such as al-Nawawi also allow, or require, a lie where a legitimate aim such as saving an innocent person cannot be reached any other way, which goes beyond the three listed cases.",
+      "must_keep": true
+    },
+    {
+      "id": "135-q4",
+      "text": "A person under threat may say what his captors force out of him; this answer describes Sunni teaching and does not examine the wider Shi'i treatment of dissimulation.",
+      "must_keep": true
+    },
+    {
+      "id": "135-q5",
+      "text": "These are the rules of the texts and jurists; they do not show that every Muslim or Muslim government has kept them.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 92,
+      "why": "the limits on fighting"
+    },
+    {
+      "article": 131,
+      "why": "the killing of Ka'b ibn al-Ashraf and other critics"
+    },
+    {
+      "article": 138,
+      "why": "whether the Prophet broke the Treaty of Hudaybiyya"
+    },
+    {
+      "article": 154,
+      "why": "the charge of one morality for Muslims and another for others"
+    },
+    {
+      "article": 74,
+      "why": "What does Muhammad's conduct tell us about his claim to prophethood?"
+    },
+    {
+      "article": 24,
+      "why": "How does Islam view people of other faiths?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "al-Nawawi, Riyad al-Salihin, chapter on what kind of lying is permitted",
+      "ar": "النووي، رياض الصالحين، باب بيان ما يجوز من الكذب",
+      "url": "",
+      "source": "nawawi-riyad"
+    },
+    {
+      "en": "al-Nawawi, Sharh Sahih Muslim, vol. 12, p. 45",
+      "ar": "النووي، شرح صحيح مسلم، ج 12، ص 45",
+      "url": "https://alsunna.net/hadith/647",
+      "source": "nawawi-sharh-muslim"
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "id": 145,
+  "question": "Are the rites of Hajj left over from paganism?",
+  "question_ar": "هل مناسك الحج من بقايا الوثنية؟",
+  "opposing_view": {
+    "claim": "The pilgrimage to Mecca was a pagan custom long before Muhammad. He kept its shrine, its stone, its circuits and its stations, and attached them to Abraham to make them part of Islam.",
+    "fair_concern": "Worship should be addressed to God with understanding, not to objects or inherited habits, and a religion that says it rejects idolatry should be able to explain why it keeps acts that idolaters also performed.",
+    "cite": [
+      {
+        "en": "Robert Spencer, *The Truth about Muhammad*, p. 136",
+        "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 136",
+        "url": "",
+        "source": "spencer-truth"
+      }
+    ],
+    "allegations": [
+      "145-a2"
+    ]
+  },
+  "items": [
+    {
+      "id": "145-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an presents the House as raised by Abraham and Ishmael for the worship of the one God, with its rites taught by God and idolatry forbidden at it.",
+      "quote": "We designated for Abraham the site of the House, [saying], \"Do not associate anything with Me and purify My House for those who perform ṭawāf and those who stand [in prayer] and those who bow and prostrate.",
+      "quote_ar": "وإذ بوأنا لإبراهيم مكان البيت أن لا تشرك بي شيئا وطهر بيتي للطائفين والقائمين والركع السجود",
+      "cite": [
+        {
+          "en": "Quran 22:26-27",
+          "ar": "الحج: 26–27"
+        },
+        {
+          "en": "Quran 2:127-128",
+          "ar": "البقرة: 127–128"
+        }
+      ],
+      "note": "22:27 has Abraham told to proclaim the pilgrimage. In 2:127-128 Abraham and Ishmael raise the foundations and ask God: 'show us our rites'. This is the Qur'an's account; it is not independent historical proof.",
+      "checked": "lookup.py, quran 22:26-27 and 2:127-128"
+    },
+    {
+      "id": "145-e2",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The link between Abraham, the sacred House and rejecting idols already appears in a chapter revealed in Mecca, before the move to Medina, so it cannot simply be a Medinan addition.",
+      "quote": "keep me and my sons away from worshipping idols.",
+      "quote_ar": "واجنبني وبني أن نعبد الأصنام",
+      "cite": [
+        {
+          "en": "Quran 14:35-37",
+          "ar": "إبراهيم: 35–37"
+        },
+        {
+          "en": "Khalil Athamina, \"Abraham in Islamic Perspective\", *Der Islam* 81 (2004), pp. 184–205",
+          "ar": "خليل عثامنة، «إبراهيم في المنظور الإسلامي» (بالإنجليزية)، مجلة *Der Islam*، العدد 81 (2004)، ص 184–205",
+          "url": "https://dergipark.org.tr/en/download/article-file/583042"
+        }
+      ],
+      "note": "In 14:37 Abraham says he has settled some of his descendants in an uncultivated valley 'near Your sacred House'. Surah 14 is classed as Meccan. The Orientalist Snouck Hurgronje argued (1880) that real interest in Abraham began only in Medina, after the dispute with its Jews; Athamina answers that Abraham is prominent in Meccan chapters. Athamina also notes that Snouck's real subject was how Abraham's role grows in the Medinan verses on pilgrimage, so do not say he has been wholly refuted. Athamina's article was read in its Turkish translation (AÜİFD 47, 2006).",
+      "checked": "lookup.py, quran 14:35-37; https://dergipark.org.tr/en/download/article-file/583042"
+    },
+    {
+      "id": "145-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet described the pilgrimage stations to his followers as an inheritance from Abraham.",
+      "quote": "Station where you are performing your devotions for you are an heir to the heritage of Abraham",
+      "quote_ar": "قفوا على مشاعركم فإنكم على إرث من إرث أبيكم إبراهيم",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 1919",
+          "ar": "سنن أبي داود 1919",
+          "url": "https://sunnah.com/abudawud:1919",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Said at Arafat. Graded sahih by al-Albani.",
+      "checked": "lookup.py, abudawud:1919"
+    },
+    {
+      "id": "145-e4",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Early Muslim tradition holds that the pre-Islamic Arabs kept remnants of Abraham's rites, including the circuits, pilgrimage and standing at Arafat, mixed with idolatry that was introduced later.",
+      "quote_ar": "وفيهم على ذلك بقايا من عهد إبراهيم وإسماعيل يتنسكون بها: من تعظيم البيت والطواف به والحج والعمرة والوقوف على عرفة ومزدلفة",
+      "cite": [
+        {
+          "en": "Ibn al-Kalbi, *The Book of Idols*",
+          "ar": "ابن الكلبي، *كتاب الأصنام*",
+          "url": "https://ar.wikisource.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D8%B5%D9%86%D8%A7%D9%85"
+        },
+        {
+          "en": "Sahih al-Bukhari 3521",
+          "ar": "صحيح البخاري 3521",
+          "url": "https://sunnah.com/bukhari:3521",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Ibn al-Kalbi wrote about two centuries after the Prophet, and his reports are treated with caution by hadith critics and modern historians. The same passage adds that they brought into these rites what did not belong to them. Ibn al-Kalbi names Amr ibn Luhayy as the man who brought idols; the hadith in Bukhari 3521 only says Amr ibn Amir ibn Luhayy was the first to release animals for false gods.",
+      "checked": "https://ar.wikisource.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D8%B5%D9%86%D8%A7%D9%85 ; https://answering-islam.org/Books/Al-Kalbi/introduction.htm ; lookup.py, bukhari:3521"
+    },
+    {
+      "id": "145-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The pilgrimage Islam found was heavily idolatrous: idols stood around the Kaaba, the pagans' pilgrim cry gave God a partner, and some circled the House naked.",
+      "quote": "When the Prophet (ﷺ) entered Mecca on the day of the Conquest, there were 360 idols around the Ka`ba.",
+      "quote_ar": "دخل النبي صلى الله عليه وسلم مكة يوم الفتح وحول البيت ستون وثلاثمائة نصب",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4287",
+          "ar": "صحيح البخاري 4287",
+          "url": "https://sunnah.com/bukhari:4287",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1185",
+          "ar": "صحيح مسلم 1185",
+          "url": "https://sunnah.com/muslim:1185",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Sahih Muslim 3028",
+          "ar": "صحيح مسلم 3028",
+          "url": "https://sunnah.com/muslim:3028",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 8:35",
+          "ar": "الأنفال: 35"
+        }
+      ],
+      "note": "Muslim 1185: the pagans said, while circling, that God has no partner 'but one' whom He owns. 8:35: their prayer at the House was only whistling and handclapping.",
+      "checked": "lookup.py, bukhari:4287, muslim:1185, muslim:3028, quran 8:35"
+    },
+    {
+      "id": "145-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Islam removed the idolatrous content: the Prophet had the idols taken out of the Kaaba, rejected a picture showing Abraham and Ishmael casting lots, and barred idolaters and naked circling from the pilgrimage.",
+      "quote": "No pagan is allowed to perform Hajj after this year, and no naked person is allowed to perform Tawaf of the Ka`ba.",
+      "quote_ar": "ألا لا يحج بعد العام مشرك، ولا يطوف بالبيت عريان",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1622",
+          "ar": "صحيح البخاري 1622",
+          "url": "https://sunnah.com/bukhari:1622",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1601",
+          "ar": "صحيح البخاري 1601",
+          "url": "https://sunnah.com/bukhari:1601",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4287",
+          "ar": "صحيح البخاري 4287",
+          "url": "https://sunnah.com/bukhari:4287",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The announcement was made at the pilgrimage led by Abu Bakr, the year before the Farewell Pilgrimage.",
+      "checked": "lookup.py, bukhari:1622, bukhari:1601, bukhari:4287"
+    },
+    {
+      "id": "145-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Islam also changed how the rites were done, ending the Quraysh privilege of not going out to Arafat and departing from Muzdalifa before sunrise, unlike the pagans.",
+      "quote": "The pagans did not use to depart (from Jam') till the sun had risen",
+      "quote_ar": "إن المشركين كانوا لا يفيضون حتى تطلع الشمس",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1684",
+          "ar": "صحيح البخاري 1684",
+          "url": "https://sunnah.com/bukhari:1684",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4520",
+          "ar": "صحيح البخاري 4520",
+          "url": "https://sunnah.com/bukhari:4520",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Quran 2:199-200",
+          "ar": "البقرة: 199–200"
+        }
+      ],
+      "note": "Bukhari 4520: Quraysh stopped at Muzdalifa while other Arabs stood at Arafat; Islam ordered the Prophet to go to Arafat. 2:200 turns the closing of the rites to remembering God, in place of or above remembering forefathers.",
+      "checked": "lookup.py, bukhari:1684, bukhari:4520, quran 2:199-200"
+    },
+    {
+      "id": "145-e8",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The early Muslims did not hide the pagan associations of Safa and Marwa: some held back from the walk for that reason until the Qur'an affirmed it as one of God's symbols.",
+      "quote": "Yes, as it was of the ceremonies of the days of the Pre-Islamic period of ignorance, till Allah revealed",
+      "quote_ar": "نعم. لأنها كانت من شعائر الجاهلية، حتى أنزل الله",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1648",
+          "ar": "صحيح البخاري 1648",
+          "url": "https://sunnah.com/bukhari:1648",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih Muslim 1277",
+          "ar": "صحيح مسلم 1277",
+          "url": "https://sunnah.com/muslim:1277",
+          "source": "muslim-sahih"
+        },
+        {
+          "en": "Quran 2:158",
+          "ar": "البقرة: 158"
+        }
+      ],
+      "note": "Anas is answering whether they disliked the walk. Aisha gives the occasion: some Ansar had dedicated their pilgrimage to the idol Manat, or (in one version) to Isaf and Na'ila, and felt uneasy about the walk. This explains why 2:158 says there is 'no blame' in it.",
+      "checked": "lookup.py, bukhari:1648, muslim:1277, quran 2:158"
+    },
+    {
+      "id": "145-e9",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "In Islam the walk between Safa and Marwa recalls Hagar running seven times in search of help for her thirsty child, before water appeared at Zamzam.",
+      "quote": "\"She repeated that (running between Safa and Marwa) seven times.\" The Prophet (ﷺ) said, \"This is the source of the tradition of the walking of people between them",
+      "quote_ar": "ففعلت ذلك سبع مرات",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3364",
+          "ar": "صحيح البخاري 3364",
+          "url": "https://sunnah.com/bukhari:3364",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Ibn Abbas narrates the long story and attributes the closing sentence to the Prophet. The same narration has Abraham and Ishmael building the House and going round it as they pray.",
+      "checked": "lookup.py, bukhari:3364"
+    },
+    {
+      "id": "145-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Black Stone is not worshipped or thought to have power: the caliph Umar said so to it aloud and kissed it only because the Prophet had.",
+      "quote": "No doubt, I know that you are a stone and can neither benefit anyone nor harm anyone. Had I not seen Allah's Messenger (ﷺ) kissing you I would not have kissed you",
+      "quote_ar": "إني أعلم أنك حجر لا تضر ولا تنفع، ولولا أني رأيت النبي صلى الله عليه وسلم يقبلك ما قبلتك",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1597",
+          "ar": "صحيح البخاري 1597",
+          "url": "https://sunnah.com/bukhari:1597",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 1605",
+          "ar": "صحيح البخاري 1605",
+          "url": "https://sunnah.com/bukhari:1605",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "In 1605 Umar also says the brisk walk (ramal) was first done to show the pagans the Muslims' strength, and that he will not drop it because the Prophet did it. Compare the pagan practice of worshipping a stone and swapping it for a better one (Bukhari 4376).",
+      "checked": "lookup.py, bukhari:1597, bukhari:1605, bukhari:4376"
+    },
+    {
+      "id": "145-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an states what the rites are for: God receives none of the flesh or blood, only the worshippers' piety, and honouring the rites goes with shunning idols.",
+      "quote": "Their meat will not reach Allāh, nor will their blood, but what reaches Him is piety from you.",
+      "quote_ar": "لن ينال الله لحومها ولا دماؤها ولكن يناله التقوى منكم",
+      "cite": [
+        {
+          "en": "Quran 22:37",
+          "ar": "الحج: 37"
+        },
+        {
+          "en": "Quran 22:30-32",
+          "ar": "الحج: 30–32"
+        }
+      ],
+      "note": "22:30 orders: avoid the uncleanliness of idols. 22:32: honouring God's symbols is from the piety of hearts. 22:28 orders feeding the poor from the sacrifice.",
+      "checked": "lookup.py, quran 22:28-37"
+    },
+    {
+      "id": "145-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The stoning at Mina is explained as following Abraham, who pelted Satan when Satan appeared to him at the three places.",
+      "quote_ar": "الشيطان ترجمون وملة أبيكم إبراهيم تتبعون",
+      "cite": [
+        {
+          "en": "Al-Albani, *Sahih al-Targhib* 1156 (Ibn Khuzayma 2967; al-Hakim 1713)",
+          "ar": "الألباني، *صحيح الترغيب والترهيب* 1156 (ابن خزيمة 2967؛ الحاكم 1713)",
+          "url": "https://dorar.net/hadith/sharh/119295"
+        }
+      ],
+      "note": "The quoted words are Ibn Abbas's comment: 'It is Satan you stone, and the religion of your father Abraham you follow.' Graded sahih by al-Albani. It is not in Bukhari or Muslim. A pillar is a marker of the place; nothing here says Satan lives in it.",
+      "checked": "https://dorar.net/hadith/sharh/119295"
+    },
+    {
+      "id": "145-e13",
+      "kind": "scripture",
+      "strength": "strong",
+      "claim": "Circling a holy object, sacred sevens and an honoured stone also occur in the Hebrew Bible, so these forms are not by themselves marks of paganism.",
+      "quote": "so will I compass thine altar, O LORD",
+      "cite": [
+        {
+          "en": "Psalm 26:6",
+          "ar": "المزمور 26: 6"
+        },
+        {
+          "en": "Leviticus 16:14",
+          "ar": "سفر اللاويين 16: 14"
+        },
+        {
+          "en": "Joshua 6:3-4",
+          "ar": "سفر يشوع 6: 3–4"
+        },
+        {
+          "en": "Genesis 28:18-19",
+          "ar": "سفر التكوين 28: 18–19"
+        }
+      ],
+      "note": "King James Version. Leviticus 16:14: blood sprinkled seven times. Joshua 6: the city circled, seven times on the seventh day. Genesis 28: Jacob sets up a stone, anoints it and names the place Bethel. An analogy for readers who accept the Bible; it does not show the Hajj is from God.",
+      "checked": "https://bible-api.com/psalms+26:6?translation=kjv ; https://bible-api.com/leviticus+16:14?translation=kjv ; https://bible-api.com/joshua+6:3-4?translation=kjv ; https://bible-api.com/genesis+28:18-19?translation=kjv"
+    },
+    {
+      "id": "145-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Academic history agrees that the standing, the hurry to Muzdalifa and the stoning were old Arab rites, and that Islam kept them while giving them new meaning.",
+      "quote": "Islam did not destroy the pre-Islamic ḥājj rituals, but it infused them with new symbols and meanings.",
+      "cite": [
+        {
+          "en": "Richard C. Martin, \"Pilgrimage: Muslim Pilgrimage\", *Encyclopedia of Religion* (1987)",
+          "ar": "ريتشارد مارتن، مادة «الحج الإسلامي»، *موسوعة الدين* (بالإنجليزية، 1987)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/pilgrimage-muslim-pilgrimage"
+        }
+      ],
+      "note": "The same article says the stations 'appear to have been associated with solar and mountain deities' before Islam. That is a scholar's reconstruction, stated cautiously.",
+      "checked": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/pilgrimage-muslim-pilgrimage"
+    }
+  ],
+  "objections": [
+    {
+      "id": "145-o1",
+      "objection": "Pagan Arabs were already making this pilgrimage, circling this building and standing at these places. Muhammad absorbed the custom and supplied an Abraham story to justify it.",
+      "answer": "The first half is true and Muslim sources say so. What they claim is that the rites began with Abraham and were later filled with idolatry, and that Islam removed the idolatry and corrected the practice rather than inventing a new one. The Abraham link already appears in a Meccan chapter, and the Prophet named it openly at Arafat. Whether Abraham really founded the rites rests on trusting the revelation; history outside the tradition does not settle it.",
+      "evidence": [
+        "145-e1",
+        "145-e2",
+        "145-e3",
+        "145-e4",
+        "145-e6",
+        "145-e7",
+        "145-e14"
+      ],
+      "cite": [
+        {
+          "en": "Robert Spencer, *The Truth about Muhammad*, p. 136",
+          "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 136",
+          "url": "",
+          "source": "spencer-truth"
+        }
+      ],
+      "allegations": [
+        "145-a2"
+      ]
+    },
+    {
+      "id": "145-o2",
+      "objection": "Kissing a black stone set in a building is stone worship, whatever name it is given.",
+      "answer": "Worship means ascribing to something power to help or harm, or directing prayer and devotion to it. Umar denied the stone any such power while kissing it, and pagan stone worship was different: they treated the stone itself as the thing worshipped. The kiss follows the Prophet's example. Muslims do hold the stone to be special, which should be said plainly.",
+      "evidence": [
+        "145-e10",
+        "145-e5",
+        "145-e13"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 87",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 87 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "145-a1"
+      ]
+    },
+    {
+      "id": "145-o3",
+      "objection": "Circling and clinging to a stone house is what idolaters did around their shrines.",
+      "answer": "Pagans did circle stones and the Kaaba, so the outward form is shared. The difference is whom the act serves: the Qur'an orders the circuits around a House on condition that nothing is associated with God, and the pagan cry that gave God a partner was rejected. Circling an altar in worship of the one God also appears in the Psalms.",
+      "evidence": [
+        "145-e1",
+        "145-e5",
+        "145-e6",
+        "145-e13"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 87",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 87 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "145-a1"
+      ]
+    },
+    {
+      "id": "145-o4",
+      "objection": "Even the first Muslims thought running between Safa and Marwa was pagan, and the Qur'an kept it anyway.",
+      "answer": "This is correct: the reports are in Bukhari and Muslim. The Qur'an answered their scruple by calling the two hills symbols of God, and the Prophet's tradition ties the walk to Hagar. The idols once linked to it were removed. An act is not ruled out because idolaters also did it; what is ruled out is doing it for an idol.",
+      "evidence": [
+        "145-e8",
+        "145-e9",
+        "145-e6"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1648",
+          "ar": "صحيح البخاري 1648",
+          "url": "https://sunnah.com/bukhari:1648",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": [
+        "145-a1"
+      ]
+    },
+    {
+      "id": "145-o5",
+      "objection": "Throwing pebbles at a pillar to hit the devil is plain superstition.",
+      "answer": "The act is a symbolic re-enactment of Abraham's refusal of Satan, as Ibn Abbas explains; the pillar marks a place and Muslims are not told the devil is inside it. Its value is the obedience and the resolve it expresses. Historians note that stoning at Mina was practised before Islam.",
+      "evidence": [
+        "145-e12",
+        "145-e14",
+        "145-e11"
+      ],
+      "cite": [
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 87",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 87 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "145-a1"
+      ]
+    },
+    {
+      "id": "145-o6",
+      "objection": "The repeated number seven and the special cloth look like talismans and magic ritual.",
+      "answer": "A talisman is supposed to work by its own power. No evidence here gives the number any power: seven is the count of circuits and walks, one of which the tradition connects to Hagar's seven runs, and sacred sevens are common in the Bible. The pilgrim garb is a set of limits, with sewn clothes such as shirts and trousers and perfumed dye forbidden to the pilgrim, and Islam also ended the pagan practice of circling naked. Why seven and not another number is not explained; a worshipper accepts the count as set.",
+      "evidence": [
+        "145-e9",
+        "145-e13",
+        "145-e6",
+        "145-e11"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 1542",
+          "ar": "صحيح البخاري 1542",
+          "url": "https://sunnah.com/bukhari:1542",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, p. 87",
+          "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 87 (الترجمة الإنجليزية)",
+          "url": "",
+          "source": "mahmoud-dialogue"
+        }
+      ],
+      "allegations": [
+        "145-a1"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "145-q1",
+      "text": "Pre-Islamic Arabs did perform the pilgrimage, the circuits, the walk between Safa and Marwa and the standing at the stations, often in the service of idols. Islam kept the forms of many of these rites.",
+      "must_keep": true
+    },
+    {
+      "id": "145-q2",
+      "text": "That the rites go back to Abraham rests on the Qur'an and Islamic tradition. No independent archaeological or pre-Islamic written evidence for it is offered here, and what is known of the rites before Islam comes largely from later Muslim sources.",
+      "must_keep": true
+    },
+    {
+      "id": "145-q3",
+      "text": "Some Companions themselves regarded the walk between Safa and Marwa as a pagan custom until the Qur'an affirmed it.",
+      "must_keep": true
+    },
+    {
+      "id": "145-q4",
+      "text": "Muslims do honour the Black Stone as more than an ordinary stone: a report graded sahih by al-Albani says it came from Paradise (Jami' al-Tirmidhi 877). It is still not held to benefit or harm by itself.",
+      "must_keep": true
+    },
+    {
+      "id": "145-q5",
+      "text": "Not every detail of the rites has a stated reason. Some are done because the Prophet did them.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 9,
+      "why": "Why do Muslims pray five times a day?"
+    },
+    {
+      "article": 2,
+      "why": "What are the Five Pillars of Islam?"
+    },
+    {
+      "article": 146,
+      "why": "Was Allah originally a pagan god?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 88–89",
+      "ar": "مصطفى محمود، *حوار مع صديقي الملحد*، ص 88–89 (الترجمة الإنجليزية)",
+      "url": "",
+      "source": "mahmoud-dialogue"
+    },
+    {
+      "en": "Jami' al-Tirmidhi 877",
+      "ar": "جامع الترمذي 877",
+      "url": "https://sunnah.com/tirmidhi:877",
+      "source": "tirmidhi-jami"
+    }
+  ]
+}

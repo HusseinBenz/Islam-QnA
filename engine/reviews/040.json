@@ -1,0 +1,9 @@
+{
+  "id": 40,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1 and inoculation, Abraham", "problem": "The quotation starts at 'only that my heart may be satisfied', so the reader does not see that Abraham asked as one who already believed (God asked 'Have you not believed?' and he said yes). A critic may say this is not the case of a doubter about God.", "fix": "Add half a sentence saying that Abraham, asked whether he did not believe, answered yes and then gave his reason.", "small": true},
+    {"part": "pillar 3, Surur", "problem": "Haitham Talaat Ali Surur is named with no word on who he is or what the work is.", "fix": "Introduce him briefly from the citation, as an author of an Arabic reference work of responses to atheists.", "small": true}
+  ]
+}

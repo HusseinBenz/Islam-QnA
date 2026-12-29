@@ -1,0 +1,9 @@
+{
+  "id": 160,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "more, 160-o3 reply", "problem": "'A claim is not proof (on 6:93).' The reference follows the answer's own remark, so it reads as if al-Tabari said that a claim is not proof.", "fix": "Move the reference to the reports it belongs to, for example 'Reports quoted by al-Tabari on 6:93 say he changed verse endings ...', and remove '(on 6:93)' from the end.", "small": true},
+    {"part": "pillar 2", "problem": "The pillar never says that the warning then came down as a verse in nearly 'Umar's words, so on its own it does not show why a sceptic would call it borrowing. The fact appears in the mirror and in the qualifier.", "fix": "After 'a warning to the Prophet's wives', add that it was then revealed in nearly his words (Quran 66:5).", "small": true}
+  ]
+}

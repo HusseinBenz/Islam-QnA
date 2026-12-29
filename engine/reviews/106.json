@@ -1,0 +1,9 @@
+{
+  "id": 106,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1, second paragraph, 'He also had Ma'iz'", "problem": "The sentence before it is 'Ibn Kathir reads this as that promised way', so 'He' reads for a moment as Ibn Kathir.", "fix": "Write 'The Prophet also had Ma'iz...'.", "small": true},
+    {"part": "pillar 3, second paragraph, 'suggested he had only kissed or touched'", "problem": "106-e8 says the Prophet suggested that Ma'iz might only have kissed or touched. 'Had only' is a little firmer than the evidence.", "fix": "Write 'suggested he might only have kissed or touched'.", "small": true}
+  ]
+}

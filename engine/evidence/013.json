@@ -1,0 +1,464 @@
+{
+  "id": 13,
+  "question": "What is the purpose of life?",
+  "question_ar": "ما الغاية من الحياة؟",
+  "opposing_view": {
+    "claim": "Life has no purpose given from outside: people make their own meaning, and can live settled, happy and decent lives without God, so a religious purpose is not needed.",
+    "fair_concern": "People without faith should not be told that their loves, work and peace of mind are empty or faked, and a purpose should not be a way of making people servile.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "013-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran denies that people were made for nothing: they will be returned to God, and the righteous and the corrupt will not be treated alike.",
+      "quote": "Did you think that We created you without purpose, and that you would not be returned to Us?",
+      "quote_ar": "أفحسبتم أنما خلقناكم عبثا وأنكم إلينا لا ترجعون",
+      "cite": [
+        {
+          "en": "Quran 23:115",
+          "ar": "المؤمنون: 115",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 38:27-28",
+          "ar": "ص: 27-28",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 45:21-22",
+          "ar": "الجاثية: 21-22",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "45:22: creation is in truth, 'so that every soul may be recompensed for what it has earned, and they will not be wronged'. These verses state Islam's position and appeal to the reader's sense of justice.",
+      "checked": "lookup.py, quran 23:115-116, 38:27-28 and 45:21-22"
+    },
+    {
+      "id": "013-e2",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran states the purpose in one line: jinn and humankind were created to worship God.",
+      "quote": "I did not create jinn and mankind except to worship Me.",
+      "quote_ar": "وما خلقت الجن والإنس إلا ليعبدون",
+      "cite": [
+        {
+          "en": "Quran 51:56",
+          "ar": "الذاريات: 56",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The short form of the answer: to know God, to worship him, and to live well by his guidance."
+    },
+    {
+      "id": "013-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Taymiyya defined worship far more widely than ritual, so that honesty in trade, patience with children and care for parents are all worship.",
+      "quote": "a comprehensive name for everything God loves and is pleased with, in words and actions, outward and inward",
+      "quote_ar": "العبادة اسم جامع لكل ما يحبه الله ويرضاه من الأقوال والأعمال الباطنة والظاهرة",
+      "cite": [
+        {
+          "en": "Ibn Taymiyya, *Servitude to God (al-'Ubudiyya)*",
+          "ar": "ابن تيمية، *العبودية*",
+          "url": "",
+          "source": "ibn-taymiyya-ubudiyya"
+        }
+      ],
+      "note": "Purpose in Islam is therefore the whole of life lived knowingly before God, not a small religious corner of it."
+    },
+    {
+      "id": "013-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet counted ordinary kindness as charity, and said that even what a man spends on his family for God's sake is rewarded.",
+      "quote": "your smile in the face of your brother is charity",
+      "quote_ar": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
+      "cite": [
+        {
+          "en": "Jami' al-Tirmidhi 1956",
+          "ar": "جامع الترمذي 1956",
+          "url": "https://sunnah.com/tirmidhi:1956",
+          "source": ""
+        },
+        {
+          "en": "Sahih al-Bukhari 56",
+          "ar": "صحيح البخاري 56",
+          "url": "https://sunnah.com/bukhari:56",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Tirmidhi 1956 is graded sahih by Ahmad Shakir and al-Albani (hasan chain by Zubair Ali Zai). Bukhari 56 mentions a morsel put in one's wife's mouth.",
+      "checked": "lookup.py, tirmidhi:1956 and bukhari:56"
+    },
+    {
+      "id": "013-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Life is a test of who is best in deed, not who does most, and people are tested through what each has been given, by good as well as by hardship.",
+      "quote": "He who created death and life to test you, which of you is best in deed.",
+      "quote_ar": "الذي خلق الموت والحياة ليبلوكم أيكم أحسن عملا",
+      "cite": [
+        {
+          "en": "Quran 67:2",
+          "ar": "الملك: 2",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 6:165",
+          "ar": "الأنعام: 165",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 21:35",
+          "ar": "الأنبياء: 35",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "The rich are tested by wealth and the poor by need, the strong by power and the weak by patience.",
+      "checked": "lookup.py, quran 67:2, 6:165 and 21:35"
+    },
+    {
+      "id": "013-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God does not require of anyone more than is within their capacity, and those who lack the capacity to answer, such as a child or a person without reason, are not held to account.",
+      "quote": "Allah does not burden a soul beyond what it can bear.",
+      "quote_ar": "لا يكلف الله نفسا إلا وسعها",
+      "cite": [
+        {
+          "en": "Quran 2:286",
+          "ar": "البقرة: 286",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sunan Abi Dawud 4403",
+          "ar": "سنن أبي داود 4403",
+          "url": "https://sunnah.com/abudawud:4403",
+          "source": ""
+        }
+      ],
+      "note": "The verse is about what God charges a soul with ('Allāh does not charge a soul except [with that within] its capacity'). It is not a promise that no one will ever be overwhelmed by hardship, so do not write 'no one is given a test they cannot pass' as if it were. Abu Dawud 4403 is graded sahih by al-Albani and weak by Zubair Ali Zai.",
+      "checked": "lookup.py, quran 2:286 and abudawud:4403"
+    },
+    {
+      "id": "013-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran holds that hearts find rest in remembering God.",
+      "quote": "Truly, in the remembrance of Allah do hearts find rest.",
+      "quote_ar": "ألا بذكر الله تطمئن القلوب",
+      "cite": [
+        {
+          "en": "Quran 13:28",
+          "ar": "الرعد: 28",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "A statement of faith and an invitation to try it, not evidence that those without faith have no peace."
+    },
+    {
+      "id": "013-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran does not say that those who live for this world must fail in it: their efforts may be repaid in full here.",
+      "quote": "Whoever desires the life of this world and its adornments - We fully repay them for their deeds therein, and they therein will not be deprived.",
+      "quote_ar": "مَن كَانَ يُرِيدُ الْحَيَاةَ الدُّنْيَا وَزِينَتَهَا نُوَفِّ إِلَيْهِمْ أَعْمَالَهُمْ فِيهَا وَهُمْ فِيهَا لَا يُبْخَسُونَ",
+      "cite": [
+        {
+          "en": "Quran 11:15",
+          "ar": "هود: 15",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Do not hide what follows: 11:16 says such people have nothing in the Hereafter but the Fire. The point here is only that worldly success and satisfaction are not denied to them.",
+      "checked": "lookup.py, quran 11:15-16"
+    },
+    {
+      "id": "013-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran also warns that turning away from God brings a constricted life, which Ibn Kathir reads as a lack of inner tranquillity in this world even amid outward comfort.",
+      "quote": "And whoever turns away from My remembrance - indeed, he will have a depressed [i.e., difficult] life, and We will gather [i.e., raise] him on the Day of Resurrection blind.",
+      "quote_ar": "وَمَنْ أَعْرَضَ عَن ذِكْرِي فَإِنَّ لَهُ مَعِيشَةً ضَنكًا وَنَحْشُرُهُ يَوْمَ الْقِيَامَةِ أَعْمَىٰ",
+      "cite": [
+        {
+          "en": "Quran 20:124",
+          "ar": "طه: 124",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Tafsir Ibn Kathir on 20:124",
+          "ar": "تفسير ابن كثير، طه: 124",
+          "url": "https://quran.com/20:124/tafsirs/en-tafisr-ibn-kathir",
+          "source": "ibn-kathir-tafsir"
+        }
+      ],
+      "note": "A critic may set a contented atheist against this verse. It is a believer's claim about the heart; it gives no one a way to tell a particular person that his peace is not real, and 'depressed' must not be read as the medical condition. Believers suffer too (21:35).",
+      "checked": "lookup.py, quran 20:124; https://quran.com/20:124/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "id": "013-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "God gains nothing from worship and needs nothing from anyone; it is people who are in need.",
+      "quote": "O mankind, you are those in need of Allāh, while Allāh is the Free of need, the Praiseworthy.",
+      "quote_ar": "يَا أَيُّهَا النَّاسُ أَنتُمُ الْفُقَرَاءُ إِلَى اللَّهِ ۖ وَاللَّهُ هُوَ الْغَنِيُّ الْحَمِيدُ",
+      "cite": [
+        {
+          "en": "Quran 35:15",
+          "ar": "فاطر: 15",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Quran 51:57",
+          "ar": "الذاريات: 57",
+          "url": "",
+          "source": ""
+        },
+        {
+          "en": "Sahih Muslim 2577",
+          "ar": "صحيح مسلم 2577",
+          "url": "https://sunnah.com/muslim:2577",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "Muslim 2577 (God speaking): if all were as pious as the most pious heart, that would add nothing to his dominion. 51:57 follows the purpose verse: 'I do not want from them any provision'.",
+      "checked": "lookup.py, quran 35:15, 51:57 and muslim:2577"
+    },
+    {
+      "id": "013-e11",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Many wrongdoers die unpunished and many who are wronged die unanswered; if a just God exists, a reckoning beyond death is to be expected, and if there is none, those accounts are never settled.",
+      "cite": [],
+      "note": "The argument assumes God's existence and justice; it does not prove them. It should not be used to postpone the duty to set wrongs right here."
+    },
+    {
+      "id": "013-e12",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "Explaining how something happens does not remove the question of what it is for: a climber's muscles explain how he gets up the mountain, and his wish for the view explains why.",
+      "cite": [],
+      "note": "The old form of the point is Socrates in Plato's Phaedo, on why he sits in prison. It shows that a physical account does not by itself rule out purpose, not that there is one."
+    },
+    {
+      "id": "013-e13",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "If a wise Creator made beings who can ask why they exist and answer for what they do, it is reasonable to expect that he would not leave them without guidance.",
+      "cite": [],
+      "note": "This speaks to someone who accepts a creator but not revelation. It is an argument from what is fitting, not a proof, and needs God's wisdom granted first."
+    },
+    {
+      "id": "013-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Philosophers are divided: some hold that meaning depends on God or a soul, others that a meaningful life is possible in a purely physical world, whether through what a person cares about or through objective goods.",
+      "cite": [
+        {
+          "en": "Stanford Encyclopedia of Philosophy, \"The Meaning of Life\"",
+          "ar": "موسوعة ستانفورد للفلسفة، مادة \"The Meaning of Life\"",
+          "url": "https://plato.stanford.edu/entries/life-meaning/",
+          "source": ""
+        }
+      ],
+      "note": "The entry also records the case that justice must eventually be done for life to make sense, and Kurt Baier's objection that being created for an end would damage our dignity.",
+      "checked": "https://plato.stanford.edu/entries/life-meaning/"
+    },
+    {
+      "id": "013-e15",
+      "kind": "logic",
+      "strength": "weak",
+      "claim": "If we are only atoms that happened to arrange themselves, then nothing we do finally matters.",
+      "cite": [],
+      "note": "Contested as it stands: many philosophers argue that meaning and value are possible without God. Put it as a question or as Islam's view about what is lasting, not as something proved."
+    },
+    {
+      "id": "013-e16",
+      "kind": "history",
+      "strength": "background",
+      "claim": "Two well-known accounts describe success that did not satisfy: al-Ghazali, a celebrated teacher in Baghdad, found that he taught for reputation and left to follow the Sufi path; Muhammad Asad, struck by the unhappiness of prosperous passengers on the Berlin underground, read the Quran's lines on worldly competition and was moved.",
+      "quote": "Competition in worldly increase diverts you, until you visit the graves",
+      "quote_ar": "ألهاكم التكاثر ۝ حتى زرتم المقابر",
+      "cite": [
+        {
+          "en": "Al-Ghazali, *Deliverance from Error*",
+          "ar": "الغزالي، *المنقذ من الضلال*",
+          "url": "https://sourcebooks.web.fordham.edu/basis/1100ghazali-truth.asp",
+          "source": "ghazali-munqidh"
+        },
+        {
+          "en": "Muhammad Asad, *The Road to Mecca*",
+          "ar": "محمد أسد، *الطريق إلى مكة*",
+          "url": "",
+          "source": "asad-road"
+        },
+        {
+          "en": "Quran 102:1-2",
+          "ar": "التكاثر: 1-2",
+          "url": "",
+          "source": ""
+        }
+      ],
+      "note": "Personal testimony, not argument; others report finding peace elsewhere. Al-Ghazali left in 1095 (488 AH); say he left to seek salvation on the Sufi path, not simply 'to search for certainty'. Of Asad, say he 'read' the lines rather than that he opened the book to find them.",
+      "checked": "https://sourcebooks.web.fordham.edu/basis/1100ghazali-truth.asp for al-Ghazali; lookup.py, quran 102:1-2; Asad as the original tells it"
+    }
+  ],
+  "objections": [
+    {
+      "id": "013-o1",
+      "objection": "An atheist can be as settled, happy and at peace as any devout believer, so faith is plainly not needed for a meaningful life.",
+      "answer": "Many people without faith are content, kind and devoted to what they do, and that should be granted; the Quran itself allows that those who aim at this world can be fully repaid in it. But feeling at peace and having a purpose one was made for are different questions, and this holds for the believer too: his calm is not proof that he is right. Islam's claim that hearts find rest in God, and its warning of a constricted life, are its own teaching and an invitation, not a measurement of anyone's mood.",
+      "evidence": [
+        "013-e8",
+        "013-e7",
+        "013-e9",
+        "013-e14"
+      ],
+      "cite": [
+        {
+          "en": "Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 26",
+          "ar": "هيثم طلعت علي سرور، *موسوعة الرد على الملحدين العرب*، ص 26 من ملف PDF",
+          "url": "",
+          "source": "surur-atheism"
+        }
+      ],
+      "allegations": [
+        "013-a1"
+      ]
+    },
+    {
+      "id": "013-o2",
+      "objection": "We can make our own meaning. A purpose handed to us by someone else would turn us into tools.",
+      "answer": "Goals we choose are real and can be good. The difference is between a meaning we give and a purpose that would still hold when we change our minds, fail or die. Philosophers disagree whether the first is enough. On the charge of servility: the purpose Islam gives is to know God and do good, the test is chosen conduct rather than mechanical use, and God gains nothing from it.",
+      "evidence": [
+        "013-e14",
+        "013-e3",
+        "013-e5",
+        "013-e10"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "013-o3",
+      "objection": "If the point of life is worship, it looks as though God made people to flatter him.",
+      "answer": "The Quran says God needs nothing from anyone and that it is people who are in need. And worship here is not only ritual: it covers honesty, patience, care for parents and a smile.",
+      "evidence": [
+        "013-e10",
+        "013-e3",
+        "013-e4"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "013-o4",
+      "objection": "A test that drives some people past breaking point, and that children and the mentally ill are caught in, is a trap rather than a purpose.",
+      "answer": "It is true that people can be overwhelmed. The verse about capacity speaks of what God requires of a person, not of how heavy life can feel, and those who cannot answer for themselves are not held to account. Why God allows suffering at all is a serious question of its own that this answer does not settle.",
+      "evidence": [
+        "013-e6",
+        "013-e5"
+      ],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "013-o5",
+      "objection": "All of this simply assumes that God exists and that the Quran is his word.",
+      "answer": "It does: this answer says what the purpose is if Islam is true. Whether God exists and has spoken has to be argued separately. What can be said here is that a physical explanation of us does not by itself rule out purpose, and that a wise and just creator, if there is one, could be expected to guide and to judge.",
+      "evidence": [
+        "013-e12",
+        "013-e13",
+        "013-e11"
+      ],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "013-q1",
+      "text": "This states what Islam holds the purpose of life to be; it rests on God existing and the Quran being from him, which are argued elsewhere.",
+      "must_keep": true
+    },
+    {
+      "id": "013-q2",
+      "text": "People without faith can be content, decent and devoted to things they find meaningful; the claim is not that they cannot be.",
+      "must_keep": true
+    },
+    {
+      "id": "013-q3",
+      "text": "Money, status, pleasure and achievement are good things in their place; the point is only that they cannot bear the whole weight of a life.",
+      "must_keep": true
+    },
+    {
+      "id": "013-q4",
+      "text": "Whether life can have meaning without God is disputed among philosophers, so it should not be declared settled.",
+      "must_keep": true
+    },
+    {
+      "id": "013-q5",
+      "text": "That God charges no one beyond capacity concerns what he requires; it is not a promise that no one will ever feel crushed by hardship.",
+      "must_keep": true
+    }
+  ],
+  "links": [
+    {
+      "article": 12,
+      "why": "the arguments that God exists"
+    },
+    {
+      "article": 14,
+      "why": "why God asks for worship if he needs nothing"
+    },
+    {
+      "article": 15,
+      "why": "suffering and evil"
+    },
+    {
+      "article": 8,
+      "why": "what happens after death"
+    },
+    {
+      "article": 149,
+      "why": "Is religion just an opium for the suffering?"
+    }
+  ],
+  "further_reading": [
+    {
+      "en": "Bilal Philips, *The Purpose of Creation*",
+      "ar": "بلال فيليبس، *الغاية من الخلق*",
+      "url": "",
+      "source": "philips-purpose"
+    },
+    {
+      "en": "Al-Ghazali, *Deliverance from Error (al-Munqidh min al-Dalal)*",
+      "ar": "الغزالي، *المنقذ من الضلال*",
+      "url": "",
+      "source": "ghazali-munqidh"
+    },
+    {
+      "en": "Muhammad Asad, *The Road to Mecca*",
+      "ar": "محمد أسد، *الطريق إلى مكة*",
+      "url": "",
+      "source": "asad-road"
+    }
+  ]
+}

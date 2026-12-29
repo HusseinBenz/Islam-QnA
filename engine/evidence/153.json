@@ -1,0 +1,330 @@
+{
+  "id": 153,
+  "question": "Is halal slaughter cruel to animals?",
+  "question_ar": "هل الذبح الحلال قسوة على الحيوان؟",
+  "opposing_view": {
+    "claim": "Cutting the throat of a fully conscious animal causes pain and distress that could be avoided, for the seconds or minutes before it loses consciousness; that is why the law in many places requires stunning first, and some have banned slaughter without it.",
+    "fair_concern": "An animal that can suffer should not be made to suffer more than necessary, and a religious custom is not by itself a reason to accept avoidable pain.",
+    "cite": [
+      {
+        "en": "Farm Animal Welfare Council, Report on the Welfare of Farmed Animals at Slaughter or Killing, Part 1: Red Meat Animals (2003), paras 194–201",
+        "ar": "مجلس رعاية حيوانات المزارع (بريطانيا)، تقرير رعاية الحيوان عند الذبح أو القتل، الجزء الأول: حيوانات اللحوم الحمراء (2003)، الفقرات 194–201",
+        "url": "https://assets.publishing.service.gov.uk/media/5a7ed35f40f0b62305b836b2/FAWC_report_on_the_welfare_of_farmed_animals_at_slaughter_or_killing_part_one_red_meat_animals.pdf"
+      }
+    ],
+    "allegations": [
+      "153-a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "153-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet made excellence an obligation even in killing and slaughter, and named the sharpened blade and the animal's relief as what it requires.",
+      "quote": "Verily Allah has enjoined goodness to everything; so when you kill, kill in a good way and when you slaughter, slaughter in a good way. So every one of you should sharpen his knife, and let the slaughtered animal die comfortably",
+      "quote_ar": "إِنَّ اللَّهَ كَتَبَ الإِحْسَانَ عَلَى كُلِّ شَىْءٍ فَإِذَا قَتَلْتُمْ فَأَحْسِنُوا الْقِتْلَةَ وَإِذَا ذَبَحْتُمْ فَأَحْسِنُوا الذَّبْحَ وَلْيُحِدَّ أَحَدُكُمْ شَفْرَتَهُ فَلْيُرِحْ ذَبِيحَتَهُ",
+      "cite": [
+        {
+          "en": "Sahih Muslim 1955",
+          "ar": "صحيح مسلم 1955",
+          "url": "https://sunnah.com/muslim:1955a",
+          "source": "muslim-sahih"
+        }
+      ],
+      "note": "This states the aim the method is meant to serve. It does not by itself show which method hurts least.",
+      "checked": "lookup.py, muslim:1955"
+    },
+    {
+      "id": "153-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Cruelty to animals outside the slaughterhouse is condemned too: tying up living creatures as targets is forbidden, and whoever did it was cursed.",
+      "quote": "The Prophet (ﷺ) cursed the one who did so.",
+      "quote_ar": "إِنَّ النَّبِيَّ صلى الله عليه وسلم لَعَنَ مَنْ فَعَلَ هَذَا",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5515",
+          "ar": "صحيح البخاري 5515",
+          "url": "https://sunnah.com/bukhari:5515",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The occasion: Ibn Umar saw young men shooting at a tied hen.",
+      "checked": "lookup.py, bukhari:5515"
+    },
+    {
+      "id": "153-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Mistreating an animal is a grave sin and relieving one is rewarded: a woman entered the Fire for starving a tied cat, and a man was forgiven for giving water to a thirsty dog.",
+      "quote": "A woman entered the (Hell) Fire because of a cat which she had tied, neither giving it food nor setting it free to eat from the vermin of the earth",
+      "quote_ar": "دَخَلَتِ امْرَأَةٌ النَّارَ فِي هِرَّةٍ رَبَطَتْهَا، فَلَمْ تُطْعِمْهَا، وَلَمْ تَدَعْهَا تَأْكُلُ مِنْ خِشَاشِ الأَرْضِ",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 3318",
+          "ar": "صحيح البخاري 3318",
+          "url": "https://sunnah.com/bukhari:3318",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 2363",
+          "ar": "صحيح البخاري 2363",
+          "url": "https://sunnah.com/bukhari:2363",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "checked": "lookup.py, bukhari:3318 and bukhari:2363"
+    },
+    {
+      "id": "153-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The duty of care covers the animal's working life: seeing an emaciated camel, the Prophet told its owners to fear God over animals that cannot speak.",
+      "quote": "Fear Allah regarding these dumb animals. Ride them when they are in good condition…",
+      "quote_ar": "اتَّقُوا اللَّهَ فِي هَذِهِ الْبَهَائِمِ الْمُعْجَمَةِ فَارْكَبُوهَا وَكُلُوهَا صَالِحَةً",
+      "cite": [
+        {
+          "en": "Sunan Abi Dawud 2548",
+          "ar": "سنن أبي داود 2548",
+          "url": "https://sunnah.com/abudawud:2548",
+          "source": "abu-dawud-sunan"
+        }
+      ],
+      "note": "Graded sahih by al-Albani. The Arabic ends 'and eat them when they are in good condition', though the English edition renders it 'feed them'; the point is that the animal is to be kept sound.",
+      "checked": "lookup.py, abudawud:2548"
+    },
+    {
+      "id": "153-e5",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an calls animals and birds communities like human ones, to be gathered to their Lord.",
+      "quote": "And there is no creature on [or within] the earth or bird that flies with its wings except [that they are] communities like you.",
+      "quote_ar": "وما من دابة في الأرض ولا طائر يطير بجناحيه إلا أمم أمثالكم",
+      "cite": [
+        {
+          "en": "Quran 6:38",
+          "ar": "الأنعام: 38"
+        }
+      ],
+      "checked": "lookup.py, quran 6:38"
+    },
+    {
+      "id": "153-e6",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an permits eating livestock, and forbids as food animals killed by strangling, a violent blow, a fall or goring unless slaughtered while still alive.",
+      "quote": "and [those animals] killed by strangling or by a violent blow or by a head-long fall or by the goring of horns, and those from which a wild animal has eaten, except what you [are able to] slaughter [before its death]",
+      "quote_ar": "والمنخنقة والموقوذة والمتردية والنطيحة وما أكل السبع إلا ما ذكيتم",
+      "cite": [
+        {
+          "en": "Quran 5:3",
+          "ar": "المائدة: 3"
+        },
+        {
+          "en": "Quran 16:5",
+          "ar": "النحل: 5"
+        }
+      ],
+      "note": "This is why a stun that kills the animal before the cut is not accepted, while one it could recover from can be.",
+      "checked": "lookup.py, quran 5:3 and 16:5"
+    },
+    {
+      "id": "153-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The International Islamic Fiqh Academy (1997) holds that lawful slaughter is in principle done without stunning, but accepts meat from animals given an electric shock under technical limits that leave them alive until the cut; it rules out electric stunning of poultry and requires mercy before, during and after slaughter, with the blade not sharpened in front of the animal.",
+      "quote": "The sharpening of the instrument should not be done in front of the animal.",
+      "cite": [
+        {
+          "en": "International Islamic Fiqh Academy, Resolution 95 (3/10) on slaughter",
+          "ar": "مجمع الفقه الإسلامي الدولي، القرار رقم 95 (3/10) بشأن الذبائح",
+          "url": "https://iifa-aifi.org/en/32542.html"
+        }
+      ],
+      "note": "Exact wording on the main point: \"The lawful slaughter must, in principle, be carried out without stunning the animal\". Some cite the resolution under another number. Muslims differ in practice: some accept reversible stunning, others insist on none.",
+      "checked": "https://iifa-aifi.org/en/32542.html"
+    },
+    {
+      "id": "153-e8",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "The European Food Safety Authority's scientific panel (2004) reported that after a throat cut without stunning, sheep lose brain responsiveness comparatively quickly but cattle and calves slowly: in one study of cattle, spontaneous brain activity was not lost until 19 to 113 seconds later.",
+      "quote": "adult cattle and calves appear to lose consciousness relatively slowly after throat cutting or sticking",
+      "cite": [
+        {
+          "en": "EFSA, Welfare Aspects of the Main Systems of Stunning and Killing the Main Commercial Species of Animals (2004)",
+          "ar": "الهيئة الأوروبية لسلامة الأغذية، الجوانب المتعلقة برعاية الحيوان في طرق التدويخ والقتل (2004)",
+          "url": "https://edepot.wur.nl/8308"
+        }
+      ],
+      "note": "The cattle figures come from Daly and others (1988), a small study (8 animals, mean 75 seconds). The same report says mis-stuns with captive bolts occur relatively frequently, about 4 to 6.6 per cent in the figures it gives.",
+      "checked": "https://edepot.wur.nl/8308 (PDF text, sections on bleeding, Table 7-1 and captive bolt stunning)"
+    },
+    {
+      "id": "153-e9",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "Britain's Farm Animal Welfare Council (2003) put insensibility after the cut at 5 to 7 seconds for sheep and 22 to 40 seconds for adult cattle, sometimes longer, judged that the cut causes very significant pain and distress before then, and advised ending the religious exemption from stunning.",
+      "quote": "We are persuaded that such a massive injury would result in very significant pain and distress in the period before insensibility supervenes.",
+      "cite": [
+        {
+          "en": "Farm Animal Welfare Council, Report on the Welfare of Farmed Animals at Slaughter or Killing, Part 1: Red Meat Animals (2003), paras 194–201",
+          "ar": "مجلس رعاية حيوانات المزارع (بريطانيا)، تقرير رعاية الحيوان عند الذبح أو القتل، الجزء الأول: حيوانات اللحوم الحمراء (2003)، الفقرات 194–201",
+          "url": "https://assets.publishing.service.gov.uk/media/5a7ed35f40f0b62305b836b2/FAWC_report_on_the_welfare_of_farmed_animals_at_slaughter_or_killing_part_one_red_meat_animals.pdf"
+        }
+      ],
+      "note": "The same report grants that pain at slaughter is hard to measure objectively (para 194). The government rejected the proposed ban in 2004. It also notes that stunning which does not kill has been routinely adopted in many halal slaughterhouses (para 184).",
+      "checked": "FAWC report PDF, paras 184, 194-201; government response reported in search results (April 2004)"
+    },
+    {
+      "id": "153-e10",
+      "kind": "science",
+      "strength": "strong",
+      "claim": "An EEG study of calves under light anaesthesia (Gibson and others, 2009) found that the neck cut without stunning registers in the brain as a painful stimulus in the period after it.",
+      "cite": [
+        {
+          "en": "T. J. Gibson et al., New Zealand Veterinary Journal 57(2), 2009, pp. 77–83",
+          "ar": "جيبسون وآخرون، المجلة البيطرية النيوزيلندية 57 (2)، 2009، ص 77–83",
+          "url": "https://www.sciquest.org.nz/browse/publications/article/36883"
+        }
+      ],
+      "note": "The full text was not read; this rests on the published summary of the findings. The animals were anaesthetised, so the study measures the brain's response, not behaviour.",
+      "checked": "web search summary of https://www.sciquest.org.nz/browse/publications/article/36883 and https://mro.massey.ac.nz/handle/10179/1010"
+    },
+    {
+      "id": "153-e11",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "'Halal' does not mean 'unstunned': in the Food Standards Agency's 2022 survey of England and Wales, 89% of red meat animals and 95% of poultry were stunned before slaughter, and half of all sheep were slaughtered by halal methods with stunning, while 23% of sheep were slaughtered without stunning.",
+      "cite": [
+        {
+          "en": "Food Standards Agency, Slaughter Sector Survey in England and Wales 2022",
+          "ar": "وكالة المعايير الغذائية البريطانية، مسح قطاع الذبح في إنجلترا وويلز 2022",
+          "url": "https://assets.publishing.service.gov.uk/media/62f0eec1d3bf7f75b305fbae/Results-of-the-2022-FSA-Slaughter-Sector-Survey-in-England-and-Wales.pdf"
+        }
+      ],
+      "note": "A one-week sample for England and Wales only; other countries differ. Goats had the highest non-stun share (25%).",
+      "checked": "FSA 2022 survey PDF, key findings"
+    },
+    {
+      "id": "153-e12",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Court of Justice of the EU ruled in 2020 that member states may require a reversible stun in religious slaughter, and in 2024 the European Court of Human Rights found no violation in the Flemish and Walloon bans on slaughter without stunning.",
+      "cite": [
+        {
+          "en": "CJEU, Case C-336/19, Centraal Israëlitisch Consistorie van België (17 December 2020)",
+          "ar": "محكمة العدل الأوروبية، القضية C-336/19 (17 ديسمبر 2020)",
+          "url": "https://www.europeanpapers.eu/europeanforum/religious-slaughtering-stunning-matter-centraal-israelitisch-consistorie-van-belgie"
+        },
+        {
+          "en": "ECtHR, Executief van de Moslims van België and Others v. Belgium (13 February 2024)",
+          "ar": "المحكمة الأوروبية لحقوق الإنسان، الهيئة التنفيذية لمسلمي بلجيكا وآخرون ضد بلجيكا (13 فبراير 2024)",
+          "url": "https://documentserver.uhasselt.be/bitstream/1942/45359/1/animal-welfare-v-religious-freedom-reflecting-on-the-ecthrs-decision-in-executief-van.pdf"
+        }
+      ],
+      "checked": "search results summarising both judgments, https://www.europeanpapers.eu/europeanforum/religious-slaughtering-stunning-matter-centraal-israelitisch-consistorie-van-belgie"
+    },
+    {
+      "id": "153-e13",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "If the stated aim of the rule is the least suffering, then evidence about which practice causes less suffering matters to a Muslim on his own terms, and defending a habit is not the same as keeping the command.",
+      "cite": [],
+      "note": "This follows from e1. It does not decide the legal question of which stunning methods are lawful; that is for e7 and those who differ with it."
+    },
+    {
+      "id": "153-e14",
+      "kind": "science",
+      "strength": "weak",
+      "claim": "A neck cut with a very sharp knife is painless, so slaughter without stunning is the most humane method.",
+      "cite": [],
+      "note": "Put to the Farm Animal Welfare Council and not accepted (paras 194–195); EFSA's figures and the EEG work cut against it, above all for cattle. Do not assert it."
+    }
+  ],
+  "objections": [
+    {
+      "id": "153-o1",
+      "objection": "However kind the words, the animal is conscious when its throat is cut. Veterinary science says it feels that cut, and cattle can stay conscious for half a minute or far longer.",
+      "answer": "Much of this is right and should be said plainly. Without a stun, sheep lose sensibility in seconds but cattle much more slowly, and bodies such as the Farm Animal Welfare Council judge the cut painful. Pain is hard to measure and some dispute how much is felt, but 'painless' cannot be claimed. What is not right is that Islam asks for suffering: the command is to slaughter well and spare the animal, and much halal meat comes from stunned animals.",
+      "evidence": [
+        "153-e8",
+        "153-e9",
+        "153-e10",
+        "153-e1",
+        "153-e11"
+      ],
+      "allegations": [
+        "153-a1"
+      ]
+    },
+    {
+      "id": "153-o2",
+      "objection": "If mercy really is the rule, Muslims should require stunning. Instead they ask for exemptions from laws that protect animals.",
+      "answer": "Many Muslims do accept stunning that the animal could recover from, and the Fiqh Academy permits meat from it under conditions, though it treats slaughter without stunning as the norm. Others insist on no stunning, out of concern that the animal may die before the cut or out of fidelity to the classical method. European courts have upheld states that require a reversible stun. The disagreement is real and should not be hidden; stunning also fails in some cases, which is a reason to do it well, not a reason to ignore the evidence.",
+      "evidence": [
+        "153-e7",
+        "153-e6",
+        "153-e11",
+        "153-e12",
+        "153-e8",
+        "153-e13"
+      ]
+    },
+    {
+      "id": "153-o3",
+      "objection": "Talk of mercy is hollow if the animal is crowded, transported and handled badly all its life and then dispatched on a fast line with a blunt or hurried cut.",
+      "answer": "By the standard of the texts themselves this is a fair charge wherever it is true. A halal label does not certify that an animal was treated as the Prophet commanded: the duty covers feeding, work and handling, not only the last moment.",
+      "evidence": [
+        "153-e4",
+        "153-e3",
+        "153-e2",
+        "153-e1"
+      ]
+    },
+    {
+      "id": "153-o4",
+      "objection": "The most merciful course is not to kill animals for food at all.",
+      "answer": "Islam permits meat and does not pretend that slaughter is nothing: it surrounds it with limits and counts cruelty as sin. The permission is not a command to eat meat often or at all. Whether killing for food can ever be justified is a disagreement about the moral standing of animals that applies to every meat eater, not to halal in particular.",
+      "evidence": [
+        "153-e6",
+        "153-e5",
+        "153-e3"
+      ]
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "153-q1",
+      "text": "Without stunning, an animal stays sensible for a time after the cut: a few seconds in sheep, considerably longer in cattle and sometimes much longer. Major welfare bodies judge this painful.",
+      "must_keep": true
+    },
+    {
+      "id": "153-q2",
+      "text": "The texts command a merciful death but do not settle the scientific question of which method hurts least; it should not be claimed that slaughter without stunning is proven painless.",
+      "must_keep": true
+    },
+    {
+      "id": "153-q3",
+      "text": "Muslim authorities and consumers differ on stunning, and the Fiqh Academy's starting point is slaughter without it.",
+      "must_keep": true
+    },
+    {
+      "id": "153-q4",
+      "text": "Do not argue that stunning traps the blood: the Farm Animal Welfare Council reported research on sheep finding no significant difference in blood loss with or without stunning.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 27,
+      "why": "What is Sharia, really?"
+    },
+    {
+      "article": 2,
+      "why": "What are the Five Pillars of Islam?"
+    }
+  ],
+  "further_reading": []
+}

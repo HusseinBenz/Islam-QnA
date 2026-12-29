@@ -1,0 +1,11 @@
+{
+  "id": 101,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1", "problem": "'An unbroken chain had to be shown' sits against the next sentences, where Muslim held that two contemporaries who could have met was enough. A sharp reader will ask what was shown in that case.", "fix": "Write 'The chain had to be unbroken, and since some narrators concealed gaps, critics asked who had really heard from whom.'", "small": true},
+    {"part": "pillar 2, paragraph 2", "problem": "'So the wording was in play too' now follows the sentence about a narrator being reliable from one teacher and shaky from another, so the 'So' does not follow. The closing sentence about article 98 is also stranded after the point about content.", "fix": "Move 'A narrator could be reliable from one teacher and shaky from another', with the link to article 98, so that 'So the wording was in play too' comes straight after the nine-and-tenth example.", "small": true},
+    {"part": "pillar 3 / handled 101-o1", "problem": "The reply to lateness is left for the reader to join up: the early care is described, but the text does not say that it came before the major books. Nor does it say that these habits do not show any particular report was kept accurately.", "fix": "Add: 'Writing and checking did not wait for the famous books, though early care does not by itself show that any one report was kept accurately.'", "small": true},
+    {"part": "warrant / handled 101-o4", "problem": "The complaint that the religion depends on fallible people is met through the method but never answered head on.", "fix": "Add one sentence: it does reach us through people, as most knowledge of the past does, and the checks reduce error without removing every possibility of it.", "small": true}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": 82,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1, Ibn Taymiyya sentence", "problem": "A reader cannot see why the oath in Surat al-Tin is a comparison, because the page does not say that the fig, olive, Sinai and secure city are read as standing for places of revelation. The note on 082-e4 records that many commentators read the oath this way.", "fix": "Add that many commentators read the oath as alluding to the lands of Jesus, Moses and Muhammad, and keep the sentence saying the verses name neither Paran nor those prophets.", "small": true},
+    {"part": "inoculation, second paragraph", "problem": "The note on 082-e7 records that the NRSVUE also gives the Masoretic reading 'He came from Ribeboth-kodesh' in that line, so the Hebrew may not speak of holy ones in number at all. The page does not mention it. The charge is already conceded, so no reader is misled.", "fix": "Optionally add that the NRSVUE notes the Masoretic text reads 'He came from Ribeboth-kodesh' in that line.", "small": true}
+  ]
+}

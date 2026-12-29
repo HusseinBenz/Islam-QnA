@@ -2,7 +2,7 @@
 id: 71
 order: 71
 question: Does the Qur'an say the sun goes into a muddy spring?
-summary: No. Qur'an 18:86 says that Dhu al-Qarnayn "found" the sun setting in a dark, muddy spring. That describes what he saw from where he stood, as anyone watching a sunset over water sees the sun sink into it. Classical commentators such as Ibn Kathir and al-Qurtubi said exactly this centuries before modern astronomy, and the Qur'an elsewhere describes the sun moving in its own orbit.
+summary: The verse says Dhu al-Qarnayn found the sun setting in a muddy spring. This can be read as how it looked from where he stood, and major commentators read it so before modern astronomy. Al-Tabari, however, allowed a literal spring, and a debated hadith makes the question harder.
 created_at: 2026-11-17
 tags:
   - quran
@@ -12,50 +12,71 @@ sources:
   - qurtubi-tafsir
   - baydawi-tafsir
   - jalalayn-tafsir
+  - tabari-tafsir
+  - abu-dawud-sunan
+  - bukhari-sahih
+  - muslim-sahih
 ---
 
-Stand on a beach at sunset and watch. The sun appears to sink into the sea. Everyone who says "the sun went down into the ocean" knows that it did not. They are describing what they see, and ordinary speech does this constantly.
+A traveller heads west until he reaches the place where the sun sets, and there it is, going down into a spring of dark mud, with people living nearby (Quran 18:86). Read without help, this sounds like the map of an ancient storyteller: a flat world with an edge where the sun is put away each night.
 
-## What the verse says
+The Creator would know that no pool on earth can take in the sun. A book claiming to come from Him should not get His own world wrong, and believers should not bend its words merely to spare themselves embarrassment. That demand for honesty is a good one.
 
-The Qur'an tells of a righteous ruler, Dhu al-Qarnayn, who travelled to the far west:
+A sentence may report what a person saw, or it may declare how the world is built. Which is this verse doing, and is there a reason for the answer in the text itself?
 
-> *"Until, when he reached the setting place of the sun, he **found** it setting in a spring of dark mud, and he found near it a people."* (Quran 18:86)
+## What the traveller found
 
-> ﴿حَتَّىٰ إِذَا بَلَغَ مَغْرِبَ الشَّمْسِ وَجَدَهَا تَغْرُبُ فِي عَيْنٍ حَمِئَةٍ﴾
+**The verse reports what Dhu al-Qarnayn found at the western end of his journey, and its words do not require anyone to believe that the sun enters a spring.**
 
-The key word is *wajadahā*, "he found it." The verse does not say "the sun sets in a muddy spring." It says that **this is how he found it**: what he saw from the place he reached. The description sits within his field of view.
+### 1. A scene with a viewer in it
 
-## What the classical commentators said
+The key verb is *wajadaha*, "he found it": *"he found it setting in a spring of dark mud"* (Quran 18:86). The description belongs to what met his eyes.
 
-This is not a modern reinterpretation invented to avoid embarrassment. Commentators writing many centuries ago said the same:
+We talk this way ourselves. Someone on a beach who says the sun sank into the sea knows it did not, and people who know the earth turns still say "sunset".
 
-- **Ibn Kathir** explains that he saw the sun as though it were setting into the ocean, as anyone who goes to the coast sees it seem to set into the sea. In reality it does not leave its orbit.
-- **Al-Qurtubi** records the explanation that the sun is far larger than the earth and could not physically enter a spring. The expression describes what appears to the eye.
-- **Al-Baydawi** and the authors of ***Tafsir al-Jalalayn*** give similar readings: the spring is where the sun appeared to him to set.
+### 2. Sunrise, four verses on
 
-Some of these scholars also accepted parts of pre-modern astronomy that are now known to be wrong. That makes their point about this verse more significant, not less. Even within the science of their own day they knew that the sun is enormous and distant, and they read the verse as describing appearance. The reading was available, and standard, long before anyone could point to a telescope.
+The same wording returns at the other end of his travels: *"he found it rising on a people for whom We had not made against it any shield"* (Quran 18:90). Nobody takes this to mean that the sun came out of the ground beside them. Al-Qaffal, quoted by al-Qurtubi, made this very comparison.
 
-## The Qur'an's own description of the sun
+### 3. Readers long before the telescope
 
-Reading 18:86 as a claim that the sun physically enters a pool would also contradict how the Qur'an describes the sun elsewhere:
+Ibn Kathir says reaching the sun's own setting place is impossible. The man reached the far west and saw the sun as though it were setting into the ocean, as anyone on a coast does (*Tafsir*, on 18:86).
 
-> *"It is not for the sun to overtake the moon, nor does the night outstrip the day. Each is swimming in an orbit."* (Quran 36:40)
+Al-Qurtubi records the explanation that the sun is far too large to enter any spring on earth, so the words describe how it looked (13:370). Al-Baydawi (*Anwar al-Tanzil*, 3:291) and *Tafsir al-Jalalayn* (1:303) read it similarly.
 
-> *"It is He who created the night and the day and the sun and the moon, each swimming in an orbit."* (Quran 21:33)
+### 4. A sun with its own course
 
-A text that repeatedly places the sun in its own orbit is not claiming that it drops into a spring on earth. The careful reading is the one the commentators gave.
+Elsewhere sun and moon are *"each swimming in an orbit"* (Quran 21:33; see also 36:40). This sets out no model of the heavens and is no modern discovery. It does sit awkwardly with a sun that drops into a pool.
 
-## A general principle
+**Why this is not a late rescue.** The reading rests on a word already in the verse and a matching sentence in the same passage. Commentators set it out centuries before modern astronomy, so it cannot have been invented to answer that science.
 
-Every language describes the world from the standpoint of the observer. We still say "sunrise" and "sunset," and the stars "come out." Reading such language as a technical claim about astronomy misunderstands how human speech works. When a verse uses a verb of perception, such as *found*, *saw* or *appeared*, it is worth asking whose perception is being described.
+**What the word 'found' cannot do.** Not every early authority read the verse as appearance. Al-Tabari held that the sun may indeed set in a hot, muddy spring. A report in Abu Dawud, with a chain al-Albani grades sound, also has the Prophet ﷺ saying that it sets in a spring of hot water.
 
-See also [does "spread out the earth" mean it is flat?](article.html?id=72) and [claims that science and Islam conflict](article.html?id=122).
+Nor were the appearance readers right about everything. Some who read the verse as appearance also accepted pre-modern astronomy now known to be wrong; Ibn Kathir, for one, places the sun in a fourth sphere. On other [claims of conflict with science](article.html?id=122), each text needs its own examination.
+
+## The hot spring in the hadith
+
+**"Leave the traveller's eyes out of it. At sunset your Prophet told Abu Dharr, *"It sets in a spring of warm water (Hamiyah)"* (Sunan Abi Dawud 4002). Nobody is "finding" anything there. He is saying where the sun goes, which is exactly how you say the verse should not be read."**
+
+The report exists. Yet Bukhari and Muslim also give Abu Dharr's account of the Prophet's question at sunset, and their versions mention no spring: the sun goes until it prostrates beneath the Throne (Sahih al-Bukhari 3199; Sahih Muslim 159).
+
+The spring wording comes through al-Hakam ibn 'Utayba by way of Sufyan ibn Husayn, and some scholars therefore judge the agreed wording to be the sound one (IslamQA, answer 176375). This is a dispute about a narration, and it is not closed.
+
+Whoever accepts the wording has to read it like the verse, as speaking of how the sunset looks. That is harder here, because the words answer where the sun sets. For that reader, your objection keeps real weight.
+
+---
+
+A book that speaks of the world should be read carefully and questioned honestly. Here that means giving full weight to the word "found", and also to the reports that pull the other way.
 
 ## References
 
-- Quran 18:86, 21:33 and 36:40.
+- Quran 18:86, 18:90, 21:33, 36:40.
 - Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, 5:511, on 18:86.
 - Al-Qurtubi, *Al-Jami' li-Ahkam al-Qur'an*, 13:370, on 18:86.
-- Al-Baydawi, *Anwar al-Tanzil*, 3:291. *Tafsir al-Jalalayn*, 1:303.
-- Volume and page numbers follow the editions listed in the source guide.
+- Al-Baydawi, *Anwar al-Tanzil*, 3:291.
+- *Tafsir al-Jalalayn*, 1:303.
+- Al-Tabari, Tafsir, on 18:86.
+- [Sunan Abi Dawud 4002](https://sunnah.com/abudawud:4002).
+- [Sahih al-Bukhari 3199](https://sunnah.com/bukhari:3199).
+- [Sahih Muslim 159](https://sunnah.com/muslim:159).
+- [IslamQA, answer 176375 (Arabic)](https://islamqa.info/ar/answers/176375).

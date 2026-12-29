@@ -2,7 +2,7 @@
 id: 52
 order: 52
 question: How can I compare two worldviews fairly?
-summary: Put the same questions to both views and see what each can explain. Give each its strongest fair reading. A difficulty in one view is a reason to examine the alternatives by the same standard, because every worldview has to answer the hard questions somehow.
+summary: State each view at its strongest, put the same questions and the same standard of proof to both, weigh the evidence as a whole, and record what stays open and what would change your mind. Your own view, Islam included, has to face its hardest questions too.
 created_at: 2026-11-17
 tags:
   - god
@@ -11,43 +11,82 @@ tags:
 sources:
   - ibn-kathir-tafsir
   - tabari-tafsir
+  - bukhari-sahih
+  - surur-atheism
 ---
 
-When a question troubles us about our own beliefs, it is tempting to compare our view, with all its difficulties in plain sight, against an alternative we have only seen at its most attractive. That is not a fair comparison. A fair one asks **both** views the same questions.
+When a believer offers to show you how to compare fairly, look at who wrote the questions. They tend to be ones his religion answers well. His own difficulties are filed as open, to be solved some day, while the other side's are counted as defeats.
 
-## The Qur'an's own tone
+Religions also contradict one another, so a careful person may see little reason to take any of them as an answer. Behind the suspicion is a sound demand: a comparison is worthless if one side chooses the test, and every view on offer should meet its hardest questions.
 
-The Qur'an sometimes frames a dispute with striking even-handedness:
+Suspicion of a method is healthy, so test the method before testing anything with it. Would you accept these rules if your opponent had written them, and can they leave the person proposing them on the losing side?
 
-> *"Say: Who provides for you from the heavens and the earth? Say: God. And indeed, either we or you are upon guidance or in clear error."* (Quran 34:24)
+## Rules that also bind their author
 
-Classical commentators, as Ibn Kathir notes, saw this as the speech of someone confident enough to let the evidence decide. It does not say "we are right and you are wrong." It invites the listener to weigh the matter. Elsewhere the Qur'an asks people to step away from the crowd to think: *"I advise you of one thing: that you stand for God, in pairs and individually, and then reflect"* (34:46).
+**A comparison is fair when both views are stated at their strongest and face the same questions and the same standard of proof, including the view of whoever proposes the test.**
 
-## Three questions to put to both sides
+### 1. Five things to do to both sides
 
-**1. What happens to a wrong that no human court ever addresses?**
-Many injustices are never put right: crimes never discovered, victims who die before seeing justice. Islam holds that there will be a judgment after death in which every right is restored: *"Whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it"* (99:7–8). A view without an afterlife can still condemn the harm and seek justice in this life, and many people who hold it do. But it has to accept that for many victims there will never be any justice at all. Ask which account fits better with the conviction, shared by almost everyone, that justice *matters*.
+- State each view in the strongest form its holders would accept.
+- Put the same questions to both, including the hardest each side can raise.
+- Ask the same standard of proof of each.
+- Judge which handles the evidence as a whole best.
+- Note what stays open, and what would change your mind.
 
-**2. Why is the world intelligible?**
-Science explains a great many patterns, from inheritance to the regularities physicists describe with mathematics. It assumes, but does not explain, that the universe *has* stable, mathematical order that human minds can grasp. Why should that be? Theism says the world was made by a wise Creator and our minds were made to understand it. The Qur'an asks its readers to look and look again (67:3–4). Other views need their own explanation, or must treat intelligibility as a brute fact.
+The usual trap is to see one view with all its difficulties and the other only at its most attractive.
 
-**3. What guidance did the Prophet leave, and how is it known?**
-This question is internal to Muslims. Someone who decides to rely on "the Qur'an alone" should ask how that view understands the Qur'an's commands to *"obey the Messenger"* (4:59; 4:80) and *"whatever the Messenger gives you, take it"* (59:7). They should also ask how it explains the many practices, like the form of prayer, that Muslims have always learned through the Sunnah. See [why Muslims read the Sunnah](article.html?id=94).
+### 2. A demand the Qur'an makes, and must meet
 
-## Method
+> *"Produce your proof, if you should be truthful."* (Quran 2:111)
 
-1. **State each view in its strongest fair form**, in words its holders would accept.
-2. **Ask the same questions of each.** Do not demand proof from one and accept assumptions from the other.
-3. **Look at what each explains and what it leaves unexplained.** No worldview has zero difficulties. The question is which handles the evidence as a whole best.
-4. **Write down what remains open**, and what evidence would change your mind.
+The words answer a claim that Paradise was for one group alone, yet they bind Muslims too. So does the rebuke of following one's forefathers (2:170). Justice is owed even to a hated people, and even against oneself (5:8, 4:135); applying this to ideas is an extension.
 
-## Leaving a view does not dissolve its question
+Disputing with idol worshippers, the Prophet ﷺ is told to say that *"either we or you are upon guidance or in clear error"* (Quran 34:24). This is courtesy, not doubt: al-Tabari and Ibn Kathir read it as a gracious way of saying the other side is mistaken.
 
-A common experience is worth naming. Someone leaves a position because of a hard question. Then they find that the same question, or a harder one, waits in the new position. Someone troubled by suffering under belief in God may find that, without God, suffering raises questions about meaning and moral standards that are just as pressing. Changing position does not by itself resolve the issue that prompted the change. Only comparing the answers does.
+### 3. Two questions to try it on
 
-The Qur'an's command for fairness applies here too: *"Do not let hatred of a people lead you to injustice. Be just; that is nearer to righteousness"* (5:8).
+Many wrongs are never righted in this life. A view without an afterlife can fight them but must accept that many victims will never receive justice; Islam holds that every deed will be requited (Quran 99:7-8).
+
+Longing proves nothing, but one may ask which account better fits the widely shared conviction that justice matters. That is something to weigh, not a proof of judgment.
+
+Science assumes a stable order that minds can grasp. Theism traces it to a wise Creator, and the Qur'an invites readers to search the sky for flaws (Quran 67:3-4). Another view must explain that order itself, or take it as basic.
+
+Theism also takes something as basic, God. Ask how much each starting point explains: theism offers a mind as the source of an order minds can grasp.
+
+### 4. What disagreement cannot show
+
+Contradictory religions cannot all be right, yet that does not make them all wrong, or their question empty. People also disagree about history and unsettled science.
+
+Islam itself says earlier communities had different laws. But a difference of law is not a contradiction of fact, and the Qur'an describes one call to worship God alone under different laws (Quran 5:48, 21:25). An outsider need not accept that account, so each claim still has to be weighed.
+
+Leaving a position does not dissolve the question that drove you out. Someone troubled by suffering under belief in God may find that without God it raises questions about meaning and moral standards that are just as pressing.
+
+That does not answer the first question, which the believer still faces. Nor is it a case against ever changing your mind, only for comparing both answers.
+
+**Why these rules resist rigging.** Each rule can be turned on the person who states it. Whoever asks for proof must supply it, and whoever lists the other side's difficulties must list his own. Proposing such a test is no guarantee of passing it.
+
+**What the method will not do for you.** It names no winner in advance. Justice and the order of nature do not by themselves establish Islam. No worldview is free of difficulties, Islam included, and some questions may stay open. People who expect no afterlife can and do condemn harm and work for justice.
+
+The habit also serves among Muslims. Someone relying on the Qur'an alone can be asked how he reads its command to obey the Messenger (Quran 4:59, 4:80). That question is internal and compares Islam with no other worldview: see [why Muslims read the Sunnah](article.html?id=94).
+
+## Who set the exam?
+
+**"Look at your sample questions: judgment after death and an orderly universe, the very ground theism likes best. Where is suffering? Where is a God who stays hidden? And your courteous verse had settled the result already: it answers 'God' before it says 'either we or you'."**
+
+The complaint about the questions is fair. Those two were examples, and a comparison that stops there is lopsided. Islam has to face why there is so much suffering, why sincere people disagree and why the evidence is not overwhelming. The method grants it no exemption, and suffering has [its own answer](article.html?id=65).
+
+You are right about the verse too. It has a conclusion and suspends no judgment. What it offers is manners and a shared test: one side is mistaken, and reasons must show which.
+
+A fair inquirer need not be a blank page. You may hold a view while examining another honestly, if you can say what is still open for you and what would move you.
+
+---
+
+Anyone who asks for fairness should be the first to show it. Bring your strongest objection, say what would change your mind, and ask the same of the person across the table.
 
 ## References
 
-- Quran 4:59, 4:80, 5:8, 34:24, 34:46, 59:7, 67:3–4 and 99:7–8.
-- Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, and al-Tabari, *Jami' al-Bayan*, commentary on 34:24 and 34:46.
+- Quran 2:111, 2:170, 2:213, 4:59, 4:80, 4:135, 5:8, 5:48, 21:25, 34:24, 59:7, 67:3-4, 99:7-8.
+- [al-Tabari, *Jami' al-Bayan*, on 34:24](https://quran.ksu.edu.sa/tafseer/tabary/sura34-aya24.html).
+- [Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 34:24](https://quran.ksu.edu.sa/tafseer/katheer/sura34-aya24.html).
+- [Sahih al-Bukhari 3443](https://sunnah.com/bukhari:3443).
+- Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 149.

@@ -1,0 +1,8 @@
+{
+  "id": 46,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 2, al-Ghazali", "problem": "The page reports the encyclopedia's view that he probably met philosophy earlier, but leaves out the other half of 046-e3's note: it also reads his two-year timeline as partly a defence against critics.", "fix": "Optionally add that the encyclopedia reads the timeline as partly a reply to his critics, keeping 'either way he studied it before he answered it'.", "small": true}
+  ]
+}

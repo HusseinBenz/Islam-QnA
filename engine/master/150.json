@@ -1,0 +1,84 @@
+{
+  "id": 150,
+  "question": "Is there any reason to believe we have a soul?",
+  "summary": "No experiment has shown that a soul exists. Why brain activity is consciously felt is still disputed, though, so a purely physical account is not settled. Muslims believe the soul outlives death mainly because God has said so, which depends on the case for God and the Qur'an.",
+  "mirror": [
+    "Whatever we call a person seems to go where the brain goes. Change the brain and you change what someone wants, feels and remembers doing. Thought and choice look like things a living brain does, as digestion is something a stomach does.",
+    "On this view, when the brain dies the person has ended. Wishing otherwise is natural, above all beside a grave. A belief that comforts so much deserves a harder look for that very reason, and nobody should have to ignore what we know about the brain in order to keep it."
+  ],
+  "pivot": "That sets a fair test, and it cuts both ways. Has brain science shown that experience is nothing more than brain activity, and if not, what reason is there to think that anything of us outlasts it?",
+  "core": {
+    "heading": "Is the brain the whole story?",
+    "claim": "**There are real grounds to doubt that a physical description captures the whole person, though belief in life after death rests mainly on revelation.**",
+    "pillars": [
+      {
+        "lead": "What you know from the inside",
+        "body": [
+          "You know a toothache by living through it. No description of brain processes has yet explained why those processes are felt at all.",
+          "Philosophers call this the hard problem of consciousness, *\"the problem of explaining why any physical state is conscious rather than nonconscious\"* (Internet Encyclopedia of Philosophy, 'The Hard Problem of Consciousness').",
+          "Physicalists have replies: some deny there is a problem, others reduce consciousness to something physical. Other philosophers still argue that the mental is something over and above the physical (Stanford Encyclopedia of Philosophy, 'Dualism'). And some who reject physicalism do not believe in a soul either."
+        ],
+        "evidence": ["150-e1", "150-e2"]
+      },
+      {
+        "lead": "More than a body in the Qur'an",
+        "body": [
+          "In the Qur'an a human being is formed from earthly matter, then given a soul that God created, with hearing, sight and understanding (Quran 32:7–9). And God takes souls, at death and in sleep:",
+          "> *\"Then He keeps those for which He has decreed death and releases the others for a specified term.\"* (Quran 39:42)",
+          "Asked about the ruh, the Qur'an says it is God's affair and that people have been given little knowledge (Quran 17:85)."
+        ],
+        "evidence": ["150-e7", "150-e6", "150-e5"]
+      },
+      {
+        "lead": "Why death need not be final",
+        "body": [
+          "The Qur'an records the claim that nothing destroys us but time, and replies that those who say so are assuming, not knowing (Quran 45:24). To the challenge that decayed bones cannot live, it says:",
+          "> *\"He will give them life who produced them the first time; and He is, of all creation, Knowing.\"* (Quran 36:78–79)",
+          "If a Creator made a person once, He can raise that person again. Whether there is such a Creator is [a question to test in its own right](article.html?id=12), as is [what Islam says comes next](article.html?id=8)."
+        ],
+        "evidence": ["150-e9", "150-e10"]
+      }
+    ],
+    "warrant": {
+      "lead": "What each step carries",
+      "body": [
+        "Brain science has not so far shown that a person is only a body, and whether it ever could is disputed. That leaves room for a soul without filling it. What fills it for a Muslim is God's own word, worth as much as the reasons for trusting it."
+      ]
+    },
+    "qualifier": {
+      "lead": "What has not been shown",
+      "body": [
+        "There is no scientific proof of a soul. Arguments from consciousness show at most that a purely physical account is disputed or incomplete, not that anything survives death. The mind also depends heavily on the brain, where events can change what a person wants, feels and believes he has done.",
+        "Survival and resurrection rest mainly on revelation, so they stand on the case for God and for the Qur'an. Muslim scholars also disagree about the soul: Ibn Sina held it to be immaterial, Ibn Qayyim a fine body unlike the visible one (Encyclopedia.com, 'Soul: Islamic Concepts'). Commentators differ even on whether the ruh of 17:85 is the human soul."
+      ],
+      "keeps": ["150-q1", "150-q2", "150-q3", "150-q4"]
+    }
+  },
+  "inoculation": {
+    "heading": "When a current creates the wish",
+    "objection": "Science keeps closing your gap. Stimulate the right spot in a brain and a person badly wants to move, or even believes he has moved when he has not. If electricity can manufacture a wish, what is left for a soul to do? And how would something non-physical move an arm?",
+    "response": [
+      "The finding is real. In a 2009 study by Desmurget and colleagues, stimulating part of the brain led patients *\"to experience a powerful desire to move\"* (British Psychological Society Research Digest, 'In search of the conscious will'). Few patients were tested, but wanting clearly depends on the brain.",
+      "Dependence is still a different claim from identity. Nor should belief in a soul rest on whatever science has yet to explain. Explaining what a brain does is separate from explaining why it is felt, and philosophers disagree whether that difference will last.",
+      "The arm is a serious difficulty for a wholly non-physical soul, and Islam is not tied to one, since the Qur'an does not say what the soul is made of. Ibn Sina held it immaterial: the puzzle of experience counts in favour of that view, and this problem stands against it.",
+      "Ibn Qayyim and many theologians held material views, which ease the problem. But the argument from consciousness does not by itself support such a soul, and belief in it rests on revelation."
+    ],
+    "evidence": ["150-e3", "150-e1", "150-e2", "150-e8"]
+  },
+  "close": "A comforting idea earns nothing by being comforting, and is not false for that reason either. What deserves weighing is whether there is a Creator, and whether He has told us what comes after.",
+  "handled": ["150-o1", "150-o2", "150-o3", "150-o5"],
+  "more": [
+    {
+      "objection": "150-o4",
+      "claim": "Conscience is no God-given faculty but a product of society, its standards shifting with interests, and good means only what is useful.",
+      "reply": "Upbringing does shape people, and Islam says as much (Sahih al-Bukhari 1385). But being taught a moral sense does not by itself show that nothing is really right or wrong, as school does not make sums a social invention. Nor do some varying standards show that all vary. That good means only what is useful is a further claim, which social teaching does not establish. For Islam an inborn moral sense can be nurtured or corrupted (Quran 91:7–10). This is no proof of a soul; see [whether morality needs God](article.html?id=175).",
+      "evidence": ["150-e13", "150-e14"]
+    },
+    {
+      "objection": "150-o6",
+      "claim": "At séances people seem to call up the dead, so religion owes an account of what is happening there.",
+      "reply": "Islam gives no support to summoning the dead: God keeps the souls of those who have died (Quran 39:42), and a barrier stands until the resurrection (Quran 23:99–100). Trickery must be ruled out first. The Prophet ﷺ also warned that fortune-tellers mix a word snatched by a jinn with a hundred lies (Sahih al-Bukhari 5762). Applying that to séances is an inference.",
+      "evidence": ["150-e11", "150-e6", "150-e12"]
+    }
+  ]
+}

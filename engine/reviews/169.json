@@ -1,0 +1,9 @@
+{
+  "id": 169,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, response", "problem": "The objection is that the distinctions are added words that could reconcile any two sentences. The response answers with the age of the method and two cases that do not explain 55:39. The best reply, that a rebuking question is found in the text itself (37:24-25) and is not imported, sits only in the pillar and the warrant.", "fix": "Add one sentence after 'Part of this stands' saying that at least one of the distinctions, the rebuking question, is visible in the Qur'an's own words (37:24-25), though 55:39 does not name it.", "small": true},
+    {"part": "pillar 2, first sentence", "problem": "'Builds on this' suggests al-Shinqiti argues from 37:24-25. The evidence records only that he separates a rebuking question from an information-seeking one.", "fix": "Write 'draws this distinction' in place of 'builds on this'.", "small": true}
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "id": 3,
+  "question": "Does Islam promote violence?",
+  "question_ar": "هل يدعو الإسلام إلى العنف؟",
+  "opposing_view": {
+    "claim": "Violence is built into Islam: the Qur'an commands fighting non-Muslims, Muhammad waged war repeatedly and is the model to imitate, and militants who kill in his name are following authentic texts rather than twisting them.",
+    "fair_concern": "People are being killed by men who quote scripture, and anyone who cares about their victims is right to ask for an answer that faces those texts instead of waving them away.",
+    "cite": [
+      {"en": "Robert Spencer, *The Truth about Muhammad*, pp. 5–6, 8–11", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 5–6, 8–11", "url": "", "source": "spencer-truth"}
+    ]
+  },
+  "items": [
+    {
+      "id": "003-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an likens one unjust killing to killing all humanity, and saving one life to saving all.",
+      "quote": "Whoever kills a soul — unless for a soul or for corruption in the land — it is as if he had slain mankind entirely. And whoever saves one, it is as if he had saved mankind entirely.",
+      "quote_ar": "مَن قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِي الْأَرْضِ فَكَأَنَّمَا قَتَلَ النَّاسَ جَمِيعًا وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا",
+      "cite": [
+        {"en": "Quran 5:32", "ar": "المائدة: 32"},
+        {"en": "Ibn Kathir, Tafsir, on 5:32", "ar": "ابن كثير، تفسير القرآن العظيم، تفسير المائدة: 32", "url": "https://quran.com/5:32/tafsirs/ar-tafsir-ibn-kathir", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "The verse opens 'We decreed upon the Children of Israel', which the original's quotation leaves out. Ibn Kathir reports that al-Hasan al-Basri was asked whether it applies to Muslims as it did to them, and swore that it does. It excepts retaliation and 'corruption in the land', and 5:33 sets severe penalties for those who wage war and spread corruption.",
+      "checked": "lookup.py, quran 5:32-34; https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/5:32"
+    },
+    {
+      "id": "003-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet defined a Muslim by others being safe from his tongue and hand.",
+      "quote": "The Muslim is the one from whose tongue and hand the people are safe",
+      "quote_ar": "المسلم من سلم الناس من لسانه ويده",
+      "cite": [
+        {"en": "Sunan al-Nasa'i 4995", "ar": "سنن النسائي 4995", "url": "https://sunnah.com/nasai:4995"},
+        {"en": "Sahih al-Bukhari 10", "ar": "صحيح البخاري 10", "url": "https://sunnah.com/bukhari:10", "source": "bukhari-sahih"}
+      ],
+      "note": "Attribution correction: the wording 'the people' is al-Nasa'i's (graded sahih or hasan sahih), which adds that the believer is one with whom people's lives and wealth are safe. Al-Bukhari 10 says 'the Muslims' (المسلمون), the wording the Arabic original quotes. Do not cite al-Bukhari for 'the people'.",
+      "checked": "lookup.py, nasai:4995 and bukhari:10"
+    },
+    {
+      "id": "003-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Fighting was permitted to people who were being fought, wronged and driven from their homes, and the command is to fight those who fight, without transgressing.",
+      "quote": "Fight in the way of Allāh those who fight against you but do not transgress. Indeed, Allāh does not like transgressors.",
+      "quote_ar": "وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا ۚ إِنَّ اللَّهَ لَا يُحِبُّ الْمُعْتَدِينَ",
+      "cite": [
+        {"en": "Quran 2:190", "ar": "البقرة: 190"},
+        {"en": "Quran 22:39-40", "ar": "الحج: 39-40"}
+      ],
+      "note": "22:40 speaks of those evicted only for saying 'Our Lord is Allah', and of protecting monasteries, churches, synagogues and mosques. Some early authorities held that 2:190 was later abrogated (answer 155).",
+      "checked": "lookup.py, quran 2:190-194 and 22:39-40"
+    },
+    {
+      "id": "003-e4",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "An enemy who withdraws, does not fight and offers peace is not to be fought, and an inclination to peace is to be met with peace.",
+      "quote": "So if they remove themselves from you and do not fight you and offer you peace, then Allāh has not made for you a cause [for fighting] against them.",
+      "quote_ar": "فَإِنِ اعْتَزَلُوكُمْ فَلَمْ يُقَاتِلُوكُمْ وَأَلْقَوْا إِلَيْكُمُ السَّلَمَ فَمَا جَعَلَ اللَّهُ لَكُمْ عَلَيْهِمْ سَبِيلًا",
+      "cite": [
+        {"en": "Quran 4:90", "ar": "النساء: 90"},
+        {"en": "Quran 8:61", "ar": "الأنفال: 61"}
+      ],
+      "note": "The next verse, 4:91, orders seizing and killing those who do not withdraw, offer peace or restrain their hands: the same condition seen from the other side. 8:60, the verse before 8:61, orders the believers to prepare whatever force and war horses they can, in order to frighten the enemy of God and their own enemy. 5:82 says the believers will find the Jews and the polytheists strongest in enmity toward them and the Christians nearest in affection; it gives no order.",
+      "checked": "lookup.py, quran 4:90-91, 8:60-61 and 5:82"
+    },
+    {
+      "id": "003-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet forbade killing women and children, and also forbade treachery, mutilation and killing a hired labourer.",
+      "quote": "forbade the killing of women and children",
+      "cite": [
+        {"en": "Sahih al-Bukhari 3015", "ar": "صحيح البخاري 3015", "url": "https://sunnah.com/bukhari:3015", "source": "bukhari-sahih"},
+        {"en": "Sunan Abi Dawud 2613", "ar": "سنن أبي داود 2613", "url": "https://sunnah.com/abudawud:2613", "source": "abu-dawud-sunan"},
+        {"en": "Sunan Abi Dawud 2669", "ar": "سنن أبي داود 2669", "url": "https://sunnah.com/abudawud:2669", "source": "abu-dawud-sunan"}
+      ],
+      "note": "Both Abu Dawud reports are graded sound. 2613 also says to fight whoever disbelieves in God. A sahih report on night raids says women and children caught in them are 'from them' (al-Bukhari 3012); al-Nawawi reads it as covering attacks where they cannot be told apart, not deliberate targeting.",
+      "checked": "lookup.py, bukhari:3015, bukhari:3012, abudawud:2613 and abudawud:2669; https://hadithprophet.com/hadith-50535.html (al-Nawawi, as verified in answer 92)"
+    },
+    {
+      "id": "003-e6",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Islam's war rules forbid harming the elderly and destroying crops or trees.",
+      "cite": [
+        {"en": "Malik, al-Muwatta' 968", "ar": "مالك، الموطأ 968", "url": "https://sunnah.com/malik:968"}
+      ],
+      "note": "Overstated as an absolute rule. These words are Abu Bakr's, through a broken chain (graded weak), and the report naming the old man from the Prophet (Abu Dawud 2614) is also graded weak. Many jurists did extend protection to non-fighting elderly and others. On trees, the Prophet had palms of Banu al-Nadir cut and burned during their siege (al-Bukhari 4031, Quran 59:5).",
+      "checked": "lookup.py, malik:968, abudawud:2614, bukhari:4031 and quran 59:5"
+    },
+    {
+      "id": "003-e7",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an rules out forcing anyone into the religion.",
+      "quote": "There shall be no compulsion in [acceptance of] the religion.",
+      "quote_ar": "لَا إِكْرَاهَ فِي الدِّينِ",
+      "cite": [{"en": "Quran 2:256", "ar": "البقرة: 256"}],
+      "note": "Al-Tabari holds that no part of it was abrogated, but reads it as covering those from whom jizya may be taken (answers 25 and 155).",
+      "checked": "lookup.py, quran 2:256"
+    },
+    {
+      "id": "003-e8",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The passage around the 'sword verse' concerns a treaty war: it exempts polytheists who kept their treaties, grants asylum to one who asks, and names oath-breaking and first attack as the offence.",
+      "quote": "Would you not fight against a people who broke their oaths and determined to expel the Messenger, and they had begun [the attack upon] you the first time?",
+      "quote_ar": "أَلَا تُقَاتِلُونَ قَوْمًا نَّكَثُوا أَيْمَانَهُمْ وَهَمُّوا بِإِخْرَاجِ الرَّسُولِ وَهُم بَدَءُوكُمْ أَوَّلَ مَرَّةٍ",
+      "cite": [
+        {"en": "Quran 9:4-6", "ar": "التوبة: 4-6"},
+        {"en": "Quran 9:13", "ar": "التوبة: 13"}
+      ],
+      "note": "9:5 itself releases those who repent, pray and give zakah, which means accepting Islam. 9:6 orders that a polytheist who asks protection be escorted to safety, with no condition that he convert.",
+      "checked": "lookup.py, quran 9:4-6 and 9:13"
+    },
+    {
+      "id": "003-e9",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Kindness and justice toward non-Muslims who neither fight Muslims over religion nor expel them are permitted, and God loves those who act justly.",
+      "quote": "Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them.",
+      "quote_ar": "لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَارِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ",
+      "cite": [{"en": "Quran 60:8", "ar": "الممتحنة: 8"}],
+      "checked": "lookup.py, quran 60:8"
+    },
+    {
+      "id": "003-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When Usama killed a fighter who had just declared faith, the Prophet rebuked him repeatedly and would not accept a guess about the man's heart as grounds for killing him.",
+      "quote": "Did you tear his heart in order to find out whether it had professed or not?",
+      "quote_ar": "أفلا شققت عن قلبه حتى تعلم أقالها أم لا",
+      "cite": [
+        {"en": "Sahih Muslim 96", "ar": "صحيح مسلم 96", "url": "https://sunnah.com/muslim:96a", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 6872", "ar": "صحيح البخاري 6872", "url": "https://sunnah.com/bukhari:6872", "source": "bukhari-sahih"}
+      ],
+      "note": "Bears directly on groups that declare other Muslims unbelievers and kill them.",
+      "checked": "lookup.py, muslim:96 and bukhari:6872"
+    },
+    {
+      "id": "003-e11",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Methods militants use are condemned in authentic reports: killing oneself is punished in the Fire, and killing a person under treaty bars the killer from the scent of Paradise.",
+      "quote": "Whoever killed a person having a treaty with the Muslims, shall not smell the smell of Paradise",
+      "quote_ar": "من قتل معاهدا لم يرح رائحة الجنة",
+      "cite": [
+        {"en": "Sahih al-Bukhari 3166", "ar": "صحيح البخاري 3166", "url": "https://sunnah.com/bukhari:3166", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 5778", "ar": "صحيح البخاري 5778", "url": "https://sunnah.com/bukhari:5778", "source": "bukhari-sahih"},
+        {"en": "Quran 4:29", "ar": "النساء: 29"}
+      ],
+      "note": "Defenders of suicide attacks argue that they differ from ordinary suicide, so pair this with the ban on killing women and children rather than resting on it alone.",
+      "checked": "lookup.py, bukhari:3166, bukhari:5778 and quran 4:29"
+    },
+    {
+      "id": "003-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Companion Ibn Umar explained 'fight them until there is no fitnah' as ending the persecution in which a believer was killed or chained for his religion, a goal he said had been reached.",
+      "quote": "And fight against them until there is no fitnah and [until] the religion [i.e., worship], all of it, is for Allāh. And if they cease - then indeed, Allāh is Seeing of what they do.",
+      "quote_ar": "وَقَاتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌ وَيَكُونَ الدِّينُ كُلُّهُ لِلَّهِ ۚ فَإِنِ انتَهَوْا فَإِنَّ اللَّهَ بِمَا يَعْمَلُونَ بَصِيرٌ",
+      "cite": [
+        {"en": "Quran 8:39", "ar": "الأنفال: 39"},
+        {"en": "Sahih al-Bukhari 4650", "ar": "صحيح البخاري 4650", "url": "https://sunnah.com/bukhari:4650", "source": "bukhari-sahih"}
+      ],
+      "note": "Not the only classical reading: al-Tabari, citing Ibn Abbas, Mujahid, Qatada and others, reads fitnah in the parallel verse 2:193 as polytheism itself. Ibn Umar was explaining why he would not join a war between Muslims.",
+      "checked": "lookup.py, quran 8:39 and bukhari:4650; https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:193 (as verified in answer 136)"
+    },
+    {
+      "id": "003-e13",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Aisha reported that the Prophet never struck anyone with his hand except when fighting in God's cause, and that his character was the Qur'an.",
+      "quote": "never beat anyone with his hand, neither a woman nor a servant, but only, in the case when he had been fighting in the cause of Allah",
+      "quote_ar": "ما ضرب رسول الله صلى الله عليه وسلم شيئا قط بيده ولا امرأة ولا خادما إلا أن يجاهد في سبيل الله",
+      "cite": [
+        {"en": "Sahih Muslim 2328", "ar": "صحيح مسلم 2328", "url": "https://sunnah.com/muslim:2328a", "source": "muslim-sahih"},
+        {"en": "Sahih Muslim 746", "ar": "صحيح مسلم 746", "url": "https://sunnah.com/muslim:746a", "source": "muslim-sahih"}
+      ],
+      "note": "Keep the exception: he did fight. The words 'his character was the Qur'an' are in 746.",
+      "checked": "lookup.py, muslim:2328 and muslim:746"
+    },
+    {
+      "id": "003-e14",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Classical law also taught offensive jihad: Ibn Qudama calls it a collective duty in the view of nearly all scholars, part of which is that an army is sent every year against the enemy in their lands.",
+      "quote": "And every year an army is sent to raid the enemy in their lands.",
+      "quote_ar": "ويبعث في كل سنة جيش يغيرون على العدو في بلادهم",
+      "cite": [
+        {"en": "Ibn Qudama, al-Mughni, vol. 9, pp. 196-197", "ar": "ابن قدامة، المغني، ج 9، ص 196-197", "url": "https://shamela.ws/book/8463/4111", "source": "ibn-qudama-mughni"},
+        {"en": "Ibn Kathir, Tafsir, on 9:123", "ar": "ابن كثير، تفسير القرآن العظيم، تفسير التوبة: 123", "url": "https://quran.com/9:123/tafsirs/ar-tafsir-ibn-kathir", "source": "ibn-kathir-tafsir"}
+      ],
+      "note": "Ibn Kathir reads 9:123 as the order of campaigns, nearest first: Arabia, then Tabuk, then the conquests under Abu Bakr and Umar. This is an admission, not support for 'no violence'. It was a public duty carried out by rulers, not a licence for private killing. Ibn Taymiyyah reports that the majority held the ground for fighting to be the enemy's waging war, al-Shafi'i that it was unbelief (answer 136).",
+      "checked": "https://shamela.ws/book/8463/4110 and https://shamela.ws/book/8463/4111 (as verified in answer 136); https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/9:123"
+    },
+    {
+      "id": "003-e15",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "In 2014 an open letter signed at first by 122 Muslim scholars answered the leader of ISIS from Islam's own sources, rejecting the killing of innocents, envoys, journalists and aid workers, forced conversion and the abuse of Christians.",
+      "cite": [
+        {"en": "Open Letter to al-Baghdadi (2014)", "ar": "الرسالة المفتوحة إلى أبي بكر البغدادي (2014)", "url": "https://en.wikipedia.org/wiki/Letter_to_Baghdadi"}
+      ],
+      "note": "Signatories include Abdullah bin Bayyah and Egypt's mufti Shawki Allam. The letter also says jihad is defensive and requires a just cause, purpose and rules of conduct; that is a modern scholarly position and differs from the classical doctrine in 003-e14. The militants did not accept it.",
+      "checked": "https://en.wikipedia.org/wiki/Letter_to_Baghdadi"
+    },
+    {
+      "id": "003-e16",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet warned of people who would recite the Qur'an without it passing beyond their throats and who would kill Muslims while leaving idol-worshippers alone.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 3344", "ar": "صحيح البخاري 3344", "url": "https://sunnah.com/bukhari:3344", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 1064", "ar": "صحيح مسلم 1064", "url": "https://sunnah.com/muslim:1064a", "source": "muslim-sahih"}
+      ],
+      "note": "Early Muslims applied it to the Kharijites. It names no modern group; say only that the tradition knew that fervent quoting of the Qur'an can go with murderous misreading.",
+      "checked": "lookup.py, bukhari:3344 and muslim:1064"
+    }
+  ],
+  "objections": [
+    {
+      "id": "003-o1",
+      "objection": "Militants are not hijacking Islam. Muhammad's battles, the call to jihad, the march to Tabuk, the order to clear non-Muslims from Arabia, the fate of Banu Qurayza, verses such as 8:60, 9:5 and 5:82 and the promise of booty or Paradise are all in well-attested sources, which offer no other Muhammad.",
+      "answer": "Much of the material is real: the Prophet fought, marched towards Byzantine land at Tabuk, ordered removals from Arabia, and the men of Banu Qurayza were put to death after siding with besiegers. What militant use drops is setting and limit. Tabuk ended without battle; most jurists confine the residence ban to the Hijaz; 8:60 is followed by the order to accept peace; 5:82 describes enmity and commands nothing; the promised reward depends on a sincere motive. The same sources forbid killing women and children and treaty-holders, rebuke Usama, and warn of violent reciters. So the early sources do show more than a warrior.",
+      "evidence": ["003-e5", "003-e10", "003-e11", "003-e16", "003-e4"],
+      "cite": [
+        {"en": "Robert Spencer, *The Truth about Muhammad*, pp. 185–191, 194", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 185–191, 194", "url": "", "source": "spencer-truth"},
+        {"en": "Sahih al-Bukhari 4121", "ar": "صحيح البخاري 4121", "url": "https://sunnah.com/bukhari:4121", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 3123", "ar": "صحيح البخاري 3123", "url": "https://sunnah.com/bukhari:3123", "source": "bukhari-sahih"}
+      ],
+      "allegations": ["003-a1"]
+    },
+    {
+      "id": "003-o2",
+      "objection": "Muhammad waged war again and again, the Qur'an makes him the pattern to follow and obeying him the same as obeying God, so a Muslim who fights as he fought is faithful, and peaceful Muslims have no textual answer.",
+      "answer": "He did fight: a Companion counted nineteen expeditions, and Aisha's report makes fighting in God's cause the one exception to his never striking anyone. Following him means following all of it, limits included: he barred targeting women and children and rebuked killing on suspicion, and the Qur'an he lived by requires accepting peace. 4:80 goes on to say he was not sent as a guardian over those who turn away. Peaceful Muslims do answer from these texts, as scholars did to ISIS. Jurists did, however, also draw offensive war law from his campaigns.",
+      "evidence": ["003-e13", "003-e5", "003-e4", "003-e10", "003-e15", "003-e14"],
+      "cite": [
+        {"en": "Robert Spencer, *The Truth about Muhammad*, pp. 5–6, 8–11", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 5–6, 8–11", "url": "", "source": "spencer-truth"},
+        {"en": "Sahih al-Bukhari 3949", "ar": "صحيح البخاري 3949", "url": "https://sunnah.com/bukhari:3949", "source": "bukhari-sahih"},
+        {"en": "Quran 33:21 and 4:80", "ar": "الأحزاب: 21؛ النساء: 80"}
+      ],
+      "allegations": ["003-a2"]
+    },
+    {
+      "id": "003-o3",
+      "objection": "The Qur'an plainly commands violence against non-Muslims: kill the polytheists unless they convert (9:5), fight the People of the Book until they pay (9:29), fight the unbelievers nearest you (9:123), fight until religion is God's (8:39), and kill them wherever you find them (4:91, 33:61). This is mainstream teaching.",
+      "answer": "These are real commands and should not be explained away. But 4:91 applies to those who will not withdraw or offer peace, after 4:90 forbids fighting those who do; 33:61 follows a condition, if agitators in Medina do not stop; 9:5 sits among treaty-breakers, with treaty-keepers and asylum seekers exempted, though its release condition is accepting Islam. 9:29 ends in payment of jizya, not conversion, yet is not only a reply to attack. 8:39 was explained by Ibn Umar as ending persecution, and by others as ending polytheism. Classical commentators did read 9:123 as a plan of expansion.",
+      "evidence": ["003-e8", "003-e4", "003-e12", "003-e14", "003-e7", "003-e9"],
+      "cite": [
+        {"en": "cspii.org, “What the books leave out australian university academics”", "ar": "موقع cspii.org، صفحة “What the books leave out australian university academics”", "url": "https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/", "source": "cspii"},
+        {"en": "Quran 9:29 and 9:123", "ar": "التوبة: 29 و123"},
+        {"en": "Quran 4:91 and 33:60-61", "ar": "النساء: 91؛ الأحزاب: 60-61"}
+      ],
+      "allegations": ["003-a3"]
+    },
+    {
+      "id": "003-o4",
+      "objection": "The verse about killing all mankind was addressed to the Children of Israel, carries exceptions, and is followed at once by crucifixion and amputation for those who oppose God.",
+      "answer": "The wording is as he says. Ibn Kathir reports al-Hasan al-Basri affirming that it binds Muslims too. 5:33 is a penalty for those who wage war and spread corruption, applied by a court to offences such as armed violence; it gives no individual a right to kill, and 5:34 excepts those who repent before capture.",
+      "evidence": ["003-e1"],
+      "cite": [{"en": "Quran 5:33-34", "ar": "المائدة: 33-34"}]
+    },
+    {
+      "id": "003-o5",
+      "objection": "The rules of engagement are thinner than claimed: the Prophet allowed night raids that killed women and children, and cut down and burned an enemy's palm trees.",
+      "answer": "Both reports are authentic. The night-raid report is read as covering attacks where people cannot be told apart, not choosing women and children as targets, which other reports forbid. The palms of Banu al-Nadir were cut during a siege and the Qur'an approves it, so a flat rule against destroying trees should not be claimed. The firm limits are the ones on whom may be targeted.",
+      "evidence": ["003-e5", "003-e6"],
+      "cite": [
+        {"en": "Sahih al-Bukhari 3012", "ar": "صحيح البخاري 3012", "url": "https://sunnah.com/bukhari:3012", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 4031", "ar": "صحيح البخاري 4031", "url": "https://sunnah.com/bukhari:4031", "source": "bukhari-sahih"},
+        {"en": "Quran 59:5", "ar": "الحشر: 5"}
+      ]
+    },
+    {
+      "id": "003-o6",
+      "objection": "Calling Islamic fighting defensive is a modern apology; the classical jurists taught regular offensive campaigns.",
+      "answer": "Largely true of classical law, and it should be admitted: Ibn Qudama records offensive jihad as a collective duty. The defensive reading rests on 2:190, 22:39 and 60:8, was held in some form by Ibn Taymiyyah's majority on the ground for fighting, and is widely argued by scholars today. Even the classical doctrine was a ruler's duty under rules of war, not a licence for private attacks on civilians.",
+      "evidence": ["003-e14", "003-e3", "003-e9", "003-e15"],
+      "cite": [
+        {"en": "Ibn Taymiyyah, Qa'ida mukhtasara fi qital al-kuffar, pp. 87-95 and 133", "ar": "ابن تيمية، قاعدة مختصرة في قتال الكفار ومهادنتهم، ص 87-95 و133", "url": "https://shamela.ws/book/147669"}
+      ]
+    }
+  ],
+  "qualifiers": [
+    {"id": "003-q1", "text": "Islam is not pacifism: it permits and honours fighting under conditions, the Prophet fought, and hard episodes such as the execution of the men of Banu Qurayza happened.", "must_keep": true},
+    {"id": "003-q2", "text": "Militants quote real verses and reports; the dispute is over their setting, conditions and limits, not over whether the texts exist.", "must_keep": true},
+    {"id": "003-q3", "text": "The defensive reading is not the only one: classical jurists also taught offensive campaigns by the ruler, and 9:29 commands fighting until jizya is paid, which is more than self-defence.", "must_keep": true},
+    {"id": "003-q4", "text": "The bans on killing women, children and hired labourers are firm; the wider list naming the elderly, crops and trees rests on weaker reports and juristic opinion, and the Prophet did cut palms during a siege.", "must_keep": true},
+    {"id": "003-q5", "text": "The quotation of 5:32 omits that it is worded as a decree to the Children of Israel.", "must_keep": false},
+    {"id": "003-q6", "text": "The wording 'the people are safe' belongs to al-Nasa'i's report; al-Bukhari's says 'the Muslims'.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 26, "why": "what jihad means and the sword verse"},
+    {"article": 92, "why": "the limits on fighting"},
+    {"article": 136, "why": "whether war is commanded until the whole world submits"},
+    {"article": 155, "why": "whether later war verses cancelled the peaceful ones"},
+    {"article": 84, "why": "what happened to Banu Qurayza"},
+    {"article": 163, "why": "why non-Muslims were told to leave Arabia"}
+  ],
+  "further_reading": []
+}

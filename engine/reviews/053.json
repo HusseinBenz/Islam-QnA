@@ -1,0 +1,13 @@
+{
+  "id": 53,
+  "round": 1,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1, table", "problem": "Small: the row 'After an answer: Eased for good' does not allow for a poor answer. The opposing view says a returning thought means something is not yet persuaded, and only the summary ('a good answer') and the pivot leave room for that.", "fix": "Write 'Eased by a good answer', and add one sentence: a thought that returns because you still want to understand something the answer missed is still a question.", "small": true},
+    {"part": "pillar 1", "problem": "Small: the table rests on a background item with no source, and the reader meets that caveat only two pillars later.", "fix": "Introduce the table as 'a rough guide, not a diagnosis'.", "small": true},
+    {"part": "inoculation, first paragraph", "problem": "Small: 'One that can be set down...' follows 'a particular chain of questions', so 'One' seems to mean a chain.", "fix": "Write 'A question that can be set down, studied and settled should be answered'.", "small": true},
+    {"part": "inoculation response", "problem": "Small: the objection says the formula may add guilt when the thought returns. The response does not take this up; only the qualifier does.", "fix": "Add one sentence: the same reports tell the sufferer that the unwilled thought is not a sin or proof of unbelief.", "small": true},
+    {"part": "pillar 3, last paragraph", "problem": "Small: Quran 16:43 is offered as an example of how sincere asking is received, but its hearers were doubting that God sends men as messengers, and the evidence does not call them sincere.", "fix": "Drop the sentence, or say only that the Qur'an tells even such doubters to ask those who know.", "small": true},
+    {"part": "close", "problem": "Small: 'If you cannot tell which you are facing, a doctor is a sound person to ask' is wider than the evidence, which points to a doctor when thoughts or rituals take much time, distress or disrupt life. A doctor cannot settle a calm religious question.", "fix": "Tie the sentence to distress or disruption of daily life.", "small": true}
+  ]
+}

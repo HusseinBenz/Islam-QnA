@@ -1,0 +1,9 @@
+{
+  "id": 17,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "inoculation, third response paragraph", "problem": "'Thus' follows 'outsiders cannot verify a given case', so it reads as 'therefore' when the Bi'r Ma'una line is meant as an example.", "fix": "Write: 'One example is a line once recited about the men killed at Bi'r Ma'una: the report says it was later lifted (Sahih al-Bukhari 4095).'", "small": true},
+    {"part": "qualifier, third paragraph (017-q3)", "problem": "'Not every early manuscript matches' does not say what it fails to match. Pillar 2 makes it clear, but the admission should stand on its own.", "fix": "Write: 'Not every early manuscript matches today's text, as Sana'a shows'.", "small": true}
+  ]
+}

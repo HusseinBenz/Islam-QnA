@@ -1,0 +1,297 @@
+{
+  "id": 107,
+  "question": "How did classical jurists read the apostasy penalty alongside \"no compulsion in religion\"?",
+  "question_ar": "كيف جمع الفقهاء المتقدمون بين عقوبة الردة وقوله تعالى «لا إكراه في الدين»؟",
+  "opposing_view": {
+    "claim": "The Qur'an's \"no compulsion\" means little if a person who leaves Islam is to be put to death: the penalty rests on the Prophet's own words and was upheld by the jurists, so faith that is free to enter is not free to leave.",
+    "fair_concern": "Nobody should have to profess a belief out of fear; conscience should be free to change its mind, and a faith held under threat is not worth much.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "107-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an states that there is no compulsion in religion because the right course has become clear from the wrong.",
+      "quote": "There is no compulsion in religion. The right course has become clear from the wrong.",
+      "quote_ar": "لَا إِكْرَاهَ فِي الدِّينِ ۖ قَد تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ",
+      "cite": [{"en": "Quran 2:256", "ar": "البقرة: 256", "url": "", "source": ""}]
+    },
+    {
+      "id": "107-e2",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "The early explanations of 2:256 concern entering Islam: al-Tabari records that it protects the People of the Book and others from whom jizya is accepted, or that it was revealed about Ansar who wanted to force their Jewish-raised children into Islam; he preferred to apply it to those who may pay jizya, and Ibn Kathir explains it as meaning nobody is to be compelled to enter Islam.",
+      "cite": [
+        {"en": "Al-Tabari, Jami' al-Bayan, 4:554, on 2:256", "ar": "الطبري، جامع البيان، 4/554، تفسير البقرة: 256", "url": "", "source": "tabari-tafsir"},
+        {"en": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 1:687, on 2:256", "ar": "ابن كثير، تفسير القرآن العظيم، 1/687، تفسير البقرة: 256", "url": "", "source": "ibn-kathir-tafsir"},
+        {"en": "Sunan Abi Dawud 2682", "ar": "سنن أبي داود 2682", "url": "https://sunnah.com/abudawud:2682", "source": "abu-dawud-sunan"}
+      ],
+      "note": "Al-Tabari also says the Ansar report is sound and that the ruling, though revealed about particular people, covers everyone in their position, and he rejects the claim that the verse was abrogated.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:256; lookup.py, abudawud:2682"
+    },
+    {
+      "id": "107-e3",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Al-Tabari did not extend 2:256 to apostates: he says the Muslims transmitted that the Prophet compelled some to Islam on pain of death, naming the idol worshippers of the Arabs and the one who left Islam for unbelief.",
+      "quote_ar": "لا إكراه في الدين لأحد ممن حل قبول الجزية منه بأدائه الجزية، ورضاه بحكم الإسلام",
+      "cite": [{"en": "Al-Tabari, Jami' al-Bayan, on 2:256", "ar": "الطبري، جامع البيان، تفسير البقرة: 256", "url": "", "source": "tabari-tafsir"}],
+      "note": "This is the direct classical answer to the question: the verse was read as covering those who may keep their religion, not those who leave Islam. The quoted Arabic is al-Tabari's own conclusion: no compulsion applies to anyone from whom jizya may be accepted, on his paying it and accepting the rule of Islam.",
+      "checked": "https://api.quran.com/api/v4/tafsirs/15/by_ayah/2:256"
+    },
+    {
+      "id": "107-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Sahih al-Bukhari records the Prophet's command to kill whoever changes his religion, and also records Mu'adh insisting on the execution of a Jew who had become Muslim and then gone back, calling it the judgement of God and His Messenger.",
+      "quote": "Whoever changes his religion, kill him",
+      "quote_ar": "من بدّل دينه فاقتلوه",
+      "cite": [
+        {"en": "Sahih al-Bukhari 6922", "ar": "صحيح البخاري 6922", "url": "https://sunnah.com/bukhari:6922", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 6923", "ar": "صحيح البخاري 6923", "url": "https://sunnah.com/bukhari:6923", "source": "bukhari-sahih"},
+        {"en": "Sunan Abi Dawud 4355", "ar": "سنن أبي داود 4355", "url": "https://sunnah.com/abudawud:4355", "source": "abu-dawud-sunan"}
+      ],
+      "note": "In 6922 the words are quoted by Ibn Abbas about people 'Ali had burned. A version in Abu Dawud 4355 of the Yemen case (graded sahih by al-Albani) adds, from one of its narrators, that the man had been asked to repent beforehand. Neither report of the Yemen case mentions fighting or treason.",
+      "checked": "lookup.py, bukhari:6922, bukhari:6923, abudawud:4355"
+    },
+    {
+      "id": "107-e5",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "A hadith in both Sahih collections makes a Muslim's blood lawful in only three cases, one being the person who leaves his religion and separates from the community; jurists read the last words as tying the matter to loyalty to the community.",
+      "quote": "the one who abandons his religion and separates from the community",
+      "quote_ar": "والتارك لدينه المفارق للجماعة",
+      "cite": [
+        {"en": "Sahih al-Bukhari 6878", "ar": "صحيح البخاري 6878", "url": "https://sunnah.com/bukhari:6878", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 1676", "ar": "صحيح مسلم 1676", "url": "https://sunnah.com/muslim:1676a", "source": "muslim-sahih"},
+        {"en": "Quran 3:72", "ar": "آل عمران: 72", "url": "", "source": ""}
+      ],
+      "note": "Setting: religion and political allegiance were bound together, and leaving the faith often meant joining its enemies. Quran 3:72 mentions a tactic of professing belief in the morning and disbelief at evening to unsettle the believers. Many jurists took 'separates from the community' as describing every apostate, not as an extra condition of rebellion.",
+      "checked": "lookup.py, bukhari:6878, muslim:1676, quran 3:72"
+    },
+    {
+      "id": "107-e6",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Another sound narration of the three cases, from Aisha, words the third as a man who leaves Islam and wages war against God and His Messenger.",
+      "quote": "a man who left Islam and waged war against Allah, the Might and Sublime, and His Messenger, who should be killed, or crucified, or banished from the land",
+      "quote_ar": "رَجُلٌ يَخْرُجُ مِنَ الإِسْلاَمِ يُحَارِبُ اللَّهَ عَزَّ وَجَلَّ وَرَسُولَهُ فَيُقْتَلُ أَوْ يُصْلَبُ أَوْ يُنْفَى مِنَ الأَرْضِ",
+      "cite": [
+        {"en": "Sunan al-Nasa'i 4048", "ar": "سنن النسائي 4048", "url": "https://sunnah.com/nasai:4048", "source": ""},
+        {"en": "Sunan Abi Dawud 4353", "ar": "سنن أبي داود 4353", "url": "https://sunnah.com/abudawud:4353", "source": "abu-dawud-sunan"}
+      ],
+      "note": "Graded sahih by al-Albani. It supports the reading that ties the penalty to hostility. Limits: the Abu Dawud wording speaks of one who goes out to fight God and His Messenger without mentioning leaving Islam, the penalties listed are those for armed rebellion and brigandage, and defenders of the classical rule treat it as a different case that does not cancel the general command.",
+      "checked": "lookup.py, nasai:4048, abudawud:4353"
+    },
+    {
+      "id": "107-e7",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Ibn Qudama records in al-Mughni that the jurists he discusses agreed on the general rule that the apostate is put to death, while they differed on its details.",
+      "cite": [{"en": "Ibn Qudama, al-Mughni, 12:264 ('Alam al-Kutub ed.)", "ar": "ابن قدامة، المغني، 12/264 (طبعة عالم الكتب)", "url": "", "source": "ibn-qudama-mughni"}]
+    },
+    {
+      "id": "107-e8",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Malik explained that the command concerns only those who leave Islam, not a Jew who becomes Christian or the reverse; one who openly leaves is asked to repent before anything is done, but concealed heretics who profess Islam outwardly are put to death without being asked.",
+      "quote_ar": "وَأَمَّا مَنْ خَرَجَ مِنَ الإِسْلاَمِ إِلَى غَيْرِهِ وَأَظْهَرَ ذَلِكَ فَإِنَّهُ يُسْتَتَابُ فَإِنْ تَابَ وَإِلاَّ قُتِلَ",
+      "cite": [{"en": "Malik, al-Muwatta' 1416", "ar": "مالك، الموطأ 1416", "url": "https://sunnah.com/malik:1416", "source": ""}],
+      "note": "Shows both halves: an opportunity to return was built in, and the rule reached beyond open rebels. The report Malik comments on is mursal (from Zayd ibn Aslam, a Successor), graded sahih through supporting narrations; the explanation is Malik's own.",
+      "checked": "lookup.py, malik:1416"
+    },
+    {
+      "id": "107-e9",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "'Umar ibn al-Khattab is reported to have objected when an apostate was executed without being held for three days and asked to repent.",
+      "cite": [
+        {"en": "Malik, al-Muwatta' 1417", "ar": "مالك، الموطأ 1417", "url": "https://sunnah.com/malik:1417", "source": ""},
+        {"en": "'Abd al-Razzaq, al-Musannaf, the chapter on apostasy", "ar": "مصنف عبد الرزاق، باب المرتد", "url": "", "source": "abd-al-razzaq-musannaf"}
+      ],
+      "note": "The Muwatta' chain is graded weak (mawquf da'if, Salim al-Hilali). The original reports it with 'is reported'; keep that wording and do not make it a pillar. The duty to offer repentance is better shown from Malik's own statement (107-e8).",
+      "checked": "lookup.py, malik:1417"
+    },
+    {
+      "id": "107-e10",
+      "kind": "scholar",
+      "strength": "background",
+      "claim": "There were differences inside the classical rule: the Hanafi school held that a woman who leaves Islam is not executed, and Ibrahim al-Nakha'i and Sufyan al-Thawri are reported to have held that an apostate is invited to repent indefinitely.",
+      "cite": [{"en": "'Abd al-Razzaq, al-Musannaf, the chapter on apostasy", "ar": "مصنف عبد الرزاق، باب المرتد", "url": "", "source": "abd-al-razzaq-musannaf"}],
+      "note": "Do not present the Hanafi view as freedom for women: the original says only that she is not executed. The indefinite-repentance view is a minority one and its meaning is disputed; Ibn Qudama quotes al-Nakha'i and objects that it would mean an apostate is never executed, against the sunna and consensus.",
+      "checked": "web search result quoting al-Mughni on al-Nakha'i: https://islamweb.net/ar/library/index.php?page=bookcontents&ID=6073&idfrom=6182&idto=6182&flag=0&bk_no=15&ayano=0&bookhad=0"
+    },
+    {
+      "id": "107-e11",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "In classical law the penalty required an adult of sound mind acting freely and belonged to the ruler; a private person who killed an apostate did wrong and was to be punished at discretion, but owed no compensation, and an apostate who joined enemy territory lost even that protection.",
+      "quote_ar": "فَإِنْ قَتَلَهُ غَيْرُ الْإِمَامِ، أَسَاءَ، وَلَا ضَمَانَ عَلَيْهِ",
+      "cite": [
+        {"en": "Ibn Qudama, al-Mughni, 9:8–9 (Cairo ed.), book of the apostate", "ar": "ابن قدامة، المغني، 9/8-9 (طبعة مكتبة القاهرة)، كتاب المرتد", "url": "https://shamela.ws/book/8463/3923", "source": "ibn-qudama-mughni"},
+        {"en": "Quran 16:106", "ar": "النحل: 106", "url": "", "source": ""},
+        {"en": "Sunan Abi Dawud 4398", "ar": "سنن أبي داود 4398", "url": "https://sunnah.com/abudawud:4398", "source": "abu-dawud-sunan"}
+      ],
+      "note": "Quran 16:106 excuses one forced into words of unbelief while his heart is secure in faith; Abu Dawud 4398 lifts responsibility from the sleeper, the insane and the child. The same al-Mughni passage says an apostate who has joined enemy territory may be killed by anyone without being asked to repent. So 'only a court, never an individual' is true of who had the right, not of what happened to a vigilante.",
+      "checked": "https://shamela.ws/book/8463/3922; https://shamela.ws/book/8463/3923; lookup.py, quran 16:106, abudawud:4398"
+    },
+    {
+      "id": "107-e12",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Quran 4:89 orders fighting those who turn away, but its setting is people aligned with the enemy, and the next verse exempts those who reach a treaty partner or who withdraw, do not fight and offer peace.",
+      "quote": "So if they remove themselves from you and do not fight you and offer you peace, then Allāh has not made for you a cause [for fighting] against them.",
+      "quote_ar": "فَإِنِ اعْتَزَلُوكُمْ فَلَمْ يُقَاتِلُوكُمْ وَأَلْقَوْا إِلَيْكُمُ السَّلَمَ فَمَا جَعَلَ اللَّهُ لَكُمْ عَلَيْهِمْ سَبِيلًا",
+      "cite": [
+        {"en": "Quran 4:88–91", "ar": "النساء: 88-91", "url": "", "source": ""},
+        {"en": "Al-Tabari, Jami' al-Bayan, on 4:89", "ar": "الطبري، جامع البيان، تفسير النساء: 89", "url": "", "source": "tabari-tafsir"},
+        {"en": "Sahih al-Bukhari 4589", "ar": "صحيح البخاري 4589", "url": "https://sunnah.com/bukhari:4589", "source": "bukhari-sahih"}
+      ],
+      "note": "4:89 reads: 'But if they turn away [i.e., refuse], then seize them and kill them [for their betrayal] wherever you find them'. It does speak of people whom the Muslims took to have professed faith: al-Tabari explains 'turn away' as turning from belief in God and His Messenger and from emigrating out of the land of the polytheists, and quotes al-Suddi: if they show their unbelief openly. Zayd ibn Thabit links 4:88 to men who turned back from Uhud; commentators differ on who is meant.",
+      "checked": "lookup.py, quran 4:88-91, bukhari:4589; https://api.quran.com/api/v4/tafsirs/15/by_ayah/4:89"
+    },
+    {
+      "id": "107-e13",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Qur'an speaks of people who believed, disbelieved, believed again and disbelieved again and states their fate in the Hereafter without prescribing a worldly penalty, and it holds repentance open to those who disbelieve after belief, as in the report of an Ansari who left Islam, repented and was accepted.",
+      "quote": "believed, then disbelieved, then believed, then disbelieved",
+      "quote_ar": "الَّذِينَ آمَنُوا ثُمَّ كَفَرُوا ثُمَّ آمَنُوا ثُمَّ كَفَرُوا",
+      "cite": [
+        {"en": "Quran 4:137", "ar": "النساء: 137", "url": "", "source": ""},
+        {"en": "Quran 3:86–89", "ar": "آل عمران: 86-89", "url": "", "source": ""},
+        {"en": "Sunan al-Nasa'i 4068", "ar": "سنن النسائي 4068", "url": "https://sunnah.com/nasai:4068", "source": ""}
+      ],
+      "note": "Silence about a worldly penalty is not a ban on one: the classical jurists took the penalty from the hadith. The Nasa'i report is graded sahih by al-Albani.",
+      "checked": "lookup.py, quran 4:137, 3:86-89, nasai:4068"
+    },
+    {
+      "id": "107-e14",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "At the conquest of Mecca men who had left Islam were among the few named to be killed: Ibn Abi Sarh, who had joined the enemy, was pardoned at 'Uthman's request, while Ibn Khatal, who according to the biographers had also killed a servant, was executed.",
+      "cite": [
+        {"en": "Sunan al-Nasa'i 4067", "ar": "سنن النسائي 4067", "url": "https://sunnah.com/nasai:4067", "source": ""},
+        {"en": "Sunan Abi Dawud 4358", "ar": "سنن أبي داود 4358", "url": "https://sunnah.com/abudawud:4358", "source": "abu-dawud-sunan"},
+        {"en": "Ibn Kathir, al-Bidaya wa'l-Nihaya, 4:298", "ar": "ابن كثير، البداية والنهاية، 4/298", "url": "https://shamela.ws/book/23708/1337", "source": "ibn-kathir-bidaya"}
+      ],
+      "note": "The killing of the servant rests on Ibn Ishaq's account, not on the Sahih collections (Ibn Kathir page verified for answer 131, item 131-e9). These cases mix apostasy with defection to an enemy at war and, for some, other acts; they do not show that apostasy alone was ignored.",
+      "checked": "lookup.py, nasai:4067, abudawud:4358; engine/evidence/131.json, 131-e9"
+    },
+    {
+      "id": "107-e15",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Some departures were not pursued: under the Hudaybiyya treaty the Prophet accepted that anyone who went over from the Muslims to Quraysh would not be returned, and a Christian convert and scribe who went back to Christianity is reported to have died without any sentence being mentioned.",
+      "cite": [
+        {"en": "Sahih Muslim 1784", "ar": "صحيح مسلم 1784", "url": "https://sunnah.com/muslim:1784", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 3617", "ar": "صحيح البخاري 3617", "url": "https://sunnah.com/bukhari:3617", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 7216", "ar": "صحيح البخاري 7216", "url": "https://sunnah.com/bukhari:7216", "source": "bukhari-sahih"}
+      ],
+      "note": "Use with care. Those who went to Quraysh were beyond the Muslims' jurisdiction and the clause was a treaty concession; the report about the scribe says only that God caused him to die. In 7216 a bedouin asked to be released from his pledge, was refused, left and was not stopped, but the report does not clearly say he renounced Islam rather than residence in Medina. None of these overturns the command.",
+      "checked": "lookup.py, muslim:1784, bukhari:3617, bukhari:7216, bukhari:1883"
+    },
+    {
+      "id": "107-e16",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The first Muslims took up and kept the faith in Mecca when they had no power to punish anyone and belonging to it brought persecution, and Abu Sufyan, then still an opponent, told Heraclius that no one left it out of dislike after entering it.",
+      "cite": [
+        {"en": "Quran 16:106", "ar": "النحل: 106", "url": "", "source": ""},
+        {"en": "Sahih al-Bukhari 7", "ar": "صحيح البخاري 7", "url": "https://sunnah.com/bukhari:7", "source": "bukhari-sahih"}
+      ],
+      "note": "Abu Sufyan's exchange took place during the truce, after the move to Medina, so it cannot by itself show that no one was deterred by a penalty then. The Meccan years are the stronger point.",
+      "checked": "lookup.py, quran 16:106, bukhari:7"
+    },
+    {
+      "id": "107-e17",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The sources warn sharply against judging another person an unbeliever and record that troubling doubts voiced to the Prophet were not treated as apostasy: he rebuked Usama for killing a man who declared faith, and called the Companions' distress at their own dark thoughts clear faith.",
+      "cite": [
+        {"en": "Sahih Muslim 96", "ar": "صحيح مسلم 96", "url": "https://sunnah.com/muslim:96", "source": "muslim-sahih"},
+        {"en": "Sahih al-Bukhari 6104", "ar": "صحيح البخاري 6104", "url": "https://sunnah.com/bukhari:6104", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 132", "ar": "صحيح مسلم 132", "url": "https://sunnah.com/muslim:132", "source": "muslim-sahih"}
+      ],
+      "note": "Bukhari 6104 says that when a man calls his brother an unbeliever, the charge falls on one of the two. These limit hasty accusation and protect private doubt; they do not protect a public declaration of leaving Islam.",
+      "checked": "lookup.py, muslim:96, bukhari:6104, muslim:132"
+    }
+  ],
+  "objections": [
+    {
+      "id": "107-o1",
+      "objection": "The death penalty for leaving Islam comes from Muhammad's own words and acts, was enforced by his Companions, and denies religious freedom; converts are still prosecuted and Muslim literature still teaches that they should die.",
+      "answer": "The main facts hold. The command is in Sahih al-Bukhari, a Companion carried it out, apostates were among those named at the conquest of Mecca, and the classical jurists applied the rule; it does restrict the freedom to leave. What can be added: repentance was to be offered, the rule was for a ruler to apply, it was tied in the texts and the history to desertion of a community often at war, and some modern scholars conclude it does not cover a private change of belief. That last reading is debated and is not the classical majority view. Prosecutions and teaching of the kind described exist and are not explained away.",
+      "evidence": ["107-e4", "107-e5", "107-e6", "107-e8", "107-e14"],
+      "cite": [
+        {"en": "Robert Spencer, *The Truth about Muhammad*, pp. 182, 193", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 182, 193", "url": "", "source": "spencer-truth"},
+        {"en": "Robert Spencer, *The Truth about Muhammad*, p. 148", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 148", "url": "", "source": "spencer-truth"},
+        {"en": "cspii.org, “Hijra—Islamic Political Migration”", "ar": "موقع cspii.org، صفحة “Hijra—Islamic Political Migration”", "url": "https://www.cspii.org/methodology/research-reports/hijra-islamic-political-migration/", "source": "cspii"}
+      ],
+      "allegations": ["107-a2"]
+    },
+    {
+      "id": "107-o2",
+      "objection": "Because sharia prescribes death for apostasy, constitutions that make sharia the highest law carry the penalty into state law, and people such as Faraj Foda have been killed as apostates.",
+      "answer": "Classical law did prescribe the penalty, so where a state enforces that law unreformed the concern is real. Whether a constitutional clause about sharia brings an actual death sentence depends on the country's statutes and courts, and on which reading of the law they adopt. A killing by private men is not a lawful execution: in al-Mughni the right belongs to the ruler and the killer is to be punished. It must also be admitted that the same passage owes the victim's side no compensation, so the classical rule gives a vigilante less restraint than 'only a court' suggests.",
+      "evidence": ["107-e11", "107-e7"],
+      "cite": [{"en": "Robert Spencer, *The Truth about Muhammad*, pp. 1–2, 15", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 1–2, 15", "url": "", "source": "spencer-truth"}],
+      "allegations": ["107-a3"]
+    },
+    {
+      "id": "107-o3",
+      "objection": "The Qur'an itself orders it: 4:89 says to seize those who turn back and kill them wherever they are found, and to take none of them as friend or helper.",
+      "answer": "The words are there, and al-Tabari does read 'turn away' to include turning from the faith these people had professed. But the passage is about a group siding with the enemy in a time of war who had not emigrated, and 4:90 withholds any way against those who join a treaty partner, or withdraw, stop fighting and offer peace. A rule with that exemption is not by itself a penalty for private change of belief; the classical penalty was drawn from the hadith.",
+      "evidence": ["107-e12", "107-e13"],
+      "cite": [{"en": "cspii.org, “Hijra—Islamic Political Migration”", "ar": "موقع cspii.org، صفحة “Hijra—Islamic Political Migration”", "url": "https://www.cspii.org/methodology/research-reports/hijra-islamic-political-migration/", "source": "cspii"}],
+      "allegations": ["107-a4"]
+    },
+    {
+      "id": "107-o4",
+      "objection": "Apostasy is defined so widely (doubting, mocking a ruling, denying a verse, criticising the Qur'an or hadith) and carries death, that no Muslim can examine the doctrine honestly, so Muslim scholars cannot be independent authorities on it.",
+      "answer": "Legal manuals do treat some statements, not only a declared conversion, as apostasy, and a penalty like this can chill speech. But the sources also warn against calling a believer an unbeliever and treat troubling doubts voiced for an answer as no crime, and jurists argued openly about the ruling itself, including who is liable and how long repentance is offered. A scholar's argument, like a critic's, is to be judged by the evidence he sets out, which a reader can check.",
+      "evidence": ["107-e17", "107-e10", "107-e11"],
+      "cite": [
+        {"en": "cspii.org, “The Principle of Darura”", "ar": "موقع cspii.org، صفحة “The Principle of Darura”", "url": "https://www.cspii.org/methodology/research-reports/the-principle-of-darura-in-political-islam/", "source": "cspii"},
+        {"en": "cspii.org, “Political Islam”", "ar": "موقع cspii.org، صفحة “Political Islam”", "url": "https://www.cspii.org/methodology/statistical-analysis-political-islam/amount-text-devoted-kafir/political-islam/", "source": "cspii"}
+      ],
+      "allegations": ["107-a1"]
+    },
+    {
+      "id": "107-o5",
+      "objection": "Muhammad's followers stayed loyal partly because leaving the group meant death.",
+      "answer": "A penalty can keep people from saying they have left, and that should be granted for the period when it applied. It cannot explain why people joined and held on in Mecca, where the Muslims had no authority and faith brought persecution. Words forced by threat were not even counted as unbelief.",
+      "evidence": ["107-e16"],
+      "cite": [{"en": "Robert Spencer, *The Truth about Muhammad*, p. 183", "ar": "روبرت سبنسر، *الحقيقة حول محمد*، ص 183", "url": "", "source": "spencer-truth"}],
+      "allegations": ["107-a5"]
+    },
+    {
+      "id": "107-o6",
+      "objection": "Saying 'no compulsion' covers only entry is a lawyer's escape: a religion you may not leave is compulsory.",
+      "answer": "The classical reading does protect only the outsider's choice not to enter, and al-Tabari says plainly that the apostate could be compelled. The jurists' reason was that entering was a free commitment to a community and leaving it was treated as a breach of loyalty, not as a matter of private opinion. A reader who holds that conscience must stay free after commitment will not find that enough; that is partly a disagreement about divine command and individual autonomy, and partly the live question of whether the reports concern desertion rather than belief alone.",
+      "evidence": ["107-e2", "107-e3", "107-e5", "107-e6"],
+      "cite": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "107-q1", "text": "Classical jurists did prescribe death for an adult who left Islam and would not return (the Hanafis excepting women). This is a real limit on religious freedom and must be said plainly.", "must_keep": true},
+    {"id": "107-q2", "text": "The classical reading of 'no compulsion' did not protect apostates: al-Tabari says they could be compelled.", "must_keep": true},
+    {"id": "107-q3", "text": "Reading the penalty as applying only to apostasy joined with rebellion or treason is argued by some modern scholars and remains debated; it should not be presented as what the classical jurists held.", "must_keep": true},
+    {"id": "107-q4", "text": "Apostates were among those named to be killed at the conquest of Mecca, and a sound report records an execution in Yemen with no mention of treason.", "must_keep": true},
+    {"id": "107-q5", "text": "Only the ruler had the right to apply the penalty, but a private person who killed an apostate faced only discretionary punishment and owed no compensation.", "must_keep": true},
+    {"id": "107-q6", "text": "Converts from Islam still face prosecution or legal penalties in some Muslim-majority states.", "must_keep": true},
+    {"id": "107-q7", "text": "The report that 'Umar objected to an execution without three days to repent has a weak chain in the Muwatta'.", "must_keep": false}
+  ],
+  "links": [
+    {"article": 47, "why": "why people differ about the same ruling, and the deeper question of divine command and individual autonomy"},
+    {"article": 25, "why": "no compulsion and how Islam spread"},
+    {"article": 124, "why": "sincere questions, private belief and public speech"}
+  ],
+  "further_reading": [
+    {"en": "Sultan al-'Umayri, *Fada'at al-Hurriyya*", "ar": "سلطان العميري، *فضاءات الحرية*", "url": "", "source": ""},
+    {"en": "Salih al-'Umayrini, *Al-Ridda bayna al-Hadd wa-l-Hurriyya*", "ar": "صالح العميريني، *الردة بين الحد والحرية*", "url": "", "source": ""}
+  ]
+}

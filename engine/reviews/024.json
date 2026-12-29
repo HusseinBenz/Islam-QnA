@@ -1,0 +1,9 @@
+{
+  "id": 24,
+  "round": 3,
+  "verdict": "pass",
+  "issues": [
+    {"part": "pillar 1, the al-Tabari hostility sentence", "problem": "'them' now follows 'peaceful protected subjects', so a quick reader may take the call to war as aimed at them.", "fix": "Write: 'al-Tabari's own framing, though, is one of hostility: be at war with the Jew and the Christian as they are at war with you.'", "small": true},
+    {"part": "pillar 1, last paragraph (58:22) against pillar 3", "problem": "58:22's denial of affection even for kin sits near the page's allowance of affection for a relative or wife, and the page does not say whom the verse means.", "fix": "Add that the verse names those who oppose God and His Messenger; it does not name every non-Muslim.", "small": true}
+  ]
+}

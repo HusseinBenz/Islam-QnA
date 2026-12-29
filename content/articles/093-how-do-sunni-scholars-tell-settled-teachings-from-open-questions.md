@@ -2,7 +2,7 @@
 id: 93
 order: 93
 question: How do Sunni scholars tell settled teachings from open questions?
-summary: Sunni legal theory separates three questions about any text. Is it authoritative, is it authentic, and what does it mean? A teaching is settled when the source is certain and its meaning is clear, or when scholars have reached a verified consensus. Where the evidence or its meaning is open, scholars differ legitimately. Naming that difference is part of explaining the issue honestly.
+summary: A teaching counts as settled when its source is certain and its meaning clear, or a verified consensus confirms it. Where either the transmission or the meaning is only probable, scholars may properly differ. Much remains open, and whether consensus exists on a particular point can itself be disputed.
 created_at: 2026-11-17
 tags:
   - basics
@@ -14,51 +14,62 @@ sources:
   - bukhari-sahih
 ---
 
-Two people can ask about the same hadith and have completely different questions. One wants to know whether the words really go back to Muhammad. Another accepts that they do, but wants to know what they mean or how they apply. A third doubts whether any hadith should count at all. Treating these as one question leads to confusion.
+Raise one hard point with a Muslim and you are told the matter is settled. Raise another and you hear that the scholars differ. Since they differ on so much, it is fair to ask who sorts the questions into these two boxes, and on what authority.
 
-## Three separate questions
+The suspicion is that the label follows the need. A view someone wants to protect becomes God's command, and an awkward one becomes mere opinion. The wish behind the doubt is sound: to know what you are really being asked to accept, and what is a scholar's best judgement.
 
-Sunni scholarship distinguishes:
+A label is worth no more than the test behind it. Is there one that a person outside the quarrel could apply, and can it return a verdict its user dislikes?
 
-1. **Authority.** Does this kind of source carry weight at all? For example, is the Sunnah a source of guidance alongside the Qur'an? ([See here](article.html?id=96).)
-2. **Authenticity.** Is this particular report reliably traced to the Prophet? ([See here](article.html?id=101).)
-3. **Interpretation.** What does it mean, how does it relate to other texts, and how does it apply? ([See here](article.html?id=105).)
+## What closes a question, and what leaves it open
 
-The same distinction matters beyond hadith. A dispute about a reported miracle or about life after death may turn on **authenticity**. A dispute about a legal rule may turn on **interpretation**, or on whether scholars really agreed on it.
+**What settles a teaching in Sunni legal thought is decisive evidence or verified consensus, and where the evidence is only probable, disagreement is legitimate.**
 
-## Certain and probable
+### 1. Questions put to the evidence
 
-Works of legal theory, such as al-Ghazali's *al-Mustasfa*, classify evidence by how certain it is in two respects:
+Take a saying attributed to the Prophet ﷺ. One may ask: *"Is it authoritative, is it authentic, and what does it mean?"* The Quran and mass-transmitted reports are certain in transmission, while most single reports are [probable to varying degrees](article.html?id=101). A certain text may still have a [debatable meaning](article.html?id=105).
 
-- **Certainty of transmission** (*qat'i al-thubut*). The Qur'an and mass-transmitted reports are certain. Most individual hadith are probable to varying degrees.
-- **Certainty of meaning** (*qat'i al-dalala*). Some texts have one clear meaning. Others can reasonably bear more than one.
+So al-Ghazali marks out the room for independent legal reasoning, *ijtihad*, like this:
 
-A teaching is **settled** (*thabit*, *qat'i*) when its source is certain and its meaning clear, or when a verified **consensus** (*ijma'*) confirms it ([see here](article.html?id=103)). Examples are the oneness of God, the prophethood of Muhammad, the five daily prayers, the fast of Ramadan, and the prohibition of wine, theft and murder.
+> *"The field of ijtihad is every legal ruling for which there is no decisive evidence."* (al-Ghazali, *al-Mustasfa*)
 
-Where either the transmission or the meaning is probable, scholars may reach different conclusions. Examples include the details of how to pray, many questions of trade, and the precise conditions of a ruling. That is the space of **legitimate disagreement** (*ikhtilaf*).
+He leaves matters of theology and pure reason out of it altogether. Within the law, the five daily prayers, the Ramadan fast and the ban on murder are settled, while many details of how to pray, and many questions of trade, are open.
 
-## Universal principles and particular rulings
+### 2. An old line between two disputes
 
-Al-Shatibi, in *al-Muwafaqat*, argued that the law's universal principles are established with certainty. They are known from the agreement of many texts together, not from any single one. They include the protection of religion, life, intellect, lineage and property, the removal of hardship, and justice. A single probable text cannot overturn a principle that many texts together establish. This is one reason a settled teaching is not shaken by one difficult report.
+The Quran says of itself that *"in it are verses [that are] precise - they are the foundation of the Book - and others unspecific"* (Quran 3:7). Not every text is equally plain.
 
-## Disagreement is not a defect
+Al-Shafi'i wrote that *"Disagreement is of two kinds: one of them is forbidden, and I do not say that of the other"* (*al-Risala*). The forbidden kind is a dispute, by someone who knows the text, over what it establishes clearly and explicitly. The other concerns texts open to interpretation, or matters reached by analogy. The Companions, for instance, differed over the meaning of *quru'* in Quran 2:228.
 
-The Prophet ﷺ said: *"When a judge strives to reach a judgment and is right, he has two rewards. When he strives and errs, he has one reward"* (Sahih al-Bukhari 7352). Honest effort in an open question is rewarded even when it misses.
+### 3. Difference without blame
 
-Ibn Taymiyya wrote a treatise defending the great imams against the charge of ignoring hadith (*Raf' al-Malam 'an al-A'imma al-A'lam*, in *Majmu' al-Fatawa*, vol. 20). He explained that a scholar might not have received a report, might have judged its chain weak, might have understood it differently, or might have considered it superseded. Disagreement, on this view, usually has reasons that can be examined.
+The Prophet once told his Companions not to pray the afternoon prayer until they reached Banu Qurayza. Some prayed on the road, judging that he had not meant that; others waited. He *"did not blame anyone of them"* (Sahih al-Bukhari 946).
 
-## Why this matters for hard questions
+He also taught that a judge who strives and gets it right has two rewards, and one who strives and errs has one (Sahih al-Bukhari 7352). Honest effort is honoured, yet an answer can still be wrong.
 
-When a question about Islam comes up, it helps to ask first: **is this about a settled teaching or an open question?**
+**Why this is more than a label.** Each condition points to something that can be inspected: a chain of transmission, the wording, a record of who agreed. Neither a speaker's confidence nor a listener's discomfort appears among them. Someone who calls a ruling closed therefore owes you the grounds, and so does someone who calls it open.
 
-- If it is settled, the discussion is about the evidence for the foundation itself.
-- If it is open, the right answer may be "Muslim scholars differ, and here are the main views and their reasons."
+**How much stays unsettled.** A great deal is open. Most individual hadith are only probable to varying degrees, and many details of worship, trade and legal conditions are disputed. Even [consensus](article.html?id=103) can be contested, since scholars may disagree over whether they ever did agree on a point.
 
-Presenting an open question as settled, or a settled teaching as merely one opinion, misrepresents the tradition. Identifying the disagreement accurately is part of explaining the issue.
+The test also has a limited job. It sorts questions, but it does not prove that a settled teaching is true. That depends on the evidence for the foundation it rests on.
+
+## Who decides what is clear?
+
+**"You have only moved the quarrel. Scholars decide what counts as certain, clear and agreed. And when a text is inconvenient, one of your jurists lets a broad principle outweigh it. Whoever holds those words holds the answer."**
+
+Part of this stands. The test is applied by people, and in a given case they can dispute it, claims of consensus above all. That calls for seeing the evidence before accepting the label. It does not leave everything loose: the core examples are not in dispute among Sunni scholars.
+
+The principle in question is narrower than it sounds. Al-Shatibi argued that aims such as protecting life and removing hardship are certain because many texts together establish them, so one probable text cannot overturn them (*al-Muwafaqat*). The certainty and the conflict both have to be shown. A word like justice cannot be filled with whatever a reader prefers.
+
+---
+
+Anyone asked to accept something as God's command may reasonably ask why it counts as one. A scholar who follows this method should welcome the question.
 
 ## References
 
-- [Sahih al-Bukhari 7352](https://sunnah.com/bukhari:7352), the two rewards of the judge.
-- Al-Ghazali, *Al-Mustasfa*, on degrees of certainty in evidence.
-- Al-Shatibi, *Al-Muwafaqat*, on universal principles and their certainty.
-- Ibn Taymiyya, *Raf' al-Malam 'an al-A'imma al-A'lam*, in *Majmu' al-Fatawa*, vol. 20.
+- Quran 3:7.
+- al-Ghazali, *al-Mustasfa*.
+- al-Shafi'i, *al-Risala*, chapter on disagreement.
+- [Sahih al-Bukhari 946](https://sunnah.com/bukhari:946).
+- [Sahih al-Bukhari 7352](https://sunnah.com/bukhari:7352).
+- al-Shatibi, *al-Muwafaqat*.
+- Further reading: Ibn Taymiyya, *Raf' al-Malam 'an al-A'imma al-A'lam*, in *Majmu' al-Fatawa*, vol. 20.

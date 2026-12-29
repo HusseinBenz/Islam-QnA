@@ -1,0 +1,176 @@
+{
+  "id": 99,
+  "question": "Did Muhammad forbid writing down hadith?",
+  "question_ar": "هل نهى النبي محمد عن كتابة الحديث؟",
+  "opposing_view": {
+    "claim": "The Prophet forbade anyone to write down anything from him except the Qur'an and ordered what had been written to be erased, so the hadith collections go against his own wishes and cannot carry his authority.",
+    "fair_concern": "If a teacher told his followers not to record his words, honest people should respect that, and should ask how words handed on for generations can be trusted.",
+    "cite": [{"en": "Sahih Muslim 3004", "ar": "صحيح مسلم 3004", "url": "https://sunnah.com/muslim:3004", "source": "muslim-sahih"}],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "099-e1",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The report that restricts writing also commands oral transmission in the same breath and warns against lying about the Prophet, so it limits one way of preserving his words and orders another.",
+      "quote": "Do not write anything from me except the Qur'an. Whoever has written anything from me other than the Qur'an, let him erase it. And narrate from me; there is no harm in that. Whoever lies about me deliberately, let him take his seat in the Fire.",
+      "quote_ar": "لا تكتبوا عني، ومن كتب عني غير القرآن فليمحه، وحدّثوا عني ولا حرج، ومن كذب عليّ متعمدًا فليتبوأ مقعده من النار",
+      "cite": [{"en": "Sahih Muslim 3004", "ar": "صحيح مسلم 3004", "url": "https://sunnah.com/muslim:3004", "source": "muslim-sahih"}],
+      "note": "Narrated by Abu Sa'id al-Khudri. One narrator, Hammam, was not certain of the word 'deliberately'.",
+      "checked": "lookup.py, muslim:3004"
+    },
+    {
+      "id": "099-e2",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "After the conquest of Mecca the Prophet ordered his sermon to be written down for a man from Yemen who asked for it.",
+      "quote": "Write it for Abu Shah",
+      "quote_ar": "اكتبوا لأبي شاه",
+      "cite": [
+        {"en": "Sahih al-Bukhari 2434", "ar": "صحيح البخاري 2434", "url": "https://sunnah.com/bukhari:2434", "source": "bukhari-sahih"},
+        {"en": "Sahih Muslim 1355", "ar": "صحيح مسلم 1355", "url": "https://sunnah.com/muslim:1355a", "source": "muslim-sahih"}
+      ],
+      "note": "The conquest of Mecca was near the end of the Prophet's life.",
+      "checked": "lookup.py, bukhari:2434 and muslim:1355"
+    },
+    {
+      "id": "099-e3",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "When others told 'Abd Allah ibn 'Amr to stop writing everything he heard, the Prophet told him to write.",
+      "quote": "Write. By Him in whose hand is my soul, nothing comes from it but truth,",
+      "quote_ar": "اكتب، فوالذي نفسي بيده ما يخرج منه إلا حق",
+      "cite": [{"en": "Sunan Abi Dawud 3646", "ar": "سنن أبي داود 3646", "url": "https://sunnah.com/abudawud:3646", "source": "abu-dawud-sunan"}],
+      "note": "He pointed to his mouth. The objection of those who stopped him was that the Prophet speaks in anger and in pleasure. Graded sound by al-Albani.",
+      "checked": "lookup.py, abudawud:3646"
+    },
+    {
+      "id": "099-e4",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "Abu Hurayra testifies that 'Abd Allah ibn 'Amr used to write what he narrated, while he himself did not.",
+      "quote": "None of the Companions of the Prophet narrated more hadith than I, except 'Abd Allah ibn 'Amr, for he used to write and I did not",
+      "quote_ar": "ما من أصحاب النبي ﷺ أحد أكثر حديثًا عنه مني، إلا ما كان من عبد الله بن عمرو، فإنه كان يكتب ولا أكتب",
+      "cite": [{"en": "Sahih al-Bukhari 113", "ar": "صحيح البخاري 113", "url": "https://sunnah.com/bukhari:113", "source": "bukhari-sahih"}],
+      "checked": "lookup.py, bukhari:113"
+    },
+    {
+      "id": "099-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Written documents existed from the first generation: the Prophet dictated letters and documents on alms and blood money; Ali had a written sheet that included rules on blood money, and Abu Bakr wrote out the alms duties that the Prophet had laid down.",
+      "cite": [
+        {"en": "Sahih al-Bukhari 111", "ar": "صحيح البخاري 111", "url": "", "source": "bukhari-sahih"},
+        {"en": "Sahih al-Bukhari 1454", "ar": "صحيح البخاري 1454", "url": "", "source": "bukhari-sahih"}
+      ],
+      "note": "The original says the Prophet dictated letters to rulers and documents on alms and blood money, without a citation. The two citations show Ali's sheet (blood money, ransom of captives) and Abu Bakr's letter to Anas on zakat; neither says the Prophet dictated that particular copy.",
+      "checked": "lookup.py, bukhari:111 and bukhari:1454"
+    },
+    {
+      "id": "099-e6",
+      "kind": "scholar",
+      "strength": "strong",
+      "claim": "Scholars reconcile the reports in several ways: the restriction came early and was later lifted; it guarded against other words being written on the same sheets as the Qur'an while it was being revealed; or writing was permitted to accurate writers such as 'Abd Allah ibn 'Amr and discouraged for others.",
+      "cite": [
+        {"en": "Ibn Hajar, *Fath al-Bari*, 1:208", "ar": "ابن حجر، *فتح الباري* 1/208", "url": "", "source": "ibn-hajar-fath"},
+        {"en": "Ibn 'Abd al-Barr, *Jami' Bayan al-'Ilm wa-Fadlih*, 1:268", "ar": "ابن عبد البر، *جامع بيان العلم وفضله* 1/268", "url": "", "source": "ibn-abd-al-barr-jami"}
+      ],
+      "note": "These are alternative explanations, not one agreed account."
+    },
+    {
+      "id": "099-e7",
+      "kind": "scholar",
+      "strength": "weak",
+      "claim": "Ibn Hajar notes that al-Bukhari regarded the restrictive statement as the words of Abu Sa'id himself and not of the Prophet.",
+      "cite": [{"en": "Ibn Hajar, *Fath al-Bari*, 1:208", "ar": "ابن حجر، *فتح الباري* 1/208", "url": "", "source": "ibn-hajar-fath"}],
+      "note": "Weak as a reply: it is a contested view. Muslim narrates the words as the Prophet's in his Sahih, and another report from Abu Sa'id (Tirmidhi 2665) says the Prophet did not permit them to write. Mention it only as one opinion."
+    },
+    {
+      "id": "099-e8",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Al-Khatib al-Baghdadi gathered the early reports both for and against writing, and his collection shows writing spreading steadily among the Companions and their students.",
+      "cite": [{"en": "Al-Khatib al-Baghdadi, *Taqyid al-'Ilm*", "ar": "الخطيب البغدادي، *تقييد العلم*", "url": "", "source": "khatib-taqyid"}]
+    },
+    {
+      "id": "099-e9",
+      "kind": "logic",
+      "strength": "strong",
+      "claim": "The objection uses a transmitted hadith to argue against relying on transmitted hadith: if Sahih Muslim 3004 is sound enough to quote, so are its second half, which orders narration, and the sound reports that permit writing. When hadith began to be written is a question about the method of preservation; oral transmission, the main method in that setting, is commanded in the very report quoted.",
+      "cite": [],
+      "note": "The authority of the Sunnah rests on other grounds, chiefly the Qur'an's commands to obey the Messenger (answer 96)."
+    },
+    {
+      "id": "099-e10",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The restriction does not rest on the wording of Muslim 3004 alone: Abu Sa'id also reports that they asked the Prophet's permission to write and he did not give it.",
+      "quote": "We sought permission from the Messenger of Allah (ﷺ) for writing but he did not permit us",
+      "quote_ar": "اسْتَأْذَنَّا النَّبِيَّ صلى الله عليه وسلم فِي الْكِتَابَةِ فَلَمْ يَأْذَنْ لَنَا",
+      "cite": [{"en": "Jami' al-Tirmidhi 2665", "ar": "جامع الترمذي 2665", "url": "", "source": "tirmidhi-jami"}],
+      "note": "Graded sound by al-Albani and Ahmad Shakir. It comes from the same Companion as Muslim 3004, so it is not an independent witness. A second report, from Zayd ibn Thabit (Abu Dawud 3647), is graded weak and should not be used by either side.",
+      "checked": "lookup.py, tirmidhi:2665 and abudawud:3647"
+    },
+    {
+      "id": "099-e11",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "A report says Umar considered having the Sunna written, was advised by the Companions to do it, and after a month decided against it for fear that people would turn to it and neglect God's Book.",
+      "quote_ar": "أن عمر بن الخطاب رضي الله عنه أراد أن يكتب السنن فاستفتى أصحاب النبي ﷺ في ذلك فأشاروا عليه بأن يكتبها",
+      "cite": [{"en": "Ibn 'Abd al-Barr, *Jami' Bayan al-'Ilm wa-Fadlih*, chapter on disliking the writing of knowledge", "ar": "ابن عبد البر، *جامع بيان العلم وفضله*، باب ذكر كراهية كتابة العلم", "url": "https://ar.wikisource.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A8%D9%8A%D8%A7%D9%86_%D8%A7%D9%84%D8%B9%D9%84%D9%85_%D9%88%D9%81%D8%B6%D9%84%D9%87/%D8%A8%D8%A7%D8%A8_%D8%B0%D9%83%D8%B1_%D9%83%D8%B1%D8%A7%D9%87%D9%8A%D8%A9_%D9%83%D8%AA%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%B9%D9%84%D9%85_%D9%88%D8%AA%D8%AE%D9%84%D9%8A%D8%AF%D9%87_%D9%81%D9%8A_%D8%A7%D9%84%D8%B5%D8%AD%D9%81", "source": "ibn-abd-al-barr-jami"}],
+      "note": "Weak as a chain: it runs through Abd al-Razzaq, Ma'mar and al-Zuhri to Urwa, who does not say who told him. Note that, as worded, Umar's reason is concern for the Qur'an, not a ban by the Prophet, and that those consulted advised writing.",
+      "checked": "https://ar.wikisource.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A8%D9%8A%D8%A7%D9%86_%D8%A7%D9%84%D8%B9%D9%84%D9%85_%D9%88%D9%81%D8%B6%D9%84%D9%87/%D8%A8%D8%A7%D8%A8_%D8%B0%D9%83%D8%B1_%D9%83%D8%B1%D8%A7%D9%87%D9%8A%D8%A9_%D9%83%D8%AA%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%B9%D9%84%D9%85_%D9%88%D8%AA%D8%AE%D9%84%D9%8A%D8%AF%D9%87_%D9%81%D9%8A_%D8%A7%D9%84%D8%B5%D8%AD%D9%81"
+    },
+    {
+      "id": "099-e12",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The first transmitters knew what was at stake in narrating: al-Zubayr gave the warning against lying about the Prophet as his answer when asked why he narrated less than others.",
+      "quote": "I was always with him (the Prophet) and I heard him saying, \"Whoever tells a lie against me (intentionally) then (surely) let him occupy, his seat in Hellfire",
+      "quote_ar": "مَنْ كَذَبَ عَلَىَّ فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ",
+      "cite": [{"en": "Sahih al-Bukhari 107", "ar": "صحيح البخاري 107", "url": "", "source": "bukhari-sahih"}],
+      "note": "Shows caution in narration. It does not show that every later report is sound, which is what hadith criticism is for (answer 101).",
+      "checked": "lookup.py, bukhari:107"
+    }
+  ],
+  "objections": [
+    {
+      "id": "099-o1",
+      "objection": "The prohibition is sound and clear: erase what you have written. Calling it abrogated is a convenient guess, since nobody can show which report came first.",
+      "answer": "The prohibition is sound and should be admitted. Muslim 3004 carries no date, so abrogation is an inference; its support is that the order to write for Abu Shah came near the end of the Prophet's life. The other explanations, guarding the Qur'an from mixture or distinguishing between writers, do not depend on dating. On any of them, writing with the Prophet's permission did happen.",
+      "evidence": ["099-e6", "099-e2", "099-e3", "099-e10"],
+      "cite": [],
+      "allegations": []
+    },
+    {
+      "id": "099-o2",
+      "objection": "The Companions understood it as a ban: Umar refused to have the Sunna written, and Abu Bakr burned his own collection of hadith.",
+      "answer": "Some early Muslims did dislike writing, and that should not be denied. The Umar report has a gap in its chain, and as worded his reason is fear of neglecting the Qur'an, after the Companions had advised writing. The story of Abu Bakr burning five hundred hadiths is one al-Dhahabi judged unsound. Meanwhile others wrote, some with the Prophet's permission.",
+      "evidence": ["099-e11", "099-e8", "099-e3", "099-e5"],
+      "cite": [{"en": "Al-Dhahabi, *Tadhkirat al-Huffaz*, on Abu Bakr", "ar": "الذهبي، *تذكرة الحفاظ*، ترجمة أبي بكر", "url": "https://www.islamweb.net/en/printfatwa.php?id=360856", "source": ""}],
+      "allegations": []
+    },
+    {
+      "id": "099-o3",
+      "objection": "If writing was held back and the major collections came generations later, the words were lost or invented before anyone recorded them.",
+      "answer": "The same report that restricts writing orders narration, under a severe warning against lying; some narrators were cautious for that reason, and some wrote from the start. That does not make every report sound: each has to be tested by its chain and text.",
+      "evidence": ["099-e1", "099-e12", "099-e8", "099-e4"],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {"id": "099-q1", "text": "There is a sound report forbidding the writing of anything but the Qur'an; the answer must not deny the restriction or call the report weak.", "must_keep": true},
+    {"id": "099-q2", "text": "Scholars explain the restriction in several ways and do not all agree; the view that the words are only Abu Sa'id's is contested.", "must_keep": true},
+    {"id": "099-q3", "text": "Oral transmission was the primary method at first, and some early Muslims disliked writing. Permission to write does not mean that everything was written down in the Prophet's lifetime.", "must_keep": true},
+    {"id": "099-q4", "text": "Showing that writing was permitted does not by itself establish the authority of the Sunnah or the soundness of any particular report.", "must_keep": true}
+  ],
+  "links": [
+    {"article": 96, "why": "why the Sunnah has authority"},
+    {"article": 100, "why": "how reports were preserved before the major books"},
+    {"article": 101, "why": "how a report is judged sound"}
+  ],
+  "further_reading": []
+}

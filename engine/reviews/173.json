@@ -1,0 +1,10 @@
+{
+  "id": 173,
+  "round": 2,
+  "verdict": "pass",
+  "issues": [
+    {"part": "mirror, first paragraph", "problem": "A space is missing before the first quotation from Paine: \"Thomas Paine wrote:*\\\"I believe\".", "fix": "Write \"Thomas Paine wrote: *\\\"I believe in one God, and no more\\\"*\".", "small": true},
+    {"part": "qualifier, lead", "problem": "The lead \"What is not yet shown\" also heads the paragraphs on 3:85, 4:150-151, 2:62 and 17:15, which state what the Qur'an holds and are not open points. The statements themselves are plain.", "fix": "Use a lead that covers both, such as \"Limits, and what the Qur'an asks\".", "small": true},
+    {"part": "pillar 1", "problem": "Swinburne is named without the work.", "fix": "Add (*Revelation: From Metaphor to Analogy*).", "small": true}
+  ]
+}

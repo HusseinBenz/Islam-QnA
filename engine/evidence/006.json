@@ -1,0 +1,324 @@
+{
+  "id": 6,
+  "question": "What is the Quran?",
+  "question_ar": "ما هو القرآن الكريم؟",
+  "opposing_view": {
+    "claim": "The Quran is a human book of seventh-century Arabia, put together after Muhammad's death, known to have had differing versions; the claims that it is unchanged and cannot be matched go beyond what the evidence shows.",
+    "fair_concern": "Claims made about a sacred book should be stated no more strongly than the evidence allows, and its history should be told openly.",
+    "cite": [],
+    "allegations": []
+  },
+  "items": [
+    {
+      "id": "006-e1",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "Muslims believe the Quran is God's own speech, brought down by the angel Gabriel upon the Prophet's heart in Arabic.",
+      "cite": [
+        {
+          "en": "Quran 26:192-195",
+          "ar": "الشعراء: 192-195"
+        },
+        {
+          "en": "Quran 2:97",
+          "ar": "البقرة: 97"
+        },
+        {
+          "en": "Quran 9:6",
+          "ar": "التوبة: 6"
+        }
+      ],
+      "note": "9:6 calls it the words of God. These verses state what the Quran says about itself and what Muslims believe; they are not by themselves a proof of it to someone who doubts the book.",
+      "checked": "lookup.py, quran 26:192-195, 2:97 and 9:6"
+    },
+    {
+      "id": "006-e2",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "The Quran was revealed gradually, over about 23 years: thirteen in Mecca and ten in Medina.",
+      "cite": [
+        {
+          "en": "Quran 17:106",
+          "ar": "الإسراء: 106"
+        },
+        {
+          "en": "Sahih al-Bukhari 3902",
+          "ar": "صحيح البخاري 3902",
+          "url": "https://sunnah.com/bukhari:3902",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 3902 (Ibn Abbas) gives thirteen years in Mecca and ten in Medina. Another report (Bukhari 4978) gives ten in each, so say 'about 23 years'.",
+      "checked": "lookup.py, quran 17:106, bukhari:3902 and bukhari:4978"
+    },
+    {
+      "id": "006-e3",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran states that God sent it down and will guard it.",
+      "quote": "Indeed, it is We who sent down the Quran and indeed, We will be its guardian.",
+      "quote_ar": "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ",
+      "cite": [
+        {
+          "en": "Quran 15:9",
+          "ar": "الحجر: 9"
+        }
+      ],
+      "note": "The Arabic word rendered 'Quran' here is al-dhikr, 'the reminder'. The verse tells a Muslim why to expect preservation; for anyone else the case has to rest on the historical record.",
+      "checked": "lookup.py, quran 15:9"
+    },
+    {
+      "id": "006-e4",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Under Abu Bakr, Zayd ibn Thabit, a scribe of the revelation, collected the Quran from written pieces and from those who knew it by heart; under Uthman copies were made from that collection, sent to the provinces, and other written material was ordered burnt.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4986",
+          "ar": "صحيح البخاري 4986",
+          "url": "https://sunnah.com/bukhari:4986",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4987",
+          "ar": "صحيح البخاري 4987",
+          "url": "https://sunnah.com/bukhari:4987",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "The stated reason for Uthman's step was to stop Muslims disputing over recitation. The burning should be told, not hidden.",
+      "checked": "lookup.py, bukhari:4986 and bukhari:4987"
+    },
+    {
+      "id": "006-e5",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Memorisation accompanied writing from the start: many Companions were known as reciters, Gabriel reviewed the Quran with the Prophet every year and twice in his last year, and millions learn it by heart today.",
+      "cite": [
+        {
+          "en": "Quran 29:49",
+          "ar": "العنكبوت: 49"
+        },
+        {
+          "en": "Sahih al-Bukhari 4998",
+          "ar": "صحيح البخاري 4998",
+          "url": "https://sunnah.com/bukhari:4998",
+          "source": "bukhari-sahih"
+        },
+        {
+          "en": "Sahih al-Bukhari 4090",
+          "ar": "صحيح البخاري 4090",
+          "url": "https://sunnah.com/bukhari:4090",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Bukhari 4090 speaks of seventy Ansar known as reciters who were killed at Bi'r Ma'una; 4986 of heavy losses among reciters at Yamama. 'Reciter' does not mean each knew the whole. 'Millions today' has no source in the original.",
+      "checked": "lookup.py, quran 29:49, bukhari:4998, bukhari:4090 and bukhari:4986"
+    },
+    {
+      "id": "006-e6",
+      "kind": "history",
+      "strength": "strong",
+      "claim": "Academic study of early manuscripts supports an early written standard: Marijn van Putten found that fourteen early manuscripts agree, place by place, on how the recurring phrase 'the grace of God' is spelled, pointing to a single written ancestor, and Nicolai Sinai concludes that dating the standard consonantal text to 650 or earlier should remain the default view.",
+      "cite": [
+        {
+          "en": "Marijn van Putten, \"'The Grace of God' as evidence for a written Uthmanic archetype\", BSOAS 82 (2019)",
+          "ar": "مارين فان بوتن، \"'The Grace of God' as evidence for a written Uthmanic archetype\"، مجلة BSOAS، المجلد 82 (2019)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/79373"
+        },
+        {
+          "en": "Nicolai Sinai, \"When did the consonantal skeleton of the Quran reach closure?\", BSOAS 77 (2014)",
+          "ar": "نيكولاي سيناي، \"When did the consonantal skeleton of the Quran reach closure?\"، مجلة BSOAS، المجلد 77 (2014)",
+          "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/when-did-the-consonantal-skeleton-of-the-quran-reach-closure-part-ii1/022A637F114CD329041BA679B28CABDE"
+        }
+      ],
+      "note": "Both are about the consonantal skeleton of the standard text, not the vowel marks, and neither is a claim that the Quran is from God. Sinai offers it as the default view, open to revision, and excepts certain features of spelling.",
+      "checked": "https://scholarlypublications.universiteitleiden.nl/handle/1887/79373; https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/when-did-the-consonantal-skeleton-of-the-quran-reach-closure-part-ii1/022A637F114CD329041BA679B28CABDE (abstract)"
+    },
+    {
+      "id": "006-e7",
+      "kind": "hadith",
+      "strength": "strong",
+      "claim": "The Prophet himself allowed more than one way of reciting, so the existence of recognised readings is part of the Muslim account and not a discovery against it.",
+      "quote": "This Qur'an has been revealed to be recited in seven different ways, so recite of it whichever (way) is easier for you",
+      "quote_ar": "إن هذا القرآن أنزل على سبعة أحرف فاقرءوا ما تيسر منه",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4992",
+          "ar": "صحيح البخاري 4992",
+          "url": "https://sunnah.com/bukhari:4992",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "Scholars disagree about what exactly the seven ahruf were. Do not equate them with the later 'seven readings'. The canonical readings follow the Uthmanic consonantal text and differ mostly in vowels, dots and word forms, e.g. 'arjulakum' or 'arjulikum' in 5:6, which jurists have argued over.",
+      "checked": "lookup.py, bukhari:4992; https://en.wikipedia.org/wiki/Qira%27at"
+    },
+    {
+      "id": "006-e8",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "The Quran has been perfectly preserved, with not a single letter changed in over 1,400 years.",
+      "quote": "not a single letter has changed in over 1,400 years",
+      "quote_ar": "لم يتغير حرف واحد منذ أكثر من 1400 عام",
+      "cite": [
+        {
+          "en": "Quran 15:9",
+          "ar": "الحجر: 9"
+        }
+      ],
+      "note": "Overstated as worded. Recognised readings differ in some vowels, dots and letters; early manuscripts differ in spelling; and the erased lower text of a palimpsest found in Sanaa has added, omitted and substituted words compared with the Uthmanic text, while its upper text largely agrees with today's. Say instead that the Uthmanic text has been handed down with remarkable stability, together with its recognised readings.",
+      "checked": "https://en.wikipedia.org/wiki/Sanaa_manuscript; https://en.wikipedia.org/wiki/Qira%27at"
+    },
+    {
+      "id": "006-e9",
+      "kind": "history",
+      "strength": "weak",
+      "claim": "Thousands memorised the entire Quran during the Prophet's lifetime.",
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 5004",
+          "ar": "صحيح البخاري 5004",
+          "url": "https://sunnah.com/bukhari:5004",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "note": "No source supports 'thousands' knowing the whole. Anas is reported to say that when the Prophet died only four had 'collected' the Quran (Bukhari 5004); the list is usually not taken as exhaustive, but an informed critic will quote it. Say that many Companions memorised it, in whole or in part.",
+      "checked": "lookup.py, bukhari:5004"
+    },
+    {
+      "id": "006-e10",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran presents itself above all as guidance, to be reflected upon and lived by, touching belief, worship, law, conduct and the purpose of life.",
+      "cite": [
+        {
+          "en": "Quran 2:185",
+          "ar": "البقرة: 185"
+        },
+        {
+          "en": "Quran 17:9",
+          "ar": "الإسراء: 9"
+        },
+        {
+          "en": "Quran 38:29",
+          "ar": "ص: 29"
+        }
+      ],
+      "note": "The original also lists 'science'. The Quran draws attention to nature, but it is not a textbook of science and these verses do not call it one.",
+      "checked": "lookup.py, quran 2:185, 17:9 and 38:29"
+    },
+    {
+      "id": "006-e11",
+      "kind": "quran",
+      "strength": "strong",
+      "claim": "The Quran challenges those who doubt it to produce a single chapter like it, and says that humans and jinn together could not produce its like.",
+      "cite": [
+        {
+          "en": "Quran 2:23",
+          "ar": "البقرة: 23"
+        },
+        {
+          "en": "Quran 10:38",
+          "ar": "يونس: 38"
+        },
+        {
+          "en": "Quran 17:88",
+          "ar": "الإسراء: 88"
+        }
+      ],
+      "note": "The English original adds that the challenge 'remains unmet'; the Arabic original has no point about the challenge. That it is unmet is the Muslim judgement: there is no agreed neutral test of likeness, so state it as such. The literary challenge is treated in answer 75.",
+      "checked": "lookup.py, quran 2:23, 10:38 and 17:88"
+    }
+  ],
+  "objections": [
+    {
+      "id": "006-o1",
+      "objection": "Uthman burnt the other copies, so what Muslims have is one edited version chosen by a ruler.",
+      "answer": "The burning is reported in Muslims' most trusted collection. The same report says why: soldiers from different regions were disputing over recitation. The copies were made from the sheets collected under Abu Bakr, by a committee that included the Prophet's scribe Zayd, while many who had learnt from the Prophet were alive. It remains true that other written material was destroyed, so the standard text's claim rests on that collection and on the living memory around it.",
+      "evidence": [
+        "006-e4",
+        "006-e5",
+        "006-e6"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4987",
+          "ar": "صحيح البخاري 4987",
+          "url": "https://sunnah.com/bukhari:4987",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": []
+    },
+    {
+      "id": "006-o2",
+      "objection": "There are different readings, and the Sanaa manuscript has a different text underneath, so the Quran has changed.",
+      "answer": "Both facts are real. The recognised readings are openly taught, go back in Muslim belief to the Prophet's permission of several ways of reciting, and follow one consonantal text. The lower text of the Sanaa palimpsest does differ from that text in words and phrases; scholars debate what it represents, one view being that it is a witness to a Companion's codex of the kind set aside under Uthman. So the claim to make is stability of the standard text, not that no variation ever existed.",
+      "evidence": [
+        "006-e7",
+        "006-e6",
+        "006-e4"
+      ],
+      "cite": [
+        {
+          "en": "Sahih al-Bukhari 4992",
+          "ar": "صحيح البخاري 4992",
+          "url": "https://sunnah.com/bukhari:4992",
+          "source": "bukhari-sahih"
+        }
+      ],
+      "allegations": []
+    },
+    {
+      "id": "006-o3",
+      "objection": "The challenge to produce a chapter like it proves nothing, since Muslims alone judge the attempts.",
+      "answer": "It is true that there is no agreed neutral judge, so the challenge will not by itself settle the matter for a sceptic. It was put to people whose pride was Arabic speech, and it invites anyone to compare. It is best offered as one strand of the case, weighed with the others.",
+      "evidence": [
+        "006-e11"
+      ],
+      "cite": [],
+      "allegations": []
+    }
+  ],
+  "set_aside": [],
+  "qualifiers": [
+    {
+      "id": "006-q1",
+      "text": "Preservation means that the Uthmanic text has been handed down with great stability together with recognised readings; it does not mean that no variation in wording or letters has ever existed.",
+      "must_keep": true
+    },
+    {
+      "id": "006-q2",
+      "text": "Early manuscripts and memorisation speak to how faithfully the text was passed on, not by themselves to whether it is from God.",
+      "must_keep": false
+    },
+    {
+      "id": "006-q3",
+      "text": "That the challenge is unmet is a judgement of literary likeness for which there is no agreed neutral test.",
+      "must_keep": false
+    }
+  ],
+  "links": [
+    {
+      "article": 17,
+      "why": "whether the Quran has been changed"
+    },
+    {
+      "article": 75,
+      "why": "the literary challenge"
+    },
+    {
+      "article": 16,
+      "why": "whether Muhammad wrote it"
+    },
+    {
+      "article": 7,
+      "why": "Islam and science"
+    },
+    {
+      "article": 156,
+      "why": "Is most of the Qur'an about unbelievers and jihad?"
+    }
+  ],
+  "further_reading": []
+}
