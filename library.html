@@ -105,7 +105,7 @@
         }).join('');
 
         var html = '';
-        ['classical', 'modern', 'outside'].forEach(function (kind) {
+        ['classical', 'modern', 'outside', 'critic'].forEach(function (kind) {
           var keys = Object.keys(sources).filter(function (k) { return sources[k].kind === kind; });
           if (!keys.length) return;
           html += '<section class="lib-group lib-group--' + kind + '"><div class="lib-group__head"><h2>' + esc(I18n.t('kind_' + kind)) + '</h2><span>' + keys.length + '</span></div><div class="books">';

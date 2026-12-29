@@ -2,7 +2,7 @@
 id: 90
 order: 90
 question: What does Islamic teaching say about women's rights and duties?
-summary: Islamic law treats women and men as spiritually equal and morally accountable. It gives women rights that cannot be overridden, including consent to marriage, a bridal gift, financial support and full ownership of their property. Some duties differ, such as military service and congregational prayer. The classical rationale is that rights and obligations have to be read together. That rationale is no basis for judging any individual's ability by sex.
+summary: Islamic sources judge women and men alike before God and give a woman claims of her own: consent to marriage, her own property, support and a way out. They also put husbands in charge of wives, and rules on divorce, inheritance and testimony differ. Equal reward does not mean an equal legal position.
 created_at: 2026-11-17
 tags:
   - women
@@ -16,55 +16,139 @@ sources:
   - ibn-mundhir-ijma
   - ibn-battal-sharh
   - ibn-qayyim-ahkam-dhimma
+  - tabari-tafsir
+  - cspii
+  - ibn-kathir-tafsir
+  - mahmoud-dialogue
+  - spencer-truth
+  - qurtubi-tafsir
+  - surur-atheism
 ---
 
-Debates about women in Islam often swing between two slogans: "Islam oppresses women" and "Islam gave women all their rights." Neither helps much. It is more useful to start with concrete questions and look at what the sources actually say.
+Islamic scripture ranks women below men on principle, the critic says. Men are preferred over women and placed in charge of them; a good wife obeys, and in a stated case she may be struck (Quran 4:34). He can leave the marriage far more easily than she can.
 
-## Equal before God
+Next to that, equal reward and praise for mothers look like a side strand that leaves the law where it was. The worry underneath is sound. Nobody's dignity, safety or freedom should hang on being born male, and kind words are worth little if the rules hand one side power over the other.
 
-The Qur'an addresses women and men together as moral agents:
+Praise costs little. So what can a woman claim that a man may not lawfully take from her, and where does he hold a power over her that she does not hold over him?
 
-> *"Indeed, the Muslim men and Muslim women, the believing men and believing women, the devout men and devout women... God has prepared for them forgiveness and a great reward."* (Quran 33:35)
+## Her claims and his authority
+
+**A woman in these sources stands before God on her own and holds rights that a husband or father may not lawfully remove, yet as a wife her legal position is not the same as his.**
+
+### 1. A standing of her own
+
+The Qur'an names men and women side by side and promises both *"forgiveness and a great reward"* (Quran 33:35).
 
 > *"Whoever does righteousness, whether male or female, while being a believer, We will surely give them a good life."* (Quran 16:97)
 
-The Prophet ﷺ said: *"Women are the counterparts (shaqa'iq) of men"* (Sunan Abi Dawud 236).
+They share the duty to encourage right and forbid wrong (Quran 9:71). A husband's virtue cannot save his wife, as Noah's and Lot's wives learned, and a tyrant cannot ruin one: Pharaoh's wife is a model of faith (Quran 66:10-11).
 
-## A concrete test: can a woman be married against her will?
+### 2. Claims that can be enforced
 
-No. The Prophet ﷺ said: *"A previously married woman may not be married until she is consulted, and a virgin may not be married until her permission is sought"* (Sahih al-Bukhari 5136; Sahih Muslim 1419). The report notes that a shy young woman's silence could indicate consent in that social setting. The real question is whether permission was **freely given**. When Khansa' bint Khidham was married by her father against her wishes, she complained to the Prophet, and he **annulled the marriage** (Sahih al-Bukhari 5138).
+Consent is required: *"a virgin may not be married until her permission is sought"* (Sahih al-Bukhari 5136), and a woman married before must be consulted. In that setting a shy young woman's silence could count as consent; what matters is that the permission was freely given.
 
-## Rights that come with marriage
+When Khansa' bint Khidham's father married her off against her will, the Prophet ﷺ annulled it (Sahih al-Bukhari 5138).
 
-- **The bridal gift (*mahr*)** belongs to the wife, not her family: *"Give women their bridal gifts graciously"* (4:4).
-- **Financial support (*nafaqa*)** is the husband's duty, for housing, food and clothing, *"according to his means"* (65:7). Ibn al-Mundhir records scholarly consensus on this, and Ibn Qudama's *al-Mughni* details it. The duty applies **even if the wife is wealthy**.
-- **Her own property** remains hers. Classical jurists did not require a wife to spend her wealth on the household.
-- **Kind treatment**: *"Live with them in kindness"* (4:19). *"The best of you are those best to their wives"* (Jami' al-Tirmidhi 3895).
+Her bridal gift (Quran 4:4) and earnings (Quran 4:32) are hers. Her husband must house, feed and clothe her even if she is rich (Quran 65:7; Ibn Qudama, *al-Mughni*, 9:338), and in classical law that support also grounds his claim on her.
 
-## Mothers
+She can also leave by returning the gift, even without faulting his character (Sahih al-Bukhari 5273). This exit is narrower than his, since most classical jurists required his consent or a judge.
 
-The Qur'an joins the worship of God with kindness to parents (17:23), and draws special attention to what a mother endures: *"His mother carried him, weakness upon weakness"* (31:14). Asked who most deserves good companionship, the Prophet ﷺ said *"Your mother"* three times, and then *"your father"* (Sahih al-Bukhari 5971).
+### 3. How she was to be treated
 
-## Why do some rules differ?
+Husbands are told to live with wives in kindness (Quran 4:19). The Prophet did housework himself (Sahih al-Bukhari 676), and said of husbands whose wives complained of them, *"They are not the best among you"* (Sunan Abi Dawud 2146). That report also records that he first forbade striking, then permitted it after 'Umar complained.
 
-Classical law assigns some duties differently. Women are not required to fight; Aisha reports the Prophet telling women that their best *jihad* is an accepted pilgrimage (Sahih al-Bukhari 2875). They are not required to attend congregational Friday prayer. Gold and silk are permitted to women and not to men. Jurists held that the *jizya*, the historical tax on non-Muslim men of fighting age, was not levied on women (Ibn al-Qayyim, *Ahkam Ahl al-Dhimma*). Ibn Battal's commentary on al-Bukhari discusses several of these distinctions.
+Women went to the mosque, won their own day of teaching and nursed the wounded on campaign (Sahih al-Bukhari 900, 101, 2882). The Prophet's own wives answered him back (Sahih al-Bukhari 5191).
 
-The classical argument is that **legal fairness is judged by the whole set of rights and duties**, not by one rule in isolation. A wife who receives a bridal gift and full support, and owes no military service, stands in a different position from a husband who owes all of these. The [inheritance rules](article.html?id=91) are an example.
+**What these rights show.** Someone ranked as worth less would hardly be rewarded by the same measure, or have her father's decision undone. She is a party with rights, though not a party like him.
 
-Two cautions follow. First, these are claims about how a legal system distributes obligations, and they can be examined on their merits. Second, they give **no basis for judging any individual's ability by sex**. Women in early Islam included scholars like Aisha, to whom senior Companions brought their questions, and businesswomen like Khadija, who employed the young Muhammad in her trade.
+Duties differ too: women need not fight or attend Friday prayer. Classical jurists judged fairness across the whole set of rights and duties (Ibn Battal, *Sharh Sahih al-Bukhari*, 5:75), as with [inheritance](article.html?id=91).
 
-## Comparing claims with reality
+**Where equality stops.** The Qur'an puts husbands in charge of wives, gives men "a degree" (Quran 2:228) and permits [striking in a stated case](article.html?id=139). Ibn Kathir, among classical commentators, read male superiority into 4:34. Rules on marriage, divorce, inheritance and testimony differ by sex.
 
-It is fair to compare any system's declarations of equality with the actual opportunities it gives women. That applies to Muslim societies, many of which fall short of their own tradition. It applies equally to societies that declare equality but leave women underrepresented in leadership, underpaid, or exposed to exploitation.
+Sound or well-graded reports press a wife's duty to her husband heavily. The reports calling women deficient in intelligence and religion (Sahih al-Bukhari 304) and wives "captives" (Jami' al-Tirmidhi 1163) are authentic.
 
-## A related ethical concern
+Weighing rights against duties is no licence to judge anyone's ability by sex. Many Muslim societies fall short of what their tradition gives women, and any declaration of equality should be measured by the opportunities a woman really has.
 
-Islamic ethics also asks about responsibilities arising from sexual relationships, including the moral status of unborn life. The Qur'an forbids killing children *"out of fear of poverty"* (17:31). Claims about how often and why abortions occur are separate empirical questions and need their own evidence.
+## Rights from a superior?
+
+**"You have listed allowances. The structure is in one verse: God preferred some over others, men are in charge, wives obey, and the defiant may be struck. Your Prophet called women lacking in mind and religion. Favours from a superior are no bargain between equals."**
+
+Much of that stands, and the hadith is authentic. Its own text explains the two lacks by the weight of [a woman's testimony](article.html?id=140) and by her not praying or fasting during menstruation.
+
+There are limits. The charge belongs to marriage and rests partly on what a husband spends. *"Women have rights like those over them according to what is right"* comes just before the "degree" (Quran 2:228).
+
+Al-Tabari, following Ibn Abbas, took that degree to mean a husband should waive some of his rights while paying all of hers. Other early authorities read it as authority. Taken together, these limit a husband's power without removing it.
+
+---
+
+Where a husband or a society takes from a woman what these sources call hers, the wrong can be named in their own words.
+
+## Other claims, answered briefly
+
+**"Count the texts: most of what the Qur'an and al-Bukhari say about women ranks them low, and the friendly verses are a minor early strand that later material outweighs."** ([cspii.org, “Women”](https://www.cspii.org/learn-political-islam/articles/women/))
+
+The legal rules do differ by sex, and friendly verses cannot argue that away. A count, though, depends on how its maker rates each text, and cannot tell a principle from a rule for one case. Nor are the equality verses all early: 4:124, 9:71, 33:35 and 3:195 sit in Medinan chapters beside the legal rules.
+
+**"In his farewell address Muhammad called wives prisoners in their husbands' hands, with no control over their own persons, made lawful to husbands by God's word."** (Robert Spencer, *The Truth about Muhammad*, p. 160)
+
+The words are there: al-Tirmidhi explains his version's term as captives, and Muslim's says intercourse was made lawful by God's word. They come as the reason to treat wives well, *"Fear Allah concerning women!"* (Sahih Muslim 1218), with rights to food and clothing. It is still no language of equality, and it allows striking without severe harm.
+
+**"The only equality is that both face Judgment, and even there a woman is judged by how well she obeyed her husband, so her standing depends on a man."** ([cspii.org, “The Status of Women in the Koran”](https://www.cspii.org/methodology/statistical-analysis-political-islam/status-women-koran/))
+
+God judges each soul by what it has earned (Quran 74:38). Some reports do tie a wife's reward closely to her husband, including the saying that if anyone were told to prostrate to another, it would be a wife to her husband (Jami' al-Tirmidhi 1159). Even so, obedience is not owed in wrongdoing (Sahih al-Bukhari 5205).
+
+**"The Qur'an calls a wife a field for her husband and tells him to come to it however he wishes."** (Robert Spencer, *The Truth about Muhammad*, p. 173)
+
+The wording is real (Quran 2:223). Reports show that "however you wish" answered a belief that intercourse from behind produced a squint-eyed child, and disputes over positions (Sahih al-Bukhari 4528; Sunan Abi Dawud 2164). The verse goes on to command fear of God, and spouses are called clothing for each other (Quran 2:187). A wife's duty of availability is [a separate and real question](article.html?id=139).
+
+**"The Qur'an orders women to stay in their houses, which confines them to the home."** (discussed in Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 62–63)
+
+The command is there, in a passage opening *"O wives of the Prophet, you are not like anyone among women"* (Quran 33:32-33), and women of the time went out to worship and to learn. Yet the wider reading is no invention of critics. Al-Qurtubi applied its meaning to all women, who were to leave home only out of need.
+
+**"While the religious family exists women stay enslaved, so marriage, male authority and full-time motherhood should give way to free relationships and communal child-rearing."** (discussed in Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 31, 37, 46)
+
+This is a theory about the family itself, held by Engels and de Beauvoir, and its idea of freedom needs its own argument. The sources defend a marriage with consent, separate property and a way out, and put a mother's claim on her child first (Sahih al-Bukhari 5971). The critic is right that this same model gives the husband authority, and a family can be a place of oppression. The answer to that is rights that are enforced, not a claim that no wife suffers.
 
 ## References
 
-- Quran 4:4, 4:19, 16:97, 17:23, 17:31, 31:14, 33:35 and 65:7.
-- [Sahih al-Bukhari 5136](https://sunnah.com/bukhari:5136), [5138](https://sunnah.com/bukhari:5138), [5971](https://sunnah.com/bukhari:5971) and [2875](https://sunnah.com/bukhari:2875). [Sahih Muslim 1419](https://sunnah.com/muslim:1419a).
-- [Sunan Abi Dawud 236](https://sunnah.com/abudawud:236). [Jami' al-Tirmidhi 3895](https://sunnah.com/tirmidhi:3895).
-- Ibn al-Mundhir, *Al-Ijma'*, p. 62. Ibn Qudama, *Al-Mughni*, 9:338.
-- Ibn Battal, *Sharh Sahih al-Bukhari*, 5:75. Ibn al-Qayyim, *Ahkam Ahl al-Dhimma*, 1:149.
+- Quran 2:187 and 2:222, 2:223, 2:228, 2:229, 2:233, 3:195, 4:4, 4:19, 4:32, 4:34, 4:124, 9:71, 16:97, 17:23, 30:21, 31:14, 33:32-33, 33:35, 65:7, 66:10-11, 74:38.
+- [Jami' al-Tirmidhi 3211](https://sunnah.com/tirmidhi:3211).
+- [Sahih al-Bukhari 5136](https://sunnah.com/bukhari:5136).
+- [Sahih Muslim 1419](https://sunnah.com/muslim:1419a).
+- [Sahih al-Bukhari 5138](https://sunnah.com/bukhari:5138).
+- Ibn al-Mundhir, Al-Ijma', p. 62.
+- Ibn Qudama, Al-Mughni, 9:338.
+- [Jami' al-Tirmidhi 3895](https://sunnah.com/tirmidhi:3895).
+- [Sahih al-Bukhari 676](https://sunnah.com/bukhari:676).
+- [Sahih al-Bukhari 5971](https://sunnah.com/bukhari:5971).
+- [al-Tabari, Jami' al-Bayan, on 2:228](https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/2:228).
+- [Sahih Muslim 1218](https://sunnah.com/muslim:1218a).
+- [Jami' al-Tirmidhi 1163](https://sunnah.com/tirmidhi:1163).
+- [Sunan Abi Dawud 2142](https://sunnah.com/abudawud:2142).
+- [Sunan Abi Dawud 2146](https://sunnah.com/abudawud:2146).
+- [Sahih al-Bukhari 5204](https://sunnah.com/bukhari:5204).
+- [Sahih al-Bukhari 5273](https://sunnah.com/bukhari:5273).
+- [Sahih al-Bukhari 900](https://sunnah.com/bukhari:900).
+- [Sahih al-Bukhari 5237](https://sunnah.com/bukhari:5237).
+- [Sahih al-Bukhari 101](https://sunnah.com/bukhari:101).
+- [Sahih al-Bukhari 2882](https://sunnah.com/bukhari:2882).
+- [Sahih al-Bukhari 5191](https://sunnah.com/bukhari:5191).
+- [Sahih al-Bukhari 2875](https://sunnah.com/bukhari:2875).
+- [Sahih al-Bukhari 1520](https://sunnah.com/bukhari:1520).
+- Ibn Battal, Sharh Sahih al-Bukhari, 5:75.
+- Ibn al-Qayyim, Ahkam Ahl al-Dhimma, 1:149.
+- [cspii.org, “Women”](https://www.cspii.org/learn-political-islam/articles/women/).
+- [Sahih al-Bukhari 304](https://sunnah.com/bukhari:304).
+- [Ibn Kathir, Tafsir, on 4:34](https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/4:34).
+- [Sahih al-Bukhari 893](https://sunnah.com/bukhari:893).
+- [cspii.org, “What the books leave out australian university academics”](https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/).
+- Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 61–63.
+- Robert Spencer, *The Truth about Muhammad*, pp. 160, 173.
+- [cspii.org, “The Status of Women in the Koran”](https://www.cspii.org/methodology/statistical-analysis-political-islam/status-women-koran/).
+- [Jami' al-Tirmidhi 1159 and 1161](https://sunnah.com/tirmidhi:1159).
+- [Sunan al-Nasa'i 3231](https://sunnah.com/nasai:3231).
+- [Sahih al-Bukhari 5205](https://sunnah.com/bukhari:5205).
+- [Sahih al-Bukhari 4528 and 5199](https://sunnah.com/bukhari:4528).
+- [Sunan Abi Dawud 2164](https://sunnah.com/abudawud:2164).
+- [al-Qurtubi, al-Jami' li-Ahkam al-Qur'an, on 33:33](https://api.quran.com/api/v4/tafsirs/ar-tafseer-al-qurtubi/by_ayah/33:33).
+- Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 31, 37, 46.

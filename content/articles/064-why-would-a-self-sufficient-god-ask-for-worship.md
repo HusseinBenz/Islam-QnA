@@ -2,7 +2,7 @@
 id: 64
 order: 64
 question: Why would a self-sufficient God ask for worship?
-summary: God does not need worship. People do. In the Qur'an, worship is how a dependent creature acknowledges reality, meaning its Creator, its gratitude and its accountability. Its benefit returns to the worshipper. God's self-sufficiency is exactly why the command is for our sake and not His.
+summary: Islam teaches that God gains nothing from worship: the need and the benefit are the worshipper's, and gratitude is owed to a giver whether or not the giver needs it. Worship is still commanded, not optional, and people are answerable for how they respond.
 created_at: 2026-11-17
 tags:
   - god
@@ -11,49 +11,68 @@ sources:
   - muslim-sahih
   - ibn-taymiyya-ubudiyya
   - ibn-kathir-tafsir
+  - mahmoud-dialogue
+  - surur-atheism
 ---
 
-The question sounds like a contradiction. If God lacks nothing, why would He ask anything of us? Isn't asking for worship a sign of needing it? The Qur'an addresses this directly, and its answer turns the question around.
+Picture someone who has everything and still wants to be praised. We would not call that greatness. So if God lacks nothing, what are the bowing and the hymns for? Either He needs them, and is less than God, or He does not, and asking makes little sense.
 
-## Two questions, not one
+Far better, says the deist, to acknowledge the Creator who made us and provides for us, live decently and leave it there. Behind this is a sound instinct: a God worth believing in cannot be vain or needy, and whatever He asks should be for a good reason.
 
-**Why create at all?** The Qur'an insists creation is not idle: *"We did not create the heavens and the earth and what is between them in play"* (21:16). *"Did you think We created you without purpose?"* (23:115). The order and variety of the world make purposeful creation a more fitting reading than a pointless act ([see here](article.html?id=58)). Part of that purpose is that God makes Himself known. He does this through reflection on the world, through human experience and conscience, and through revelation.
+The complaint moves quickly from asking to needing. Is every demand made for the sake of the one who makes it, and if not, whom would this one serve?
 
-**Why ask for worship?** This is the second question, and it rests on a distinction between God and creatures.
+## Whom the worship serves
 
-## God is self-sufficient, and we are not
+**Asking for worship does not show that God needs it, because in Islam the need and the gain both lie with the one who worships.**
+
+### 1. The need is stated the other way round
 
 > *"O people, you are the ones in need of God, while God is the Free of need, the Praiseworthy."* (Quran 35:15)
 
-> *"If you disbelieve, God is free of need of you, yet He does not approve disbelief for His servants. And if you are grateful, He approves it for you."* (Quran 39:7)
+The verse that names worship as the purpose of creating jinn and people adds at once that God wants no provision or food from them (Quran 51:56–58). Ibn Kathir explains that He created them to command them to worship, not out of need for them.
 
-Verse 39:7 holds both ideas together. God is **independent** of people, **and** He cares how they respond, for their sake. A hadith in which the Prophet reports God's words makes the point unmistakable:
+A report of God's own words is just as blunt: *"you will never be able to harm Me, nor benefit Me"*. The piety of all humans and jinn would add nothing to His dominion (Sahih Muslim 2577).
 
-> *"O My servants, you will never be able to harm Me, nor benefit Me. O My servants, if the first and last of you, humans and jinn, were as pious as the most pious heart among you, that would not add anything to My dominion. And if they were as wicked as the most wicked heart among you, that would not reduce anything from My dominion... O My servants, it is only your deeds that I record for you and then repay you for."* (Sahih Muslim 2577)
+### 2. What the worship is made of
 
-Worship changes nothing in God. It changes the worshipper.
+Ibn Taymiyya defines worship as everything God loves and is pleased with, inward and outward (*Al-'Ubudiyya*). Prayer and fasting belong to it, and so do honesty, kindness to parents, keeping promises, mercy to animals, and love and trust directed to God.
 
-## What worship is
+He also argues that the heart is made for God. Whoever does not worship Him gives that devotion to money, status, desire or people, all of which can be lost. Worship of God frees him from serving them. *"Have you seen the one who takes his desire as his god?"* (Quran 45:23). A sceptic may dispute this picture of human nature.
 
-In Islamic usage, worship (*'ibada*) is much broader than ritual. Ibn Taymiyya's short treatise *al-'Ubudiyya* defines it as a comprehensive name for everything God loves and is pleased with, in words and deeds, inward and outward. It includes prayer and fasting, and also honesty, kindness to parents, keeping promises, mercy to animals, and love, trust, fear and hope directed to God.
+### 3. Why a nod to the Creator falls short
 
-At its core, worship is a dependent creature **acknowledging reality**: that it did not make itself, that everything it has was given, and that it is answerable for what it does. Gratitude to a benefactor is not something the benefactor needs. It is what honesty looks like on the part of the one who received.
+Gratitude can be owed to someone who does not need it. It is simply honesty on the part of whoever received (Surur, *Encyclopedia of Responses to Arab Atheists*, PDF p. 143). A parent may welcome thanks without needing them, though a human parent does gain something.
 
-## Why it is good for us
+Real reverence also shows, as generosity does, and it overflows into bowing (Mostafa Mahmoud, *Dialogue with an Atheist*, p. 172). The Qur'an's first hearers already agreed that God made the heavens and earth, and it did not count that as enough (Quran 29:61).
 
-Ibn Taymiyya argues in *al-'Ubudiyya* that the human heart is made for God. It cannot find lasting rest in anything else, because everything else is limited, changing and itself dependent. A person who does not worship God does not stop worshipping. He gives his devotion to money, status, desire or other people, all of which can be lost. The Qur'an describes this: *"Have you seen the one who takes his desire as his god?"* (45:23). Worship of God frees a person from servitude to everything less.
+**Asking is not the same as needing.** A demand points to a lack when the one making it stands to gain. One may also require something purely for the other person's good. The Qur'an puts this case in that second class: *"whoever strives only strives for [the benefit of] himself"* (Quran 29:6).
 
-> *"I did not create jinn and humankind except to worship Me. I do not want from them any provision, nor do I want them to feed Me. Indeed, God is the Provider, the Possessor of strength, the Firm."* (Quran 51:56–58)
+**Not needed, yet not indifferent.** None of this makes worship optional. God commands it and holds people to account for their answer. Nor is He unmoved by it: *"He does not approve disbelief for His servants"*, and He approves their gratitude (Quran 39:7).
 
-Notice how the verse explains itself. The purpose of creation is worship, and the very next sentence denies that God gains anything from it.
+An authentic hadith even says that no one loves praise more than God, and that this is why He praised Himself (Sahih Muslim 2760). A vain ruler wants praise because it props him up, deserved or not. In the Islamic account, praise of God is true speech about one who deserves it, and leaves Him no richer. A critic may still doubt that anyone can love without needing.
 
-## Worship and accountability
+Nor does this prove that God exists, or that the revelation commanding worship is true.
 
-If God is the source of life and guidance, then how a person freely responds matters. A gift can be received with thanks or with contempt, and the difference reveals something real about the receiver. The Qur'an places human beings in a world answerable to God (21:16–23), and worship is the response that fits the relationship. See also [the purpose of life](article.html?id=13) and the earlier answer on [why God asks us to worship Him](article.html?id=14).
+## Then why punish anyone?
+
+**"If the benefit is all mine, then so is the loss. Let me decline and go without. A being who is not harmed by my refusal, yet punishes it, is no longer offering me something good. He is enforcing a demand, and that looks like wounded honour."**
+
+The objection finds a real gap. That worship benefits the worshipper shows why the command is not for God's sake. By itself it does not show why refusal should carry a penalty.
+
+The further ground is accountability. The Qur'an denies that people were made to no purpose and left unquestioned (Quran 23:115). They answer for what they freely do with what they were given, and a gift met with contempt differs from one received with thanks.
+
+Punishment is not presented as something God profits from: the Qur'an asks what He would gain by punishing people who are grateful and believe (Quran 4:147). Whether accountability is ground enough remains a fair thing to press, and it turns partly on [whether creation has a purpose](article.html?id=58).
+
+---
+
+A God who needed our praise would hardly deserve it. The worship Islam describes is not offered to fill any gap in Him.
 
 ## References
 
-- Quran 21:16–23, 23:115, 35:15, 39:7, 45:23 and 51:56–58. Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 51:56–58.
-- [Sahih Muslim 2577](https://sunnah.com/muslim:2577), "O My servants."
+- Quran 4:147, 7:12, 21:16–23, 23:115, 29:6, 29:61, 31:12, 35:15, 39:7, 45:23, 51:56–58.
+- [Sahih Muslim 2577](https://sunnah.com/muslim:2577).
+- [Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on Quran 51:56–58](https://quran.com/51:56/tafsirs/ar-tafsir-ibn-kathir).
 - Ibn Taymiyya, *Al-'Ubudiyya*.
+- Mostafa Mahmoud, *Dialogue with an Atheist*, pp. 133, 172.
+- Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 143, 237, 239, 242.
 - Further reading: Sami 'Amiri, *Why Does God Ask Human Beings to Worship Him?* (Takween).

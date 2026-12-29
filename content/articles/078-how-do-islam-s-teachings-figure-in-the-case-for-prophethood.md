@@ -2,7 +2,7 @@
 id: 78
 order: 78
 question: How do Islam's teachings figure in the case for prophethood?
-summary: What a prophet teaches is itself evidence. In about twenty-three years Muhammad conveyed a coherent picture of God, a complete form of worship, and detailed ethics for family, neighbours, trade and war, while leading a community through persecution, migration and conflict. Ja'far ibn Abi Talib summed it up for the king of Abyssinia. Muslims see the quality and coherence of that teaching as one strand of the case.
+summary: They are one part of the case. A claim to speak for God can be tested partly by what it teaches: a poor or incoherent message would count against it, while a deep, consistent and good one adds weight. Good teaching by itself does not prove revelation.
 created_at: 2026-11-17
 tags:
   - prophet
@@ -16,53 +16,61 @@ sources:
   - ibn-taymiyya-nubuwwat
 ---
 
-A claim to speak for God can be tested in part by **what is said**. A false prophet might perform tricks, but it is much harder to sustain, over two decades, a body of teaching that is consistent, profound and good. Classical Muslim scholars such as Ibn Taymiyya, in *al-Nubuwwat*, argued that the content of a prophet's message is one of the strongest proofs of his truthfulness.
+People have taught honesty, mercy and care for the poor without being prophets. A gifted or sincerely mistaken man could do the same. Much of what Muhammad ﷺ taught was already known, and parts of it strike many readers as wrong. Why should its content point to God?
 
-## A picture of God
+Behind the question is a fair demand. Admiring some of a man's teaching is a long way from accepting that heaven sent him, and nobody should be hurried from the first to the second by a few fine sayings.
 
-Start with three short passages that Muslims recite constantly:
+Leave aside whether good teaching could carry the claim alone. Can it count for anything, and could this teaching have counted against the man who brought it?
 
-- **Al-Fatiha** (1:1–7): God as Lord of all worlds, the Merciful, Master of the Day of Judgment, the One alone who is worshipped and asked for help.
-- **The Throne Verse** (2:255): *"God, there is no god but He, the Living, the Self-Sustaining. Neither drowsiness overtakes Him nor sleep... His Throne extends over the heavens and the earth, and preserving them does not tire Him."*
-- **Surat al-Ikhlas** (112): *"Say: He is God, One. God, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent."*
+## What a message can show about its messenger
 
-Together they present God as merciful and sovereign, knowing and one. He is utterly transcendent, yet near to those who call on Him. This picture is coherent, and it is free of the crude features of many ancient conceptions of the divine.
+**What a prophet teaches is a real but partial test of his claim: a bad or muddled message would undermine it, and a deep, coherent and good one gives it some support.**
 
-## A complete way of life, in twenty-three years
+### 1. A test that can be failed
 
-Muhammad's mission lasted roughly twenty-three years. During that time he preached in Mecca under persecution, migrated to Medina, built and led a community, made treaties, fought wars, judged disputes, and lived as a husband, father and neighbour. Out of that period came:
+A single wonder might be staged. A body of teaching kept up for two decades is much harder to sustain, and it lies open to inspection line by line.
 
-- a complete form of worship, including prayer, fasting, almsgiving and pilgrimage;
-- detailed law on marriage, inheritance, trade, contracts, crime and war;
-- an ethics of everyday life that is still taught in Muslim homes.
+Classical scholars saw this. Ibn Taymiyya, among others, argued that what a prophet brings is one of the strongest proofs that he is truthful (*Al-Nubuwwat*).
 
-The point is not the *number* of books written about these teachings, although that is huge. It is their **quality and coherence**. They hold together across many areas of life and have guided communities in very different places and centuries.
+### 2. One picture of God
 
-## Ja'far's summary
+The opening chapter speaks of a merciful Lord of all worlds who alone is worshipped and asked for help (Quran 1:1–7). The Throne Verse calls Him living and self-sustaining, never overtaken by sleep (Quran 2:255). A very short chapter adds:
 
-When the early Muslims fled persecution to Abyssinia, the Christian king asked them what this new religion was. Ja'far ibn Abi Talib answered:
+> *"Say: He is God, One. God, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent."* (Quran 112:1–4)
 
-> *"O King, we were a people of ignorance. We worshipped idols, ate carrion, committed indecencies, cut off our relatives, mistreated our neighbours, and the strong among us devoured the weak. Then God sent us a messenger from among us, whose lineage, truthfulness, trustworthiness and chastity we knew. He called us to God, to worship Him alone. He commanded us to speak the truth, fulfil trusts, keep ties of kinship, be good to neighbours, and refrain from forbidden things and bloodshed."* (Musnad Ahmad 1740, narrated by Umm Salama)
+These passages agree with one another. The God they describe is far above His creation and still near to those who call on Him.
 
-## Test an example yourself
+### 3. What it asked of people
 
-Take one theme, such as care for neighbours and relatives, and read the sources directly:
+Asking a Christian king of Abyssinia for protection, Ja'far ibn Abi Talib summed up the message. The Prophet, he said, *"commanded us to speak the truth, fulfil trusts, keep ties of kinship, be good to neighbours, and refrain from forbidden things and bloodshed"* (Ahmad, *Al-Musnad*, no. 1740).
 
-- *"Gabriel kept urging me to treat the neighbour well until I thought he would make him an heir"* (Sahih al-Bukhari 6014).
-- *"Whoever wishes to have his provision expanded and his life extended, let him maintain ties of kinship"* (Sahih al-Bukhari 5986).
-- *"Worship God and associate nothing with Him, and be good to parents, relatives, orphans, the needy, the near neighbour and the distant neighbour, the companion at your side, the traveller..."* (Quran 4:36).
+One verse joins worship of God alone to kindness toward parents, orphans, the needy and the traveller (Quran 4:36). The Prophet said Gabriel pressed him about the neighbour so often that he expected the neighbour to be made an heir (Sahih al-Bukhari 6014).
 
-Al-Bukhari gathered hundreds of such reports in *al-Adab al-Mufrad*, his book on manners and character. Muhammad Abdullah Draz's *Dustur al-Akhlaq fi al-Qur'an* (*The Moral World of the Qur'an*) shows how the Qur'an's moral teaching forms a system rather than a list of rules.
+**Where the weight comes from.** The teaching did not take shape in quiet. It came over about twenty-three years of persecution, migration, war, treaties and quarrels to be judged, each a fresh occasion for it to contradict itself. An account of who Muhammad was has to explain how its depth and coherence held.
 
-## How this fits the larger case
+**What content alone cannot do.** Good teaching does not prove revelation, since a wise human being could teach good things. This tests the claim only in part. It is one strand of a cumulative case, weighed with [the Prophet's own conduct](article.html?id=74) and with [the Qur'an as a text](article.html?id=75).
 
-Good teaching does not by itself prove revelation. A wise human being could teach good things. But the case for prophethood is cumulative. A teaching of this depth, delivered by an unlettered man under extreme pressure, consistent with [his own conduct](article.html?id=74) and joined to [a text no one could imitate](article.html?id=75), is hard to explain as the work of either a deceiver or a deluded man.
+Nor can the strand rest on novelty. The Prophet is told to say, *"I am not something original among the messengers"* (Quran 46:9), and the Qur'an claims to confirm earlier scripture (Quran 5:48). Overlap alone cannot tell borrowing from a shared source.
+
+## You chose the gentle verses
+
+**"Of course it looks good when you quote God's oneness and kindness to neighbours. Put war, women and punishments on the table. If content is the test, the message fails it. And if you say my conscience cannot judge those, it cannot praise the rest either."**
+
+The last point is right. A reader who may call kindness to orphans good may also question a punishment. We judge with moral understanding we already hold, which is one reason this is offered as evidence to weigh and falls short of a demonstration.
+
+Pleasant passages also settle nothing about hard ones. Those have to be examined one at a time, as the answers on [violence](article.html?id=3) and [women's rights](article.html?id=4) try to do. If careful study leaves you convinced that a teaching is wrong, this strand counts against the claim for you.
+
+What can be asked is that the whole be read. Al-Bukhari gathered hundreds of reports on manners in *Al-Adab al-Mufrad*, and Muhammad Abdullah Draz argued that the Qur'an's ethics form a system (*Dustur al-Akhlaq fi al-Qur'an*).
+
+---
+
+Admiring a teaching is still short of believing the man who brought it. It is a good reason to read him closely before deciding.
 
 ## References
 
-- Quran 1, 2:255, 4:36 and 112.
-- Ahmad ibn Hanbal, *Al-Musnad*, no. 1740, Ja'far's speech to the Negus.
-- [Sahih al-Bukhari 6014](https://sunnah.com/bukhari:6014) and [5986](https://sunnah.com/bukhari:5986).
+- Quran 1:1–7, 2:255, 4:36, 5:48, 46:9, 112:1–4.
+- Ibn Taymiyya, *Al-Nubuwwat*.
+- Ahmad ibn Hanbal, *Al-Musnad*, no. 1740.
+- [Sahih al-Bukhari 6014](https://sunnah.com/bukhari:6014).
 - Al-Bukhari, *Al-Adab al-Mufrad*.
 - Muhammad Abdullah Draz, *Dustur al-Akhlaq fi al-Qur'an*.
-- Ibn Taymiyya, *Al-Nubuwwat*.

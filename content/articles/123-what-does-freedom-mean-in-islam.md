@@ -2,7 +2,7 @@
 id: 123
 order: 123
 question: What does freedom mean in Islam?
-summary: Islamic teaching speaks of freedom in two senses. One is freedom from coercion in matters of belief. The other is freedom from servitude to anything other than God, such as wealth, desire or other people. Freedom operates within responsibility to God and duties to others, so its scope under Islamic law depends on how particular texts fit together. Islamic and liberal accounts overlap in places and rest on different foundations.
+summary: God could have made everyone believe and did not, so faith is chosen. Serving Him alone is meant to free people from rule by money, desire and fear. Duties and law set limits. Classical jurists prescribed death for leaving Islam, and not all applied “no compulsion” to everyone.
 created_at: 2026-11-17
 tags:
   - basics
@@ -10,51 +10,72 @@ tags:
 sources:
   - bukhari-sahih
   - ibn-kathir-tafsir
-  - ibn-kathir-bidaya
   - tabari-tafsir
+  - mahmoud-dialogue
 ---
 
-When two people say "freedom," they may mean quite different things. One may mean **being free from coercion**: no one forces me to believe or act. The other may mean **being free to choose well**, even when desire, habit or social pressure pull the other way. Islamic teaching speaks to both.
+Begin with the goal a Muslim is given: to be God's servant. Add a law that reaches into private conduct. Then someone quotes “no compulsion in religion”, while rulings and penalties that do compel stand beside it, death for leaving Islam among them. On this view Islam knows submission, and freedom is a word borrowed for the occasion.
 
-## Freedom from coercion in belief
+The person who says this is protecting something worth protecting. People should be able to follow their conscience and run their own lives, without being forced into a belief or watched by whoever holds power.
 
-> *"There is no compulsion in religion. The right course has become clear from the wrong."* (Quran 2:256)
+Every idea of freedom names what a person is freed from and what he still answers to. So what does Islam say nobody may force on him, and what may others rightly demand?
+
+## Free from whom, and answerable for what
+
+**Islam's sources present faith as a choice that cannot be forced into being, and a free person as one owned by nothing but God, who still has duties to Him and to others.**
+
+### 1. A choice God left open
 
 > *"Had your Lord willed, all who are on earth would have believed. Would you then compel people until they become believers?"* (Quran 10:99)
 
-> *"Say: The truth is from your Lord, so whoever wills, let him believe, and whoever wills, let him disbelieve."* (Quran 18:29)
+The listener is addressed as a chooser: *"whoever wills, let him believe, and whoever wills, let him disbelieve."* (Quran 18:29) The same verse goes on to warn wrongdoers of the Fire, so the choice carries consequences before God.
 
-Faith that is coerced is not faith. The commentators, including al-Tabari and Ibn Kathir, read these verses as forbidding forcing anyone to enter Islam. Non-Muslim communities under Muslim rule kept their religions under arrangements of protection and obligation, known as *dhimma*, in which they paid the *jizya* tax. How this relates to the classical ruling on leaving Islam is discussed [separately](article.html?id=107).
+In the matter of belief, the Prophet ﷺ himself is told that he is no tyrant over people (Quran 50:45), only a reminder with no control over them (Quran 88:21-22).
 
-## Freedom from servitude
+### 2. Owners nobody elected
 
-The second sense goes deeper. In Islamic teaching every person serves something. The question is what. The Prophet ﷺ said:
+A person can be legally free and still be owned. The Prophet put it bluntly: *"Wretched is the slave of the dinar, the slave of the dirham, the slave of fine clothing."* (Sahih al-Bukhari 2887) The Qur'an likewise describes *"the one who takes his own desire as his god"* (Quran 45:23).
 
-> *"Wretched is the slave of the dinar, the slave of the dirham, the slave of fine clothing. If he is given, he is pleased; if he is not given, he is displeased."* (Sahih al-Bukhari 2887)
+Mostafa Mahmoud argues that worshipping God alone releases a person from serving desire, money, ambition and the fear of other people (*Dialogue with an Atheist*, p. 133).
 
-A person can be outwardly free and inwardly ruled by money, possessions or appetite. The Qur'an describes *"the one who takes his own desire as his god"* (45:23). Worship of God alone, on this view, is the truest liberation, because it frees a person from servitude to everything less ([see here](article.html?id=64)).
+### 3. Limits on personal choice
 
-When the Muslim envoy Rib'i ibn 'Amir was asked by the Persian commander Rustam why the Muslims had come, he is reported to have answered that God had sent them *"to bring people out from the worship of servants to the worship of the Lord of servants, from the narrowness of this world to its breadth, and from the injustice of religions to the justice of Islam."* Ibn Kathir records the exchange in *al-Bidaya wa-l-Nihaya*.
+Personal choice is not the final value here. The Qur'an sets a [legal penalty for unlawful sex](article.html?id=106) (Quran 24:2). It faults a community whose members *"did not prevent one another from the wrong they did"* (Quran 5:79). It also tells how Moses destroyed the calf and banished al-Samiri (Quran 20:97).
 
-## Freedom within responsibility
+These passages deal with different matters, so no single rule about private life falls out of them.
 
-Islamic teaching does not treat individual freedom as the final value that overrides everything else. It places freedom **within** responsibility to God and duties to others. Several passages show limits on conduct:
+**Why servant and free can meet.** God could have produced belief in everyone, and the Qur'an asks its own messenger whether he would force it. So compelled faith is not what is being sought.
 
-- **Moses and the golden calf.** Moses did not leave the calf as a matter of personal choice. He destroyed it and banished al-Samiri (20:97).
-- **The duty to challenge wrongdoing.** The Qur'an criticises those who *"did not prevent one another from the wrong they did"* (5:79).
-- **Public law.** Qur'an 24:2 sets a legal penalty for unlawful sexual relations. That shows that some conduct was treated as a public matter, not only a private one ([see here](article.html?id=106)).
+As for servitude, the argument is that everyone is ruled by something. If so, what matters is which master loosens the grip of the rest. Whether God is owed that service depends on whether He exists and has spoken, which this reasoning cannot settle alone.
 
-These passages concern different subjects: idolatry within the community, public wrongdoing, and legal penalties. Working out the scope of freedom under Islamic law is therefore a question of **how these texts fit together** with "no compulsion" and the others. It is best answered by weighing the context and subject of each passage before drawing a general rule.
+**Where freedom runs out.** Freedom in Islam does not override everything else. It sits inside responsibility to God and duties to others, and how far it reaches in law depends on how particular texts are fitted together.
 
-## Comparing Islamic and liberal accounts
+Classical scholars did not all read “no compulsion” as covering everyone, and there was a classical death penalty for leaving Islam. The verse alone does not settle every question of religious freedom under Islamic law.
 
-Modern liberal thought often grounds freedom in individual autonomy, typically limited by a principle against harming others. Islamic thought grounds it in human dignity as God's creation and in accountability to Him. The two overlap in places, for example in rejecting coercion in belief, protecting life and property, and limiting arbitrary power. They differ in their foundations, and so sometimes in their conclusions ([see why people disagree about rules](article.html?id=47)).
+Modern liberal thought often starts from individual autonomy limited by harm. Islam starts from human dignity and accountability to God. The two can meet in the Qur'an's refusal to force belief, though classical law did not apply that refusal to everyone.
 
-A fair comparison examines both accounts **on their merits**, including the questions each finds hard: for liberalism, what grounds the dignity it protects; for Islamic law, how its historical rulings apply in modern states.
+Each faces hard questions. Liberal thought must say what grounds the dignity it protects, and Islamic law how its historical rulings apply in modern states.
+
+## How far does the verse reach?
+
+**"You quote the gentle lines. Your jurists prescribed death for those who walked out. Al-Tabari, one of your great commentators, confined “no compulsion” to people from whom the jizya tax could be taken, and said Arab idolaters and apostates were compelled. Others called the verse cancelled. What freedom is left?"**
+
+Much of this stands. Al-Tabari did hold that reading, and Ibn Kathir records that many scholars limited the verse to the People of the Scripture, while others held it abrogated by the fighting verses.
+
+Those were not the only positions. Al-Tabari himself denied that the verse was abrogated. Ibn Kathir explains it as *"do not force anyone to enter Islam"* and treats that ruling as general (*Tafsir*, on Quran 2:256). The verse itself gives a reason: *"The right course has become clear from the wrong."*
+
+Jews, Christians and others under protection (dhimma) kept their religions on condition of paying the jizya. For them this left real room for conscience, inside an arrangement of protection and obligation. Leaving Islam was treated differently, and [that ruling needs its own answer](article.html?id=107); quoting one verse does not dispose of it.
+
+---
+
+A conscience should not be broken by force. The Qur'an puts that to the Prophet as a question, and it remains a fair one for anyone who claims to act in his name.
 
 ## References
 
-- Quran 2:256, 5:79, 10:99, 18:29, 20:97, 24:2 and 45:23. Al-Tabari, *Jami' al-Bayan*, and Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 2:256.
-- [Sahih al-Bukhari 2887](https://sunnah.com/bukhari:2887), "wretched is the slave of the dinar."
-- Ibn Kathir, *Al-Bidaya wa-l-Nihaya*, the account of Rib'i ibn 'Amir at al-Qadisiyya.
-- Further reading: Sultan al-'Umayri, *Fada'at al-Hurriyya fi al-Islam*. Fahd al-'Ajlan, *Al-Hurriyyat al-Siyasiyya al-Mu'asira fi Daw' Fiqh al-Sahaba*.
+- Quran 2:256, 5:79, 10:99, 18:29, 20:97, 24:2, 45:23, 50:45, 88:21-22.
+- Ibn Kathir, Tafsir al-Qur'an al-'Azim, on Quran 2:256.
+- al-Tabari, Jami' al-Bayan, on Quran 2:256.
+- [Sahih al-Bukhari 2887](https://sunnah.com/bukhari:2887).
+- Mostafa Mahmoud, *Dialogue with an Atheist*, p. 133.
+- Further reading: Sultan al-'Umayri, *Fada'at al-Hurriyya fi al-Islam*.
+- Further reading: Fahd al-'Ajlan, *Al-Hurriyyat al-Siyasiyya al-Mu'asira fi Daw' Fiqh al-Sahaba*.

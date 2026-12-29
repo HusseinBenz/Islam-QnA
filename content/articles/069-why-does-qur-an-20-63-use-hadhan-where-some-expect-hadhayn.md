@@ -2,7 +2,7 @@
 id: 69
 order: 69
 question: Why does Qur'an 20:63 use hadhan where some expect hadhayn?
-summary: The form is well attested in early Arabic. Some Arab tribes kept the dual ending -ān in every grammatical case, and the usage appears in a hadith and in early poetry. In the Hafs reading, the particle is the lightened "in", which does not change the case of what follows. Later school grammar is a description of Arabic, not a test the Qur'an must pass.
+summary: Arabic had more than one pattern. In the Hafs reading the lightened particle in leaves hadhani nominative. Those who read inna hadhani can point to a recorded, less common usage that keeps the dual unchanged. Abu 'Amr reads hadhayni. A report from 'A'isha calling it a scribal mistake remains disputed.
 created_at: 2026-11-17
 tags:
   - quran
@@ -13,52 +13,61 @@ sources:
   - tabari-tafsir
 ---
 
-In Qur'an 20:63, Pharaoh's sorcerers say of Moses and Aaron: *"These two are surely magicians who want to drive you out of your land with their magic."* In the most widely recited reading today, that of Hafs from 'Asim, the Arabic is:
+The rule is taught early to any student of Arabic: inna puts its noun in the accusative, and a dual then ends in -ayni. A sentence calling two men magicians should open inna hadhayni. Yet the recitation most widely heard today says hadhani (Quran 20:63).
 
-> ﴿إِنْ هَٰذَانِ لَسَاحِرَانِ﴾
+For a text offered as flawless Arabic, one slip would matter. A book presented as God's speech in clear Arabic ought to withstand a plain question of grammar, and the person asking it deserves a real explanation instead of a wave of the hand.
 
-Students of Arabic grammar learn that after the emphatic particle *inna*, a noun takes the accusative case, so the dual "these two" would be *hādhayni*, not *hādhāni*. Some critics present the verse as a grammatical error. There are several reasons it is not.
+A charge of bad grammar can be tested. Which reading is meant, and did Arabs use such a form apart from this verse?
 
-## 1. Grammar describes the language; it came later
+## One phrase, more than one reading
 
-Arabic grammar was systematised in the eighth and ninth centuries, a century or more after the Qur'an, by scholars who collected the speech of the Arabs: their poetry, proverbs and tribal usage. The Qur'an was itself one of their primary sources. A rule taught in a modern textbook summarises the **most common** pattern. It does not record every pattern that was actually in use.
+**The recited forms of this phrase can each be explained from recorded Arabic, so hadhani by itself does not show a mistake.**
 
-## 2. A tribal usage: the dual keeps -ān in every case
+### 1. The reading most people hear
 
-Ibn 'Aqil, in his standard commentary on Ibn Malik's *Alfiyya*, records a dialect in which the dual keeps its *-ān* ending in all grammatical cases, nominative, accusative and genitive alike. Grammarians attribute it to tribes including Banu al-Harith ibn Ka'b and Kinana. Ibn Faris, in *al-Sahibi fi Fiqh al-Lugha*, records the same variation. A frequently quoted line of early poetry shows it:
+In the reading of Hafs from 'Asim, Pharaoh's sorcerers say of Moses and Aaron *in hadhani la-sahirani* (Quran 20:63). The first word is *in*, the lightened form of *inna*.
 
-> *inna abāhā wa-abā abāhā / qad balaghā fī al-majdi ghāyatāhā*
-> "Her father and her father's father have reached the utmost peaks of glory."
+Lightened, the particle may leave the case of what follows unchanged, so *hadhani* is an ordinary nominative, with *la-* marking the predicate. Al-Tabari reports this analysis from a grammarian of Basra, and also reports that some rejected it (*Jami' al-Bayan*, on 20:63).
 
-Here *ghāyatāhā* keeps the *-ā* of the dual where standard grammar would expect *ghāyatayhā*.
+### 2. A dual that keeps its alif
 
-The same pattern appears in a hadith. The Prophet ﷺ said: *"lā witrāni fī laylatin"*, "There are no two witr prayers in one night" (Sunan Abi Dawud 1439). After *lā* of negation, standard grammar would expect *witrayni*.
+Other reciters keep the heavy *inna* and still read *hadhani*. Classical works record Arabs who held the dual's *-an* in nominative, accusative and genitive alike, among them Banu al-Harith ibn Ka'b and Kinana (Ibn 'Aqil, *Sharh*, 1:57–58; Ibn Faris, *Al-Sahibi*, pp. 25–26).
 
-So the form in 20:63 is not an anomaly invented by the Qur'an. It is attested Arabic, used by real speakers.
+The pattern appears elsewhere. In a report al-Albani graded sahih, the Prophet ﷺ said *la witrani fi laylatin*, *"There are no two witr prayers in one night"*, where the school rule wants *witrayni* after the *la* of negation (Sunan Abi Dawud 1439).
 
-## 3. In the Hafs reading, the particle is the lightened "in"
+Al-Tabari judged *inna hadhani* the right reading, on the agreement of the authoritative reciters and the written text, and traced it to al-Harith ibn Ka'b, Khath'am, Zubayd and neighbouring Yemeni tribes (*Jami' al-Bayan*, on 20:63).
 
-In the Hafs reading, the first word is not the heavy *inna* but the lightened *in* (*in mukhaffafa*). When *inna* is lightened in this way, Arabic generally lets it leave the case of what follows unchanged, and the sentence takes an emphatic *la-* on the predicate (*la-sāḥirāni*), exactly as here. On this analysis *hādhāni* is the normal nominative, and there is nothing to explain at all.
+### 3. A difference in plain sight
 
-## 4. The readings record the variation
+Abu 'Amr, one of the canonical reciters, reads *inna hadhayni*, exactly as the textbook would. The other forms were recited alongside it, so early authorities knew there was a question and accepted these readings as Arabic (al-Tabari, *Jami' al-Bayan*, on 20:63).
 
-The Qur'an was transmitted orally in several canonical readings, all traced to the Prophet. In 20:63 they differ. Abu 'Amr reads *inna hādhayni*, the form standard grammar expects. Others read *inna hādhāni*, and Hafs reads *in hādhāni*. Al-Tabari discusses these readings and the grammarians' analyses in his commentary. The variation shows that early authorities were fully aware of the question and accepted the forms as authentic Arabic. They were not covering up a mistake.
+**Why usage comes before the rulebook.** Grammarians systematised Arabic after the Qur'an, working from the speech of the Arabs, with the Qur'an as a primary source. A school rule records the commonest pattern. A form that tribes used, and that turns up outside this verse, is part of the language the rule was drawn from.
 
-A report attributed to 'A'isha, in which she is said to have called certain forms errors of the scribes, is often cited by critics. Classical scholars examined it and did not accept it as a reason to doubt the text. The readings were transmitted by large numbers of reciters, they correspond to known Arabic usage, and the report itself is open to question.
+**What grammar leaves open.** The unchanging dual is a less common usage, and should not be passed off as the normal one. The lightened *in* explains only the Hafs type of reading, not *inna hadhani*, and not every early grammarian accepted it.
 
-## How to evaluate a claim like this
+Showing that a form is attested Arabic answers the charge of grammatical error. It does not by itself settle where the Qur'an comes from.
 
-When someone claims a grammatical error in the Qur'an, three questions help:
+## The report from 'A'isha
 
-1. **Which reading is being discussed?** The answer may differ between readings.
-2. **How do classical grammarians analyse the syntax?** They have usually discussed the verse in detail.
-3. **Is the form attested elsewhere in early Arabic**, in poetry, hadith or tribal speech?
+**"Leave the tribes aside. 'A'isha, the Prophet's own wife, is reported to have called this a mistake of the scribes, and al-Suyuti said the chain meets the standard of al-Bukhari and Muslim. Was she wrong about her own language?"**
 
-That gives a far stronger basis for judgment than applying one later classroom rule to every early usage. See also the [two forms of "Sabians"](article.html?id=70).
+The report, from 'Urwa, cannot simply be called weak: al-Suyuti did judge its chain sound (*al-Itqan*). Others find it defective, citing errors in some of what Hisham ibn 'Urwa narrated in Iraq, and the oddness of 'A'isha never having heard these verses recited so. The same report questions two other forms, among them [the word for the Sabians](article.html?id=70).
+
+Among those who accept it, Ibn Ashta took "mistake" to mean a poor choice among permitted readings, not wrong writing. You may think that strains the word.
+
+Al-Tabari rejected scribal error for a similar form in 4:162: the Companions would not have taught a mistake, and Muslims all recite that word just as written (*Jami' al-Bayan*, on 4:162). At 20:63 recitation is not uniform, since Abu 'Amr reads *hadhayni*. On 20:63 he judged *inna hadhani* right from what he counted as the reciters' agreement and from the written text, and explained it by tribal usage.
+
+---
+
+A plain question of grammar earns a plain account of how Arabs spoke and how the verse was recited, with the disputed report left in view.
 
 ## References
 
-- Quran 20:63. Al-Tabari, *Jami' al-Bayan*, commentary on 20:63.
+- Quran 20:63.
 - Ibn 'Aqil, *Sharh Ibn 'Aqil 'ala Alfiyyat Ibn Malik*, with Muhammad Muhyi al-Din 'Abd al-Hamid, *Minhat al-Jalil*, 1:57–58.
 - Ibn Faris, *Al-Sahibi fi Fiqh al-Lugha*, pp. 25–26.
-- [Sunan Abi Dawud 1439](https://sunnah.com/abudawud:1439), "no two witr prayers in one night."
+- [Sunan Abi Dawud 1439](https://sunnah.com/abudawud:1439).
+- [al-Tabari, Jami' al-Bayan, on 20:63](https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/20:64).
+- al-Tabari, Jami' al-Bayan, commentary on 20:63.
+- [al-Suyuti, al-Itqan fi 'Ulum al-Qur'an](https://islamqa.info/en/answers/135752).
+- [al-Tabari, Jami' al-Bayan, on 4:162](https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/4:162).

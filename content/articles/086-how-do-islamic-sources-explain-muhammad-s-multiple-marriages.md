@@ -2,7 +2,7 @@
 id: 86
 order: 86
 question: How do Islamic sources explain Muhammad's multiple marriages?
-summary: The Qur'an limits ordinary men to four wives, on condition of fairness, and gives the Prophet a separate ruling specific to his household, including a later ban on further marriages. The sources give different reasons for different marriages. They include widowhood, the reform of adoption law, alliances, and freeing captives. He was married to Khadija alone for about twenty-five years. No single explanation fits every case.
+summary: His wives had mostly been married before. For some, the sources show wider effects, such as changing adoption law or freeing captives. No single motive covers all. The sources do not hide attraction, or his wider allowance of wives. Before these marriages, he lived about twenty-five years with one older wife.
 created_at: 2026-11-17
 tags:
   - prophet
@@ -13,47 +13,82 @@ sources:
   - muslim-sahih
   - abu-dawud-sunan
   - ibn-kathir-tafsir
+  - tirmidhi-jami
+  - spencer-truth
+  - cspii
 ---
 
-The Prophet ﷺ married more women than the Qur'an permits other Muslim men. Critics see this as self-interest. The sources themselves give a more detailed picture, and it is worth reading them case by case.
+Other Muslim men must stop at four wives. Muhammad ﷺ left nine at his death (Sahih al-Bukhari 5067), was allowed slave women too, and announced for himself the revelation that set him apart. His own tradition says he was credited with the sexual strength of thirty men, and critics cite a version saying forty.
 
-## The general rule and the Prophet's exception
+To a sceptic, widows and alliances sound like reasons found afterwards to cover desire, a case Robert Spencer presses in *The Truth about Muhammad* (pp. 172–173). The concern is a decent one: a religious leader excused from a rule, where sex and women's lives are at stake, should face hard questions.
 
-For Muslims generally, the Qur'an sets a limit and a condition:
+The exception is real and needs no arguing. Does the record of these marriages look like a life run by appetite? And where other reasons are offered, is there anything in the record that a reader can check?
 
-> *"Marry those that please you of women, two or three or four. But if you fear that you will not be just, then only one."* (Quran 4:3)
+## What the record shows
 
-Fair treatment is the condition. If a man fears he cannot be fair, he should marry one. See [why Islam allows polygamy](article.html?id=31).
+**Attraction had a place in these marriages, yet the record does not fit a life ruled by appetite, and no single motive explains them all.**
 
-A separate passage addresses the Prophet's own household (33:50–52). It names the categories of women lawful for him, and then sets a limit: *"Not lawful to you are women after this, nor to exchange them for other wives, even if their beauty pleases you"* (33:52). Islamic legal tradition treats these verses as rulings specific to him, not as a model for other men. The same passage forbade his wives to remarry after him (33:53).
+### 1. The order of his life
 
-## A long monogamous marriage first
+He lived with Khadija, a widow older than he was, for about twenty-five years without taking another wife. The other marriages came in the last ten years or so of his life, mostly after he was fifty. He still spoke of Khadija so often that Aisha was jealous (Sahih al-Bukhari 3818).
 
-The Prophet married Khadija when he was about twenty-five and she was about forty, a widow and a successful merchant. They were married for about twenty-five years, until her death, and he took no other wife during that time. Years later Aisha said she was never as jealous of any woman as she was of Khadija, because of how often the Prophet remembered her (Sahih al-Bukhari 3818). His later marriages took place in the final decade of his life, in Medina, mostly after he was over fifty.
+### 2. Who the women were
 
-## Different reasons in different cases
+Only Aisha had not been married before. Hafsa's husband had died after Badr, and Umar had first offered her to Uthman and Abu Bakr (Sahih al-Bukhari 4005). Umm Salama was a widow with young children (Sahih Muslim 918). Sawda, another widow, had emigrated to Abyssinia.
 
-The sources link particular marriages to particular circumstances:
+The Quran presents his marriage to Zaynab, the former wife of his adopted son, as ending the custom of treating adopted sons as sons by blood (33:37). The charge of desire there is [weighed separately](article.html?id=129).
 
-- **Sawda**, a widow who had emigrated to Abyssinia, whom he married after Khadija's death.
-- **Hafsa**, daughter of 'Umar, widowed when her husband died of wounds after Badr. 'Umar offered her in marriage to Abu Bakr and 'Uthman before the Prophet proposed (Sahih al-Bukhari 4005).
-- **Umm Salama**, widowed with young children. When her husband died, the Prophet taught her to pray, *"O God, reward me in my affliction and give me something better in its place."* She said, "Who could be better than Abu Salama?" Then the Prophet proposed (Sahih Muslim 918).
-- **Zaynab bint Jahsh**, previously married to Zayd, the Prophet's adopted son. The Qur'an presents this marriage as abolishing the pre-Islamic custom that treated an adopted son as a biological son in law: *"so that there be no difficulty for the believers concerning the wives of their adopted sons"* (33:37; see also 33:4–5, 33:40).
-- **Juwayriya**, daughter of the chief of Banu al-Mustaliq, captured in battle. When the Companions learned of the marriage, they freed the captives of her tribe as the Prophet's in-laws. Aisha said she knew of no woman who was a greater blessing to her people (Sunan Abi Dawud 3931).
-- **Umm Habiba**, daughter of Abu Sufyan, then the leader of Mecca's opposition, who had remained Muslim in Abyssinia after her husband left Islam.
-- **Safiyya**, freed after Khaybar ([see here](article.html?id=85)).
+Juwayriya, a chief's daughter captured in battle, sought help to buy her freedom. He offered to pay the price and marry her, she agreed, and the Companions freed her people's captives as his in-laws. The same report says she was very beautiful, and that Aisha expected him to notice (Sunan Abi Dawud 3931).
 
-Of his wives, Aisha was the only one not previously married. See [what the sources say about Aisha](article.html?id=11).
+### 3. Inside the household
 
-## What the sources support, and what they do not
+His wives were offered a choice: stay without worldly adornment, or leave with provision and a gracious release. He told Aisha not to hurry and to consult her parents. She chose to stay, and so did the others (Quran 33:28–29; Sahih al-Bukhari 4786).
 
-The cases show recurring themes: care for widows of men who died in the community's struggles, ties of kinship with key Companions and tribes, legal reform, and the freeing of captives. They also show that the marriages were real marriages, with affection, disagreement and family life. The Qur'an itself records tensions in the household (66:1–5).
+He gave no wife preference in the share of nights. When Sawda grew old and feared divorce, she gave her day to Aisha, and he accepted (Sunan Abi Dawud 2135; Sahih Muslim 1463).
 
-**A single explanation for every marriage would go beyond what the sources can establish.** Claims that each marriage was purely political, or purely charitable, are as unsupported as the claim that they were self-indulgent. The honest approach is to read each case on its own evidence.
+### 4. Historians outside the faith
+
+W. Montgomery Watt saw a political side to all the marriages (*Muhammad at Medina*, p. 287). F. E. Peters writes that *"many of them were political, some compassionate, and some perhaps affairs of the heart"* (*Islam: A Guide for Jews and Christians*, p. 84).
+
+**Why one motive will not do.** A man governed mainly by appetite is hard to square with those long years beside one older woman, a later household mostly of women married before, and an open offer to let them go. Desire can stand beside other reasons without being the whole story.
+
+**What should not be explained away.** He was permitted more wives than other Muslim men, and no account of a particular marriage turns that into a rule for everyone. Nor do the sources present him as free of desire. He said women and perfume had been made dear to him, and his comfort was in prayer (Sunan al-Nasa'i 3939).
+
+Sound reports say he visited all his wives in one round of a day and night, eleven in one narration, and that Companions used to say he had been given the strength of thirty men (Sahih al-Bukhari 268). The strength meant is sexual. A version saying forty is weakly transmitted, though the sound one makes much the same point.
+
+Some wives came to him as war captives, Juwayriya and [Safiyya](article.html?id=85) among them, and a modern reader may fairly ask how free a captive's yes can be. Calling every marriage political or charitable goes beyond the sources, as calling them all self-indulgence does.
+
+## A permission of his own
+
+**"Keep your widows and alliances. He still allowed himself what he forbade other men, by revelations only he received, and they arrived when he wanted them. Even Aisha said his Lord was quick to grant his wishes."**
+
+On the number, this is right. The Quran openly gives him a ruling of his own, naming the categories of women lawful to him (33:50), and his wider allowance in number is part of that special position. Slave women were no part of the exception, since the verse setting the limit of four allows them to other men too (4:3).
+
+Aisha did say it, about the verse letting him put off or take back a wife's turn (Sahih al-Bukhari 4788). Yet the revelations also restrained and [rebuked him](article.html?id=128) (66:1). He was forbidden further wives (33:52), a ban Ibn Kathir holds was later lifted, though he married no one after it.
+
+His wives could never remarry after him (33:53). Cutting down to four, as a convert with more was told to (Jami' al-Tirmidhi 1128, a disputed chain that scholars act on), would have left the others without prospect of a husband. That does not explain marriages made after the limit, or prove the permission was from God.
+
+---
+
+A leader excused from a common rule deserves a close look. These sources allow one, having kept the jealousy, the sharp remarks and the details a defender might have preferred to lose.
 
 ## References
 
-- Quran 4:3, 33:4–5, 33:37–40, 33:50–53 and 66:1–5. Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 33:37 and 33:50–52.
-- [Sahih al-Bukhari 3818](https://sunnah.com/bukhari:3818), Khadija. [Sahih al-Bukhari 4005](https://sunnah.com/bukhari:4005), Hafsa. [Sahih al-Bukhari 5067](https://sunnah.com/bukhari:5067).
-- [Sahih Muslim 918](https://sunnah.com/muslim:918b), Umm Salama.
-- [Sunan Abi Dawud 3931](https://sunnah.com/abudawud:3931), Juwayriya.
+- Quran 4:3, 33:4-5, 33:28-29, 33:37, 33:40, 33:50, 33:52, 33:53.
+- Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, on 33:50–52.
+- [Ibn Kathir, *Tafsir*, on 33:52](https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya52.html).
+- [Jami' al-Tirmidhi 3216](https://sunnah.com/tirmidhi:3216).
+- [Sahih al-Bukhari 3818](https://sunnah.com/bukhari:3818).
+- [Sahih al-Bukhari 4005](https://sunnah.com/bukhari:4005).
+- [Sahih Muslim 918](https://sunnah.com/muslim:918b).
+- Ibn Kathir, *Tafsir*, on 33:37.
+- [Sunan Abi Dawud 3931](https://sunnah.com/abudawud:3931).
+- [Sahih al-Bukhari 4786](https://sunnah.com/bukhari:4786).
+- [Sunan Abi Dawud 2135](https://sunnah.com/abudawud:2135).
+- [Sahih Muslim 1463](https://sunnah.com/muslim:1463).
+- [W. Montgomery Watt, *Muhammad at Medina* (1956), p. 287](https://en.wikipedia.org/wiki/Wives_of_Muhammad).
+- [F. E. Peters, *Islam: A Guide for Jews and Christians* (2003), p. 84](https://en.wikipedia.org/wiki/Wives_of_Muhammad).
+- [Jami' al-Tirmidhi 1128](https://sunnah.com/tirmidhi:1128).
+- Robert Spencer, *The Truth about Muhammad*, pp. 172–173.
+- [cspii.org, “Sexual Behavior”](https://www.cspii.org/methodology/research-reports/sexual-behaviour/).
+- [Sahih al-Bukhari 4788](https://sunnah.com/bukhari:4788).

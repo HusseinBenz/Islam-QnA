@@ -2,7 +2,7 @@
 id: 110
 order: 110
 question: What does the Quran say about punishment for theft?
-summary: Qur'an 5:38 names cutting off the hand as the penalty for theft, and the next verse speaks of repentance and reform. Classical jurists did not apply it to every taking of property. They required a minimum value, property taken by stealth from a secured place, no genuine need or shared ownership, and proof before a court. The Prophet insisted the law apply equally to the powerful. The severity remains part of the ethical discussion.
+summary: It prescribes cutting off the hand (Quran 5:38), and the Prophet applied it. His reports and the jurists narrow it, with a minimum value, strict proof and relief for need and doubt. These limits do not repeal it, and many people still find the penalty too severe.
 created_at: 2026-11-17
 tags:
   - quran
@@ -15,50 +15,90 @@ sources:
   - muslim-sahih
   - abu-dawud-sunan
   - ibn-qudama-mughni
+  - ibn-qayyim-ilam
+  - spencer-truth
+  - surur-atheism
 ---
 
-> *"As for the thief, male or female, cut off their hands as a recompense for what they earned, an exemplary punishment from God. And God is Mighty and Wise. But whoever repents after his wrongdoing and reforms, God will turn to him in forgiveness. Indeed, God is Forgiving and Merciful."* (Quran 5:38–39)
+A hand does not grow back. Someone who stole once, perhaps with no food in the house, would carry that sentence for life, and if the court was wrong nothing can restore it. Because the command sits in the Qur'an, it cannot be voted away like an old statute.
 
-The verse names a severe penalty. Its wording raises a question the classical commentators discussed in detail: **which acts count as "theft" (*sariqa*) for the purpose of this particular penalty?** Al-Tabari and al-Qurtubi, in their commentaries on 5:38, examine the Qur'anic wording alongside reports about which cases qualified. They record the jurists' disagreements on many details.
+And theft has causes, from poverty to biology that the offender never chose, so a humane system should protect people, reform the wrongdoer and take as little from him as it can. Even where guilt is certain, taking a hand for property is cruel.
 
-## The conditions
+Two matters need separate answers. When does the law actually allow this, and if every condition is met, can so heavy a penalty be just?
 
-Drawing on the Sunnah and on the meaning of *sariqa* in Arabic (taking something secretly), the jurists set out conditions. Ibn Qudama gives them in *al-Mughni*. The main ones are:
+## What the verse orders, and when
 
-1. **A minimum value (*nisab*).** The Prophet ﷺ said: *"The hand is cut off for a quarter of a dinar or more"* (Sahih al-Bukhari 6789; Sahih Muslim 1684). Below the minimum, the penalty does not apply. The schools differed on the exact amount.
-2. **Taken by stealth.** Robbery by force, embezzlement of something entrusted, and snatching in public were classed differently. They were serious wrongs, but not *sariqa* in this technical sense.
-3. **From a secured place (*hirz*).** Property left unguarded, or taken from where the taker had a right to be, did not qualify.
-4. **No ownership share or doubt.** Taking from property in which one has a share, such as public funds according to some jurists, or a father taking from his son, averts the penalty.
-5. **No genuine need.** 'Umar ibn al-Khattab is reported to have suspended the penalty during the year of famine. Jurists recognised that real hunger is a doubt that averts the penalty.
-6. **Proof before a court**: two upright witnesses or a free, uncoerced confession, which can be withdrawn.
-7. **Accountability**: the person must be an adult of sound mind, acting freely.
+**The Qur'an does command cutting off a thief's hand, and reports from the Prophet, with the jurists who read them, confine that command to far fewer cases than its bare words would cover.**
 
-Any genuine doubt (*shubha*) averts the fixed penalty. The offence might then be dealt with by a lesser discretionary punishment, together with restitution to the owner.
+### 1. The command was carried out
 
-## Equality before the law
+> *"As for the thief, male or female, cut off their hands as a recompense for what they earned, an exemplary punishment from God. And God is Mighty and Wise. But whoever repents after his wrongdoing and reforms, God will turn to him in forgiveness."* (Quran 5:38–39)
 
-When a woman from a noble clan, Banu Makhzum, was convicted of theft, people asked Usama ibn Zayd to intercede for her. The Prophet ﷺ was angered and said:
+That forgiveness concerns a person's standing before God, and does not by itself stop a proven case in court. The Prophet ﷺ refused to spare a noblewoman, saying he would cut off even his daughter Fatima's hand had she stolen (Sahih al-Bukhari 3475). The woman's hand was cut; Aisha says she repented well and later married (Sahih Muslim 1688).
 
-> *"Those before you were destroyed because when a noble among them stole, they let him go, and when a weak one stole, they applied the penalty to him. By God, if Fatima the daughter of Muhammad stole, I would cut off her hand."* (Sahih al-Bukhari 3475)
+### 2. Limits reported from the Prophet
 
-The point of the report is that **the law must apply equally to the powerful and the weak**.
+> *"The hand is cut off for a quarter of a dinar or more"* (Sahih al-Bukhari 6789)
 
-## Forgiveness before the court
+One sound report seems to cut the other way: it speaks of a thief losing his hand over an egg or a rope (Sahih al-Bukhari 6783). Its transmitter al-A'mash said people took these to mean an iron helmet and a rope worth several dirhams. That is an interpretation, not the Prophet's words. The minimum does shut out small takings, but it is not a high sum.
 
-The Prophet ﷺ encouraged people to settle matters before they reached a judge: *"Forgive the fixed penalties among yourselves, for whatever reaches me of a fixed penalty becomes binding"* (Sunan Abi Dawud 4376). Once a case is properly before a court and proven, the penalty is not negotiable. Before that point, the victim may forgive.
+- Snatching, plunder and fruit taken from the tree do not lead to cutting (Sunan Abi Dawud 4391, 4393, 4388).
+- On a military expedition hands are not cut (Sunan Abi Dawud 4408). Some scholars, al-Awza'i among them, defer the penalty in enemy territory and carry it out on return, so this is a delay, not a pardon.
+- A child before puberty, a person without reason and a sleeper are not held to account (Sunan Abi Dawud 4403).
+- People are told to pardon before the case reaches a judge (Sunan Abi Dawud 4376).
 
-## Repentance
+### 3. What a court had to find
 
-Verse 39 joins the penalty to the possibility of **repentance and reform**. Jurists discussed whether repentance before arrest affects the penalty, and they agreed that it matters before God. The law's aim, as the verse presents it, includes deterrence (*"an exemplary punishment"*) and moral renewal.
+Ibn Qudama's *al-Mughni* requires stealth, a secured place, no share in the goods and no genuine need. Proof takes two upright witnesses or a free confession, which may be withdrawn. Real doubt removes the fixed penalty, though the property goes back and a lesser punishment remains possible.
 
-## The ethical question
+Ahmad ibn Hanbal said the hand is not cut when need drives someone to steal in a time of hunger (Ibn al-Qayyim, *I'lam al-Muwaqqi'in*).
 
-The conditions explain how classical courts understood and limited the rule. They do not remove the question many people ask about the severity of the penalty itself. That is a legitimate part of the discussion. It is best approached with an accurate picture of what the law required, not the caricature of a penalty applied to every petty theft. See also [why people disagree about the same rule](article.html?id=47).
+Al-Tabari records early authorities who applied the verse to a theft of any amount, including a report from Ibn Abbas. He judged that it means only some thieves, those who steal a quarter dinar or more (*Jami al-Bayan*, on 5:38).
+
+**Why these are not loopholes.** The man who enforced the verse is also the one these reports show limiting it. Whoever cites his practice to prove that cutting is real has good reason to count his limits too. Finer points, such as what makes a place secured, rest on juristic reasoning, and schools differ.
+
+**What the conditions cannot do.** They narrow the command without repealing it. The verse is explicit, the Prophet applied it, and mainstream jurists regard it as law. Tariq Ramadan called in 2005 for a moratorium on corporal punishments while their conditions are debated, and many Muslim scholars rejected the call (AsiaNews, 31 March 2005).
+
+Nor is there one agreed code. Some early authorities set no minimum; Malik set it at three dirhams, Abu Hanifa at ten, and al-Awza'i at a quarter dinar. Other details vary too, for reasons that explain [why scholars differ over a rule](article.html?id=47).
+
+Classical conditions are no evidence that a state or group cutting hands today observes them. They also leave open whether the penalty is too severe.
+
+## When every condition is met
+
+**"Grant all of it. One day the witnesses are honest, the sum is large enough, no hunger explains it and no doubt remains. A person loses a hand for life over property. A prison term ends; this never does. And you may not abolish it."**
+
+That outcome is real, and classical law intends it. The verse calls it recompense and deterrence, sets repentance and reform beside it, and names God as Mighty and Wise. The believer's ground for accepting so grave a measure is trust in that wisdom.
+
+Someone who does not share that trust may still judge it too harsh, and that is a real moral disagreement. The law does demand certainty, and it urges pardon before a case reaches court. Neither helps someone who meets every condition and is not pardoned.
+
+---
+
+A penalty that cannot be undone should weigh on anyone asked to impose it. The law's own rule is that where real doubt remains, the hand is spared.
+
+## Other claims, answered briefly
+
+**"Wrongdoing comes from natural causes nobody chose, so harsh religious punishment is unjust, and penalties should be as light as possible and aim only at protection and reform."** (discussed in Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 15, 24)
+
+Causes do shape people, and a child, a sleeper or someone without reason is not held to account (Sunan Abi Dawud 4403). Jurists add coercion and need (Ibn Qudama, al-Mughni; Ahmad, as reported by Ibn al-Qayyim). Yet if causes cancel all blame, the harsh judge cannot be blamed either, and asking for fairer penalties assumes people can choose. Rejecting retribution on principle is a separate moral argument. Answerability alone does not justify taking a hand.
 
 ## References
 
-- [Quran 5:38–39](https://quran.com/5/38-39).
-- [Al-Tabari, *Jami' al-Bayan*, commentary on 5:38](https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya38.html). [Al-Qurtubi, *Al-Jami' li-Ahkam al-Qur'an*, commentary on 5:38](https://quran.ksu.edu.sa/tafseer/qortobi/sura5-aya38.html).
-- [Sahih al-Bukhari 6789](https://sunnah.com/bukhari:6789) and [Sahih Muslim 1684](https://sunnah.com/muslim:1684a), the minimum value. [Sahih al-Bukhari 3475](https://sunnah.com/bukhari:3475), the Makhzumi woman.
-- [Sunan Abi Dawud 4376](https://sunnah.com/abudawud:4376), forgiving before the court.
-- Ibn Qudama, *Al-Mughni*, the chapter on the penalty for theft.
+- Quran 5:38–39.
+- [Sahih al-Bukhari 3475](https://sunnah.com/bukhari:3475).
+- [Sahih Muslim 1688](https://sunnah.com/muslim:1688a).
+- [Sahih al-Bukhari 6789](https://sunnah.com/bukhari:6789).
+- [Sahih Muslim 1684](https://sunnah.com/muslim:1684a).
+- [al-Tabari, Jami' al-Bayan, on 5:38](https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya38.html).
+- [al-Qurtubi, Al-Jami' li-Ahkam al-Qur'an, on 5:38](https://quran.ksu.edu.sa/tafseer/qortobi/sura5-aya38.html).
+- Ibn Qudama, al-Mughni, the chapter on the penalty for theft.
+- [Sunan Abi Dawud 4391](https://sunnah.com/abudawud:4391).
+- [Sunan Abi Dawud 4393](https://sunnah.com/abudawud:4393).
+- [Sunan Abi Dawud 4388](https://sunnah.com/abudawud:4388).
+- [Sunan Abi Dawud 4408](https://sunnah.com/abudawud:4408).
+- Ibn al-Qayyim, I'lam al-Muwaqqi'in, on theft in famine.
+- [Sunan Abi Dawud 4376](https://sunnah.com/abudawud:4376).
+- [Sunan Abi Dawud 4394](https://sunnah.com/abudawud:4394).
+- [Sunan Abi Dawud 4403](https://sunnah.com/abudawud:4403).
+- [Sahih al-Bukhari 6783](https://sunnah.com/bukhari:6783).
+- Robert Spencer, *The Truth about Muhammad*, pp. 174–175.
+- Haitham Talaat Ali Surur, *Encyclopedia of Responses to Arab Atheists*, PDF pp. 15, 24.

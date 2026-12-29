@@ -2,7 +2,7 @@
 id: 37
 order: 37
 question: Why do the same questions about Islam keep coming up?
-summary: The Qur'an itself notes that the same objections return in every generation. Today online platforms carry them further and faster. A good answer starts by working out what kind of question is being asked and judging the evidence by one consistent standard.
+summary: A returning question does not prove that it was never answered, or that it was. The Qur'an records its opponents' objections and replies to them. Each new audience still has to meet both, and judge the reply on its evidence.
 created_at: 2026-11-17
 tags:
   - misconceptions
@@ -14,46 +14,74 @@ sources:
   - ibn-kathir-tafsir
 ---
 
-A short video posted this week may repeat an objection that was first raised in Mecca fourteen centuries ago. That is not a coincidence, and it does not by itself show that the objection is strong or weak.
+If a reply works, why does it have to be given again in every generation? People are still asking about God and evil, where the Qur'an came from, the marriages of the Prophet ﷺ and certain laws. Fourteen centuries is ample time to close a case, and a case still open after so long was never really answered.
 
-## The Qur'an expects objections to recur
+The manner of the reply can deepen the doubt. Someone asks in earnest and is told the matter is old, or is eyed as though asking were the fault. A serious question is owed an answer on the evidence, and its asker is right to notice when none comes.
 
-The Qur'an records the objections of Muhammad's opponents in their own words: that the revelation was "legends of the ancients" (25:5), that "a human being teaches him" (16:103), and *"Who will give life to bones when they have rotted?"* (36:78). Each is followed by an answer. The Qur'an also remarks on the pattern itself:
+Age alone may not decide this. Was a reply ever given, and does it hold when someone examines it?
 
-> *"Those who do not know say, 'Why does God not speak to us, or a sign come to us?' Likewise said those before them, words like theirs. Their hearts are alike."* (Quran 2:118)
+## Why an old question can come back
 
-> *"Did they pass this on to one another as a legacy?"* (Quran 51:53)
+**A question's return is no proof that it was never answered, and each time it has to be judged on the evidence.**
 
-The commentators, including al-Tabari and Ibn Kathir, explain that the same objections recur because the same assumptions and the same motives recur, not because one generation copies the words of another. Seen this way, a repeated question is an old conversation that each generation has to take up again, not a new emergency.
+### 1. The objections are written into the Qur'an
 
-## Why they spread so quickly now
+The Qur'an quotes its opponents and then answers them. They called it legends of the ancients, and it replies that the One who knows the secrets of heaven and earth sent it down (Quran 25:5–6).
 
-What has changed is speed and reach. A question that once travelled through a few conversations can now reach millions of people in a day, often stripped of context and set beside a confident voice. Much of it is discussed privately among young people, so parents and teachers may not know how widespread it is. A small set of recurring topics (God and evil, the Qur'an's origin, the Prophet's marriages, certain laws, the reliability of hadith) accounts for most of what circulates. The topics are predictable, which means people can prepare for them. [Media and culture](article.html?id=38) shape this in other ways too.
+They said a man was teaching the Prophet ﷺ. The reply is that the man they pointed to spoke a foreign tongue, while the Qur'an is in clear Arabic (Quran 16:103).
 
-## First, sort the question
+> *"Who will give life to bones when they have rotted?"* (Quran 36:78)
+> The answer given: the One who produced them the first time (Quran 36:79).
 
-It helps to ask what the question is actually about:
+### 2. Each audience starts from the beginning
 
-- **The foundations:** does God exist, is the Qur'an from God, was Muhammad a prophet?
-- **An established teaching:** something Muslims across the schools agree on, such as the authority of the Sunnah.
-- **A particular interpretation:** the view of one scholar, school or community.
+A reply does not travel automatically with its question. Someone meeting an objection today may never have heard what was said to it before, and a question can now reach millions in a day, stripped of context. [Media and culture](article.html?id=38) shape how it arrives.
 
-Each needs different evidence. A strong objection to one scholar's opinion is not an objection to Islam's foundations. An objection to the foundations cannot be settled by quoting a favourite scholar. People asking may also have different aims: some are convinced of a critique, some are curious, and some are worried about something personal. [The personal side of doubt](article.html?id=39) deserves its own attention.
+So recurrence by itself tells us nothing about strength. A sound objection can return, and so can one that has a good reply its new hearers have not met.
 
-## Then, use one standard
+### 3. Find out what is being challenged
 
-The Qur'an commands fairness even toward people one dislikes: *"Do not let hatred of a people lead you to be unjust. Be just; that is nearer to righteousness"* (5:8). In inquiry, this means applying the same test to evidence you welcome and evidence you find awkward. "Religious heritage must be criticised" is a reasonable slogan only if it comes with a stated method: what is being assessed, against which sources, and by what criteria.
+Is the target a foundation, such as whether the Qur'an is from God? A teaching agreed across the schools? Or one scholar's reading? Each calls for different evidence.
 
-The Night Journey is a good example of why exact wording matters. The Qur'an mentions a night journey from the Sacred Mosque in Mecca to "the Farthest Mosque" (17:1). Sahih Muslim (162) describes the Prophet riding a mount called al-Buraq to Jerusalem and ascending from there. A fair discussion begins with what these sources actually say before deciding whether to accept them.
+This sorting cuts both ways. An objection to one scholar's view does not by itself overturn the foundations, and an agreed teaching cannot be waved off as somebody's opinion once it is the thing under attack.
 
-## An opportunity, not only a threat
+The Qur'an demands justice even toward people one hates (Quran 5:8), and by extension welcome and awkward evidence get the same test. Heraclius, the Byzantine emperor, questioned Abu Sufyan, then the Prophet's enemy, about Muhammad's honesty and conduct (Sahih al-Bukhari 7).
 
-The first Muslims accepted Islam after asking hard questions themselves. Even an outsider, the Byzantine emperor Heraclius, questioned Abu Sufyan, then an enemy of the Prophet, about Muhammad's lineage, honesty, followers and conduct, and reasoned from the answers (Sahih al-Bukhari 7). Recurring questions push Muslims to understand their faith more deeply and to [teach it better](article.html?id=40).
+His example is one of method: he put his questions even to a hostile witness and reasoned from the answers, though he did not follow through when his nobles recoiled.
+
+**Why age settles nothing.** The charge runs from "still asked" to "never answered". For the objections above, the replies sit beside them in the same book, so their survival cannot show that nothing was said back. It shows that people still ask, and leaves the quality of each reply to be examined.
+
+**Where the point stops.** A question's persistence does not show that it is weak. It may be strong, and a particular reply may turn out not to hold. Quoting the Qur'an's answer also does not oblige a reader who doubts the Qur'an to accept it.
+
+The Qur'an also explains why opponents echo one another. That explanation concerns people who rejected the message. It is not a verdict on someone who asks sincerely, from curiosity or because something troubles them.
+
+## Is this just blaming the asker?
+
+**"Your scripture has already explained me away. If I repeat an old objection, it is because my heart resembles the deniers' hearts and I am a transgressor. Once my motive is settled, who needs to answer me?"**
+
+The hard words are there. The Qur'an says earlier people made the same demand because *"Their hearts are alike"* (Quran 2:118). It notes that every earlier messenger was called a sorcerer or mad, asks whether deniers passed this on, and answers that rather they are a transgressing people (Quran 51:52–53).
+
+Al-Tabari and Ibn Kathir explain that shared transgression and stubbornness made them speak alike. These verses speak of those who rejected the messengers and mocked them.
+
+Abraham asked from faith to see how God gives life to the dead, *"that my heart may be satisfied"* (Quran 2:260), and was answered.
+
+When Companions spoke of thoughts too grave to voice, the Prophet ﷺ did not rebuke them but saw in their recoil *"the faith manifest"* (Sahih Muslim 132). That is not praise for doubt as such.
+
+Those Companions, like Abraham, were believers. Their cases show that asking is not rejection, but cannot by themselves settle how an unpersuaded critic is seen.
+
+What does reach you: naming a motive answers no argument. The Qur'an replies to the objections anyway, and a Muslim should do likewise without judging your heart, especially where [doubt is personal](article.html?id=39).
+
+---
+
+Whoever asks in earnest deserves to have the question met with care, however many times it has been heard. For that person it may be the first.
 
 ## References
 
-- Quran 2:118, 5:8, 16:103, 17:1, 25:5, 36:78 and 51:52–53.
-- Al-Tabari, *Jami' al-Bayan*, and Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 2:118 and 51:52–53.
-- [Sahih Muslim 162a](https://sunnah.com/muslim:162a), the Night Journey and Ascension.
-- [Sahih al-Bukhari 7](https://sunnah.com/bukhari:7), Heraclius and Abu Sufyan.
-- Further reading: Munqidh al-Saqqar, *Tanzih al-Qur'an al-Karim 'an Da'awa al-Mubtilin*. Sultan al-'Umayri, *Zahirat Naqd al-Din fi al-Falsafa al-Haditha*. The online encyclopedia *Bayan al-Islam*, which catalogues recurring objections with responses.
+- Quran 2:118, 2:260, 5:8, 16:103, 25:5–6, 36:78–79, 51:52–53.
+- [Al-Tabari, *Jami' al-Bayan*, commentary on 51:52–53](https://quran.com/ar/51:53/tafsirs/ar-tafsir-al-tabari).
+- [Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 2:118 and 51:52–53](https://quran.com/51:53/tafsirs/en-tafisr-ibn-kathir).
+- [Sahih al-Bukhari 7](https://sunnah.com/bukhari:7).
+- [Sahih Muslim 132](https://sunnah.com/muslim:132).
+- Further reading: Munqidh al-Saqqar, *Tanzih al-Qur'an al-Karim 'an Da'awa al-Mubtilin*.
+- Further reading: Sultan al-'Umayri, *Zahirat Naqd al-Din fi al-Falsafa al-Haditha*.
+- Further reading: *Bayan al-Islam*, an online encyclopedia of recurring objections and responses.

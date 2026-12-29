@@ -2,7 +2,7 @@
 id: 87
 order: 87
 question: What happened in the incident of ʿUrayna?
-summary: A group from 'Ukl and 'Urayna came to Medina, fell ill, and were sent to the charity camels to recover. They then killed the herdsman, mutilated him, and drove off the herd. They were caught and punished severely. One report in Sahih Muslim says the punishment mirrored what they had done to the herdsman. Scholars connected the case with Qur'an 5:33 on armed robbery and discussed how it relates to the later general prohibition of mutilation. The camel-urine detail is a historical report, not medical advice.
+summary: Men who had been sheltered and treated killed a herdsman, stole the herd and left Islam. The Prophet ﷺ had their hands and feet cut off and their eyes branded, and they died without water. One report ties the blinding to retaliation. It was severe, and scholars differ on its legal standing.
 created_at: 2026-11-17
 tags:
   - prophet
@@ -13,50 +13,95 @@ sources:
   - muslim-sahih
   - ibn-hajar-fath
   - tabari-tafsir
+  - tirmidhi-jami
+  - ibn-kathir-tafsir
+  - spencer-truth
+  - cspii
 ---
 
-This report appears in the most reliable hadith collections and is often quoted in isolation. Read in full, it raises legal and historical questions that Muslim scholars discussed openly.
+The account sits in the most trusted hadith collections. On the orders of the Prophet ﷺ, men had their hands and feet cut off and their eyes branded with heated iron. They were left on black lava rock until they died, and when they asked for water, none was given.
 
-## What the reports say
+Robert Spencer (*The Truth about Muhammad*, pp. 147–148) holds that a main reason for the severity was that the men had left Islam. If a Prophet ordered this, the charge runs, then Islam licenses torture, above all against those who abandon it.
 
-Anas ibn Malik narrates that a group of men from the tribes of 'Ukl and 'Urayna came to Medina and accepted Islam. The climate did not suit them and they fell ill. The Prophet ﷺ sent them out to the camels kept for charity, outside the city, and told them to drink the camels' milk and urine. They recovered.
+The conviction behind the charge is sound: guilt does not remove a person's claim not to be tortured. Nobody should be refused a drink while dying, or punished for what he believes.
 
-Then they **killed the Prophet's herdsman, drove off the camels, and renounced Islam**. A search party caught them. Their hands and feet were cut off, their eyes were branded, and they were left in the lava field outside Medina until they died (Sahih al-Bukhari 233, 4192; Sahih Muslim 1671).
+Revulsion at the method is a fair place to begin. A verdict also needs to know this: what had these men done, and did their punishment become a rule that others may follow?
 
-A version in Sahih Muslim adds a crucial detail. Anas said: *"The Prophet put out their eyes only because they had put out the eyes of the herdsmen"* (Sahih Muslim 1671h). On this report, the punishment was **retaliation in kind** (*qisas*) for what they had done to the herdsman.
+## A killing on the grazing land, and what followed
 
-One of the transmitters, Abu Qilaba, summed up their crimes: they stole, they killed, they renounced faith after belief, and they waged war against God and His Messenger (Sahih al-Bukhari 233).
+**This was a severe punishment of men who had murdered, robbed and renounced Islam, and it gives no general permission to mutilate anyone, for their beliefs or for anything else.**
 
-## The Qur'an on armed robbery
+### 1. What the men had done
 
-The incident is discussed in connection with this verse:
+Men of the tribes of 'Ukl and 'Urayna accepted Islam, fell ill, and were sent out to the charity camels, where they recovered. Then they **killed the herdsman looking after them**, drove off the herd and renounced Islam (Sahih al-Bukhari 233; Sahih Muslim 1671).
 
-> *"The recompense of those who wage war against God and His Messenger and strive to spread corruption in the land is that they be killed or crucified, or that their hands and feet be cut off from opposite sides, or that they be exiled from the land... Except for those who repent before you overpower them."* (Quran 5:33–34)
+They were caught. Their hands and feet were cut off, their eyes branded and their wounds left open. Refused water, they stayed in the lava field until death. Abu Qilaba, a narrator, summed up:
 
-Classical jurists applied this verse, the law of *hiraba*, to violent banditry: armed robbery, terrorising travellers, killing and plundering. Al-Tabari records that some early scholars held the verse was revealed about the 'Urayna case, while others held it was revealed more generally. Either way, jurists treated the verse as defining and **limiting** the penalties for such crimes. They also gave the ruler discretion, and they held that the penalties lapse if the offender repents before capture.
+> *"they stole, they killed, they renounced faith after belief, and they waged war against God and His Messenger"* (Sahih al-Bukhari 233)
 
-## Mutilation and its prohibition
+### 2. A report of like for like
 
-Other reports record that the Prophet ﷺ prohibited mutilation (*muthla*) in general (Sahih al-Bukhari 2474, 5516). How do these fit together? Ibn Hajar discusses the views in *Fath al-Bari*:
+Anas, who narrates the event, is reported to have said: *"The Prophet put out their eyes only because they had put out the eyes of the herdsmen"* (Sahih Muslim 1671). Repaying like with like is the exception argued here to the rule *"when you kill, kill in a good way"* (Sahih Muslim 1955).
 
-- that the punishment was **retaliation** for mutilating the herdsman, as the report in Muslim states;
-- that it **preceded** the revelation of 5:33 and the general prohibition of mutilation, which then set the limits;
-- or both.
+The early biographers report that the herdsman was mutilated too, but Ibn Kathir called the detailed account very strange (*Tafsir*, on 5:33). Ibn Daqiq al-'Id objected that sound hadith establishes only the eyes, so the rest needs proof (Ibn Hajar, *Fath al-Bari*, on hadith 233).
 
-These texts raise a genuine legal and historical question about the circumstances, the scope of each ruling and how they relate. The scholars did not hide that question.
+### 3. What the later law says
 
-## The camel urine
+The Prophet forbade mutilation and told his commanders, *"do not be treacherous, nor mutilate, nor kill a child"* (Jami' al-Tirmidhi 1408). Qatada relates, from what had reached him, that a ban came after this incident (Sahih al-Bukhari 4192).
 
-The report says the men were told to drink camel milk and urine, and some classical jurists debated whether the urine of animals whose meat is eaten is ritually pure. The detail records a practice in a particular historical setting. **It is not medical advice.** Establishing that a treatment is safe and effective requires clinical evidence. The World Health Organization has advised against drinking raw camel milk or camel urine because of the risk of infection, including MERS coronavirus. Islamic law itself forbids exposing oneself to harm.
+The Qur'an's penalty for armed brigandage is death, crucifixion, cutting of hand and foot, or exile, with an exception for those who repent before capture (Quran 5:33–34). It names neither blinding nor thirst. Al-Tabari preferred the view that the verse came down after this case (*Jami' al-Bayan*, on 5:33).
 
-## Reading it in context
+**Why this bears on anyone citing it.** A punishment tied to particular crimes speaks about those crimes. It hands a believer no method to use on whoever angers him. Even the reading that keeps the ruling in force keeps it for people who do what these men did.
 
-The incident involved men who were welcomed, cared for and healed, and who then murdered their caregiver, mutilated him and stole public property. The punishment was severe, and a reader may still find it hard. But the full reports, the Qur'anic law that followed and the jurists' discussion show a case being reasoned about, not a model of indiscriminate cruelty. See also [how the Prophet treated his enemies](article.html?id=20).
+**What none of this removes.** The sound reports are severe, down to the refused water. The retaliation account explains neither the thirst nor the severed limbs. It rests on one narration, which al-Tirmidhi calls *gharib* (known to him through a single narrator). You may still find the case hard.
+
+Leaving Islam did play a part, since it is listed among the offences. The Qur'an itself names death, crucifixion and cutting for armed brigandage.
+
+Scholars openly disagreed: retaliation, a ruling later cancelled, or one standing for the same crimes. Ibn Kathir doubted the incident was early.
+
+The reports also have the men treated with camel urine. That records a past practice and is not medical advice. The World Health Organization has advised against drinking raw camel milk or camel urine because of infection risk, including MERS coronavirus (WHO, MERS fact sheet).
+
+## Dying men asking for water
+
+**"Murderers or not, they begged for water and got none, and no eye for an eye covers that. Calling the whole affair cancelled is a late escape. If your Prophet is the model, then this is part of the model."**
+
+The water is the hardest part, and Muslim scholars felt it. Al-Qadi 'Iyad noted a consensus that a condemned man who asks for water is not refused, and suggested this was not the Prophet's order. Ibn Hajar rejected that as very weak, because the Prophet knew of it (*Fath al-Bari*, on hadith 233).
+
+Al-Nawawi's defence was that an apostate brigand has no claim to water (Ibn Hajar, *Fath al-Bari*, on hadith 233). That is not a comfortable answer, and the general rule 'Iyad cites points the other way.
+
+The view that later law replaced this punishment is early. Ibn Sirin, of the generation after the Companions, said *"that was before the hudud were revealed"*, meaning the fixed legal penalties (Sahih al-Bukhari 5686). Not all agreed, but jurists did not read the case as a general licence for cruelty.
+
+---
+
+Unease at seeing this case serve harsh power is old. When the governor al-Hajjaj learned of it from Anas as the severest punishment the Prophet had given, al-Hasan al-Basri is reported to have said, *"I wish he had not told him"* (Sahih al-Bukhari 5685).
+
+## Other claims, answered briefly
+
+**"These men were treated so savagely largely because they had left Islam, and this shows what Islam does to those who walk away."** ([cspii.org, “Hijra—Islamic Political Migration”](https://www.cspii.org/methodology/research-reports/hijra-islamic-political-migration/))
+
+They did renounce Islam, the reports count it against them, and some commentators relied on it, especially about the water. But they also killed, robbed and fled with the herd. On the view Ibn Kathir calls sound, the brigandage verse is general and reaches Muslims too (*Tafsir*, on 5:33). Nothing cited here makes mutilation the penalty for a change of belief.
+
+**"Islam's own texts permit beheading, mutilation and crucifixion of non-Muslim enemies, in Quran 47:4, 2:191, 5:33 and 8:12."** ([cspii.org, “What the books leave out australian university academics”](https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/))
+
+The words are there, and 5:33 does name crucifixion and cutting, as a penalty for armed brigandage. The other verses concern combat: 8:12 is set at the battle of Badr, and 47:4 goes on to captivity, then release or ransom. The Prophet's orders forbid mutilating the enemy. Jurists differed over executing captives, as [the rules of war](article.html?id=92) explains.
 
 ## References
 
-- Quran 5:33–34. Al-Tabari, *Jami' al-Bayan*, commentary on 5:33.
-- [Sahih al-Bukhari 233](https://sunnah.com/bukhari:233), [4192](https://sunnah.com/bukhari:4192), [2474](https://sunnah.com/bukhari:2474) and [5516](https://sunnah.com/bukhari:5516).
+- Quran 2:190–193, 5:33–34, 8:12, 47:4.
+- [Sahih al-Bukhari 233](https://sunnah.com/bukhari:233).
+- [Sahih al-Bukhari 4192](https://sunnah.com/bukhari:4192).
 - [Sahih Muslim 1671](https://sunnah.com/muslim:1671h).
-- Ibn Hajar, *Fath al-Bari*, commentary on hadith 233.
-- World Health Organization, [MERS fact sheet](https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)).
+- [Jami' al-Tirmidhi 73](https://sunnah.com/tirmidhi:73).
+- [Sunan al-Nasa'i 4043](https://sunnah.com/nasai:4043).
+- [Ibn Hajar, *Fath al-Bari*, on hadith 233](https://www.islamweb.net/ar/library/content/52/455/).
+- [al-Tabari, *Jami' al-Bayan*, on 5:33](https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/5:33).
+- [Ibn Kathir, *Tafsir*, on 5:33](https://api.quran.com/api/v4/tafsirs/ar-tafsir-ibn-kathir/by_ayah/5:33).
+- [Sahih al-Bukhari 2474](https://sunnah.com/bukhari:2474).
+- [Sahih al-Bukhari 5516](https://sunnah.com/bukhari:5516).
+- [Jami' al-Tirmidhi 1408](https://sunnah.com/tirmidhi:1408).
+- [Sahih al-Bukhari 5686](https://sunnah.com/bukhari:5686).
+- [Sahih al-Bukhari 3016](https://sunnah.com/bukhari:3016).
+- [Sahih Muslim 1955](https://sunnah.com/muslim:1955).
+- Robert Spencer, *The Truth about Muhammad*, pp. 147–148, 190.
+- [cspii.org, “Hijra—Islamic Political Migration”](https://www.cspii.org/methodology/research-reports/hijra-islamic-political-migration/).
+- [cspii.org, “What the books leave out australian university academics”](https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/).

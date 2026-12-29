@@ -2,7 +2,7 @@
 id: 92
 order: 92
 question: What limits does Islamic law place on fighting?
-summary: The sources forbid killing women, children and non-combatants, and prohibit treachery and mutilation. They command fair treatment of captives and safe passage for an enemy who asks for protection. The Prophet rebuked a Companion for killing a man who had professed faith in battle. A group's religious label does not show that its actions follow these texts. The test is to compare the actions with the sources.
+summary: Islamic law forbids targeting women and children, treachery and mutilation, requires safe conduct for an enemy polytheist who asks for it, and tells Muslims to accept an enemy's turn to peace. The limits have edges: captives could be executed or enslaved, children could die in night raids, and war was not confined to self-defence.
 created_at: 2026-11-17
 tags:
   - misconceptions
@@ -13,59 +13,133 @@ sources:
   - muslim-sahih
   - ibn-qudama-mughni
   - ibn-kathir-tafsir
+  - abu-dawud-sunan
+  - tabari-tafsir
+  - nawawi-sharh-muslim
+  - spencer-truth
+  - cspii
+  - tirmidhi-jami
 ---
 
-When an armed group calls itself Islamic, its label tells you how it describes itself. It does not tell you whether its actions follow Islamic teaching. To assess that, compare what the group does with what the sources say. The same standard applies to every worldview. Crimes committed by regimes that espoused atheism, for example, belong to the people who committed them, not to everyone who shares the worldview.
+A page of merciful quotations about war is easy to assemble. The harder material is just as real. Scripture tells believers to strike necks in battle (Quran 47:4). Prisoners could be executed, women and children enslaved, and an authentic report allows for their dying in a night raid.
 
-## The basic principle: no aggression
+So these limits are thin, and the campaigns of Muhammad ﷺ remain a binding model for fighting non-Muslims. Robert Spencer presses the point through the story of Badr (*The Truth about Muhammad*, pp. 104–111). The worry is sound: no prisoner or child should depend on the goodwill of someone who believes he kills for God.
 
-> *"Fight in the way of God those who fight you, but do not transgress. Indeed, God does not love transgressors."* (Quran 2:190)
+A rule of war is tested where a fighter would rather ignore it. What may he not do even when he is winning, and where does the law give him room?
 
-> *"God does not forbid you from those who do not fight you because of religion and do not expel you from your homes, from being righteous toward them and acting justly toward them."* (Quran 60:8)
+## Where the law holds a fighter back
 
-Classical jurists debated the exact grounds of legitimate war, but they agreed that fighting is bound by law. It is not a licence for unlimited violence. For the wider question, see [what jihad really means](article.html?id=26).
+**Islamic law sets real limits on whom a fighter may target, how he may act and when he must hold back, while leaving the ruler wide latitude over captives.**
 
-## Who may not be targeted
+### 1. A boundary in the command itself
 
-- **Women and children.** Ibn 'Umar reports that a woman was found killed in one of the Prophet's campaigns, and the Prophet ﷺ **forbade the killing of women and children** (Sahih al-Bukhari 3015; Sahih Muslim 1744).
-- **Non-combatants generally.** Ibn Qudama records in *al-Mughni* that the jurists extended this protection to the elderly, monks in their retreats, the blind and the chronically ill, and peasants who take no part in fighting.
-- **People under treaty.** *"Whoever kills a person under a covenant (mu'ahad) will not smell the fragrance of Paradise"* (Sahih al-Bukhari 3166).
+> *"Fight in the way of God those who fight you, but do not transgress."* (Quran 2:190)
 
-## How war may be conducted
+The passage goes on to order that this enemy be killed wherever met, and to say that if they cease, aggression is only against oppressors (Quran 2:191-193). Battle is not to be wished for, though the same speech honours courage once it is joined, placing Paradise under the shade of swords (Sahih al-Bukhari 2966). An enemy who inclines to peace is to be met with it (Quran 8:61).
 
-When the Prophet ﷺ appointed a commander, he instructed him: *"Fight in the name of God... Do not steal from the spoils, do not act treacherously, do not mutilate, and do not kill a child"* (Sahih Muslim 1731). Other reports confirm the prohibition of plunder and mutilation (Sahih al-Bukhari 2474).
+### 2. Orders to commanders
 
-## Captives and those seeking protection
+The Prophet's standing instruction included this: *"Do not steal from the spoils, do not act treacherously, do not mutilate, and do not kill a child"* (Sahih Muslim 1731). After a woman was found killed, he forbade killing women and children (Sahih al-Bukhari 3015).
 
-The Qur'an praises those who *"give food, despite loving it, to the poor, the orphan and the captive"* (76:8).
+In another report, saying of a slain woman that she was not one to have been fought, he ordered a commander not to kill a woman or a hired labourer (Sunan Abi Dawud 2669).
 
-It also commands protection for an enemy who asks for it:
+### 3. The enemy within reach
 
-> *"And if any of the polytheists seeks your protection, grant him protection so that he may hear the word of God, then escort him to his place of safety."* (Quran 9:6)
+Suspicion is no licence to kill. When Usama cut down a man who had just declared faith, the Prophet rebuked him repeatedly: *"Did you split open his heart to know whether he meant it?"* (Sahih Muslim 96). A polytheist who asks for protection must be given it and escorted to safety (Quran 9:6).
 
-Ibn Kathir explains that such a person is to be kept safe while he hears the message, and then returned safely to his own territory whether he accepts it or not.
+Once the enemy is subdued and bound, the verse on striking necks names release as a favour, or ransom (Quran 47:4). The Prophet freed the chief Thumama without payment (Sahih al-Bukhari 4372), and feeding a captive is praised (Quran 76:8).
 
-## The case of Usama
+**Why these count as limits.** The prohibitions and the duty of safe conduct bind the person holding the weapon when breaking them would be easiest. For a believer they come from God and His Prophet. Release and kindness to captives are different: courses commended or permitted, not owed.
 
-During a battle, Usama ibn Zayd overpowered an enemy fighter who then declared *"There is no god but God."* Usama killed him anyway, thinking he had said it only out of fear. When the Prophet ﷺ heard, he asked again and again: *"Did you kill him after he said 'There is no god but God'?"* Usama said, *"He only said it to protect himself."* The Prophet replied: *"Did you split open his heart to know whether he meant it?"* (Sahih Muslim 96; Sahih al-Bukhari 6872). The report sets a high bar against killing on assumption.
+**Where the limits give way.** Killing captives was not forbidden. The Prophet had 'Uqba ibn Abi Mu'ayt put to death after Badr (Sunan Abi Dawud 2686), and the men of [Banu Qurayza](article.html?id=84) after Sa'd ibn Mu'adh judged them for siding with the besiegers (Jami' al-Tirmidhi 1582). By Jabir's count they were four hundred. Most classical jurists let the ruler execute, ransom or release, though some early authorities objected to killing captives.
 
-## The aims and the institutions
+Captive women and children were taken, and classical law allowed [enslaving them](article.html?id=28). The ban on killing them is a ban on targeting them. War was also not limited to self-defence: the standing instruction and 9:29 allow fighting those who refuse both Islam and jizya, and those who paid held a subordinate status (Sunan Abi Dawud 2612).
 
-Classical scholars described the purposes of historical warfare as defending the community, protecting the freedom to convey the message, and removing barriers that prevented people from choosing their religion. They held at the same time that *"there is no compulsion in religion"* (2:256). They also discussed *jizya*, a tax paid by certain non-Muslim communities under arrangements of protection, under which those communities kept their religion and their own laws (9:29). These are claims about specific texts and institutions. Accounts of particular wars, in any period, still need evidence about what the actors actually did and why.
+Firm agreement covers women and children. Ibn Qudama is reported to record jurists extending cover to the elderly, monks, the blind, the chronically ill and non-fighting peasants (*al-Mughni*), a wider list on which not all agreed.
 
-## The test
+These are rules in texts. What any army did, in any period, needs its own evidence.
 
-When someone claims that Islam endorses indiscriminate violence, or claims to act in Islam's name, ask:
+## Children in the dark
 
-1. Does the action target women, children, non-combatants or people under treaty?
-2. Does it involve treachery, mutilation or killing captives?
-3. Does it ignore the protection owed to those who seek safety?
+**"Your ban fails at nightfall. Asked about a night attack in which women and children were hit, your Prophet said they were 'from them', and the same report's remark about *hima* has been read as stripping them of protection (Sahih al-Bukhari 3012). So a commander who cannot see may strike anyway. A rule that lets children die so long as nobody singled them out protects very little."**
 
-By the standard of the sources, any one of these is a violation, whoever commits it. See also [does Islam promote violence?](article.html?id=3)
+The report is authentic, and part of the charge stands: children could die in such a raid, and the law accepted that risk. The remark about *hima*, though, concerns reserved grazing land, not anyone's protection.
+
+Al-Nawawi explains that the case is an attack in the dark, where women and children cannot be told apart and are not aimed at without necessity. Where they can be distinguished, the ban applies. He gives this as the view of most jurists, including Malik, Abu Hanifa and the Shafi'is (*Sharh Sahih Muslim*, on hadith 1745).
+
+So the report was not read as permission to pick them out, though the words *without necessity* leave room for an exception. The line between aiming at a child and knowing one may be hit is real, but it asks much of a commander's honesty.
+
+---
+
+A child or a prisoner should not be at the mercy of a fighter's mood. These texts restrain him on several points, and where they leave room, that should be said as plainly.
+
+## Other claims, answered briefly
+
+**"God rebuked the Prophet for preferring ransom to beheading at Badr, so revelation favours slaughtering prisoners and teaches that it advances the religion."** (Robert Spencer, *The Truth about Muhammad*, pp. 109–111)
+
+The rebuke is real. 8:67 faults taking captives for ransom before the enemy was subdued, al-Tabari says killing them would have been more correct, the Prophet wept (Sahih Muslim 1763), and Ibn Ishaq's gloss speaks of the religion's triumph. Yet the verses do not order the captives already held to be killed, and they leave the ransom lawful (Quran 8:69-70). Ibn 'Abbas is reported to place the rebuke when the Muslims were few, and to say that once they were strong, 47:4 gave release or ransom, with killing and enslaving still open.
+
+**"Beheading is Qur'anic: necks are to be struck, Companions keep offering to do it, war stories celebrate severed heads, and armed groups quote these verses today."** ([cspii.org, “Beheading in the Koran, Sira and Hadith”](https://www.cspii.org/methodology/statistical-analysis-extra-information/beheading-in-the-koran-sira-and-hadith/); Robert Spencer, *The Truth about Muhammad*, pp. 104, 108–109)
+
+The verses do say to strike necks, Companions did offer to, and the sword was how men were killed then. But 47:4 concerns battle, and 8:12 addresses the angels at Badr. Ibn Ishaq has Abu Jahl's head brought to the Prophet, who praised God; a further report that he prayed is graded weak. The ruler could execute captives. So a hostage is protected by other limits, such as covenant (Sahih al-Bukhari 3166) or safe conduct (Quran 9:6), where he has them.
+
+**"Defeated non-Muslims face three fates: the men are killed, the women and children enslaved, or they convert, with exile or subordinate status as further options for Jews and Christians."** ([cspii.org, “Violent Jihad”](https://www.cspii.org/methodology/research-reports/violent-jihad/))
+
+Much of this stands. Banu Qurayza's fighting men were killed and their women and children taken captive (Sahih al-Bukhari 4121), classical law allowed enslaving captives, 'Umar later expelled the Jews of Khaybar (Sahih al-Bukhari 2285), and those paying jizya were subordinate. What can be added is limited. Captives could also be freed or ransomed (Quran 47:4; Sahih al-Bukhari 4372), and jizya payers kept their religion and laws.
+
+**"Near Ta'if the Prophet had a man's walled property wrecked merely because its owner would not come out to meet him."** (Robert Spencer, *The Truth about Muhammad*, pp. 97–98; [cspii.org, “Violent Jihad”](https://www.cspii.org/methodology/research-reports/violent-jihad/))
+
+Damage to enemy property in war was not ruled out altogether (Quran 59:5). The Ta'if story is in Ibn Ishaq, set during a siege, and its chain was not checked here. If the story holds, nothing set out on this page excuses the stated reason, that an owner stayed inside.
+
+**"A report allows killing a child, even of believing parents, if it is known that he will grow up an unbeliever."** ([cspii.org, “What the books leave out”](https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/))
+
+The report is a refusal. Ibn 'Abbas told a Kharijite that the Prophet did not kill children, so neither should he, unless he knew what Khidr knew (Sahih Muslim 1812). Khidr says in the Qur'an that he did not act of his own accord (18:82). By inference, no one without revelation can meet that condition.
+
+**"Tabuk was an unprovoked march into Byzantine lands to set the pattern of war on Christians; a Christian ruler was seized, his brother killed, and he was made to pay jizya."** (Robert Spencer, *The Truth about Muhammad*, pp. 154–155)
+
+The army did head toward Byzantine territory, and Ukaydir of Duma was seized, spared and made to pay jizya (Sunan Abi Dawud 3037). His brother's death is part of Ibn Ishaq's account; it was not checked here. 'Umar recalls fear that Ghassan, Byzantium's allies, would invade (Sahih al-Bukhari 5191), though that report does not tie the fear to Tabuk. No battle with the Byzantines followed. Given 9:29, this cannot be called purely a reply to attack.
+
+**"Muhammad is the model for all times, so his campaigns from Badr onwards remain a standing call to jihad against non-Muslims."** ([cspii.org, “The Badr Pact”](https://www.cspii.org/learn-political-islam/new-articles/the-badr-pact-a-military-agreement-named-after-islams-first-jihad-battle/))
+
+Muslims do take him as a model (Quran 33:21), and that model is not only defensive: classical jurists drew from it a licence to fight those who refused both Islam and jizya (Sunan Abi Dawud 2612; Quran 9:29). Whatever is claimed in its name stays bound by its limits: not seeking battle, accepting peace, keeping covenants, no treachery, no targeting of women or children, safe conduct for those who ask. See [what jihad means](article.html?id=26).
 
 ## References
 
-- Quran 2:190, 2:256, 9:6, 9:29, 60:8 and 76:8. Ibn Kathir, *Tafsir al-Qur'an al-'Azim*, commentary on 9:6.
-- [Sahih al-Bukhari 3015](https://sunnah.com/bukhari:3015), [3166](https://sunnah.com/bukhari:3166), [2474](https://sunnah.com/bukhari:2474) and [6872](https://sunnah.com/bukhari:6872).
-- [Sahih Muslim 1744](https://sunnah.com/muslim:1744a), [1731](https://sunnah.com/muslim:1731a) and [96](https://sunnah.com/muslim:96a).
-- Ibn Qudama, *Al-Mughni*, the book of jihad, on non-combatants.
+- Quran 2:190, 2:256, 8:61, 8:67-70, 9:6, 9:29, 18:82, 33:21-22, 47:4, 76:8.
+- [Sahih al-Bukhari 3015](https://sunnah.com/bukhari:3015).
+- [Sahih Muslim 1744](https://sunnah.com/muslim:1744a).
+- [Sunan Abi Dawud 2669](https://sunnah.com/abudawud:2669).
+- [Sahih Muslim 1731](https://sunnah.com/muslim:1731a).
+- [Sahih al-Bukhari 2474](https://sunnah.com/bukhari:2474).
+- [Sunan Abi Dawud 2612](https://sunnah.com/abudawud:2612).
+- [Sahih al-Bukhari 3166](https://sunnah.com/bukhari:3166).
+- [al-Tabari, Jami' al-Bayan, on 47:4](https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/47:4).
+- [Sahih al-Bukhari 4372](https://sunnah.com/bukhari:4372).
+- [Sahih al-Bukhari 2307](https://sunnah.com/bukhari:2307).
+- Ibn Kathir, Tafsir al-Qur'an al-'Azim, on 9:6.
+- [Sahih Muslim 96](https://sunnah.com/muslim:96a).
+- [Sahih al-Bukhari 6872](https://sunnah.com/bukhari:6872).
+- [Sahih al-Bukhari 2966](https://sunnah.com/bukhari:2966).
+- [al-Tabari, Jami' al-Bayan, on 8:67](https://api.quran.com/api/v4/tafsirs/ar-tafsir-al-tabari/by_ayah/8:67).
+- [Sahih Muslim 1812](https://sunnah.com/muslim:1812b).
+- [al-Nawawi, Sharh Sahih Muslim, on hadith 1745](https://hadithprophet.com/hadith-50535.html).
+- [Ibn Hisham, al-Sira al-Nabawiyya, on Badr](https://hadithunlocked.com/ibnhisham/49/33).
+- Robert Spencer, *The Truth about Muhammad*, pp. 97–98, 104–111, 151, 154–155.
+- [Sahih Muslim 1763](https://sunnah.com/muslim:1763).
+- [Sahih al-Bukhari 3007](https://sunnah.com/bukhari:3007).
+- [Sahih al-Bukhari 1354](https://sunnah.com/bukhari:1354).
+- [Sahih Muslim 1955](https://sunnah.com/muslim:1955).
+- [cspii.org, “Beheading in the Koran, Sira and Hadith”](https://www.cspii.org/methodology/statistical-analysis-extra-information/beheading-in-the-koran-sira-and-hadith/).
+- [Sunan Abi Dawud 2686](https://sunnah.com/abudawud:2686).
+- [Jami' al-Tirmidhi 1582](https://sunnah.com/tirmidhi:1582).
+- [cspii.org, “The Badr Pact”](https://www.cspii.org/learn-political-islam/new-articles/the-badr-pact-a-military-agreement-named-after-islams-first-jihad-battle/).
+- [Sahih al-Bukhari 4121](https://sunnah.com/bukhari:4121).
+- [Sahih al-Bukhari 2285](https://sunnah.com/bukhari:2285).
+- [cspii.org, “Violent Jihad”](https://www.cspii.org/methodology/research-reports/violent-jihad/).
+- [Sahih al-Bukhari 3012](https://sunnah.com/bukhari:3012).
+- [Sunan Abi Dawud 2672](https://sunnah.com/abudawud:2672).
+- Muwatta Malik 968.
+- [cspii.org, “What the books leave out”](https://www.cspii.org/learn-political-islam/new-articles/what-the-books-leave-out-australian-university-academics/).
+- [Sunan Abi Dawud 3037](https://sunnah.com/abudawud:3037).
+- [Sahih al-Bukhari 5191](https://sunnah.com/bukhari:5191).
+- Further reading: Ibn Qudama, *al-Mughni*, the book of jihad.
